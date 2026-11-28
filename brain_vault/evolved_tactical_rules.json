@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to any floating loss; only pyramid after position reaches +1.5x ATR unrealized profit with locked break-even stop.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require minimum 15-minute ATR structure space greater than spread multiplier and clear higher-timeframe trend alignment prior to signal execution.",
-  "profit_harvest_threshold": "Lock 50% profit at +$10.00 gain per 0.01 lot and activate trailing stop of 2.0x ATR to capture extended $15-$30 expansions."
+  "pyramiding_rule": "Strictly prohibit adding volume to open positions unless active trade carries a locked-in profit cushion of at least +2.0 R-multiple.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require dynamic ATR(14) volatility expansion and multi-timeframe EMA alignment (M5/M15) before authorizing order execution.",
+  "profit_harvest_threshold": "Move stop-loss to Breakeven+1 pip at +$2.00 profit and trigger aggressive 3-bar high/low trailing exit once profit reaches +$5.00 per 0.01 lot."
 }

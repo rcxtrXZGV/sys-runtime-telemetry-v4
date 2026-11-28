@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-28T13:01:30.942496+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Micro stop-loss placement (3654.00) in high-volatility regime caused premature liquidation from session noise prior to trend resumption.",
-        "risk_asymmetry_flaw": "Taking micro-profits ($0.49, $1.40) while allowing trades to hit fixed stops cap R:R potential below the targeted $15-$30 asymmetric win threshold.",
-        "market_regime_mismatch": "Executing micro-range trend trades during late-session volatility contraction and liquidity clearing wicks."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Zero pyramiding permitted into unconfirmed floating losses; additions authorized only after primary order reaches +1.5 ATR in unrealized gain.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require dynamic ATR expansion alignment and minimum 3:1 mathematical R:R structure prior to order submission.",
-        "profit_harvest_threshold": "Activate dynamic trailing lock at +$5.00 unrealized gain, letting 50% runner target $15.00+ expansion."
-      },
-      "synthesis_directive": "Enforce strict $5.00 maximum stop-loss bounds while forcing position runners to reach a minimum $15.00 profit harvest target to lock in true asymmetric positive expectancy."
-    },
-    {
       "evolution_timestamp": "2026-11-28T13:03:18.400376+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Stop-loss placement was positioned within standard structural micro-noise (0.12 pts away), causing premature invalidation on Ticket 1712539926.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Lock 50% profit at +$10.00 gain per 0.01 lot and activate trailing stop of 2.0x ATR to capture extended $15-$30 expansions."
       },
       "synthesis_directive": "Enforce minimum 3:1 dynamic R:R filters and eliminate sub-ATR micro-stops to prevent noise liquidation on XAUUSD and BTCUSD."
+    },
+    {
+      "evolution_timestamp": "2026-11-28T23:24:04.416885+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "BTCUSD position experienced sharp momentum decay triggering late Sentinel Peak Harvest exit, while XAUUSD trade suffered micro-structure stop-out due to ultra-tight stop placement inside noise bounds.",
+        "risk_asymmetry_flaw": "Taking quick partial profits on XAUUSD ($0.49) while letting BTCUSD floating profits reverse into a -$0.84 drawdown created negative localized risk-reward asymmetry.",
+        "market_regime_mismatch": "Executing trades during low-volatility consolidation wicks on Gold and sudden volatility expansion in BTC without ATR-based dynamic trailing offsets."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding volume to open positions unless active trade carries a locked-in profit cushion of at least +2.0 R-multiple.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require dynamic ATR(14) volatility expansion and multi-timeframe EMA alignment (M5/M15) before authorizing order execution.",
+        "profit_harvest_threshold": "Move stop-loss to Breakeven+1 pip at +$2.00 profit and trigger aggressive 3-bar high/low trailing exit once profit reaches +$5.00 per 0.01 lot."
+      },
+      "synthesis_directive": "Enforce mandatory ATR-derived stop buffers under $5.00 per 0.01 lot and instantly lock breakeven at +$2.00 to prevent positive runs from closing red."
     }
   ]
 }
