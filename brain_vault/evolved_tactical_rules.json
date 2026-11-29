@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding into falling knives; entries must be singular and fully validated by order-flow imbalance before execution.",
+  "pyramiding_rule": "Strictly prohibited to scale into positions showing negative drift; only pyramid on confirmed momentum continuation after a 2R profit lock.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Strict ATR-based volatility buffer check combined with multi-timeframe liquidity sweep confirmation before any ticket open.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in at +$4.00 to guarantee net wins scale toward the $15-$30+ mandate."
+  "new_mandatory_entry_filter": "Require a verified multi-timeframe ATR expansion confirmation and zero high-impact macroeconomic news window within 15 minutes of execution.",
+  "profit_harvest_threshold": "Scale out 50% at 3R and trail remaining position using an adaptive volatility envelope to capture $15-$30 asymmetric runs."
 }
