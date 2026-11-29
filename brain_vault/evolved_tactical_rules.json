@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "No pyramiding into positions showing less than 1.5x ATR confirmation.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require minimum 15-minute structural liquidity sweep confirmation and zero high-impact macroeconomic news releases within 15 minutes before execution.",
-  "profit_harvest_threshold": "Scale out 50% at $15 profit, letting remaining runner expand to $30+ via trailing ATR stop."
+  "pyramiding_rule": "Strict prohibition of averaging down or scaling into floating negative positions; pyramiding is authorized only after a minimum of +$10.00 unrealized profit is secured on the primary tranche.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Multi-timeframe volume-weighted order block confirmation combined with an absolute ban on entries 15 minutes prior to and after high-impact macro data releases.",
+  "profit_harvest_threshold": "Initiate trailing profit locks at +$10.00 with scaled partial exits up to +$30.00 to prevent premature profit evaporation."
 }
