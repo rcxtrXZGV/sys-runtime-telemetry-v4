@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding into micro-pullbacks; only scale in upon confirmed structural breakout with realized profit buffers.",
+  "pyramiding_rule": "Zero pyramiding into falling knives; mandatory 15-pip structural breakout confirmation before scaling volume.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require minimum 1.5 ATR buffer from established micro-support/resistance nodes before order placement to avoid spread-clipping.",
-  "profit_harvest_threshold": "Initiate aggressive trailing or partial profit-taking once floating gains reach $10.00 to prevent premature evaporation."
+  "new_mandatory_entry_filter": "Volume profile delta divergence combined with ATR expansion filter to prevent high-impact news wick entries.",
+  "profit_harvest_threshold": "Scale out 50% at +$8.00, trail remainder with structural parabolic SAR to capture +$15.00 to +$30.00 runs."
 }
