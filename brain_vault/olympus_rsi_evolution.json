@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-29T12:26:15.450978+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Premature exit on BTCUSD via SENTINEL_PEAK_HARVEST during early volatility and overly tight structural stop-loss placement on XAUUSD that clipped a valid retracement.",
-        "risk_asymmetry_flaw": "Losses (-$0.84 on BTC and -$0.69 on Gold) outstripped the meager single win (+$1.40), violating the mandatory asymmetric target ratio of $15-$30 versus $4-$6 max loss.",
-        "market_regime_mismatch": "Entering high-beta crypto and precious metals during choppy, low-liquidity consolidation windows without widening structural breathing room."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding to positions unless the primary trade is already in a 2R profit state and structural volatility compression is verified.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Zero-order authorization during 15-minute high-impact liquidity sweeps; require confirmed multi-timeframe order block alignment and volume exhaustion.",
-        "profit_harvest_threshold": "Disable micro-harvest triggers below $15.00; let winning runners stretch to the $15-$30 asymmetric expansion zone."
-      },
-      "synthesis_directive": "Enforce absolute asymmetry by widening profit harvest triggers to $15-$30 while capping hard stop losses strictly at $5.00."
-    },
-    {
       "evolution_timestamp": "2026-11-29T12:27:41.372801+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Stops placed too tight during high-volatility regimes (XAUUSD stop at 3654.00 triggered instantly by normal noise) alongside premature execution in crypto (BTCUSD harvested/stopped prematurely at -$0.84 without allowing asymmetric expansion).",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing stop activation once profit reaches +$5.00, locking in baseline safety while scaling remainder toward +$15.00 to +$30.00."
       },
       "synthesis_directive": "Enforce absolute $4-$6 risk caps via ATR-buffered stops while mandating that every winning order extends past +$15.00 via dynamic trailing automation."
+    },
+    {
+      "evolution_timestamp": "2026-11-29T13:52:03.784391+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Stops were clipped by micro-volatility noise on XAUUSD and early Sentinel peak exits closed BTCUSD into drawdown before momentum expansion.",
+        "risk_asymmetry_flaw": "Losses (-$0.84 and -$0.69) represented an improper risk-to-reward ratio relative to the tiny realized win (+$1.40), failing to achieve the asymmetric $15-$30+ target.",
+        "market_regime_mismatch": "Entering during low-liquidity consolidation nodes where tight arbitrary stops act as magnet liquidity sweeps."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of pyramiding into falling knives; scale-ins are only permitted after a confirmed 15-minute structural BOS (Break of Structure) in the direction of the macro trend.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Zero order execution during high-impact volume vacuum zones; require verified order book imbalance and ATR expansion greater than 1.5x the 20-period moving average.",
+        "profit_harvest_threshold": "Initiate trailing stops once profit reaches +$5.00 and enforce hard dynamic scaling blocks to let winning positions run toward the +$15.00 to +$30.00 asymmetric objective."
+      },
+      "synthesis_directive": "Enforce strict volatility-adjusted widening of initial stop-losses within the $4-$6 envelope while locking in trailing mechanics that force winning trades to expand toward the $15-$30+ payout horizon."
     }
   ]
 }
