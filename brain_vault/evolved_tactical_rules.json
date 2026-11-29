@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Pyramiding is strictly prohibited until initial position reaches +2.0R floating profit with stop-loss locked at breakeven plus transaction costs.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require 15M ATR(14) expansion > 1.25x baseline and price distance >= 8.0 points from key psychological liquidity levels prior to entry authorization.",
-  "profit_harvest_threshold": "Activate trailing profit lock at +$10.00 floating gain; hard TP target minimum mandated at +$15.00 per 0.01 lot."
+  "pyramiding_rule": "Strict prohibition of pyramiding into negative trades; only scale into positions showing at least +$3.00 floating profit with trailing stops locked at breakeven.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require a minimum 3-bar structural volume confirmation and an ATR-based buffer before order placement to avoid micro-wick stop-outs.",
+  "profit_harvest_threshold": "Deactivate static low-yield SENTINEL_PEAK_HARVEST triggers on crypto; enforce trailing profit capture starting at +$10.00 to allow runners to reach the $15-$30 target zone."
 }
