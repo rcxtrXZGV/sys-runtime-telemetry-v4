@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions until price moves at least 2x ATR in favor and initial stop-loss is locked at breakeven.",
+  "pyramiding_rule": "No pyramiding into counter-trend impulses; only scale in after a confirmed breakout retest with a 50% profit cushion on the primary tranche.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero entry authorized during high-impact structural liquidity wicks; require volume confirmation and order-book imbalance delta > 65% prior to execution.",
-  "profit_harvest_threshold": "Scale out 50% at +$15.00, trailing the remaining position dynamically to target $30.00+ asymmetry."
+  "new_mandatory_entry_filter": "Require a 3-bar structural liquidity sweep confirmation and zero high-impact macroeconomic news releases within +/- 15 minutes of execution.",
+  "profit_harvest_threshold": "Scale out 50% at +$10, trail remaining 50% to capture extended runs up to +$30."
 }
