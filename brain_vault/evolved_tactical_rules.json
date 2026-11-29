@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding volume inside a 3-pip ATR compression zone; scale-ins only permitted after a confirmed 15M structural break with trailing stops locked to breakeven.",
+  "pyramiding_rule": "Strictly prohibit adding to positions unless the initial entry has achieved a minimum +$10 unrealized profit buffer.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero order placement within 10 minutes of macro data windows and mandatory multi-timeframe volatility expansion filter (ATR > 1.5x 20-period median).",
-  "profit_harvest_threshold": "Dynamic trailing activation once floating profit surpasses +$4.00, securing minimum +$2.00 while letting the remaining tranche run to the +$15-$30 band."
+  "new_mandatory_entry_filter": "Require confirmed volume exhaustion or order block rejection candle close before authorizing market orders.",
+  "profit_harvest_threshold": "Scale out 50% at +$10 and trail remaining position dynamically to target +$20 to +$30."
 }
