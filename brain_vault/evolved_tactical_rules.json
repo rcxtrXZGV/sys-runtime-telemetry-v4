@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit all secondary entries or averaging down until the primary position achieves a minimum unhedged floating profit of +$10.00, ensuring zero risk is added to losing trajectories.",
+  "pyramiding_rule": "Strictly forbid adding to positions against micro-trend direction; scale-ins only permitted after a verified 1R continuation confirmation.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a validated multi-timeframe volume-weighted average price (VWAP) cross combined with an order book liquidity sweep confirmation prior to order execution.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stop-locks as soon as floating profit crosses +$8.00 to guarantee a minimum floor while letting remaining tranches run toward the $15-$30+ objective."
+  "new_mandatory_entry_filter": "Require explicit Order Flow Imbalance and multi-timeframe ATR expansion confirmation before entry execution.",
+  "profit_harvest_threshold": "Disable micro-target exits; enforce trailing profit locks targeting strictly between $15.00 and $30.00 per 0.01 lot."
 }
