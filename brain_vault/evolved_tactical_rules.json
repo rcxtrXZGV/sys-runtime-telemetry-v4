@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding into falling knives; only scale into positions showing at least +$3.00 unrealized profit and structural breakout confirmation.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require minimum 14-period ATR volatility expansion filter and zero tier-1 high-impact news releases within a 15-minute window prior to entry.",
-  "profit_harvest_threshold": "Initiate trailing stop-loss locking once profit reaches +$5.00, letting runners expand to the $15-$30+ asymmetry window."
+  "pyramiding_rule": "Zero pyramiding into unconfirmed breakouts; scale-ins are strictly prohibited unless the primary position has achieved at least 2R in floating profit and local structural support/resistance is retested.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require a volume-weighted order flow confirmation and a minimum 3-pip clearance beyond local structural extremes before executing entries on XAUUSD and BTCUSD.",
+  "profit_harvest_threshold": "Initiate dynamic partial profit harvesting at +$8.00 and lock trailing stops to breakeven + commission costs to ensure asymmetric runners reach the $15.00-$30.00 target bracket."
 }
