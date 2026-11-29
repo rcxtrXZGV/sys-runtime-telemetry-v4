@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly forbid adding to positions until baseline trade has achieved a minimum +$8.00 floating profit and structure confirms higher-low formation",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a 3-bar volatility expansion confirmation and zero-spread confirmation against high-impact liquidity sweeps before order execution",
-  "profit_harvest_threshold": "Initiate trailing profit locks at +$10.00 and force full exit when momentum oscillators show 80% mean reversion"
+  "pyramiding_rule": "Strictly forbid adding volume unless base entry is risk-free at +2.0x ATR profit.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require minimum R:R structural setup >= 1:3 and block SENTINEL_PEAK_HARVEST triggers when floating PnL is negative.",
+  "profit_harvest_threshold": "Lock 50% position at +$10.00 unrealized gain and trail remainder with a dynamic 1.5x ATR buffer."
 }
