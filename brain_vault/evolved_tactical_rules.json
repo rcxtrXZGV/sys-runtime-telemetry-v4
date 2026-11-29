@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly forbid adding to positions during localized pullbacks; pyramiding is authorized only after the primary trade achieves a minimum of +$10.00 in floating profit and prints a confirmed continuation breakout candle.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a minimum 3-timeframe trend alignment (1m, 5m, 15m MACD histogram expansion) and zero high-impact macroeconomic news releases scheduled within the next 15 minutes before order dispatch.",
-  "profit_harvest_threshold": "Disable early micro-harvesting; enforce a trailing profit lock that activates only after reaching +$15.00, allowing runners to stretch toward the $30.00 target."
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; zero pyramiding until the initial position achieves at least 2R floating profit.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require a validated multi-timeframe liquidity sweep confirmation and zero high-impact macro news releases within a +/- 15-minute window before order dispatch.",
+  "profit_harvest_threshold": "Disable early manual/sentinel exits below 3R; enforce trailing stops to allow runners to reach $15-$30+ asymmetry targets."
 }
