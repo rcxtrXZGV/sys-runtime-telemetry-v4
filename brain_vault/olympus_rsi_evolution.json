@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-29T08:58:39.207476+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Stops placed too tight during high volatility regimes, resulting in premature stop-outs (e.g., XAUUSD hit at 3654.00) and suboptimal premature exits on volatile crypto assets.",
-        "risk_asymmetry_flaw": "Wins are being cut short at micro-targets (+$1.40) while losses absorb maximum adverse excursion up to the rigid stop bounds without allowing asymmetric upside runs to reach the $15-$30 target band.",
-        "market_regime_mismatch": "Executing fixed-pip or tight structural stops directly into macro liquidity wicks and high-frequency noise bands without incorporating ATR-based buffer zones."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition on adding to losing positions; pyramiding is only authorized after a position is in profit by at least 2.5x the initial risk threshold and a structural higher low/lower high is confirmed.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Mandatory multi-timeframe volume and structural liquidity sweep confirmation before order placement, completely banning entries during high-impact news candle wicks.",
-        "profit_harvest_threshold": "Scale out 50% of position at +$10.00 floating profit, trailing the remaining position dynamically via a 14-period ATR trailing stop to capture $15-$30+ asymmetry."
-      },
-      "synthesis_directive": "Enforce strict risk asymmetry by capping downside loss exposure at $5.00 while trailing winning positions dynamically to force outcomes into the $15-$30+ profit bracket."
-    },
-    {
       "evolution_timestamp": "2026-11-29T09:00:27.968556+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Premature exit on BTCUSD via SENTINEL_PEAK_HARVEST during low-volatility consolidation, coupled with tight mechanical stop-out on XAUUSD due to noise wicks.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate trailing profit capture dynamically at +$10.00, letting runners push toward the $15-$30 target envelope."
       },
       "synthesis_directive": "Enforce strict asymmetry by widening profit targets to $15-$30 while locking absolute risk limits to $4-$6 per trade."
+    },
+    {
+      "evolution_timestamp": "2026-11-29T10:40:23.777172+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "XAUUSD stop-loss placed too tight at $3654.00 within standard market noise, coupled with premature SENTINEL_PEAK_HARVEST execution on BTCUSD that cut floating recovery before positive asymmetry could manifest.",
+        "risk_asymmetry_flaw": "Losses (-$1.53 total) outpaced total wins (+$1.40) because exits triggered prematurely on minor pullbacks instead of allowing asymmetric runners to expand to the $15-$30+ target zone.",
+        "market_regime_mismatch": "High-frequency localized liquidity sweeps triggered tight micro-stops before directional expansion could occur on XAUUSD, while BTCUSD suffered from premature sentiment-based exit rules."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition on scaling into trades unless existing position has achieved a minimum +$8.00 floating profit and is secured at breakeven.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Mandatory multi-timeframe ATR volatility envelope confirmation to ensure stop-loss placement sits outside typical 3-sigma noise bands.",
+        "profit_harvest_threshold": "Scale out 50% at +$10.00, trailing the remainder via dynamic volatility stops until reaching the $15-$30+ asymmetric profit bracket."
+      },
+      "synthesis_directive": "Enforce wider structural stop-losses outside noise envelopes and lock down profit harvesting rules to strictly mandate $15-$30+ asymmetric runners over micro-exits."
     }
   ]
 }
