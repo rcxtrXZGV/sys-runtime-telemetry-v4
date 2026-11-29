@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of adding to positions during localized consolidation; require a proven 2R extension before scaling risk.",
+  "pyramiding_rule": "Zero pyramiding into fading momentum; only scale into positions when existing equity is locked behind a trailing breakeven plus structural ATR buffer.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require volumetric delta confirmation and order-book imbalance metrics prior to market entry to bypass high-impact noise wicks.",
-  "profit_harvest_threshold": "Trigger trailing profit stops immediately upon reaching +$6.00 to guarantee minimum asymmetric capture targeting $15-$30+."
+  "new_mandatory_entry_filter": "Require a minimum 1.5x ATR distance from immediate micro-consolidation extremes and zero high-impact macro news window overlap (plus/minus 15 minutes) before executing orders.",
+  "profit_harvest_threshold": "Scale out 50% at +$5.00, trail remainder dynamically to force achievement of the $15-$30 asymmetric win objective."
 }
