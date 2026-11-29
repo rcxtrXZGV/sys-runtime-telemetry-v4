@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; only scale into positions when open profit exceeds +$10.00.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a 3-bar volatility contraction pattern and volume delta confirmation before executing any breakout entry.",
-  "profit_harvest_threshold": "Initiate trailing stops once profit hits +$15.00 to allow runs toward +$30.00."
+  "pyramiding_rule": "Zero pyramiding into unconfirmed breakouts; scale-in only permitted after a 1.5R favorable displacement and confirmed higher-low retest.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Multi-timeframe liquidity sweep confirmation via order block re-entry paired with zero-spread volatility pause filters.",
+  "profit_harvest_threshold": "Scale out 50% at 1.5R and trail remaining position using an ATR-based dynamic stop to ensure runs reach $15-$30+."
 }
