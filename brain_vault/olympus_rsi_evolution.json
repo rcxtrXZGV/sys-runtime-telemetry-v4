@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-29T09:47:09.293835+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "XAUUSD stop loss placed too tight right at psychological micro-levels resulting in immediate wicks triggering -0.69 losses, and BTCUSD exiting prematurely via sentinel harvest before establishing asymmetric multi-dollar expansion.",
-        "risk_asymmetry_flaw": "Losses (-$1.53 total across 2 trades) outweighed wins (+$1.40 on 1 trade) due to tight micro-stops getting clipped while runners lacked the structural runway to achieve the $15-$30 target profile.",
-        "market_regime_mismatch": "Entering XAUUSD during high-noise evening liquidity hours without accounting for spread widening and volatility wicks around round-number handles."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Zero pyramiding into fading momentum; only scale into positions when existing equity is locked behind a trailing breakeven plus structural ATR buffer.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a minimum 1.5x ATR distance from immediate micro-consolidation extremes and zero high-impact macro news window overlap (plus/minus 15 minutes) before executing orders.",
-        "profit_harvest_threshold": "Scale out 50% at +$5.00, trail remainder dynamically to force achievement of the $15-$30 asymmetric win objective."
-      },
-      "synthesis_directive": "Enforce a rigid minimum stop-loss buffer of $4.00 on XAUUSD and Crypto to prevent noise wicks from prematurely terminating trades before asymmetric runners can expand to $15-$30+."
-    },
-    {
       "evolution_timestamp": "2026-11-29T09:48:48.568994+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Tight stop-losses placed directly inside local liquidity pools on XAUUSD, coupled with premature exhaustion harvesting on BTCUSD before full expansion.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate trailing profit locks only after asset reaches +$12.00 floating, securing absolute minimum +$4.00 floors while permitting upside to run to $30+."
       },
       "synthesis_directive": "Enforce strict volatility-adjusted stop buffers and prohibit premature profit capping to strictly guarantee a minimum 4:1 win-to-loss dollar asymmetry."
+    },
+    {
+      "evolution_timestamp": "2026-11-29T11:21:22.035433+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "XAUUSD entry suffered from a micro stop-loss placed too tight (12 cents away at 3654.00) leading to noise-induced premature clipping, while BTCUSD suffered from premature Sentinel Peak harvesting during transient volatility wicks rather than allowing asymmetric convexity to develop.",
+        "risk_asymmetry_flaw": "Losses (-$0.69 and -$0.84) outsized the prevailing win (+$1.40) relative to intended risk-reward targets, failing to enforce the $4-$6 loss to $15-$30+ win structural ratio.",
+        "market_regime_mismatch": "Execution engine entered XAUUSD during a high-frequency volatility expansion without accounting for micro-spread widening and local liquidity sweep patterns."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against adding volume to positions experiencing local mean-reversion wicks; scale-ins are permitted only after structural price displacement exceeds 2.5 ATR.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require a minimum multi-timeframe volume delta divergence and absolute volatility buffer of at least 1.5 ATR from local structural nodes before order authorization.",
+        "profit_harvest_threshold": "Disable rigid trailing stops below +$15.00 valuation; enforce partial scaling only after reaching the asymmetric 4R expansion horizon."
+      },
+      "synthesis_directive": "Enforce absolute structural distance on stop-losses to eliminate noise-clipping while locking in asymmetric convex profit runs targeting $15-$30+."
     }
   ]
 }
