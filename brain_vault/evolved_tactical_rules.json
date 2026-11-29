@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly forbid adding to positions until initial order achieves at least 2.5x the dollar risk distance in un-drawn floating profit.",
+  "pyramiding_rule": "Strictly forbid adding to positions during low-volume corrective pullbacks; only pyramid on verified breakout momentum continuation.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a validated multi-timeframe liquidity sweep confirmation candle before entry execution to bypass high-impact wick zones.",
-  "profit_harvest_threshold": "Scale out 50% of position at $8.00 floating profit and trail remainder to secure $15-$30 asymmetric runs."
+  "new_mandatory_entry_filter": "Require a confirmed multi-timeframe liquidity sweep and volume expansion confirmation candle before market execution.",
+  "profit_harvest_threshold": "Lock in partials at $5.00 and let runners stretch unimpeded toward the $15-$30+ asymmetric target zone."
 }
