@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly forbid adding to positions against micro-trend direction; scale-ins only permitted after a verified 1R continuation confirmation.",
+  "pyramiding_rule": "Strict prohibition of averaging down; scale-ins are permitted only upon confirmed breakout retests with a positive drift coefficient exceeding 1.5 standard deviations.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require explicit Order Flow Imbalance and multi-timeframe ATR expansion confirmation before entry execution.",
-  "profit_harvest_threshold": "Disable micro-target exits; enforce trailing profit locks targeting strictly between $15.00 and $30.00 per 0.01 lot."
+  "new_mandatory_entry_filter": "Require institutional volume-weighted average price (VWAP) cross validation and zero high-impact macroeconomic event windows within a +/- 15 minute buffer before order transmission.",
+  "profit_harvest_threshold": "Dynamic trailing activation once profit exceeds +$5.00, allowing target run extension to the $15-$30+ asymmetry window."
 }
