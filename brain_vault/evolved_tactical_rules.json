@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Absolute ban on adding to losing positions; scale-in only permitted on verified breakout momentum after a 2R move in favor.",
+  "pyramiding_rule": "Strict prohibition of averaging down; scaling into winning positions is permitted only after a verified 1R structural continuation break.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require volumetric delta confirmation and structural liquidity sweep clearance on the 5-minute chart prior to order execution.",
-  "profit_harvest_threshold": "Scale out 50% at +$8.00 and trail the remainder with a 1 ATR stop to capture $15-$30+ structural runners."
+  "new_mandatory_entry_filter": "Require a minimum 3-bar multi-timeframe volume confirmation and zero high-impact macro news releases within a +/- 15-minute window before order routing.",
+  "profit_harvest_threshold": "Disable aggressive micro-harvesting; enforce a trailing volatility envelope allowing profits to expand to the target $15-$30+ bracket."
 }

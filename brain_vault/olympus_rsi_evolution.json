@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-29T10:50:35.928685+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "XAUUSD entry at 3653.88 suffered from a micro-whip stop placement (sl 3654.00) that lacked structural volatility clearance, while BTCUSD suffered premature or erratic threshold exits under the SENTINEL_PEAK_HARVEST logic.",
-        "risk_asymmetry_flaw": "Losses (-$0.69 and -$0.84) matched or exceeded the sole win (+$1.40), completely inverting the required $4-$6 loss to $15-$30+ win asymmetry target.",
-        "market_regime_mismatch": "Entering XAUUSD near psychological round numbers without accounting for high-frequency liquidity sweeps directly triggered tight 12-pip stop losses."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against adding contracts into active high-impact liquidity spikes or unconfirmed structural breaks.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a minimum 5-pip buffer beyond local liquidity pools before placing stop-loss orders on XAUUSD, and disable aggressive flat-line harvesting on crypto unless momentum indicators confirm a micro-reversal.",
-        "profit_harvest_threshold": "Scale partial profit takes dynamically between $15 and $30+, strictly barring early exits on trades showing clean trend continuation."
-      },
-      "synthesis_directive": "Enforce strict structural distance for all stop losses to prevent noise-hunting while letting asymmetric winning distributions run to the $15-$30+ target zone."
-    },
-    {
       "evolution_timestamp": "2026-11-29T10:52:24.211778+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Tight structural stop placement on XAUUSD allowed normal market micro-noise to trigger premature exits, while BTCUSD suffered from premature sentiment-based harvesting before achieving full statistical extension.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Scale out 50% at +$8.00 and trail the remainder with a 1 ATR stop to capture $15-$30+ structural runners."
       },
       "synthesis_directive": "Enforce strict asymmetry by widening profit targets to $15-$30 while strictly capping downside risk at $5.00 through volatility-adjusted structural stops."
+    },
+    {
+      "evolution_timestamp": "2026-11-29T12:10:36.733051+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "XAUUSD entry suffered immediate stop-loss clipping due to micro-volatility noise within a 12-cent range, while BTCUSD experienced premature termination via SENTINEL_PEAK_HARVEST before fulfilling the asymmetric $15-$30+ reward profile.",
+        "risk_asymmetry_flaw": "Loss magnitude (-$0.84 on BTCUSD) exceeded the meager win magnitude (+$1.40 on XAUUSD after commission), completely inverting the required 3:1 to 6:1 reward-to-risk asymmetry.",
+        "market_regime_mismatch": "Executed trades during high-frequency liquidity sweeps without accounting for local order book imbalances, causing premature stop-outs and stunted win runs."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of averaging down; scaling into winning positions is permitted only after a verified 1R structural continuation break.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require a minimum 3-bar multi-timeframe volume confirmation and zero high-impact macro news releases within a +/- 15-minute window before order routing.",
+        "profit_harvest_threshold": "Disable aggressive micro-harvesting; enforce a trailing volatility envelope allowing profits to expand to the target $15-$30+ bracket."
+      },
+      "synthesis_directive": "Enforce strict risk containment under $5 per trade while locking in multi-stage trailing stops to force every winning trade to reach the $15-$30+ asymmetry target."
     }
   ]
 }
