@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-29T09:43:58.154605+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Stops placed too tightly within market noise bands (XAUUSD hit on 12-pip spread/wick) combined with premature sentinel closures on crypto truncating upside potential.",
-        "risk_asymmetry_flaw": "Inverted risk-reward ratio where losses (-$0.84, -$0.69) approached or exceeded the sole win (+$1.40) due to unoptimized execution spacing.",
-        "market_regime_mismatch": "Entering during high-volatility liquidity sweeps without sufficient buffer, causing micro-wicks to trip protective stops before directional thesis could play out."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding to positions during active pullbacks or high-impact news wicks; only pyramid on confirmed momentum continuation past structural breakout levels.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Mandatory ATR-based volatility buffer on stop-losses and multi-timeframe order flow alignment confirmation prior to order execution.",
-        "profit_harvest_threshold": "Scale out partials at $10.00 and let runners extend to the $15-$30+ target zone using trailing structural pivots."
-      },
-      "synthesis_directive": "Enforce strict ATR-buffered stop-losses and forbid premature sentinel exits to lock in asymmetric $4-$6 risk against $15-$30+ rewards."
-    },
-    {
       "evolution_timestamp": "2026-11-29T09:45:33.744558+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Execution friction and premature sentiment harvesting trapped the system inside high-volatility liquidity wicks on XAUUSD and BTCUSD.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Scale out 50% of position at +$10.00 floating profit, trailing remainder dynamically to capture $25-$30 asymmetric expansion targets."
       },
       "synthesis_directive": "Enforce strict volatility-buffered stop placement between $4-$6 and forbid premature manual harvesting to ensure mathematical asymmetry favoring $15-$30+ winners."
+    },
+    {
+      "evolution_timestamp": "2026-11-29T11:18:11.822587+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Premature execution against micro-structure noise and sub-optimal trailing exits that truncate compounding.",
+        "risk_asymmetry_flaw": "Win-loss payoff ratio inverted; loss sum (-$1.53) exceeded total win sum (+$1.40) due to tight arbitrary stop-whips.",
+        "market_regime_mismatch": "Entering high-volatility nodes without structural liquidity confirmation, allowing algorithmic sweep orders to harvest stops."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition on adding to positions unless unrealized profit on base lot reaches minimum +$6.00.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Multi-timeframe liquidity sweep confirmation combined with zero-spread volume delta alignment.",
+        "profit_harvest_threshold": "Scale out 50% at +$10.00, trail remainder with structural volatility bands to capture asymmetric +$15.00 to +$30.00 runs."
+      },
+      "synthesis_directive": "Enforce strict risk asymmetry by capping risk at $5.00 while expanding profit targets to capture +$15.00-$30.00 through volatility trailing."
     }
   ]
 }

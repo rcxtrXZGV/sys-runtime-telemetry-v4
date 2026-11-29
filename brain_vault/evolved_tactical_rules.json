@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding into falling knives; incremental volume additions strictly prohibited until existing position achieves a minimum 2R unhedged profit cushion.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require volumetric delta confirmation and structural liquidity sweep validation before order placement on all XAUUSD and Crypto instruments.",
-  "profit_harvest_threshold": "Scale out 50% of position at +$10.00 floating profit, trailing remainder dynamically to capture $25-$30 asymmetric expansion targets."
+  "pyramiding_rule": "Strict prohibition on adding to positions unless unrealized profit on base lot reaches minimum +$6.00.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Multi-timeframe liquidity sweep confirmation combined with zero-spread volume delta alignment.",
+  "profit_harvest_threshold": "Scale out 50% at +$10.00, trail remainder with structural volatility bands to capture asymmetric +$15.00 to +$30.00 runs."
 }
