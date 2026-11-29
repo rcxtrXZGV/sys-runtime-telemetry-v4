@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of averaging down; scale-ins are permitted only upon confirmed breakout retests with a positive drift coefficient exceeding 1.5 standard deviations.",
+  "pyramiding_rule": "Strict prohibition of adding to positions unless unrealized profit on the base tranche exceeds +$10.00.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require institutional volume-weighted average price (VWAP) cross validation and zero high-impact macroeconomic event windows within a +/- 15 minute buffer before order transmission.",
-  "profit_harvest_threshold": "Dynamic trailing activation once profit exceeds +$5.00, allowing target run extension to the $15-$30+ asymmetry window."
+  "new_mandatory_entry_filter": "Require multi-timeframe ATR expansion confirmation and zero high-impact macroeconomic news window within 15 minutes of execution.",
+  "profit_harvest_threshold": "Disable micro-harvest triggers below +$15.00 on XAUUSD and +$20.00 on BTCUSD to allow asymmetrical runner expansion."
 }
