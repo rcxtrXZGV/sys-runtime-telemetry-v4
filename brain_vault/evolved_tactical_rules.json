@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibited unless initial position is floating at minimum +2.0 ATR in profit with stop-loss moved to lock guaranteed break-even + commission.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require 15-minute ATR compression confirmation and minimum projected Risk-to-Reward ratio of 1:3 prior to signal authorization.",
-  "profit_harvest_threshold": "Harvest 50% volume at +2.0 ATR, move SL to Break-Even +0.5 ATR, and trail remaining position using dynamic 1.5 ATR Parabolic SAR."
+  "pyramiding_rule": "Zero pyramiding into negative positions; only scale into winning momentum after a confirmed structural retest.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require minimum 3x Average True Range (ATR) distance from key psychological liquidity pools prior to order execution.",
+  "profit_harvest_threshold": "Initiate trailing profit capture once floating gain reaches +$4.00 to guarantee a minimum $15-$30 run."
 }
