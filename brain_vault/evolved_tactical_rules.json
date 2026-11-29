@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding into unconfirmed trend reversals; add size only after a verified 2R expansion and trailing stop engagement.",
+  "pyramiding_rule": "Strictly forbid adding to positions during high-velocity downward or upward momentum wicks; only pyramid on confirmed multi-timeframe structural pullbacks.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Multi-timeframe liquidity sweep confirmation combined with zero high-impact macroeconomic news releases within a +/- 15-minute window.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stop activation at +$4.00 floating profit, allowing runners to expand toward +$15.00 to +$30.00 targets."
+  "new_mandatory_entry_filter": "Require a minimum 1.5 ATR buffer from key liquidity pools and structural confirmation via volume-weighted momentum before execution.",
+  "profit_harvest_threshold": "Scale out 50% at +$5.00 profit and trail remaining position using an ATR-based trailing stop to capture up to +$30.00."
 }
