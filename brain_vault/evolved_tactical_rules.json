@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of averaging down or scaling into floating negative positions; pyramiding is authorized only after a minimum of +$10.00 unrealized profit is secured on the primary tranche.",
+  "pyramiding_rule": "Strictly prohibit adding to positions (no pyramiding) during unconfirmed trend continuation or within 15 minutes of high-impact macroeconomic data releases.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Multi-timeframe volume-weighted order block confirmation combined with an absolute ban on entries 15 minutes prior to and after high-impact macro data releases.",
-  "profit_harvest_threshold": "Initiate trailing profit locks at +$10.00 with scaled partial exits up to +$30.00 to prevent premature profit evaporation."
+  "new_mandatory_entry_filter": "Require a minimum 2.5x ATR expansion confirmation and zero-crossing momentum validation before order execution on XAUUSD and BTCUSD.",
+  "profit_harvest_threshold": "Disable early SENTINEL_PEAK_HARVEST triggers below +$15.00; allow runners to compound freely until trailing structural volatility stops trigger."
 }
