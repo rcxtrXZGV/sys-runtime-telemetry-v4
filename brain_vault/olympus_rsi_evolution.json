@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-28T13:03:18.400376+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Stop-loss placement was positioned within standard structural micro-noise (0.12 pts away), causing premature invalidation on Ticket 1712539926.",
-        "risk_asymmetry_flaw": "Stop-loss distance was inappropriately compressed relative to volatility, preventing the trade from breathing before hitting the exit threshold.",
-        "market_regime_mismatch": "Entered during low-liquidity institutional transition intervals where spread widening and minor wicks easily clip tight stops."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Zero pyramiding into micro-pullbacks; only add exposure on a confirmed structural break with a locked-in breakeven trail.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a minimum 1.5 ATR buffer beyond immediate local swing extremes before deploying stops to prevent wick hunting.",
-        "profit_harvest_threshold": "Initiate aggressive trailing stops once floating profit exceeds $10.00 to prevent erosion down to micro-scalps."
-      },
-      "synthesis_directive": "Expand stop-loss buffers beyond immediate micro-wicks and enforce strict trailing triggers to protect asymmetric upside."
-    },
-    {
       "evolution_timestamp": "2026-11-28T13:05:02.006776+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Stop-loss placement was too tight relative to micro-volatility noise on XAUUSD, resulting in premature truncation of position life.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Move stop-loss to Breakeven+1 pip at +$2.00 profit and trigger aggressive 3-bar high/low trailing exit once profit reaches +$5.00 per 0.01 lot."
       },
       "synthesis_directive": "Enforce mandatory ATR-derived stop buffers under $5.00 per 0.01 lot and instantly lock breakeven at +$2.00 to prevent positive runs from closing red."
+    },
+    {
+      "evolution_timestamp": "2026-11-29T00:08:54.994162+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Premature tight stop-loss placement on XAUUSD combined with delayed SENTINEL_PEAK_HARVEST execution on BTCUSD during mean-reverting chop.",
+        "risk_asymmetry_flaw": "Gains on minor scalp wins ($0.49, $1.40) were harvested prematurely relative to potential target runs, while peak profit trailing on BTC surrendered paper gains into negative territory.",
+        "market_regime_mismatch": "Executing micro-range breakouts in XAUUSD during high-noise/low-liquidity sessions, causing stop-outs on micro-wicks before market direction aligned."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding to positions unless unrealized profit exceeds +2.0x ATR with trailing stop locked past break-even.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require 15-minute ATR volatility expansion and volume delta confirmation before authorizing market entries on XAUUSD and BTCUSD.",
+        "profit_harvest_threshold": "Lock 50% profit at +2.0x ATR gain and dynamically trail the remainder via tight structure-based peaks."
+      },
+      "synthesis_directive": "Enforce strict ATR entry filters and aggressive dynamic profit-locking to ensure minimum 3:1 reward-to-risk asymmetry on every trade cycle."
     }
   ]
 }
