@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit all secondary additions unless the primary position has achieved at least 3x the ATR profit threshold.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require multi-timeframe volume confirmation and a strict spread filter before order execution to avoid high-impact spread wicks.",
-  "profit_harvest_threshold": "Initiate trailing stops once floating profit reaches $4.00, allowing asymmetric runs to scale between $15.00 and $30.00."
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; only scale into winning positions when price confirms a 2x ATR breakout continuation.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require institutional volume-weighted average price (VWAP) cross confirmation and absolute zero high-impact calendar window overlap before order execution.",
+  "profit_harvest_threshold": "Trail trailing stops aggressively once profit exceeds +$5.00, forcing targets to run to the $15.00-$30.00 bracket."
 }
