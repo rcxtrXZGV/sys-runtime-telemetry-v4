@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition on averaging down or adding to positions without a minimum 2R floating profit buffer on the initial tranche.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a volume-weighted average price (VWAP) cross and an institutional order block validation before order execution to avoid high-impact wick hunting.",
-  "profit_harvest_threshold": "Disable premature flat harvesting on crypto; enforce trailing ATR profit locks only after hitting a minimum $15.00 valuation."
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Absolute prohibition against averaging down or scaling into falling momentum; add to positions strictly on confirmed breakout continuation with a positive unrealized cushion.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Multi-timeframe volume-weighted momentum alignment combined with a mandatory spread-to-ATR safety filter to prevent execution during toxic order-book sweeps.",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit harvest triggers once position reaches +$3.00 to guarantee risk-free outcomes and protect floating gains from evaporation."
 }
