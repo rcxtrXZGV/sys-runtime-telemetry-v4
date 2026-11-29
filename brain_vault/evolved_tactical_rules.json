@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding into unconfirmed breakouts; scale-in only permitted after a verified 15m structural retest and positive floating confirmation of at least +$3.00.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Strict volumetric delta and 3-period ATR spread confirmation required prior to order dispatch to eliminate low-edge noise entries.",
-  "profit_harvest_threshold": "Initiate trailing stops once profit reaches +$5.00, allowing target runners to expand unhindered toward the $15.00-$30.00 objective bracket."
+  "pyramiding_rule": "Strictly prohibit adding to positions unless the initial trade has moved at least 2.5x the current stop-distance into unhedged profit.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require confirmed volume-weighted spread expansion and zero-cross momentum alignment on the 5-minute timeframe prior to order placement.",
+  "profit_harvest_threshold": "Trigger aggressive trailing lock-ins only after a minimum of $12.00 in floating profit is achieved, allowing runners to stretch toward $30.00."
 }
