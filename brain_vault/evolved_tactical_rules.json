@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict zero-tolerance policy on adding to losing positions; pyramiding only permitted when initial position is at +2.0 R and stop-loss is trailed to breakeven.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require 15-minute ATR expansion confirmation and strict spread checks (< 25 points on XAUUSD) prior to order dispatch.",
-  "profit_harvest_threshold": "Lock 50% partial profit at +$5.00 gain and activate dynamic trailing stop tied to 1.5x M5 ATR."
+  "pyramiding_rule": "Strictly prohibit adding to positions during active pullbacks or high-impact news wicks; only pyramid on confirmed momentum continuation past structural breakout levels.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Mandatory ATR-based volatility buffer on stop-losses and multi-timeframe order flow alignment confirmation prior to order execution.",
+  "profit_harvest_threshold": "Scale out partials at $10.00 and let runners extend to the $15-$30+ target zone using trailing structural pivots."
 }
