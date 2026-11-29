@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding into active retracements; add positions only on confirmed breakout retests with structural stops.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require Volume Delta confirmation and ATR volatility expansion before execution.",
-  "profit_harvest_threshold": "Scale out 50% at 1.5R and trail remaining position using 3-period EMA."
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; only scale into winning positions when price confirms a 1.5 ATR breakout.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require multi-timeframe volume-weighted momentum alignment and an absolute buffer of 1.2 ATR away from micro-support/resistance nodes before execution.",
+  "profit_harvest_threshold": "Initiate trailing profit capture dynamically at +$10.00, letting runners push toward the $15-$30 target envelope."
 }
