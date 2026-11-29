@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Pyramiding strictly forbidden unless existing position is >= +2.0 ATR in profit with stop-loss locked at Breakeven.",
+  "pyramiding_rule": "Strictly prohibit adding to losing trades; pyramiding is authorized only when initial entry is floating at least +2R in profit with stop-loss locked at breakeven.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandatory ATR(14) expansion ratio > 1.2x and projected R:R >= 1:3 filter required before order initialization.",
-  "profit_harvest_threshold": "Harvest initial 30% position at +$10 gain; dynamic trail remaining 70% using 1.5x ATR trailing channel."
+  "new_mandatory_entry_filter": "Require dual M5/M15 ATR expansion filter and spread-to-target ratio below 15% prior to order authorization.",
+  "profit_harvest_threshold": "Secure 50% lot size at +2.0R gain and activate dynamic 1.5x ATR trailing stop for remaining position."
 }
