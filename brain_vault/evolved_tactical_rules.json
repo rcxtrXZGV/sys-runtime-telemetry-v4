@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of averaging down or scaling into falling momentum; add only on confirmed structural breakouts with trailing stops protecting realized gains.",
+  "pyramiding_rule": "Strict prohibition of averaging down or adding to losing positions; pyramiding is exclusively permitted after a position achieves +$10.00 floating profit with a trailing structural stop.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero execution within 15 minutes of high-impact tier-1 macroeconomic data releases, requiring confirmed ATR expansion and institutional volume delta alignment.",
-  "profit_harvest_threshold": "Initiate aggressive trailing structural lock-in as soon as floating profit hits $4.00, scaling out partials to guarantee $15-$30+ run outcomes."
+  "new_mandatory_entry_filter": "Multi-timeframe liquidity sweep confirmation combined with zero-lag volume delta divergence before order execution.",
+  "profit_harvest_threshold": "Scale out 50% of position at +$10.00 and let remainder run to the $15-$30 asymmetric profit band using an ATR trailing stop."
 }
