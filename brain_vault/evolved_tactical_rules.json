@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of adding to positions during active drawdown wicks; scale-ins only permitted after a verified 2R structural break.",
+  "pyramiding_rule": "Strict prohibition of averaging down or pyramiding into trades exhibiting localized momentum exhaustion or approaching macro order blocks.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandate a multi-timeframe ATR volatility expansion filter and order book imbalance check before authorizing execution.",
-  "profit_harvest_threshold": "Initiate trailing profit capture dynamically at +$10.00 to ensure runs scale toward the +$15 to +$30 asymmetry target."
+  "new_mandatory_entry_filter": "Require multi-timeframe structural confirmation and an ATR-adjusted buffer before order placement to avoid getting clipped by 12-pip noise wicks.",
+  "profit_harvest_threshold": "Disable micro-harvest triggers on trades with less than a 3:1 reward-to-risk ratio; mandate trailing stops to let winners run to the $15-$30+ objective."
 }
