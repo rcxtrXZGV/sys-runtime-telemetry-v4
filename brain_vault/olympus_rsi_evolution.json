@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-29T09:59:11.978951+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Premature exits on winning trends combined with tight stop-loss huntouts during macro liquidation wicks in XAUUSD and BTCUSD.",
-        "risk_asymmetry_flaw": "Win magnitude (+$1.40) failed to exceed loss magnitude (-$1.53), inverting the asymmetric payout structure required for a positive expectancy engine.",
-        "market_regime_mismatch": "Entering high-volatility breakout zones without filtering for localized liquidity sweeps, causing immediate stop-loss triggers."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Zero pyramiding into negative positions; only scale into winning momentum after a confirmed structural retest.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require minimum 3x Average True Range (ATR) distance from key psychological liquidity pools prior to order execution.",
-        "profit_harvest_threshold": "Initiate trailing profit capture once floating gain reaches +$4.00 to guarantee a minimum $15-$30 run."
-      },
-      "synthesis_directive": "Enforce strict asymmetry by locking in trailing stops at +$4.00 and banning entries within 3 ATR of known institutional liquidity walls."
-    },
-    {
       "evolution_timestamp": "2026-11-29T10:00:57.521054+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Tight structural stop placement on XAUUSD combined with premature sentinel exit triggers on BTCUSD cut winners short while allowing noise wicks to trigger stops.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Scale out 50% of position at +$10.00 and trail remaining position aggressively using ATR trailing stops to capture $15-$30 asymmetric runs."
       },
       "synthesis_directive": "Enforce strict risk asymmetry by widening profit target horizons to $15-$30 while capping max risk per trade strictly between $4 and $6."
+    },
+    {
+      "evolution_timestamp": "2026-11-29T11:30:54.064788+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Execution timing during high-volatility wicks where stop-losses were set too tight relative to local noise, and premature sentinel triggers cut winning potential.",
+        "risk_asymmetry_flaw": "Losses (-$0.69 and -$0.84) exceeded the magnitude of average winning trades (+[object Object]), demonstrating an inverted risk-reward ratio that violates strict asymmetric scaling.",
+        "market_regime_mismatch": "Entering XAUUSD and BTCUSD micro-structures without accounting for liquidity vacuums, causing immediate stop-loss hits or premature exits before $15-$30 targets could be realized."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against adding to positions unless the initial trade has moved at least 2.5x the dollar risk into an unconstrained profitable state.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require multi-timeframe volume confirmation and an ATR-adjusted buffer before order placement to avoid erratic wick stoppages.",
+        "profit_harvest_threshold": "Disable premature sentinel harvest triggers on crypto/gold until floating profit breaches a minimum threshold of $15.00 to force asymmetric win scaling."
+      },
+      "synthesis_directive": "Enforce absolute $4-$6 loss containment while mathematically blocking any exit or stop-loss trigger that caps potential runners below the $15.00 threshold."
     }
   ]
 }
