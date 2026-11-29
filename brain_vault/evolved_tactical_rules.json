@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of adding positions into local counter-trend wicks; scale-ins authorized only upon confirmed structural breakout retests.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require minimum 1.5x ATR buffer past local liquidity nodes before authorization to prevent micro-stop hunting.",
-  "profit_harvest_threshold": "Disable early flat-line exits and enforce trailing ATR locks once floating profits cross +$4.00 to force runs into the +$15.00-$30.00 band."
+  "pyramiding_rule": "Strict prohibition on averaging down or adding to positions unless the initial trade has moved at least +$10.00 in unhedged floating profit and broken previous macro structural highs.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Zero entry authorized unless the multi-timeframe liquidity imbalance score exceeds 85% and the spread-to-ATR ratio is below 0.15 to avoid high-impact spread widening wicks.",
+  "profit_harvest_threshold": "Disable micro-harvest triggers on crypto and gold; let winning positions run via trailing structural ATR stops until minimum +$15.00 profit target is breached."
 }
