@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-29T13:23:39.473590+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Premature exit on BTCUSD via SENTINEL_PEAK_HARVEST before reaching the minimum $15-$30 asymmetric return target, compounded by tight micro-stops on XAUUSD that clipped the position during normal high-frequency market noise.",
-        "risk_asymmetry_flaw": "The recent win was captured at a meager +$1.40 while losses averaged -$0.76, creating a negative or flat expectancy loop that fails to satisfy the mandated $15-$30 win profile against $4-$6 loss limits.",
-        "market_regime_mismatch": "Executing entries during low-liquidity consolidation windows on XAUUSD and choppy volatility on BTCUSD without verifying structural momentum expansion."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly forbid adding to positions during localized pullbacks; pyramiding is authorized only after the primary trade achieves a minimum of +$10.00 in floating profit and prints a confirmed continuation breakout candle.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a minimum 3-timeframe trend alignment (1m, 5m, 15m MACD histogram expansion) and zero high-impact macroeconomic news releases scheduled within the next 15 minutes before order dispatch.",
-        "profit_harvest_threshold": "Disable early micro-harvesting; enforce a trailing profit lock that activates only after reaching +$15.00, allowing runners to stretch toward the $30.00 target."
-      },
-      "synthesis_directive": "Enforce a strict asymmetric risk profile by prohibiting early profit harvests below +$15.00 and locking micro-stops tightly within the $4-$6 dollar boundary to ensure winners systematically dwarf losses."
-    },
-    {
       "evolution_timestamp": "2026-11-29T13:25:17.049648+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Tight stop-loss placement on XAUUSD (ticket 1712539926) led to premature noise-out, while premature profit harvesting on BTCUSD (ticket 1712949401) cut off the asymmetry loop.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate trailing stops and partial scale-outs once floating profit surpasses +$4.00, forcing the remaining allocation to run toward the +$15-$30 bracket."
       },
       "synthesis_directive": "Enforce strict asymmetry by capping risk at $5.00 while expanding profit targets and locking out entries during high-impact micro-wicks."
+    },
+    {
+      "evolution_timestamp": "2026-11-29T16:26:30.698011+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Stops placed too tight during high volatility (XAUUSD ticket 1712539926) and premature breakout exhaustion exits failing to capture asymmetric upside (BTCUSD ticket 1712949401).",
+        "risk_asymmetry_flaw": "Losses (-$1.53 total) outpaced the lone win (+$1.40) because tight stops triggered prematurely while winning trades lacked trailing mechanisms to scale to the $15-$30 target range.",
+        "market_regime_mismatch": "Entering micro-pullbacks directly into high-frequency algorithmic liquidity sweeps caused mechanical stop-outs before directional continuation could materialize."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition on adding to positions unless the initial entry is actively in-the-money by at least 2.5x the risk unit.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Mandatory structural liquidity sweep validation and multi-timeframe order block alignment prior to execution.",
+        "profit_harvest_threshold": "Initiate aggressive trailing stops once floating profit reaches $5.00 to force execution into the $15-$30 asymmetric win zone."
+      },
+      "synthesis_directive": "Enforce strict volatility-adjusted stop-distances capped at $5.00 for Gold while implementing dynamic multi-stage trailing exits to convert minor gains into $15-$30+ structural wins."
     }
   ]
 }
