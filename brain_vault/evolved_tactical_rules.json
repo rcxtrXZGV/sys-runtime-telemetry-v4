@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions unless unrealized profit on base position exceeds 3x maximum risk.",
+  "pyramiding_rule": "Absolute prohibition against scaling into trades showing sub-optimal immediate velocity; no pyramiding until initial position is +$8 in profit.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require multi-timeframe ATR expansion confirmation and zero high-impact macro news releases within a 30-minute window before executing orders.",
-  "profit_harvest_threshold": "Disable premature trailing stops until price breaches a minimum 1:3 reward-to-risk boundary, allowing asymmetric run-ups to $15-$30."
+  "new_mandatory_entry_filter": "Zero order execution during high-impact structural liquidity sweeps unless confirmed by a multi-timeframe order book imbalance delta exceeding 2.5 sigma.",
+  "profit_harvest_threshold": "Disable static micro-targets; trail stops dynamically using ATR multiplier and only harvest when momentum decelerates below a 5-period EMA slope threshold."
 }
