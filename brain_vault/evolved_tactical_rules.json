@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition on scaling into trades unless existing position has achieved a minimum +$8.00 floating profit and is secured at breakeven.",
+  "pyramiding_rule": "Zero pyramiding into active retracements; add volume only on confirmed momentum breaks with trailing stops locked at break-even.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandatory multi-timeframe ATR volatility envelope confirmation to ensure stop-loss placement sits outside typical 3-sigma noise bands.",
-  "profit_harvest_threshold": "Scale out 50% at +$10.00, trailing the remainder via dynamic volatility stops until reaching the $15-$30+ asymmetric profit bracket."
+  "new_mandatory_entry_filter": "Require dynamic ATR-based volatility buffer exceeding current spread noise and macro-session liquidity confirmation prior to order placement.",
+  "profit_harvest_threshold": "Scale out partials at +$10.00 and let runner components trail via structural Parabolic SAR to capture asymmetrical $15.00-$30.00+ outcomes."
 }
