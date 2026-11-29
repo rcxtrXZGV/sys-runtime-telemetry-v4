@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition on adding to losing positions; scale-ins permitted only after a verified 2R expansion in the primary direction.",
+  "pyramiding_rule": "Strict prohibition on adding to losing positions; pyramiding is authorized only after the initial position has achieved a secured +$6.00 unrealized profit state.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero entry authorization during sub-optimal order book imbalance; require confirmed multi-timeframe ATR expansion and zero macro high-impact news wicks.",
-  "profit_harvest_threshold": "Scale out 50% at +$10, trail remaining position aggressively via volatility bands to secure a +$15 to +$30 tail."
+  "new_mandatory_entry_filter": "Require institutional volume delta confirmation and zero-spread breach validation before opening positions on XAUUSD and BTCUSD.",
+  "profit_harvest_threshold": "Initiate automated trailing stops once profit exceeds +$5.00 to force wins into the $15-$30+ target zone."
 }
