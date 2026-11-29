@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding into unconfirmed trend reversals; add positions only after a verified 15-minute structural break and retest.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Enforce a multi-timeframe ATR volatility filter requiring volume confirmation and zero high-impact macroeconomic news releases within a 30-minute window prior to entry.",
-  "profit_harvest_threshold": "Scale out 50% at +$15.00 and trail the remaining position with a tight dynamic structural stop to capture runs up to +$30.00+."
+  "pyramiding_rule": "Zero pyramiding into falling knives; additional volume strictly prohibited unless the initial position shows a minimum unrealized profit of +$10.00.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Strict volatility-band exclusion filter that blocks entries during high-impact spread expansion wicks and mandates confirmation via an ATR-based breakout trigger.",
+  "profit_harvest_threshold": "Deactivate premature micro-harvests; enforce trailing profit locks to ensure winners run continuously toward the $15-$30 target band."
 }
