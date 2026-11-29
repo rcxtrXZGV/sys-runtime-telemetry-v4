@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition on adding to losing positions; pyramiding is authorized only when floating profit on the primary tranche exceeds +2.0x ATR and structural market confirmation holds.",
+  "pyramiding_rule": "Strict prohibition of adding to positions unless the primary order has achieved at least +$10.00 in floating profit and moved to break-even.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero entry authorized within 15 minutes of high-impact macro data releases, requiring confirmed order-flow imbalance via volume-weighted delta before limit or market execution.",
-  "profit_harvest_threshold": "Scale out 50% of position at +$10.00 profit, trailing the remaining 50% with an ATR-based dynamic stop to capture $15.00 to $30.00+ outlier runs."
+  "new_mandatory_entry_filter": "Zero entry authorization during localized volume vacuums; require multi-timeframe order book imbalance confirmation.",
+  "profit_harvest_threshold": "Disable rigid micro-TP caps; deploy trailing dynamic volatility bands that allow runners to scale up to the $15-$30 target envelope."
 }
