@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding into falling knives; incremental volume scaling is strictly prohibited unless price action demonstrates confirmed structural higher lows on the 15-minute timeframe with zero spread-widening anomalies.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandatory multi-timeframe liquidity sweep confirmation and an institutional volume-delta threshold exceeding the 20-period moving average before order execution.",
-  "profit_harvest_threshold": "Scale out 50% of the position at +$10.00 and trail the remaining 50% with an ATR-based dynamic stop to capture extended runs up to +$30.00."
+  "pyramiding_rule": "Strict prohibition of averaging down or adding size during directional retracements; scale-in only permitted on confirmed momentum continuation breakouts.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Multi-timeframe liquidity sweep confirmation combined with a minimum 3x ATR distance from immediate structural cluster highs and lows.",
+  "profit_harvest_threshold": "Initiate trailing profit locks at +$4.00 and enforce hard trailing step-locks to guarantee a $15.00 to $30.00 payoff vector."
 }
