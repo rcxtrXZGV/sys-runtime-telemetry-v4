@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; only scale into winning positions when price confirms momentum past the 1.5 ATR threshold.",
+  "pyramiding_rule": "Zero pyramiding into unconfirmed structural breaks; mandatory structural confirmation on 15M timeframe before scaling volume.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a validated multi-timeframe volume delta spike and zero-spread confirmation prior to executing any order.",
-  "profit_harvest_threshold": "Scale out 50% of position at +$15.00, trail remainder with a dynamic ATR chandelier stop to capture run up to +$30.00."
+  "new_mandatory_entry_filter": "Strict multi-timeframe liquidity sweep validation combined with zero-spread spread-check prior to order routing.",
+  "profit_harvest_threshold": "Dynamic trailing activation once profit reaches +$10.00 to guarantee floor locks while allowing runners to hit +$30.00."
 }
