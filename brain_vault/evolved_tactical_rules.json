@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; only scale into winning positions once a minimum 2R profit buffer is locked and volatility expansion confirms trend continuation.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require multi-timeframe structural volume-weighted order block alignment and zero-latency spread validation before order placement.",
-  "profit_harvest_threshold": "Initiate trailing profit locks at 3R and enforce aggressive step-harvests to guarantee minimum $15-$30 payouts on winning trajectories."
+  "pyramiding_rule": "Strict prohibition against adding volume inside a 3-pip ATR compression zone; scale-ins only permitted after a confirmed 15M structural break with trailing stops locked to breakeven.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Zero order placement within 10 minutes of macro data windows and mandatory multi-timeframe volatility expansion filter (ATR > 1.5x 20-period median).",
+  "profit_harvest_threshold": "Dynamic trailing activation once floating profit surpasses +$4.00, securing minimum +$2.00 while letting the remaining tranche run to the +$15-$30 band."
 }
