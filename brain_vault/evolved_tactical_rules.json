@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; only scale into positions when floating profit exceeds 2x the initial risk threshold.",
+  "pyramiding_rule": "Zero pyramiding into unconfirmed breakouts; scale-ins strictly forbidden unless existing position is at least +$10 in floating profit with a break-even stop locked.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require volumetric delta confirmation and structural micro-breakout before order execution to avoid wick traps.",
-  "profit_harvest_threshold": "Scale out 50% of volume at 1.5x risk-to-reward and trail remaining position using an ATR-based volatility envelope to capture $15-$30+ runs."
+  "new_mandatory_entry_filter": "Strict order authorization requires ATR(14) expansion above the 50-period moving average and zero high-impact calendar events within +/- 15 minutes.",
+  "profit_harvest_threshold": "Disable rigid micro-take-profits; let winning trajectories run using a trailing volatility envelope until $15-$30 target band is achieved."
 }
