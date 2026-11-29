@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Absolute prohibition against scaling into trades showing sub-optimal immediate velocity; no pyramiding until initial position is +$8 in profit.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero order execution during high-impact structural liquidity sweeps unless confirmed by a multi-timeframe order book imbalance delta exceeding 2.5 sigma.",
-  "profit_harvest_threshold": "Disable static micro-targets; trail stops dynamically using ATR multiplier and only harvest when momentum decelerates below a 5-period EMA slope threshold."
+  "pyramiding_rule": "Pyramiding is strictly prohibited unless the initial position reaches +1.5x ATR in unrealized profit and the stop-loss is locked at Breakeven + 0.5 ATR.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require 15-minute ATR volatility expansion (>1.2x baseline) and positive directional delta alignment prior to order dispatch.",
+  "profit_harvest_threshold": "Lock 50% volume at +$6.00 gain; transition remaining position to dynamic 1.0 ATR trailing stop to capture $15-$30 asymmetrical runs."
 }
