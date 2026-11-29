@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of averaging down or adding to losing positions; pyramiding is exclusively authorized only after a trade achieves a minimum +$10.00 floating profit and breaks initial structure.",
+  "pyramiding_rule": "Strict prohibition on adding to losing positions; pyramiding only permitted after the initial position has achieved a +$10 unrealized profit state and trailing stop locks in breakeven.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Multi-timeframe structural sweep confirmation combined with zero high-impact macroeconomic release windows within the next 15 minutes.",
-  "profit_harvest_threshold": "Disable premature flat sentinel exits; implement trailing volatility bands that allow trades to run until $15.00-$30.00 profit tiers are tested."
+  "new_mandatory_entry_filter": "Mandatory order block and volume delta confirmation filter prior to execution; absolute ban on entering within 15 minutes of high-impact macroeconomic releases.",
+  "profit_harvest_threshold": "Disable early micro-harvesting on crypto and gold; enforce partial scaling only after reaching a minimum threshold of +$15.00 with runner targets extending to +$30.00."
 }
