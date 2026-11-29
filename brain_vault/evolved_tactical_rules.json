@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; pyramiding is only authorized after price moves in favor by a minimum of 2.5x ATR with trailing breakeven locked.",
+  "pyramiding_rule": "Strictly prohibit adding to positions unless the primary trade is structurally in-the-money by at least 2.5x the initial risk unit.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require institutional volume confirmation and multi-timeframe liquidity sweep validation prior to order execution to avoid fakeout wicks.",
-  "profit_harvest_threshold": "Scale out 50% at +$10 and trail remaining position aggressively to capture +$25 to +$30 runs."
+  "new_mandatory_entry_filter": "Require institutional order-flow imbalance confirmation and a minimum 14-period ATR buffer before placing any limit or market entry.",
+  "profit_harvest_threshold": "Secure partials at +$5.00 and let runners scale up to +$15.00-$30.00 using a parabolic trailing stop."
 }
