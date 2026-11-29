@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions unless unrealized profit exceeds +2.0x ATR with trailing stop locked past break-even.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require 15-minute ATR volatility expansion and volume delta confirmation before authorizing market entries on XAUUSD and BTCUSD.",
-  "profit_harvest_threshold": "Lock 50% profit at +2.0x ATR gain and dynamically trail the remainder via tight structure-based peaks."
+  "pyramiding_rule": "Strictly prohibit adding to positions unless primary trade exhibits at least +$3.00 floating profit and momentum aligns with a 5-period EMA slope.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require volumetric delta confirmation and Bollinger Band expansion validation before executing any micro-lot entry.",
+  "profit_harvest_threshold": "Initiate trailing profit lock once unrealized gains exceed +$10.00 to guarantee a minimum $4-$6 payout while allowing upside extension up to +$30.00."
 }
