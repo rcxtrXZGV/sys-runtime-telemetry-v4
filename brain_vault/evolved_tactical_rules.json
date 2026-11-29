@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions unless the primary trade is in-the-money by at least 3x the initial risk unit to prevent compounding falling knives.",
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; pyramiding is authorized only after a position reaches +$10.00 floating profit and breaks even on the original entry.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require institutional volume-weighted average price (VWAP) confirmation and order-book imbalance metrics to clear before executing any market order.",
-  "profit_harvest_threshold": "Disable micro-harvest triggers under $10.00 profit; force trailing stops to lock in wins only after reaching the minimum $15.00 threshold."
+  "new_mandatory_entry_filter": "Require a 3-bar institutional volume confirmation and order-book imbalance filter before executing any breakout entry.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stops once floating profit hits +$8.00 to ensure final payouts scale to the $15-$30+ mandate."
 }
