@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of adding to positions unless the initial trade has moved at least 3x the ATR in profit.",
+  "pyramiding_rule": "Strictly prohibit adding units until initial entry achieves minimum +1.5 ATR floating profit with trailing SL moved to Break Even + Commission.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Multi-timeframe volume and liquidity sweep confirmation required prior to order dispatch to eliminate low-edge noise entries.",
-  "profit_harvest_threshold": "Scale out 50% at +$15.00, trailing the remaining position to target a $30.00+ asymmetric payout."
+  "new_mandatory_entry_filter": "Require 15-minute ATR Squeeze expansion confirmation and 30-minute high-impact economic news blackout window prior to order authorization.",
+  "profit_harvest_threshold": "Lock Break Even at +1.0 R ($4.00), take 50% partial harvest at +2.0 R ($8.00), and dynamically trail the remainder for $15-$30 macro runs."
 }
