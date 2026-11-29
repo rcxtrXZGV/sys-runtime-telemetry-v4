@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit all secondary additions during high-volatility wicks; only pyramid when price sustains 1.5x ATR momentum in favor of the primary trend.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require minimum 3-bar consolidation breakout confirmation with zero immediate upper-wick rejection before opening any position.",
-  "profit_harvest_threshold": "Scale out 50% at +$8.00 and let remainder run to target $15-$30 asymmetric boundary."
+  "pyramiding_rule": "Zero pyramiding into falling knives; additional volume strictly prohibited unless existing position is at +2R with breakeven stop locked.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Multi-timeframe liquidity sweep confirmation combined with order-flow imbalance delta before order execution.",
+  "profit_harvest_threshold": "Disable premature micro-harvests; trail stops via ATR multiplier to ensure winners expand into the $15-$30 asymmetric band."
 }
