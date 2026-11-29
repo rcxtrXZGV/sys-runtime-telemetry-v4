@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of adding to positions during active retracement wicks; require a confirmed 2-bar continuation close.",
+  "pyramiding_rule": "Strictly prohibit adding to positions while price action exhibits directional deceleration or counter-trend wick rejection.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero entry execution within 15 minutes of tier-1 macroeconomic high-impact prints and without volume profile delta confirmation.",
-  "profit_harvest_threshold": "Scale out 50% of position at +$10.00 and trail the remainder aggressively using a 5-period EMA envelope."
+  "new_mandatory_entry_filter": "Multi-timeframe liquidity sweep confirmation and ATR-adjusted buffer before order submission to eliminate noise wick executions.",
+  "profit_harvest_threshold": "Scale out or tighten trailing stops aggressively only after floating profit surpasses $15.00 to prevent premature truncation."
 }
