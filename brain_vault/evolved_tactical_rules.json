@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions until baseline profit reaches +$5.00 and trailing break-even is active.",
+  "pyramiding_rule": "Strictly prohibit adding to positions unless unrealized profit on the base order exceeds 3x the current ATR and volatility contraction confirms trend continuation.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require volumetric delta confirmation and structural liquidity sweep clearance before order execution.",
-  "profit_harvest_threshold": "Initiate scaling out at +$10.00 with a mandatory runner kept for the $15-$30+ structural objective."
+  "new_mandatory_entry_filter": "Zero entry authorization unless the predicted reward-to-risk ratio on the primary timeframe structure mathematically guarantees a minimum target of $15.00 against a strictly enforced max risk profile.",
+  "profit_harvest_threshold": "Disable rigid micro-take-profits; implement trailing volatility bands that only trigger aggressive harvesting once floating profit crosses the $15.00 threshold."
 }
