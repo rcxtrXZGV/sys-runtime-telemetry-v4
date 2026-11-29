@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-29T10:47:08.380204+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Tight structural stop-loss placement on XAUUSD resulted in premature micro-stop triggering prior to directional expansion, alongside premature profit harvesting on BTCUSD which truncated potential asymmetric upside.",
-        "risk_asymmetry_flaw": "Loss magnitude (-$0.84) exceeded the highest singular win magnitude (+$1.40) relative to the tiny risk parameters, failing the mandatory $4-$6 risk to $15-$30 reward scaling profile.",
-        "market_regime_mismatch": "Entering XAUUSD during localized consolidation wicks without accounting for micro-spread and broker commission drag ($0.04) which directly flipped the expectation profile into a net negative."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding to positions unless unrealized profit on the base order exceeds 3x the current ATR and volatility contraction confirms trend continuation.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Zero entry authorization unless the predicted reward-to-risk ratio on the primary timeframe structure mathematically guarantees a minimum target of $15.00 against a strictly enforced max risk profile.",
-        "profit_harvest_threshold": "Disable rigid micro-take-profits; implement trailing volatility bands that only trigger aggressive harvesting once floating profit crosses the $15.00 threshold."
-      },
-      "synthesis_directive": "Enforce strict asymmetry by locking in trailing stops only after positions cross $15.00 in profit, entirely eliminating sub-scale exits."
-    },
-    {
       "evolution_timestamp": "2026-11-29T10:48:57.534962+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "XAUUSD entry at 3653.88 suffered from an overly compressed stop-loss (0.12 pts) that triggered instantly on structural liquidity sweeps, while BTCUSD at 59229.85 experienced premature profit erosion before harvest validation.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Scale out 50% at +$10.00 floating profit and trail remainder strictly to lock in minimum +$5.00."
       },
       "synthesis_directive": "Enforce strict risk-reward asymmetry by widening survival thresholds to fit $5.00 stops while forcing profit targets to run past $15.00."
+    },
+    {
+      "evolution_timestamp": "2026-11-29T12:07:34.151002+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Premature profit harvest termination on BTCUSD leading to truncated upside, combined with micro-stop-out vulnerability on XAUUSD during tight consolidation wicks.",
+        "risk_asymmetry_flaw": "Losses (-$1.53) exceeded total wins (+$1.40) because winning runs were cut short by rigid sentinel triggers while stops absorbed maximum adverse excursion without proportional reward scaling.",
+        "market_regime_mismatch": "Executing fixed-pip stops in high-volatility mean-reverting regimes where market micro-noise repeatedly sweeps tight structural liquidity."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Zero pyramiding into unconfirmed breakouts; scale-in only permitted after a 2R extension and validated volume expansion.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Multi-timeframe ATR volatility band alignment combined with structural liquidity sweep confirmation prior to order placement.",
+        "profit_harvest_threshold": "Trail stops aggressively once +$4.00 floating is reached, locking in a minimum of $4.00-$6.00 while allowing winners to run up to $15.00-$30.00."
+      },
+      "synthesis_directive": "Enforce strict risk asymmetry by expanding profit targets to the $15.00-$30.00 bracket while hard-capping maximum risk exposure to $4.00-$6.00 per trade."
     }
   ]
 }
