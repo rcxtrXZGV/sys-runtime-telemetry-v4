@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding into unconfirmed breakouts; scale-in strictly allowed only after a 1R favorable excursion and validated liquidity sweep.",
+  "pyramiding_rule": "Zero pyramiding into falling knives; incremental volume additions strictly prohibited until existing position achieves a minimum 2R unhedged profit cushion.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Multi-timeframe ATR volatility expansion filter coupled with absolute exclusion of entries 15 minutes prior to and after high-impact macro data windows.",
-  "profit_harvest_threshold": "Scale out 50% at 2R, trailing the remaining position to secure a minimum $15 to $30 net payout per winning cycle."
+  "new_mandatory_entry_filter": "Require volumetric delta confirmation and structural liquidity sweep validation before order placement on all XAUUSD and Crypto instruments.",
+  "profit_harvest_threshold": "Scale out 50% of position at +$10.00 floating profit, trailing remainder dynamically to capture $25-$30 asymmetric expansion targets."
 }
