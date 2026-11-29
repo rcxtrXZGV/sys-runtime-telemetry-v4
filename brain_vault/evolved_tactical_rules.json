@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of adding to positions unless unrealized profit on the base tranche exceeds +$10.00.",
+  "pyramiding_rule": "Strict prohibition of pyramiding into falling knives; secondary entries only authorized after a confirmed 15-minute structural BOS (Break of Structure) in the direction of the primary trend.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require multi-timeframe ATR expansion confirmation and zero high-impact macroeconomic news window within 15 minutes of execution.",
-  "profit_harvest_threshold": "Disable micro-harvest triggers below +$15.00 on XAUUSD and +$20.00 on BTCUSD to allow asymmetrical runner expansion."
+  "new_mandatory_entry_filter": "Zero entry execution within 15 minutes of high-impact macroeconomic news releases and without a confirmed multi-timeframe ATR expansion filter.",
+  "profit_harvest_threshold": "Disable premature flat exits; scale partials only after reaching a minimum $10.00 floating profit while trailing the remainder via structural 5-minute EMA bounds to capture $15-$30+ runners."
 }

@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-29T11:34:01.402032+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Execution drift and premature activation of SENTINEL_PEAK_HARVEST during normal high-volatility retracements, combined with sub-optimal fixed stop placements in XAUUSD.",
-        "risk_asymmetry_flaw": "Wins are capped at +$1.40 while losses reach up to -$0.84, failing to meet the required $15-$30+ reward-to-risk asymmetry.",
-        "market_regime_mismatch": "Entering high-beta assets like BTCUSD and XAUUSD without filtering out local noise wicks, causing premature stop-outs and stunted profit runs."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against adding to losing positions or pyramiding into falling knives; incremental scaling allowed only after the initial position hits +$10.00 floating profit.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require confirmation from both a multi-timeframe volatility expansion index and a zero-cross momentum oscillator before order submission.",
-        "profit_harvest_threshold": "Disable micro-harvests; initiate trailing profit stops only after reaching +$15.00, allowing winners to run unimpeded up to +$30.00."
-      },
-      "synthesis_directive": "Enforce strict risk asymmetry by locking stop losses under $5.00 and letting profitable trades expand past $15.00 before any harvest trigger is armed."
-    },
-    {
       "evolution_timestamp": "2026-11-29T11:35:39.531201+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Tight structural stops on XAUUSD were clipped by micro-volatility wicks ($3653.88 entry vs $3654.00 SL) while BTCUSD suffered premature or erratic exit triggers under the SENTINEL_PEAK_HARVEST routine before reaching asymmetric expansion targets.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Disable micro-harvest triggers below +$15.00 on XAUUSD and +$20.00 on BTCUSD to allow asymmetrical runner expansion."
       },
       "synthesis_directive": "Enforce strict asymmetry by locking out premature harvesting triggers and capping all instrument stops under the absolute $5.00 threshold."
+    },
+    {
+      "evolution_timestamp": "2026-11-29T12:52:02.701187+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "XAUUSD stop loss hit due to premature entry against immediate liquidity wicks, while BTCUSD suffered from a suboptimal premature exit under 'SENTINEL_PEAK_HARVEST' failing to let the winner run to the $15-$30 target.",
+        "risk_asymmetry_flaw": "Losses (-$0.69 and -$0.84) completely outweighed or matched the single small win (+$1.40), completely violating the asymmetrical requirement of keeping losses strictly bounded while letting runners scale to $15-$30+.",
+        "market_regime_mismatch": "Entering XAUUSD without accounting for micro-volatility expansion near round psychological handles, causing immediate stop-out on a tight 12-pip noise sweep."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of pyramiding into falling knives; secondary entries only authorized after a confirmed 15-minute structural BOS (Break of Structure) in the direction of the primary trend.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Zero entry execution within 15 minutes of high-impact macroeconomic news releases and without a confirmed multi-timeframe ATR expansion filter.",
+        "profit_harvest_threshold": "Disable premature flat exits; scale partials only after reaching a minimum $10.00 floating profit while trailing the remainder via structural 5-minute EMA bounds to capture $15-$30+ runners."
+      },
+      "synthesis_directive": "Enforce strict asymmetry by capping risk at $5.00 while expanding profit harvest triggers to force winning trades to run unimpeded to the $15-$30+ zone."
     }
   ]
 }
