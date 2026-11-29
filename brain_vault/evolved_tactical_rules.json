@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly forbid adding to positions during active retracement wicks; require consecutive momentum closes before scaling.",
+  "pyramiding_rule": "Strictly prohibit adding to positions until baseline profit reaches +$5.00 and trailing break-even is active.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require minimum 2.5x ATR confirmation buffer past local high/low liquidity nodes before order execution.",
-  "profit_harvest_threshold": "Scale partials dynamically at +$5.00 and let runners target +$15.00 to +$30.00 asymmetric payout windows."
+  "new_mandatory_entry_filter": "Require volumetric delta confirmation and structural liquidity sweep clearance before order execution.",
+  "profit_harvest_threshold": "Initiate scaling out at +$10.00 with a mandatory runner kept for the $15-$30+ structural objective."
 }
