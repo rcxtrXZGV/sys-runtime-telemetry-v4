@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding into falling knives; incremental scaling is prohibited unless price sustains a 15-pip impulsive breakout confirmation.",
+  "pyramiding_rule": "Strict prohibition against adding to positions in a mean-reverting or high-noise wick environment; scale-in only permitted after a verified 2R structural break.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require confirmed volume delta and order-book imbalance alignment before execution to avoid high-impact spread-widening wicks.",
-  "profit_harvest_threshold": "Scale out 50% at +$15.00 and let remainder run to the +$30.00 asymmetric target while trailing stops behind structural swing points."
+  "new_mandatory_entry_filter": "Require multi-timeframe ATR expansion confirmation and zero high-impact liquidity sweeps within the immediate 15-minute window prior to execution.",
+  "profit_harvest_threshold": "Halt early harvesting on crypto assets; enforce trailing volatility bands to ensure winners stretch toward the $15-$30+ asymmetry target."
 }
