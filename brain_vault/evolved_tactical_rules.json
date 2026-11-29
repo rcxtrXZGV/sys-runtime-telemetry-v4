@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding to positions during active retracement wicks; scaling allowed only upon breakout confirmation exceeding a 2x ATR threshold.",
+  "pyramiding_rule": "Zero pyramiding into unconfirmed breakouts; scale-in only permitted after a verified 15m structural retest and positive floating confirmation of at least +$3.00.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandatory multi-timeframe liquidity sweep confirmation and zero high-impact macro news releases within a +/- 15-minute execution window.",
-  "profit_harvest_threshold": "Dynamic trailing activation only after unrealized profit crosses +$6.00, targeting asymmetric runs up to the +$15.00 to +$30.00 bracket."
+  "new_mandatory_entry_filter": "Strict volumetric delta and 3-period ATR spread confirmation required prior to order dispatch to eliminate low-edge noise entries.",
+  "profit_harvest_threshold": "Initiate trailing stops once profit reaches +$5.00, allowing target runners to expand unhindered toward the $15.00-$30.00 objective bracket."
 }
