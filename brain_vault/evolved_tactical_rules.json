@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly forbid adding to positions while price action exhibits immediate mean-reversion characteristics or tests local liquidity pools.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require confirmation of localized order-book imbalance and volatility expansion via ATR breakout prior to signal execution.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit locking once unrealized gains exceed $4.00, allowing runners to stretch to the $15.00-$30.00 bracket."
+  "pyramiding_rule": "Strictly prohibit adding to positions unless unrealized profit on the foundational tranche exceeds 3x the current ATR stop distance.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require a confirmed volume-weighted tick-cluster breakout away from the immediate 5-minute high/low band before order authorization.",
+  "profit_harvest_threshold": "Disable premature trailing stops; mandate partial scale-outs only after hitting a minimum +$15.00 floating profit window."
 }
