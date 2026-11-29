@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding into unconfirmed structural breaks; mandatory structural confirmation on 15M timeframe before scaling volume.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Strict multi-timeframe liquidity sweep validation combined with zero-spread spread-check prior to order routing.",
-  "profit_harvest_threshold": "Dynamic trailing activation once profit reaches +$10.00 to guarantee floor locks while allowing runners to hit +$30.00."
+  "pyramiding_rule": "Strictly prohibit adding to positions until price moves +$15 in favor with realized structural break confirmation.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require a 3-bar volatility contraction index (VCI) threshold breakout before order placement to avoid structural wicks.",
+  "profit_harvest_threshold": "Scale out 50% at +$10, trail remaining balance to lock in asymmetric $15-$30 payouts."
 }
