@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding into falling knives or consolidation bounds; only scale in upon verified structural breakout with a confirmed 1.5R floating cushion.",
+  "pyramiding_rule": "Strictly prohibit position layering unless the primary position is floating in profit by >= 2.0x ATR and stop-loss is locked at Break-Even + Spread.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Volume profile delta divergence must confirm directional momentum alongside an ATR expansion filter before any micro-lot execution.",
-  "profit_harvest_threshold": "Disable rigid micro-take-profits; implement trailing ATR steps to force winners to run toward the $15-$30 asymmetric return bracket."
+  "new_mandatory_entry_filter": "Require 15-minute Volatility Expansion (ATR > 1.25x 20-SMA) and zero high-impact calendar events within a 30-minute window prior to order execution.",
+  "profit_harvest_threshold": "Activate dynamic trailing stop locking 60% of max favorable excursion once unrealized profit exceeds $4.00, allowing uncapped run-up to $15-$30."
 }
