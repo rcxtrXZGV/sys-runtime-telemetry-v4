@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-29T10:09:17.302031+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Premature profit capping via fixed tight TP (+$1.40 on XAUUSD) combined with false-breakout sentinel exits on BTCUSD during noise-dominated consolidation.",
-        "risk_asymmetry_flaw": "Fixed tight Take Profits truncate upside potential, preventing trades from achieving the mandatory 1:3+ Risk-to-Reward ratio needed to absorb spread, commission, and standard stop hits.",
-        "market_regime_mismatch": "Executing mean-reversion tight stops within low-liquidity micro-volatility regimes on BTCUSD and XAUUSD, leading to whip-saw stopouts."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding units until initial entry achieves minimum +1.5 ATR floating profit with trailing SL moved to Break Even + Commission.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require 15-minute ATR Squeeze expansion confirmation and 30-minute high-impact economic news blackout window prior to order authorization.",
-        "profit_harvest_threshold": "Lock Break Even at +1.0 R ($4.00), take 50% partial harvest at +2.0 R ($8.00), and dynamically trail the remainder for $15-$30 macro runs."
-      },
-      "synthesis_directive": "Enforce strict minimum 1:3 Risk-to-Reward parameters, ban static sub-$2 TPs, and trail profits to unlock asymmetric return profiles."
-    },
-    {
       "evolution_timestamp": "2026-11-29T10:10:58.804237+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "XAUUSD entry suffered from a micro-stop compression where a 12-cent stop was triggered by standard market noise before direction was realized, while BTCUSD exited via sentinel peak harvest prematurely or on negative slippage during high-volatility liquidity sweeps.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing profit locks at +$10.00 to guarantee a minimum +$5.00 capture, eliminating premature exits below +$15.00."
       },
       "synthesis_directive": "Enforce strict volatility-adjusted stop-loss buffers and forbid any exit below $15.00 profit unless structural trend reversal triggers are confirmed."
+    },
+    {
+      "evolution_timestamp": "2026-11-29T11:37:21.391184+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Premature exits and micro-stop volatility clipping on high-beta instruments like BTCUSD and XAUUSD, where noise-level oscillations triggered tight stops before directional momentum could materialize.",
+        "risk_asymmetry_flaw": "Inverted risk-reward profile on recent trades where winners were capped around +$1.40 while losses consumed a significant percentage of capital relative to the micro-gains due to suboptimal trailing and fixed pip stops.",
+        "market_regime_mismatch": "Entering during localized liquidity vacuums without accounting for high-frequency algorithmic wick sweeps that hunt sub-dollar stop placements."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of averaging down or pyramiding into trades showing negative floating PnL; only scale into winners after a minimum 2R continuation is confirmed.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Mandatory order block volume imbalance validation and structural sweep confirmation prior to execution to avoid random noise wicks.",
+        "profit_harvest_threshold": "Initiate dynamic partial profit locks at +$4.00, trailing the remaining position to secure an asymmetric $15-$30+ run."
+      },
+      "synthesis_directive": "Enforce strict volatility-adjusted stop-loss buffers and asymmetric profit harvesting to guarantee zero losses exceed $5.00 while allowing winners to scale past $15.00."
     }
   ]
 }
