@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-29T08:46:36.549517+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "XAUUSD entry at 3653.88 suffered immediate micro-volatility noise truncation due to an overly compressed stop-loss at 3654.00, while BTCUSD closed prematurely under 'SENTINEL_PEAK_HARVEST' at a net loss of -$0.84 instead of letting the distribution run.",
-        "risk_asymmetry_flaw": "The average loss (-$0.765) exceeded the isolated win (+$1.40 minus commission), completely inverting the required $4-$6 loss to $15-$30+ win payout ratio structure.",
-        "market_regime_mismatch": "Executing micro-lots inside choppy liquidity gaps without accounting for spread-crossing friction, turning normal price oscillations into immediate stop-outs."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding to positions unless the primary trade has achieved a minimum of +$12.00 in floating profit and volatility expansion is confirmed via volume delta.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Zero-order authorization unless ATR(14) exceeds current spread costs by a factor of 3.5 and order book imbalance shows institutional liquidity clustering.",
-        "profit_harvest_threshold": "Initiate trailing profit capture only after a minimum of +$15.00 has been secured, locking in gains via dynamic multi-tier structural steps."
-      },
-      "synthesis_directive": "Enforce strict minimum distance parameters for stop-losses to eliminate micro-noise tick-outs and lock in structural asymmetric payout expansion."
-    },
-    {
       "evolution_timestamp": "2026-11-29T08:48:18.561846+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "XAUUSD stop-loss of 12 pips (0.12 pts) was too tight, resulting in a premature wick-out before trend resumption, while BTCUSD suffered a sub-optimal exit where floating value eroded due to SENTINEL_PEAK_HARVEST failing to lock in gains dynamically.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Disable early SENTINEL_PEAK_HARVEST triggers below +$15.00; allow runners to compound freely until trailing structural volatility stops trigger."
       },
       "synthesis_directive": "Enforce strict risk asymmetry by permanently locking out early profit harvesting below $15.00 and capping all stop-losses at a strict maximum of $5.00."
+    },
+    {
+      "evolution_timestamp": "2026-11-29T10:24:26.410057+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Tight stop-losses placed inside local noise bands combined with premature structural exits on volatile crypto instruments.",
+        "risk_asymmetry_flaw": "Risk-to-reward ratio inverted due to micro-targets yielding +$1.40 while stops and forced closures resulted in -$1.53, failing the asymmetric profit generation mandate.",
+        "market_regime_mismatch": "Executing micro-scalps during high-liquidity transition wicks without accounting for microsecond spread widening and spread-crossing slippage."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition on pyramiding unless the base position has traveled a minimum of 3x ATR in profit and trailing stop is locked at breakeven.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require order book imbalance confirmation and localized volume profile point of control alignment prior to order submission.",
+        "profit_harvest_threshold": "Initiate dynamic trailing steps once floating profit reaches $4.00 to ensure final capture falls firmly inside the $15.00-$30.00 objective bracket."
+      },
+      "synthesis_directive": "Enforce strict risk containment under $5.00 per trade while extending profit targets via trailing volatility bands to guarantee absolute asymmetry."
     }
   ]
 }
