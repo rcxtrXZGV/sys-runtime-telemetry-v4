@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-29T10:26:14.376268+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Premature exit triggers during low-volatility chop and tight stop-loss placement colliding with normal market noise on XAUUSD and BTCUSD.",
-        "risk_asymmetry_flaw": "Risk-to-reward ratio inverted due to profit targets executing at miniscule gains (+$1.40) while stop-outs and erratic harvesting cut positions short before asymmetric run extension ($15-$30+) could materialize.",
-        "market_regime_mismatch": "Entering range-bound structural nodes without accounting for immediate liquidity sweeps that triggered the $0.69 and $0.84 friction losses."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Zero pyramiding into falling knives or consolidation bounds; only scale in upon verified structural breakout with a confirmed 1.5R floating cushion.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Volume profile delta divergence must confirm directional momentum alongside an ATR expansion filter before any micro-lot execution.",
-        "profit_harvest_threshold": "Disable rigid micro-take-profits; implement trailing ATR steps to force winners to run toward the $15-$30 asymmetric return bracket."
-      },
-      "synthesis_directive": "Enforce strict asymmetry by locking stop losses under $5 and prohibiting profit harvesting below $15 to correct the win/loss value imbalance."
-    },
-    {
       "evolution_timestamp": "2026-11-29T10:27:56.417912+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Premature profit capping on winners ($1.40) combined with tight noise-hit stops on XAUUSD and delayed peak harvest trailing exits on BTCUSD during low-volatility consolidation.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Scale out 50% at +$8.00 floating profit and trail the remaining position with a dynamic volatility ATR stop to capture $15-$30+ runs."
       },
       "synthesis_directive": "Enforce strict volatility-adjusted widening of stops between $4-$6 while locking in multi-tier trailing profit targets to achieve true 1:5 risk-reward asymmetry."
+    },
+    {
+      "evolution_timestamp": "2026-11-29T11:51:30.561162+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Premature execution during micro-volatility wicks combined with overly rigid stop-loss placements, leading to premature exit before the larger directional move could materialize.",
+        "risk_asymmetry_flaw": "Losses (-$0.84 on BTC, -$0.69 on XAUUSD) exceeded the singular win (+[net $1.36 after commission]), flipping the required positive skewness and violating the $15-$30 win target.",
+        "market_regime_mismatch": "Entering high-beta assets (BTCUSD and XAUUSD) without filtering for institutional liquidity voids, causing orders to get trapped in tight consolidation noise bands."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of averaging down or adding to floating losses; scale-ins are permitted only after price travels +$10 in favor of the initial entry and breaks the previous 15-minute swing high/low.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require a validated 3-bar institutional volume confirmation and a Bollinger Band width expansion filter before authorizing any market order execution.",
+        "profit_harvest_threshold": "Trigger trailing stops aggressively once floating profits reach +$5.00, securing base returns while leaving runners open to hit the +$15.00 to +$30.00 target window."
+      },
+      "synthesis_directive": "Enforce strict asymmetry by locking stop-losses within a strict $4-$6 band while utilizing volatility-expansion filters to let winning positions run past $15."
     }
   ]
 }
