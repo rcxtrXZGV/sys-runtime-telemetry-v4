@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding into unconfirmed continuation wicks; add only after 2R structural break.",
+  "pyramiding_rule": "Strict prohibition of averaging down; add to winning positions only after a verified 1R structural breakout continuation.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require liquidity sweep confirmation and structural order block alignment prior to trigger execution.",
-  "profit_harvest_threshold": "Disable micro-harvesting; lock in scaling partials only once open floating profit crosses $15.00."
+  "new_mandatory_entry_filter": "Require minimum 3-timeframe trend alignment and zero high-impact macroeconomic news release within a 15-minute window prior to execution.",
+  "profit_harvest_threshold": "Initiate trailing profit locks at +$4.00 to protect capital, allowing runners to scale toward the $15.00-$30.00 objective via ATR volatility bands."
 }
