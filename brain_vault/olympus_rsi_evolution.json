@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-29T13:34:29.509653+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Premature volatility exit on BTCUSD via SENTINEL_PEAK_HARVEST coupled with an excessively tight stop-loss on XAUUSD, resulting in a capped micro-win of +$1.40 against repeated losses totaling -$1.53.",
-        "risk_asymmetry_flaw": "Inverted risk-to-reward profile where winners are choked off prematurely by aggressive sentinel triggers while losers are fully realized within tight, noise-vulnerable price bands.",
-        "market_regime_mismatch": "Entering high-beta crypto and precious metals assets without accounting for local liquidity voids, causing orders to trigger stop-losses or premature profit harvesting inside normal market micro-fluctuations."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition on adding to positions unless the initial entry has achieved at least a 2x risk-reward floating cushion and volatility contraction is confirmed.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Mandatory multi-timeframe ATR volatility envelope validation and zero-spread high-impact news blackout window 15 minutes prior to and after scheduled prints.",
-        "profit_harvest_threshold": "Disable micro-sentinel peak harvest exits under $15.00 profit; enforce trailing parabolic stops to allow winning runs to scale symmetrically toward the $15-$30+ target bracket."
-      },
-      "synthesis_directive": "Enforce strict asymmetry by widening profit harvest thresholds above $15.00 and locking down entry filters to completely eliminate sub-optimal micro-exits."
-    },
-    {
       "evolution_timestamp": "2026-11-29T13:36:09.094108+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Stops placed too tight relative to micro-volatility noise resulting in premature stop-out (-$0.69 on XAUUSD) and premature SENTINEL_PEAK_HARVEST execution cutting crypto runs short (-$0.84 on BTCUSD).",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Lock dynamic trailing stop at entry + 1.0 ATR once floating equity reaches +$3.00, disabling hard TPs to capture asymmetric macro expansions."
       },
       "synthesis_directive": "Abolish static micro-TP caps, suppress Sentinel exit triggers when net position equity is negative, and mandate a 3:1 minimum reward-to-risk asymmetry filter on all entries."
+    },
+    {
+      "evolution_timestamp": "2026-11-29T16:50:26.817619+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "XAUUSD entry placed too close to liquidity clusters resulting in immediate micro-stop hunting at 3654.00, while BTCUSD suffered premature exit execution via SENTINEL_PEAK_HARVEST before a valid asymmetric swing could develop.",
+        "risk_asymmetry_flaw": "Losses (-$0.69 and -$0.84) approached or exceeded the small win magnitude (+$1.40), violating the strict $4-$6 loss to $15-$30+ win distribution model.",
+        "market_regime_mismatch": "High-frequency volatility wicks during session transitions triggered tight trailing stops prematurely before macro trend propagation."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition on adding to losing positions; new lots authorized only after existing position achieves +$10.00 floating profit and structural break of structure.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require a minimum 15-minute ATR volatility confirmation and zero high-impact macroeconomic news releases within a +/- 30 minute window before order authorization.",
+        "profit_harvest_threshold": "Scale out 50% at +$10.00 and trail remaining position aggressively to capture asymmetric $15-$30+ runs."
+      },
+      "synthesis_directive": "Enforce wider structural stops bounded under $5.00 while expanding profit targets to guarantee a minimum 3:1 asymmetric payoff ratio on every execution."
     }
   ]
 }
