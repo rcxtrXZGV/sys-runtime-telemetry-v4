@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions unless unrealized profit on the foundational tranche exceeds 3x the current ATR stop distance.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a confirmed volume-weighted tick-cluster breakout away from the immediate 5-minute high/low band before order authorization.",
-  "profit_harvest_threshold": "Disable premature trailing stops; mandate partial scale-outs only after hitting a minimum +$15.00 floating profit window."
+  "pyramiding_rule": "Prohibit all secondary additions during high-volatility wicks; only pyramid when price sustains 1.5x ATR momentum in favor of the primary trend.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require minimum 3-bar consolidation breakout confirmation with zero immediate upper-wick rejection before opening any position.",
+  "profit_harvest_threshold": "Scale out 50% at +$8.00 and let remainder run to target $15-$30 asymmetric boundary."
 }
