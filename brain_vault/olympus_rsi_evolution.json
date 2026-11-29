@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-29T13:20:36.125370+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Stops were clipped by aggressive micro-wicks during low-liquidity transition sessions on XAUUSD, while BTCUSD suffered from premature sentiment-driven peak harvesting that triggered on noise rather than structural reversal.",
-        "risk_asymmetry_flaw": "Risk-to-reward ratio was inverted; losses (-$0.69 to -$0.84) approached or exceeded the scale of small winning profits (+$1.40) due to inflexible stop placements and tight trailing cutoffs.",
-        "market_regime_mismatch": "System attempted to trade tight consolidation ranges in XAUUSD without accounting for high-frequency stop-hunting spikes, and failed to filter high-volatility noise signatures in BTCUSD."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Zero pyramiding into unconfirmed breakouts; scale-ins are strictly prohibited unless the primary position has achieved at least 2R in floating profit and local structural support/resistance is retested.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require a volume-weighted order flow confirmation and a minimum 3-pip clearance beyond local structural extremes before executing entries on XAUUSD and BTCUSD.",
-        "profit_harvest_threshold": "Initiate dynamic partial profit harvesting at +$8.00 and lock trailing stops to breakeven + commission costs to ensure asymmetric runners reach the $15.00-$30.00 target bracket."
-      },
-      "synthesis_directive": "Enforce strict volatility-adjusted stop buffers and dynamic trailing triggers to cap downside risk at $4.00-$6.00 while forcing winning positions to run unhindered toward $15.00-$30.00."
-    },
-    {
       "evolution_timestamp": "2026-11-29T13:22:04.808733+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Execution timing misalignment during high-volatility sessions where trailing structures failed to lock in floating gains before counter-trend wicks triggered stops.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Scale out 50% of position at +$10.00 and trail the remainder to capture extended runs up to +$30.00."
       },
       "synthesis_directive": "Enforce strict risk asymmetry by widening structural stop-losses to a safe $4-$5 band while letting profitable runs expand unimpeded toward $15-$30+."
+    },
+    {
+      "evolution_timestamp": "2026-11-29T15:58:46.628347+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Premature exit on BTCUSD via SENTINEL_PEAK_HARVEST triggered a negative realization of -$0.84 during normal volatility wicks, combined with a tight stop-loss violation on XAUUSD that clipped a valid retracement.",
+        "risk_asymmetry_flaw": "Losses (-$1.53 total across 2 trades) exceeded the single win (+$1.40), inverting the required mathematical asymmetry where losses must be constrained to $4-$6 and winners expanded to $15-$30+.",
+        "market_regime_mismatch": "Executing micro-volume trades without accounting for spread and commission drag on tight stop-loss boundaries during low-liquidity macro cycles."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against adding to losing positions; pyramiding is exclusively permitted only when the primary trade has achieved a minimum +$10 floating profit state.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Mandatory multi-timeframe volatility band confirmation and zero-spread cross-check before opening any order on XAUUSD, BTCUSD, or Forex pairs.",
+        "profit_harvest_threshold": "Halt all premature exits and enforce trailing profit locks only after reaching a minimum threshold of +$15.00 to ensure asymmetric payoff distribution."
+      },
+      "synthesis_directive": "Enforce strict asymmetry by locking stop-losses strictly between $4-$6 while blocking all exits until a minimum $15 profit target is achieved."
     }
   ]
 }

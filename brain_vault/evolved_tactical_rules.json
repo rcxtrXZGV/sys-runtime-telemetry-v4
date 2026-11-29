@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; pyramiding only allowed in the direction of the primary trend after a confirmed 2R local profit cushion is locked.",
+  "pyramiding_rule": "Strict prohibition against adding to losing positions; pyramiding is exclusively permitted only when the primary trade has achieved a minimum +$10 floating profit state.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require multi-timeframe volume profile confirmation and zero high-impact macroeconomic news releases within a 15-minute window prior to execution.",
-  "profit_harvest_threshold": "Scale out 50% of position at +$10.00 and trail the remainder to capture extended runs up to +$30.00."
+  "new_mandatory_entry_filter": "Mandatory multi-timeframe volatility band confirmation and zero-spread cross-check before opening any order on XAUUSD, BTCUSD, or Forex pairs.",
+  "profit_harvest_threshold": "Halt all premature exits and enforce trailing profit locks only after reaching a minimum threshold of +$15.00 to ensure asymmetric payoff distribution."
 }
