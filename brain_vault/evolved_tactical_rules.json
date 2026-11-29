@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding size during high-frequency chop; only pyramid when trend momentum exceeds a 3-sigma volatility expansion.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require multi-timeframe volume confirmation and an ATR buffer exceeding local noise floor before order execution.",
-  "profit_harvest_threshold": "Scale out 50% at +$10.00 and let remaining runners target $15.00-$30.00+ asymmetry targets."
+  "pyramiding_rule": "Strict prohibition against averaging down or scaling into trades experiencing adverse immediate drift; pyramid only upon verified structural momentum confirmation.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Multi-timeframe liquidity sweep confirmation and zero-spread high-impact macro window bypass prior to trade execution.",
+  "profit_harvest_threshold": "Dynamic trailing stop activation at +$4.00 profit to aggressively secure green runs and allow asymmetric extensions up to +$30.00."
 }
