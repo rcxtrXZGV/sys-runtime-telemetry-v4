@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition on adding to losing positions; pyramiding only authorized on confirmed trend continuation after a 2R move in favor.",
+  "pyramiding_rule": "Zero pyramiding authorized until initial position achieves a minimum of +$10.00 floating profit.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require minimum 15-minute volume delta confirmation and order block alignment prior to market order dispatch.",
-  "profit_harvest_threshold": "Initiate dynamic trailing stop activation at +$3.00 profit to protect float while allowing expansion toward +$15.00 to +$30.00 targets."
+  "new_mandatory_entry_filter": "Require a 15-minute volume-weighted momentum confirmation and absolute exclusion of trades within 10 minutes of high-impact macro data wicks.",
+  "profit_harvest_threshold": "Disable micro-harvesting; enforce a trailing stop-loss that locks in a minimum of +$4.00 once the position reaches +$10.00, letting runners expand to +$15.00-$30.00."
 }
