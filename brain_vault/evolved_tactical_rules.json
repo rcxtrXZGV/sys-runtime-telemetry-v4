@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit all secondary entries unless the primary position has achieved at least +$6.00 in floating profit and the stop-loss is locked at breakeven.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a minimum 3-sigma volume spike and confirmation of order book imbalance prior to signal execution.",
-  "profit_harvest_threshold": "Initiate trailing profit locks at +$10.00 and execute full scale-out targets between $15.00 and $30.00."
+  "pyramiding_rule": "Strictly forbid adding to negative float positions; permit lot expansion only after initial order locks minimum +1.5 R-multiple in profit.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require 15M ATR structural liquidity sweep and volume confirmation filter before authorizing order placement on XAUUSD and BTCUSD.",
+  "profit_harvest_threshold": "Lock dynamic trailing stop at entry + 1.0 ATR once floating equity reaches +$3.00, disabling hard TPs to capture asymmetric macro expansions."
 }
