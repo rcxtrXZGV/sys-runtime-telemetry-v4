@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition on adding to losing positions; pyramiding is authorized only after the primary trade achieves a +$10.00 floating profit and breaks even.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require 3-bar structural volume confirmation and an ATR-based buffer exceeding broker spread plus commission before order authorization.",
-  "profit_harvest_threshold": "Deactivate premature micro-harvesting; scale out only when profit reaches the $15.00-$30.00 target zone using trailing ATR bands."
+  "pyramiding_rule": "Zero pyramiding into active retracements; add positions only on confirmed breakout retests with structural stops.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require Volume Delta confirmation and ATR volatility expansion before execution.",
+  "profit_harvest_threshold": "Scale out 50% at 1.5R and trail remaining position using 3-period EMA."
 }
