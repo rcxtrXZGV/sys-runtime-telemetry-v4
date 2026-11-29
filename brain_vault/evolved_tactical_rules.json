@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding into unconfirmed breakouts; scale-in strictly prohibited until a 10-pip structural continuation is locked with breakeven stop-loss migration.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Volume-weighted order block confirmation combined with a minimum 2.5x ATR distance buffer before trade execution.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stop activation at +$5.00 floating profit to guarantee asymmetric capture scaling towards $15-$30 targets."
+  "pyramiding_rule": "Zero pyramiding into unconfirmed breakouts; scale-in strictly allowed only after a 1R favorable excursion and validated liquidity sweep.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Multi-timeframe ATR volatility expansion filter coupled with absolute exclusion of entries 15 minutes prior to and after high-impact macro data windows.",
+  "profit_harvest_threshold": "Scale out 50% at 2R, trailing the remaining position to secure a minimum $15 to $30 net payout per winning cycle."
 }
