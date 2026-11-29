@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibited unless initial position is in >1.5R floating profit with stop-loss locked at breakeven plus slippage buffer.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandatory 14-period ATR volatility threshold check and minimum 1:3 structural R:R authorization before order release.",
-  "profit_harvest_threshold": "Lock 50% position at 2.0R floating profit; trail remaining balance with dynamic chandelier stop targeting minimum $15+ upside."
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; pyramiding is authorized only when the existing trade holds a floating profit of at least +2.0x ATR.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Mandate an ATR volatility expansion filter (14-period ATR > 20-period SMA) combined with a minimum projected Risk:Reward ratio of 1:3 before order authorization.",
+  "profit_harvest_threshold": "Lock in break-even at +$3.00 floating PnL; initiate dynamic trail at +$6.00 to capture extended macro moves up to $15-$30+."
 }
