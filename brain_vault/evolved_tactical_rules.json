@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of pyramiding into falling knives; secondary entries authorized only after a confirmed 15-minute structural BOS (Break of Structure) with volatility expansion.",
+  "pyramiding_rule": "Absolute ban on pyramiding into active pullbacks; add positions only after price breaks structural continuation with confirmed momentum.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero order execution within 15 minutes of high-impact macro data releases and without an explicit order-book imbalance confirmation.",
-  "profit_harvest_threshold": "Disable premature micro-harvesting; enforce a trailing activation floor strictly at +$15.00 unrealized profit to allow runs up to +$30.00."
+  "new_mandatory_entry_filter": "Require minimum 1.5 ATR buffer from obvious liquidity clusters before entry execution and strict verification of spread plus commission costs below 15% of projected profit.",
+  "profit_harvest_threshold": "Lock in trailing profit steps only after minimum $15.00 unrealized gain is breached to ensure asymmetric wins."
 }
