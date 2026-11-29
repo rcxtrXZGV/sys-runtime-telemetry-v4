@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions unless the primary trade is already in a 2R profit state and structural volatility compression is verified.",
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; pyramiding is only authorized after price moves in favor by a minimum of 2.5x ATR with trailing breakeven locked.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero-order authorization during 15-minute high-impact liquidity sweeps; require confirmed multi-timeframe order block alignment and volume exhaustion.",
-  "profit_harvest_threshold": "Disable micro-harvest triggers below $15.00; let winning runners stretch to the $15-$30 asymmetric expansion zone."
+  "new_mandatory_entry_filter": "Require institutional volume confirmation and multi-timeframe liquidity sweep validation prior to order execution to avoid fakeout wicks.",
+  "profit_harvest_threshold": "Scale out 50% at +$10 and trail remaining position aggressively to capture +$25 to +$30 runs."
 }
