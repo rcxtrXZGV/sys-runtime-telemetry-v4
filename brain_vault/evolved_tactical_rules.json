@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding to losing positions; pyramiding is exclusively permitted only when the primary trade has achieved a minimum +$10 floating profit state.",
+  "pyramiding_rule": "Strict prohibition of adding to positions during high-frequency liquidity sweeps; scale-in only permitted after confirmation of 3-candle momentum continuation.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory multi-timeframe volatility band confirmation and zero-spread cross-check before opening any order on XAUUSD, BTCUSD, or Forex pairs.",
-  "profit_harvest_threshold": "Halt all premature exits and enforce trailing profit locks only after reaching a minimum threshold of +$15.00 to ensure asymmetric payoff distribution."
+  "new_mandatory_entry_filter": "Mandatory ATR-based volatility filter ensuring stop-loss distance exceeds 1.5x local noise band while respecting the absolute $5 dollar risk cap.",
+  "profit_harvest_threshold": "Initiate trailing stops and partial scale-outs once floating profit surpasses +$4.00, forcing the remaining allocation to run toward the +$15-$30 bracket."
 }
