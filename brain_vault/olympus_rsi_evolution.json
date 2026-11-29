@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-28T14:35:10.282035+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Micro-structure stop out on late-session entry at 3653.88 due to overly tight stop placement at round number boundary 3654.00 without ATR volatility buffer.",
-        "risk_asymmetry_flaw": "Premature profit harvesting ($0.49 win) undercuts system R-expectancy, failing to cover commission overhead and structural spread noise.",
-        "market_regime_mismatch": "Executing trend continuation entries during late NY session liquidity fade dominated by mean-reversion wicks."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict freeze on position additions unless base order is floating at >= +2.0 ATR profit with stop-loss locked at Breakeven+1.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "XAUUSD orders require M5 ATR(14) > $1.80 and entry price distance >= $2.50 away from key session high/low boundaries.",
-        "profit_harvest_threshold": "Harvest 40% partial profit at +1.5R ($3.00+ profit per 0.01 lot) and trail remaining volume via 1.2x ATR dynamic trailing stop."
-      },
-      "synthesis_directive": "Enforce mandatory ATR volatility buffers on all stop-loss orders and strictly outlaw micro-take-profits under +1.5R to preserve asymmetric quantitative edge."
-    },
-    {
       "evolution_timestamp": "2026-11-28T14:37:17.016689+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Stop-loss placement was positioned directly within market noise (0.12 pips from execution price), triggering a premature shakeout before the directional move could materialize.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate trailing profit capture only after a minimum of +$15.00 has been secured, locking in gains via dynamic multi-tier structural steps."
       },
       "synthesis_directive": "Enforce strict minimum distance parameters for stop-losses to eliminate micro-noise tick-outs and lock in structural asymmetric payout expansion."
+    },
+    {
+      "evolution_timestamp": "2026-11-29T08:48:18.561846+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "XAUUSD stop-loss of 12 pips (0.12 pts) was too tight, resulting in a premature wick-out before trend resumption, while BTCUSD suffered a sub-optimal exit where floating value eroded due to SENTINEL_PEAK_HARVEST failing to lock in gains dynamically.",
+        "risk_asymmetry_flaw": "Losses (-$1.53 total) exceeded the sole win (+$1.40) because exits on winning trades triggered too early via static TP while losing trades were clipped by micro-noise volatility.",
+        "market_regime_mismatch": "Entering XAUUSD during high-frequency retail liquidity sweeps without expanding the volatility buffer to accommodate standard 15-pip intraday market maker expansions."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against adding to positions when intraday volatility exceeds 2.5 ATR; scale-ins require a confirmed 15-minute structural break.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Zero order execution permitted within 15 minutes of high-impact macroeconomic data releases; volume profile must show institutional accumulation.",
+        "profit_harvest_threshold": "Initiate trailing stop-loss activation once floating profit surpasses +$4.00 to guarantee minimum asymmetric capture of $15-$30+."
+      },
+      "synthesis_directive": "Enforce absolute volatility buffers on stop-losses to eliminate noise wicks and mandate dynamic trailing triggers to lock in asymmetric $15-$30 payouts."
     }
   ]
 }
