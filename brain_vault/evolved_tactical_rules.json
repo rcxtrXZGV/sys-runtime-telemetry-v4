@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit adding to positions unless primary deal floating profit exceeds +1.5R; maximum 1 pyramid tier permitted.",
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; pyramiding only authorized on verified momentum breakouts with a minimum 2R cushion on the initial tranche.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require minimum 1:3 expected R:R ratio and 15-minute ATR breakout validation before authorizing trade execution.",
-  "profit_harvest_threshold": "Lock 50% profit at +$10.00 gain and trail remaining balance using 2x ATR dynamic trailing stop to capture $15-$30+ runs."
+  "new_mandatory_entry_filter": "Mandatory ATR-based volatility envelope check to ensure stop-losses sit outside local noise bands and prohibit entries within 15 minutes of high-impact news windows.",
+  "profit_harvest_threshold": "Disable rigid micro-harvest triggers on crypto and gold; enforce trailing stops that lock in $4 after a $10 move, allowing runners to push toward the $15-$30 target."
 }
