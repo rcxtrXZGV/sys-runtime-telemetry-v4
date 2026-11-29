@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions unless the primary trade is already in-the-money by at least 2.5x the initial risk unit.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require confirmation of a volatility expansion trigger (ATR breakout) and zero high-impact calendar events within a 15-minute window prior to execution.",
-  "profit_harvest_threshold": "Scale out 50% at +$15.00 and let the remaining position run with a trailing stop to capture up to +$30.00+."
+  "pyramiding_rule": "Strict prohibition of pyramiding into falling knives; subsequent lot additions require a minimum 3x ATR profit cushion on the primary tranche and confirmed higher-low structures.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Zero order execution without a validated multi-timeframe order book imbalance confirmation and volatility contraction index (VCI) breakout.",
+  "profit_harvest_threshold": "Dynamic trailing stop activation only after reaching the +$15.00 profit mark, shifting from fixed targets to exponential trailing intervals to secure +$30+ runs."
 }
