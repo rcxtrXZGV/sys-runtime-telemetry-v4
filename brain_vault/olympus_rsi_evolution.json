@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-29T08:00:29.420484+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Execution proximity to micro-volatility boundaries triggered premature stop-outs, while risk-reward asymmetry remained inverted due to premature profit harvesting on winning trades relative to max allowable drawdown.",
-        "risk_asymmetry_flaw": "Losses (-$0.84 on BTCUSD, -$0.69 on XAUUSD) outpaced average win gains (+$1.40), violating the asymmetric return target required to achieve $15-$30+ winners against $4-$6 max losses.",
-        "market_regime_mismatch": "System entered during localized liquidity sweeps where tight stop-loss placements ($3654.00 on XAUUSD) invited wick-hunting before trend continuation could manifest."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition on averaging down or adding to positions in high-velocity breakout zones; pyramiding is authorized only after a minimum 2R move in the direction of the primary trend.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Zero entry execution within 15 minutes of high-impact macroeconomic data releases and mandatory order flow imbalance confirmation via multi-timeframe volume delta.",
-        "profit_harvest_threshold": "Scale out 50% of position at 3R and deploy trailing volatility stops to force remaining runner to achieve the $15-$30+ structural objective."
-      },
-      "synthesis_directive": "Enforce strict volatility-adjusted stop-loss buffers and prohibit premature profit capping to ensure minimum 4R payout symmetry on all validated asset classes."
-    },
-    {
       "evolution_timestamp": "2026-11-29T08:02:07.960420+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Stops placed too tight during high-volatility liquidity sweeps in XAUUSD combined with premature profit harvesting on BTCUSD before full asymmetric run expansion.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Lock 50% position at +$10.00 unrealized gain and trail remainder with a dynamic 1.5x ATR buffer."
       },
       "synthesis_directive": "Enforce a rigid 1:3 minimum R:R ratio for all entries and forbid sentinel harvest executions on drawdown positions."
+    },
+    {
+      "evolution_timestamp": "2026-11-29T09:36:12.992486+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Premature take-profit execution on winners ($1.40) combined with suboptimal Sentinel Peak Harvest logic on BTCUSD cutting trades at full loss during intra-candle spread widening.",
+        "risk_asymmetry_flaw": "Take-profit targets ($1.40) were set far too tight relative to stop-loss levels ($0.69 - $0.84), failing to generate the targeted 1:3+ asymmetric payout ratio required for long-term expectancy.",
+        "market_regime_mismatch": "Low-liquidity late-session chop and volatility wicks swept tight stop-losses before structural directional expansion could occur."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition on adding positions until original entry reaches minimum +2.0x ATR unrealized profit and stop-loss is trailed to breakeven.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require 15-minute ATR expansion (>1.5x 20-period SMA) and spread < 2.5 pips; reject entries during high-impact news windows.",
+        "profit_harvest_threshold": "Activate dynamic trailing harvest only after reaching +$5.00 unrealized profit, locking 50% locked gain and letting remainder run to $15.00-$30.00."
+      },
+      "synthesis_directive": "Enforce strict minimum 1:3 Risk-to-Reward parameters on all orders, capping maximum loss at $5.00 while allowing winners to run past $15.00 via dynamic trailing stops."
     }
   ]
 }
