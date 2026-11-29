@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; pyramiding is authorized only on verified momentum continuation after price exceeds 1.5x ATR in profit.",
+  "pyramiding_rule": "Strict prohibition against adding to losing or flat positions; scale-in only permitted after a verified 2R extension in favor of the trade.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require multi-timeframe liquidity sweep confirmation and zero high-impact macroeconomic news release within a +/- 15 minute window prior to execution.",
-  "profit_harvest_threshold": "Disable early micro-harvesting; enforce trailing volatility stops once profit reaches $4.00 to allow runner expansion toward the $15.00-$30.00 target zone."
+  "new_mandatory_entry_filter": "Zero order execution within 15 minutes of high-impact macroeconomic releases and without a confirmed multi-timeframe order block confirmation.",
+  "profit_harvest_threshold": "Initiate trailing stops automatically upon reaching +$4.00 profit to ensure asymmetric $15-$30+ runners."
 }
