@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding into falling knives or high-impact news wicks; only scale into positions when momentum and order book imbalance align past a 2.5 standard deviation band.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a confirmed volume delta divergence and a 15-minute ATR expansion filter before any market order is executed.",
-  "profit_harvest_threshold": "Dynamic trailing stop activation at +$5.00 profit to ensure trades scale toward the $15-$30 target without premature exits."
+  "pyramiding_rule": "Strictly prohibit adding to positions unless the primary trade is already in-the-money by at least 2.5x the initial risk unit.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require confirmation of a volatility expansion trigger (ATR breakout) and zero high-impact calendar events within a 15-minute window prior to execution.",
+  "profit_harvest_threshold": "Scale out 50% at +$15.00 and let the remaining position run with a trailing stop to capture up to +$30.00+."
 }
