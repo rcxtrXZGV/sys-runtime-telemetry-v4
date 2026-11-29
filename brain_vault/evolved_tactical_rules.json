@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly forbid adding to positions until price clears a 2R structural threshold; zero averaging down into falling knives.",
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; only scale into positions showing an unrealized profit exceeding +$3.00 with confirmed momentum continuation.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a validated 15-minute structural liquidity sweep and ATR expansion filter before any order execution is authorized.",
-  "profit_harvest_threshold": "Initiate trailing stop protection at +$4.00 profit and allow winners to run toward the +$15.00 to +$30.00 asymmetric target."
+  "new_mandatory_entry_filter": "Require a minimum 3-ATR volatility expansion buffer and volume confirmation above the 20-period moving average prior to execution.",
+  "profit_harvest_threshold": "Deactivate premature fixed-peak exits; implement a trailing activation threshold that only locks profits once the position crosses +$10.00."
 }
