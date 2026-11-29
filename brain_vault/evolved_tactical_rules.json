@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding into unconfirmed breakouts; scale-in only permitted after a 2R extension and validated volume expansion.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Multi-timeframe ATR volatility band alignment combined with structural liquidity sweep confirmation prior to order placement.",
-  "profit_harvest_threshold": "Trail stops aggressively once +$4.00 floating is reached, locking in a minimum of $4.00-$6.00 while allowing winners to run up to $15.00-$30.00."
+  "pyramiding_rule": "Absolute ban on adding to losing positions; scale-in only permitted on verified breakout momentum after a 2R move in favor.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require volumetric delta confirmation and structural liquidity sweep clearance on the 5-minute chart prior to order execution.",
+  "profit_harvest_threshold": "Scale out 50% at +$8.00 and trail the remainder with a 1 ATR stop to capture $15-$30+ structural runners."
 }
