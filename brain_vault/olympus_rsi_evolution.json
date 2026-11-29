@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-29T09:25:49.818234+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Stops placed too aggressively tight in high-noise micro-structures (XAUUSD hit at 3654.00) and premature harvest execution on high-beta crypto (BTCUSD closed by sentinel peak harvest rather than running to asymmetric targets).",
-        "risk_asymmetry_flaw": "Losses (-$1.53 total) outpaced individual win sums (+$1.40) because trailing profit harvest triggers engaged too early, capping upside while fixed micro-stops took out valid positions.",
-        "market_regime_mismatch": "Entering XAUUSD during low-liquidity sweep windows where spread expansions and wick hunts easily trigger sub-dollar stop boundaries."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Never pyramid into counter-trend impulses; only scale into positions after a confirmed 15-minute structural break with trailing stops locked at breakeven.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require a minimum 1.5 ATR buffer from current liquidity nodes before execution and verify order book imbalance filters pass above 65%.",
-        "profit_harvest_threshold": "Disable early peak harvesting on Crypto/Gold; allow trades to run until price breaches the 3-period EMA or reaches the $15-$30 asymmetrical reward target."
-      },
-      "synthesis_directive": "Enforce strict $4-$6 risk parameters with wider structural buffer zones while locking down profit harvests to force minimum $15 asymmetrical wins."
-    },
-    {
       "evolution_timestamp": "2026-11-29T09:27:30.596473+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "XAUUSD stop-loss placed too tight at $3654.00 resulting in micro-noise triggering before directional follow-through, while BTCUSD suffered premature or erratic exit execution under SENTINEL_PEAK_HARVEST failing to capture asymmetry.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Disable micro-harvesting; enforce a trailing stop-loss that locks in a minimum of +$4.00 once the position reaches +$10.00, letting runners expand to +$15.00-$30.00."
       },
       "synthesis_directive": "Enforce strict risk asymmetry by widening profit-harvest targets to $15-$30 while strictly capping individual trade stops to $5."
+    },
+    {
+      "evolution_timestamp": "2026-11-29T11:03:39.693166+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "XAUUSD stop-loss placement was triggered by tight noise wicks at 3654.00, while BTCUSD suffered a premature 'SENTINEL_PEAK_HARVEST' closure before fulfilling the asymmetric $15-$30+ reward capture window.",
+        "risk_asymmetry_flaw": "Losses (-$1.53 total across 2 trades) exceeded the solitary win (+$1.40), inverting the required $4-$6 loss to $15-$30+ win structural payoff matrix.",
+        "market_regime_mismatch": "Executing micro-scalp stops during high-frequency volatility runs without accounting for structural order-book liquidity sweeps."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding to losing positions; pyramiding is authorized only on verified momentum continuation after price exceeds 1.5x ATR in profit.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require multi-timeframe liquidity sweep confirmation and zero high-impact macroeconomic news release within a +/- 15 minute window prior to execution.",
+        "profit_harvest_threshold": "Disable early micro-harvesting; enforce trailing volatility stops once profit reaches $4.00 to allow runner expansion toward the $15.00-$30.00 target zone."
+      },
+      "synthesis_directive": "Enforce strict asymmetry by widening stop-loss buffers to absorb market noise up to $5.00 while locking down profit harvest triggers to prevent truncation of winning tails."
     }
   ]
 }
