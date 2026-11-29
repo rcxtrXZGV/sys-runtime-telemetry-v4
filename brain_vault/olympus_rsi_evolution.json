@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-29T11:27:40.932249+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Stops placed too tight during high-volatility liquidity sweeps, combined with premature Sentinel Peak Harvest exits that cut winners short before reaching the $15-$30 target asymmetry.",
-        "risk_asymmetry_flaw": "Inverted risk-reward profile where losses (-$0.84) matched or exceeded minor wins (+$1.40), failing to enforce the mandatory $4-$6 risk cap against $15-$30+ return horizons.",
-        "market_regime_mismatch": "Entering XAUUSD and BTCUSD micro-structures without filtering for localized spread expansion and micro-wicks around round psychological numbers."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of averaging down or pyramiding into trades exhibiting localized momentum exhaustion or approaching macro order blocks.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require multi-timeframe structural confirmation and an ATR-adjusted buffer before order placement to avoid getting clipped by 12-pip noise wicks.",
-        "profit_harvest_threshold": "Disable micro-harvest triggers on trades with less than a 3:1 reward-to-risk ratio; mandate trailing stops to let winners run to the $15-$30+ objective."
-      },
-      "synthesis_directive": "Enforce strict risk asymmetry by widening structural stop-losses to absorb micro-noise while locking in a hard $4-$6 loss ceiling and letting winning trades expand to the $15-$30+ target zone."
-    },
-    {
       "evolution_timestamp": "2026-11-29T11:29:22.562774+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Premature volatility exhaustion exits on BTCUSD due to hypersensitive sentinel harvesting combined with excessively tight micro-stop placement on XAUUSD.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Disable premature micro-harvest routines; lock in trailing stops only after unrealized profit crosses the +$12.00 threshold to allow runners to scale up to the +$30.00 target."
       },
       "synthesis_directive": "Enforce strict asymmetry by widening profit harvest triggers to capture $15-$30+ runners while capping all downside risk rigorously between $4 and $6."
+    },
+    {
+      "evolution_timestamp": "2026-11-29T12:46:05.195749+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Premature volatility triggers and fixed stop-loss placements that fail to account for intraday noise wicks, resulting in micro-losses (-$0.84 on BTCUSD and -$0.69 on XAUUSD) that truncate potential asymmetric runs.",
+        "risk_asymmetry_flaw": "The reward-to-risk ratio was inverted during recent cycles, yielding tiny wins (+.40) while allowing stops to be hit before structural momentum could expand the position to the targeted $15-$30+ range.",
+        "market_regime_mismatch": "Executing trades into low-liquidity or high-noise transitional zones where random price oscillation hits tight algorithmic stop-losses prior to directional continuation."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Prohibit all secondary entries or averaging down until the primary position achieves a minimum unhedged floating profit of +$10.00, ensuring zero risk is added to losing trajectories.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require a validated multi-timeframe volume-weighted average price (VWAP) cross combined with an order book liquidity sweep confirmation prior to order execution.",
+        "profit_harvest_threshold": "Initiate aggressive trailing stop-locks as soon as floating profit crosses +$8.00 to guarantee a minimum floor while letting remaining tranches run toward the $15-$30+ objective."
+      },
+      "synthesis_directive": "Enforce strict asymmetry by widening profit horizons while compressing stop tolerances, strictly forbidding any order execution without prior liquidity-sweep confirmation."
     }
   ]
 }
