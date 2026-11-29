@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-29T08:08:30.409517+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Execution timing during high-volatility wicks where stop-losses were set too narrow (XAUUSD ticket 1712539926 at $0.69 loss) combined with premature sentinel triggers exiting crypto positions before achieving asymmetrical profit targets (BTCUSD ticket 1712949401 at $0.84 loss).",
-        "risk_asymmetry_flaw": "Losses (-$1.53 total across 2 trades) outweighed the single win (+$1.40), inverting the required $15-$30+ win vs $4-$6 loss mathematical expectation profile due to premature stop-outs and micro-scalp exits.",
-        "market_regime_mismatch": "Attempting tight fixed-pip/dollar stops during active session liquidity sweeps, resulting in noise-driven whipsaws rather than structural trend continuation."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition on adding to floating losses; pyramiding is authorized only after the initial position has achieved a minimum of 2.5R in floating profit and must use trailing structural liquidity stops.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Mandatory multi-timeframe structural volatility expansion filter combined with order-book imbalance confirmation to prevent entering inside mid-range consolidation wicks.",
-        "profit_harvest_threshold": "Scale out 50% at 3R, and trail remaining position dynamically via 5-period Exponential Moving Average to allow winning runs to scale toward the $15-$30+ target zone."
-      },
-      "synthesis_directive": "Enforce strict volatility-adjusted stops capped at $5.00 while expanding profit targets to ensure the $15-$30 asymmetric win criteria is mathematically protected from noise wicks."
-    },
-    {
       "evolution_timestamp": "2026-11-29T08:10:15.046821+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "XAUUSD entry suffered from excessive stop-loss placement against immediate noise wicks, while BTCUSD triggered a premature premature exit via SENTINEL_PEAK_HARVEST cutting off potential trend continuation.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Scale out partials at $10.00 and let runners extend to the $15-$30+ target zone using trailing structural pivots."
       },
       "synthesis_directive": "Enforce strict ATR-buffered stop-losses and forbid premature sentinel exits to lock in asymmetric $4-$6 risk against $15-$30+ rewards."
+    },
+    {
+      "evolution_timestamp": "2026-11-29T09:45:33.744558+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Execution friction and premature sentiment harvesting trapped the system inside high-volatility liquidity wicks on XAUUSD and BTCUSD.",
+        "risk_asymmetry_flaw": "Win-to-loss ratio flipped negative due to stagnant take-profit structures (+1.40 win) failing to outscale tightly triggered stop-outs (-0.69 and -0.84 losses).",
+        "market_regime_mismatch": "Entering high-velocity expansion phases without wide enough structural spacing, causing immediate stop-loss hunting on microscopic retracements."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of adding to positions during localized consolidation; require a proven 2R extension before scaling risk.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require volumetric delta confirmation and order-book imbalance metrics prior to market entry to bypass high-impact noise wicks.",
+        "profit_harvest_threshold": "Trigger trailing profit stops immediately upon reaching +$6.00 to guarantee minimum asymmetric capture targeting $15-$30+."
+      },
+      "synthesis_directive": "Enforce strict risk symmetry by hard-capping drawdowns under $5 while scaling profit harvesting dynamically to lock in $15+ runs."
     }
   ]
 }

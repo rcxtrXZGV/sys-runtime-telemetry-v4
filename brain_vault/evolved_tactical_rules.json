@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions during active pullbacks or high-impact news wicks; only pyramid on confirmed momentum continuation past structural breakout levels.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory ATR-based volatility buffer on stop-losses and multi-timeframe order flow alignment confirmation prior to order execution.",
-  "profit_harvest_threshold": "Scale out partials at $10.00 and let runners extend to the $15-$30+ target zone using trailing structural pivots."
+  "pyramiding_rule": "Strict prohibition of adding to positions during localized consolidation; require a proven 2R extension before scaling risk.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require volumetric delta confirmation and order-book imbalance metrics prior to market entry to bypass high-impact noise wicks.",
+  "profit_harvest_threshold": "Trigger trailing profit stops immediately upon reaching +$6.00 to guarantee minimum asymmetric capture targeting $15-$30+."
 }
