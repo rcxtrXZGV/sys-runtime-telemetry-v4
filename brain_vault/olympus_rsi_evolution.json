@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-28T13:14:31.995295+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Stop-loss placement at 3654.00 was excessively tight against market micro-noise, getting hunted by a 12-cent adverse tick before trend continuation.",
-        "risk_asymmetry_flaw": "Initial winner profit compression (averaging +$2.41 per winning trade while allowing full structural risk exposure) failed to establish a 4:1 reward-to-risk payoff ratio.",
-        "market_regime_mismatch": "Late-session XAUUSD volatility expansion without sufficient ATR buffer caused premature stop-loss invalidation on normal noise wicks."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding to losing positions; only scale into winning XAUUSD trades when unrealized profit exceeds +$10.00 and trailing stop locks break-even.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Mandate a 14-period ATR volatility filter and order-book liquidity check to ensure initial stop-loss is placed at least 1.5 ATR away from execution price, bypassing micro-wicks.",
-        "profit_harvest_threshold": "Trigger aggressive partial profit harvesting when XAUUSD reaches +$15.00, trailing the remaining position to secure a guaranteed +$8.00 minimum payout."
-      },
-      "synthesis_directive": "Enforce a strict 1.5 ATR buffer on all XAUUSD stop-losses to eliminate micro-wick stop hunts while driving winning asymmetry past the $15.00 target threshold."
-    },
-    {
       "evolution_timestamp": "2026-11-28T13:16:12.031709+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Micro stop-loss placement on XAUUSD during late-session spread expansion at 20:06 UTC, triggering an immediate noise stop-out.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Dynamic trailing stop activation at +$4.00 floating profit, allowing winners to run uninterrupted toward the $15.00-$30.00 target window."
       },
       "synthesis_directive": "Enforce strict risk asymmetry by widening structural stops to accommodate natural market noise while hard-locking trailing mechanisms to guarantee $15-$30+ payout runs."
+    },
+    {
+      "evolution_timestamp": "2026-11-29T08:08:30.409517+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Execution timing during high-volatility wicks where stop-losses were set too narrow (XAUUSD ticket 1712539926 at $0.69 loss) combined with premature sentinel triggers exiting crypto positions before achieving asymmetrical profit targets (BTCUSD ticket 1712949401 at $0.84 loss).",
+        "risk_asymmetry_flaw": "Losses (-$1.53 total across 2 trades) outweighed the single win (+$1.40), inverting the required $15-$30+ win vs $4-$6 loss mathematical expectation profile due to premature stop-outs and micro-scalp exits.",
+        "market_regime_mismatch": "Attempting tight fixed-pip/dollar stops during active session liquidity sweeps, resulting in noise-driven whipsaws rather than structural trend continuation."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition on adding to floating losses; pyramiding is authorized only after the initial position has achieved a minimum of 2.5R in floating profit and must use trailing structural liquidity stops.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Mandatory multi-timeframe structural volatility expansion filter combined with order-book imbalance confirmation to prevent entering inside mid-range consolidation wicks.",
+        "profit_harvest_threshold": "Scale out 50% at 3R, and trail remaining position dynamically via 5-period Exponential Moving Average to allow winning runs to scale toward the $15-$30+ target zone."
+      },
+      "synthesis_directive": "Enforce strict volatility-adjusted stops capped at $5.00 while expanding profit targets to ensure the $15-$30 asymmetric win criteria is mathematically protected from noise wicks."
     }
   ]
 }
