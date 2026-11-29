@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-29T09:50:43.131390+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "XAUUSD stop-loss placement was positioned directly inside market micro-noise (0.12 pts away), while BTCUSD suffered from premature sentiment-based exit execution before asymmetric upside realization.",
-        "risk_asymmetry_flaw": "Losses (-$1.53 total) exceeded wins (+$1.40) because tight noise-level stops triggered prematurely on XAUUSD while profit harvesting on BTCUSD truncated right tail returns.",
-        "market_regime_mismatch": "Entering XAUUSD without accounting for high-frequency liquidity sweeps near round numbers, combined with a rigid sentiment trigger firing into low-volatility cryptochop."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against adding volume inside a 3-pip ATR compression zone; scale-ins only permitted after a confirmed 15M structural break with trailing stops locked to breakeven.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Zero order placement within 10 minutes of macro data windows and mandatory multi-timeframe volatility expansion filter (ATR > 1.5x 20-period median).",
-        "profit_harvest_threshold": "Dynamic trailing activation once floating profit surpasses +$4.00, securing minimum +$2.00 while letting the remaining tranche run to the +$15-$30 band."
-      },
-      "synthesis_directive": "Enforce absolute structural separation between noise-immune stop-losses and aggressive trailing profit-harvest triggers to ensure strict $4-$6 risk limits and asymmetric $15-$30 payout expansion."
-    },
-    {
       "evolution_timestamp": "2026-11-29T09:52:26.644869+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Premature volatility triggers on tight stops during macro liquidity sweeps and false peak harvesting exits.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing stop protocols once floating profit crosses +$10.00 to force execution into the $15-$30+ target band."
       },
       "synthesis_directive": "Enforce absolute structural distance on stop-losses to absorb market noise while strictly requiring winners to run to the $15-$30+ threshold."
+    },
+    {
+      "evolution_timestamp": "2026-11-29T11:24:36.016031+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "XAUUSD stop-loss placed too tight against local noise leading to premature execution, while BTCUSD suffered from a premature sentinel harvest that cut off momentum before asymmetric targets ($15-$30+) could be unlocked.",
+        "risk_asymmetry_flaw": "Losses (-$1.53 total) outpaced wins (+$1.40) due to micro-stops triggering on normal market respiration and low profit harvest triggers closing winning runs prematurely.",
+        "market_regime_mismatch": "Entering XAUUSD during high-frequency micro-volatility without accounting for wider spread and noise bands, coupled with aggressive sentinel triggers on BTCUSD."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly forbid adding to positions (pyramiding) into falling knives or high-impact wicks; new entries require structural confirmation via volume delta and order-book imbalance.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Zero order execution within 5 minutes of high-impact macroeconomic news releases and mandatory ATR-based volatility buffer on all initial stop placements.",
+        "profit_harvest_threshold": "Disable premature sentinel exits below $15.00 profit; allow winners to run unhindered via trailing ATR stops once the $5.00 profit threshold is cleared."
+      },
+      "synthesis_directive": "Enforce absolute asymmetry by locking minimum win targets to $15.00+ while strictly capping risk to $5.00 through volatility-adjusted stop buffers."
     }
   ]
 }
