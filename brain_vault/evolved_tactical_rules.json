@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "No pyramiding into counter-trend impulses; only scale in after a confirmed breakout retest with a 50% profit cushion on the primary tranche.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a 3-bar structural liquidity sweep confirmation and zero high-impact macroeconomic news releases within +/- 15 minutes of execution.",
-  "profit_harvest_threshold": "Scale out 50% at +$10, trail remaining 50% to capture extended runs up to +$30."
+  "pyramiding_rule": "Strictly forbid adding to positions until baseline trade has achieved a minimum +$8.00 floating profit and structure confirms higher-low formation",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require a 3-bar volatility expansion confirmation and zero-spread confirmation against high-impact liquidity sweeps before order execution",
+  "profit_harvest_threshold": "Initiate trailing profit locks at +$10.00 and force full exit when momentum oscillators show 80% mean reversion"
 }
