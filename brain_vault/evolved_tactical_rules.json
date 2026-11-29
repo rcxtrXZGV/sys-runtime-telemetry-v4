@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions until price clears the 2.0 ATR expansion boundary and breaks structural liquidity.",
+  "pyramiding_rule": "Strict prohibition of averaging down or adding to losing positions; pyramiding is exclusively authorized only after a trade achieves a minimum +$10.00 floating profit and breaks initial structure.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero entry authorization without confirmed volume delta divergence and 15-minute order block alignment.",
-  "profit_harvest_threshold": "Scale out 50% at +$6.00, trail remaining position with a dynamic ATR chandelier stop targeting asymmetric $15-$30 payouts."
+  "new_mandatory_entry_filter": "Multi-timeframe structural sweep confirmation combined with zero high-impact macroeconomic release windows within the next 15 minutes.",
+  "profit_harvest_threshold": "Disable premature flat sentinel exits; implement trailing volatility bands that allow trades to run until $15.00-$30.00 profit tiers are tested."
 }

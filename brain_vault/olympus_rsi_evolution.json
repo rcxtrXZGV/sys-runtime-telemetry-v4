@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-29T11:21:22.035433+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "XAUUSD entry suffered from a micro stop-loss placed too tight (12 cents away at 3654.00) leading to noise-induced premature clipping, while BTCUSD suffered from premature Sentinel Peak harvesting during transient volatility wicks rather than allowing asymmetric convexity to develop.",
-        "risk_asymmetry_flaw": "Losses (-$0.69 and -$0.84) outsized the prevailing win (+$1.40) relative to intended risk-reward targets, failing to enforce the $4-$6 loss to $15-$30+ win structural ratio.",
-        "market_regime_mismatch": "Execution engine entered XAUUSD during a high-frequency volatility expansion without accounting for micro-spread widening and local liquidity sweep patterns."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against adding volume to positions experiencing local mean-reversion wicks; scale-ins are permitted only after structural price displacement exceeds 2.5 ATR.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a minimum multi-timeframe volume delta divergence and absolute volatility buffer of at least 1.5 ATR from local structural nodes before order authorization.",
-        "profit_harvest_threshold": "Disable rigid trailing stops below +$15.00 valuation; enforce partial scaling only after reaching the asymmetric 4R expansion horizon."
-      },
-      "synthesis_directive": "Enforce absolute structural distance on stop-losses to eliminate noise-clipping while locking in asymmetric convex profit runs targeting $15-$30+."
-    },
-    {
       "evolution_timestamp": "2026-11-29T11:22:57.251793+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Stops placed too tight during high-volatility liquidity sweeps, combined with premature profit harvesting on BTCUSD that truncated upside asymmetry.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Scale out 50% at +$6.00, trail remaining position with a dynamic ATR chandelier stop targeting asymmetric $15-$30 payouts."
       },
       "synthesis_directive": "Enforce absolute $5.00 hard stop limits on Gold, eliminate static micro-stops, and lock in mandatory trailing runners to secure asymmetric $15-$30 wins."
+    },
+    {
+      "evolution_timestamp": "2026-11-29T12:39:44.458563+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Premature exit via 'SENTINEL_PEAK_HARVEST' on BTCUSD cutting winners short (-$0.84) combined with tight micro-scalp stop-outs on XAUUSD (-$0.69) where market noise triggered the stop before trend realization.",
+        "risk_asymmetry_flaw": "Inverted risk-reward profile: losses (-$0.84 and -$0.69) are currently capped by premature triggers while the single win was restricted to +$1.40, failing to achieve the asymmetric $15-$30+ payout target.",
+        "market_regime_mismatch": "Entering volatile crypto ranges and gold micro-structures without accommodating intraday liquidity sweeps, leading to immediate stop-loss hits during routine order-book rebalancing wicks."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of averaging down or adding to losing positions; pyramiding is exclusively authorized only after a trade achieves a minimum +$10.00 floating profit and breaks initial structure.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Multi-timeframe structural sweep confirmation combined with zero high-impact macroeconomic release windows within the next 15 minutes.",
+        "profit_harvest_threshold": "Disable premature flat sentinel exits; implement trailing volatility bands that allow trades to run until $15.00-$30.00 profit tiers are tested."
+      },
+      "synthesis_directive": "Enforce strict asymmetry by widening profit-harvest ceilings to target $15-$30 while capping max downside risk at $4-$6 through structural volatility-adjusted stops."
     }
   ]
 }
