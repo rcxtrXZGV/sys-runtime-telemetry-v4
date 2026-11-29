@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of averaging down or adding to floating losses; scale-ins are permitted only after price travels +$10 in favor of the initial entry and breaks the previous 15-minute swing high/low.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a validated 3-bar institutional volume confirmation and a Bollinger Band width expansion filter before authorizing any market order execution.",
-  "profit_harvest_threshold": "Trigger trailing stops aggressively once floating profits reach +$5.00, securing base returns while leaving runners open to hit the +$15.00 to +$30.00 target window."
+  "pyramiding_rule": "Zero pyramiding into falling knives; incremental scaling is prohibited unless price sustains a 15-pip impulsive breakout confirmation.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require confirmed volume delta and order-book imbalance alignment before execution to avoid high-impact spread-widening wicks.",
+  "profit_harvest_threshold": "Scale out 50% at +$15.00 and let remainder run to the +$30.00 asymmetric target while trailing stops behind structural swing points."
 }
