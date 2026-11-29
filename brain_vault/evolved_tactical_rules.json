@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing trades; pyramiding is authorized only when initial entry is floating at least +2R in profit with stop-loss locked at breakeven.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require dual M5/M15 ATR expansion filter and spread-to-target ratio below 15% prior to order authorization.",
-  "profit_harvest_threshold": "Secure 50% lot size at +2.0R gain and activate dynamic 1.5x ATR trailing stop for remaining position."
+  "pyramiding_rule": "Never pyramid into counter-trend impulses; only scale into positions after a confirmed 15-minute structural break with trailing stops locked at breakeven.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require a minimum 1.5 ATR buffer from current liquidity nodes before execution and verify order book imbalance filters pass above 65%.",
+  "profit_harvest_threshold": "Disable early peak harvesting on Crypto/Gold; allow trades to run until price breaches the 3-period EMA or reaches the $15-$30 asymmetrical reward target."
 }
