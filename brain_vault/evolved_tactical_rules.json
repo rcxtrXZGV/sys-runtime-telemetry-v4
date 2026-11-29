@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions unless the primary trade exhibits an unblemished 1.5R unrealized profit buffer.",
+  "pyramiding_rule": "Strictly prohibit adding to positions unless the primary trade is already in a 2R profit state and structural volatility compression is verified.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandatory 3-bar consolidation filter and zero high-impact macroeconomic news releases within +/- 15 minutes of execution.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stops once floating profit hits +$5.00, targeting asymmetric $15.00-$30.00 payouts."
+  "new_mandatory_entry_filter": "Zero-order authorization during 15-minute high-impact liquidity sweeps; require confirmed multi-timeframe order block alignment and volume exhaustion.",
+  "profit_harvest_threshold": "Disable micro-harvest triggers below $15.00; let winning runners stretch to the $15-$30 asymmetric expansion zone."
 }
