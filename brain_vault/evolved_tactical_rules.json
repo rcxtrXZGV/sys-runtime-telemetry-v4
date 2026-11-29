@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of averaging or pyramiding into trades unless the primary position has achieved at least +$10.00 floating profit and structural volatility expansion is confirmed.",
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; only scale into positions when floating profit exceeds 2x the initial risk threshold.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require volumetric delta confirmation and order book imbalance exceeding 65% in the direction of the trade prior to execution.",
-  "profit_harvest_threshold": "Initiate trailing profit locks at +$10.00 to ensure final profit realization targets the $15.00-$30.00 asymmetric band."
+  "new_mandatory_entry_filter": "Require volumetric delta confirmation and structural micro-breakout before order execution to avoid wick traps.",
+  "profit_harvest_threshold": "Scale out 50% of volume at 1.5x risk-to-reward and trail remaining position using an ATR-based volatility envelope to capture $15-$30+ runs."
 }
