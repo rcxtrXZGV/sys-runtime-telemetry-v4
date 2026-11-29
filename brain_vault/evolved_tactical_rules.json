@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly forbid adding to positions during high-velocity downward or upward momentum wicks; only pyramid on confirmed multi-timeframe structural pullbacks.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a minimum 1.5 ATR buffer from key liquidity pools and structural confirmation via volume-weighted momentum before execution.",
-  "profit_harvest_threshold": "Scale out 50% at +$5.00 profit and trail remaining position using an ATR-based trailing stop to capture up to +$30.00."
+  "pyramiding_rule": "Strict prohibition of averaging or pyramiding into trades unless the primary position has achieved at least +$10.00 floating profit and structural volatility expansion is confirmed.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require volumetric delta confirmation and order book imbalance exceeding 65% in the direction of the trade prior to execution.",
+  "profit_harvest_threshold": "Initiate trailing profit locks at +$10.00 to ensure final profit realization targets the $15.00-$30.00 asymmetric band."
 }

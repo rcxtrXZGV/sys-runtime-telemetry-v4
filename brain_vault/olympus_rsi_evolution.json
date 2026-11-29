@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-28T16:03:48.895098+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Tight stop-loss placement of 12 cents on XAUUSD resulted in premature triggering via standard market noise before the intended directional move could materialize.",
-        "risk_asymmetry_flaw": "Premature exits on winning trades capped gains at +$0.49 and +$1.40, failing to let winners expand toward the required $15-$30 target envelope.",
-        "market_regime_mismatch": "Executing micro-stops during high-volatility XAUUSD consolidation ranges without accounting for local average true range (ATR) expansion."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding to losing positions; only scale into positions already showing a minimum of +$5.00 floating profit.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a 3-bar momentum confirmation and order-flow imbalance score > 0.65 prior to trade authorization.",
-        "profit_harvest_threshold": "Initiate trailing stop protection at +$10.00 profit to lock in gains while allowing runners to reach the $15-$30 bracket."
-      },
-      "synthesis_directive": "Never deploy sub-dollar stop-losses on XAUUSD; widen tactical buffers to prevent noise-hunting while aggressively scaling successful runners to the $15-$30 objective."
-    },
-    {
       "evolution_timestamp": "2026-11-28T16:05:31.019694+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Micro stop-loss executed at 3654.00 due to insufficient ATR-based buffer during late-session volatility wick.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Scale out 50% at +$5.00 profit and trail remaining position using an ATR-based trailing stop to capture up to +$30.00."
       },
       "synthesis_directive": "Enforce strict risk-asymmetry floors with a hard max loss cap of $5.00 while trailing winners dynamically to achieve a minimum 5:1 reward-to-risk ratio."
+    },
+    {
+      "evolution_timestamp": "2026-11-29T09:14:57.307694+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Premature harvest triggering on BTCUSD during minor volatility contractions and tight stop-loss placement on XAUUSD resulting in noise-based stop-outs.",
+        "risk_asymmetry_flaw": "Losses (-$1.53 total) outpaced individual wins (+$1.40) due to insufficient holding time on winning trends and micro-stops getting clipped by standard asset spread/volatility whipsaws.",
+        "market_regime_mismatch": "Executing fixed-pip stops during high-frequency order-book rebalancing periods where liquidity vacuums hunt resting micro-liquidity."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of averaging or pyramiding into trades unless the primary position has achieved at least +$10.00 floating profit and structural volatility expansion is confirmed.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require volumetric delta confirmation and order book imbalance exceeding 65% in the direction of the trade prior to execution.",
+        "profit_harvest_threshold": "Initiate trailing profit locks at +$10.00 to ensure final profit realization targets the $15.00-$30.00 asymmetric band."
+      },
+      "synthesis_directive": "Enforce strict volatility-adjusted stop-distances and let winning trades run past minor consolidation zones to achieve true risk asymmetry."
     }
   ]
 }
