@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Absolute prohibition against averaging down or scaling into falling momentum; add to positions strictly on confirmed breakout continuation with a positive unrealized cushion.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strictly prohibit adding to positions unless the primary order has achieved at least +$10 in floating profit and volatility expansion confirms trend continuation.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Multi-timeframe volume-weighted momentum alignment combined with a mandatory spread-to-ATR safety filter to prevent execution during toxic order-book sweeps.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit harvest triggers once position reaches +$3.00 to guarantee risk-free outcomes and protect floating gains from evaporation."
+  "new_mandatory_entry_filter": "Require a confirmed volume delta spike and multi-timeframe structural break before authorizing any execution ticket.",
+  "profit_harvest_threshold": "Disable micro-harvest triggers; enforce trailing structural profit locks only after reaching a minimum threshold of +$15.00."
 }
