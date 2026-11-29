@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-29T12:27:41.372801+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Stops placed too tight during high-volatility regimes (XAUUSD stop at 3654.00 triggered instantly by normal noise) alongside premature execution in crypto (BTCUSD harvested/stopped prematurely at -$0.84 without allowing asymmetric expansion).",
-        "risk_asymmetry_flaw": "Wins are capped at micro-scalp levels (+$1.40) while losses absorb full volatility noise (-$0.69 to -$0.84), violating the required $4-$6 loss to $15-$30+ win asymmetry.",
-        "market_regime_mismatch": "System is engaging in tight micro-ranges without filtering out post-breakout liquidity wicks and high-impact session transitions."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding to losing positions; pyramiding is only authorized after price moves in favor by a minimum of 2.5x ATR with trailing breakeven locked.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require institutional volume confirmation and multi-timeframe liquidity sweep validation prior to order execution to avoid fakeout wicks.",
-        "profit_harvest_threshold": "Scale out 50% at +$10 and trail remaining position aggressively to capture +$25 to +$30 runs."
-      },
-      "synthesis_directive": "Enforce strict asymmetry by widening initial structural stops to a maximum of $5.00 while aggressively trailing and scaling out to unlock $15-$30+ wins."
-    },
-    {
       "evolution_timestamp": "2026-11-29T12:29:06.905490+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Stops placed too tight during high-volatility liquidity sweeps and premature harvesting cutting winners short while letting losses hit fixed stops.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate trailing stops once profit reaches +$5.00 and enforce hard dynamic scaling blocks to let winning positions run toward the +$15.00 to +$30.00 asymmetric objective."
       },
       "synthesis_directive": "Enforce strict volatility-adjusted widening of initial stop-losses within the $4-$6 envelope while locking in trailing mechanics that force winning trades to expand toward the $15-$30+ payout horizon."
+    },
+    {
+      "evolution_timestamp": "2026-11-29T13:53:40.446868+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Stops placed too tight during high-volatility liquidity sweeps on XAUUSD, coupled with premature algorithmic exit triggers on BTCUSD that cut potential runners short while allowing minor friction losses to scale relative to tiny wins.",
+        "risk_asymmetry_flaw": "Inverted payout ratio where the sole winning trade yielded +$1.40 while cumulative losses totaled -$1.53, violating the strict $4-$6 loss to $15-$30 win asymmetrical architecture.",
+        "market_regime_mismatch": "System entered micro-range scalping zones without factoring in localized tick-spread noise and aggressive mean-reversion wicks, tripping micro-stops before directional macro expansion could manifest."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Zero pyramiding into falling knives; incremental volume scaling is strictly prohibited unless price action demonstrates confirmed structural higher lows on the 15-minute timeframe with zero spread-widening anomalies.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Mandatory multi-timeframe liquidity sweep confirmation and an institutional volume-delta threshold exceeding the 20-period moving average before order execution.",
+        "profit_harvest_threshold": "Scale out 50% of the position at +$10.00 and trail the remaining 50% with an ATR-based dynamic stop to capture extended runs up to +$30.00."
+      },
+      "synthesis_directive": "Enforce absolute mathematical asymmetry by widening structural stop-losses to absorb micro-noise while locking in multi-stage profit targets to guarantee that every winning run reaches the $15-$30 bracket."
     }
   ]
 }
