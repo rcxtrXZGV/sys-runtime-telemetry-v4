@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions unless unrealized profit on the base order exceeds 3x the current ATR and volatility contraction confirms trend continuation.",
+  "pyramiding_rule": "Strictly prohibit adding to positions unless the primary trade has achieved a minimum +$6.00 unrealized profit buffer and trailing stop is at breakeven.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero entry authorization unless the predicted reward-to-risk ratio on the primary timeframe structure mathematically guarantees a minimum target of $15.00 against a strictly enforced max risk profile.",
-  "profit_harvest_threshold": "Disable rigid micro-take-profits; implement trailing volatility bands that only trigger aggressive harvesting once floating profit crosses the $15.00 threshold."
+  "new_mandatory_entry_filter": "Require a minimum 5-pip ATR volatility buffer away from obvious liquidity pools and zero execution during high-impact spread expansion wicks.",
+  "profit_harvest_threshold": "Aggressively secure profits via trailing mechanics once the position hits +$15.00, ensuring maximum win-to-loss asymmetry reaches the $15-$30 target band."
 }
