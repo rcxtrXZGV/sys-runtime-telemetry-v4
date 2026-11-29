@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-29T09:30:48.633886+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Stops placed too tight during high-volatility micro-pullbacks (XAUUSD hit at 3.65 USD distance, BTCUSD trapped by premature sentinel exit in choppy range)",
-        "risk_asymmetry_flaw": "Winning trade captured a tiny +$1.40 gain while losses drained -$1.53, inverting the required $15-$30 reward-to-risk ratio model",
-        "market_regime_mismatch": "Entering breakout setups during late-session low liquidity wicks where noise overcomes directional momentum"
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly forbid adding to positions until baseline trade has achieved a minimum +$8.00 floating profit and structure confirms higher-low formation",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require a 3-bar volatility expansion confirmation and zero-spread confirmation against high-impact liquidity sweeps before order execution",
-        "profit_harvest_threshold": "Initiate trailing profit locks at +$10.00 and force full exit when momentum oscillators show 80% mean reversion"
-      },
-      "synthesis_directive": "Enforce strict asymmetry by widening initial structural stops to a minimum of $5.00 while expanding profit targets to capture $15.00-$30.00 runners."
-    },
-    {
       "evolution_timestamp": "2026-11-29T09:34:06.526468+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Premature exit activation via SENTINEL_PEAK_HARVEST on BTCUSD during negative floating drawdown and tight TP capping on XAUUSD winning trades.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate trailing stops immediately upon reaching +$3.00 floating profit and execute partial scalps at +$5.00 to guarantee asymmetric run to +$15.00-$30+ targets."
       },
       "synthesis_directive": "Enforce strict volatility-adjusted stop-loss buffers and prohibit sub-optimal early exits to guarantee asymmetric reward-to-risk profiles across all instruments."
+    },
+    {
+      "evolution_timestamp": "2026-11-29T11:08:22.162713+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Stops placed too aggressively tight in noise bands (XAUUSD ticket 1712539926) and premature trail triggers clipping floating upside prematurely (BTCUSD ticket 1712949401).",
+        "risk_asymmetry_flaw": "Losses (-$0.84 and -$0.69) scaled higher relative to tiny wins (+$1.40), completely inverting the required $4-$6 risk to $15-$30 reward profile.",
+        "market_regime_mismatch": "Entering mean-reversion zones during high-frequency volatility spikes without incorporating structural order-book liquidity gaps."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition on adding to losing positions; pyramiding is only authorized after initial position has achieved +$10.00 floating profit.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Mandatory multi-timeframe ATR volatility expansion filter and zero-spread confirmation window before execution.",
+        "profit_harvest_threshold": "Scale out 50% at +$15.00, trail remainder dynamically to capture structural runs up to +$30.00."
+      },
+      "synthesis_directive": "Enforce a strict risk-reward profile where hard stop-losses remain capped under $5.00 while profit targets are mathematically locked to run between $15.00 and $30.00."
     }
   ]
 }
