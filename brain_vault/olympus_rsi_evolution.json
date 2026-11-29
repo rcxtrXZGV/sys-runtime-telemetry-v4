@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-29T11:46:57.706348+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Premature exit on BTCUSD via SENTINEL_PEAK_HARVEST during normal micro-pullbacks before capturing asymmetric $15-$30 expansion, combined with tight structural noise-level stop-loss hunting on XAUUSD.",
-        "risk_asymmetry_flaw": "Wins are being cut off at a minuscule +$1.40 while losses are allowed to take up the full allotted risk parameters, completely inverting the required $15-$30 win vs $4-$6 loss structural expectancy ratio.",
-        "market_regime_mismatch": "Executing micro-scalps during high-volatility liquidity wicks where standard tight stops act as magnets for institutional stop-running algorithms."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition on averaging down or adding to positions unless the initial trade has moved at least +$10.00 in unhedged floating profit and broken previous macro structural highs.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Zero entry authorized unless the multi-timeframe liquidity imbalance score exceeds 85% and the spread-to-ATR ratio is below 0.15 to avoid high-impact spread widening wicks.",
-        "profit_harvest_threshold": "Disable micro-harvest triggers on crypto and gold; let winning positions run via trailing structural ATR stops until minimum +$15.00 profit target is breached."
-      },
-      "synthesis_directive": "Enforce absolute mathematical asymmetry by permanently banning micro-harvest exits below +$15.00 and locking maximum risk per trade strictly between $4.00 and $6.00."
-    },
-    {
       "evolution_timestamp": "2026-11-29T11:48:27.735517+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Tight structural stop placement on XAUUSD led to immediate noise termination, while premature SENTINEL_PEAK_HARVEST execution cut BTCUSD floating recovery short.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing stop activation once profit reaches +$8.00 to capture asymmetric +$15 to +$30 runners."
       },
       "synthesis_directive": "Enforce strict volatility-adjusted stop-loss buffers on XAUUSD and allow winning trades to run unimpeded past micro-targets toward the $15-$30 objective."
+    },
+    {
+      "evolution_timestamp": "2026-11-29T13:04:43.601100+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Execution trapped by micro-noise stop placement in XAUUSD and premature profit harvesting on BTCUSD causing negative asymmetry.",
+        "risk_asymmetry_flaw": "Losses (-$0.69 and -$0.84) exceeded the average win (+$1.40) relative to risk taken, violating the $4-$6 loss to $15-$30 win imperative.",
+        "market_regime_mismatch": "High-frequency volatility wicks triggered tight mental/hard stops before trend expansion materialized."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Zero pyramiding into unconfirmed continuation wicks; add only after 2R structural break.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require liquidity sweep confirmation and structural order block alignment prior to trigger execution.",
+        "profit_harvest_threshold": "Disable micro-harvesting; lock in scaling partials only once open floating profit crosses $15.00."
+      },
+      "synthesis_directive": "Enforce strict asymmetric distance filters: never close a winning trade below $15.00 and cap hard stop-losses precisely between $4.00 and $6.00."
     }
   ]
 }
