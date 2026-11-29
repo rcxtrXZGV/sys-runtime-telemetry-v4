@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit all secondary additions to a floating position until the primary order has achieved at least 3x the ATR in open profit and has its stop-loss moved to break-even plus commission costs.",
+  "pyramiding_rule": "Prohibit adding to positions unless floating profit on the base trade exceeds 3x the current ATR value.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a validated 3-period Volume-Weighted Average Price (VWAP) cross confirmation and zero high-impact macroeconomic news releases within a +/- 15 minute window prior to order dispatch.",
-  "profit_harvest_threshold": "Trigger trailing volatility stops (Chandelier Exit 3x ATR) immediately upon reaching +$10.00 floating profit to protect the run toward the $15-$30 target zone."
+  "new_mandatory_entry_filter": "Require institutional volume cluster confirmation and zero-crossing momentum validation on the 15-minute timeframe prior to execution.",
+  "profit_harvest_threshold": "Disable static micro-targets; enforce trailing ATR profit locks to let winning trades run into the $15-$30 asymmetric return bracket."
 }
