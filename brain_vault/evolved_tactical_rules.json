@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding into fading momentum; only scale into positions when existing equity is locked behind a trailing breakeven plus structural ATR buffer.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a minimum 1.5x ATR distance from immediate micro-consolidation extremes and zero high-impact macro news window overlap (plus/minus 15 minutes) before executing orders.",
-  "profit_harvest_threshold": "Scale out 50% at +$5.00, trail remainder dynamically to force achievement of the $15-$30 asymmetric win objective."
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; only scale into winning positions once a minimum 2R profit buffer is locked and volatility expansion confirms trend continuation.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require multi-timeframe structural volume-weighted order block alignment and zero-latency spread validation before order placement.",
+  "profit_harvest_threshold": "Initiate trailing profit locks at 3R and enforce aggressive step-harvests to guarantee minimum $15-$30 payouts on winning trajectories."
 }

@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-29T08:11:46.378540+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Tight structural stop placement on XAUUSD combined with premature profit cutting and lagging volatility adaptation in BTCUSD.",
-        "risk_asymmetry_flaw": "Losses (-$1.53 total) outpaced wins (+$1.40) due to sub-optimal risk-to-reward execution where profitable runs were choked off before reaching the $15-$30 target envelope.",
-        "market_regime_mismatch": "Execution during erratic localized liquidity wicks triggered micro-stops on XAUUSD while failing to trail momentum effectively on BTCUSD."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition on adding to positions unless the primary trade is already protected by a locked break-even stop and showing at least 2R profit.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a validated multi-timeframe volatility expansion confirmation and zero high-impact macroeconomic news releases within a +/- 15-minute window before order execution.",
-        "profit_harvest_threshold": "Scale out 50% of position at 3R and aggressively trail the remaining balance using an ATR-based parabolic SAR to capture asymmetric runs of $15-$30+."
-      },
-      "synthesis_directive": "Enforce strict risk caps of $4-$6 per loss while forcing winning trajectories to scale aggressively to the $15-$30 bracket through dynamic trailing optimization."
-    },
-    {
       "evolution_timestamp": "2026-11-29T08:13:21.476600+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "XAUUSD stop-loss placement was too tight relative to local volatility noise, and BTCUSD suffered premature harvest execution during consolidation whipsaws.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Scale out 50% at +$5.00, trail remainder dynamically to force achievement of the $15-$30 asymmetric win objective."
       },
       "synthesis_directive": "Enforce a rigid minimum stop-loss buffer of $4.00 on XAUUSD and Crypto to prevent noise wicks from prematurely terminating trades before asymmetric runners can expand to $15-$30+."
+    },
+    {
+      "evolution_timestamp": "2026-11-29T09:48:48.568994+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Tight stop-losses placed directly inside local liquidity pools on XAUUSD, coupled with premature exhaustion harvesting on BTCUSD before full expansion.",
+        "risk_asymmetry_flaw": "Inverted risk-reward ratio where losses (-$0.84, -$0.69) exceeded the singular win (+$1.40), completely violating the asymmetric $4-$6 loss to $15-$30+ win mandate.",
+        "market_regime_mismatch": "Entering mean-reversion counter-trend structures during high-volatility micro-breakouts, causing immediate stop-out on minor liquidity sweeps."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding to losing positions; only scale into winning positions once a minimum 2R profit buffer is locked and volatility expansion confirms trend continuation.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require multi-timeframe structural volume-weighted order block alignment and zero-latency spread validation before order placement.",
+        "profit_harvest_threshold": "Initiate trailing profit locks at 3R and enforce aggressive step-harvests to guarantee minimum $15-$30 payouts on winning trajectories."
+      },
+      "synthesis_directive": "Enforce absolute structural distance on stops to cap risk at $4-$6 while hard-locking trailing profit exits to drive wins to $15-$30+."
     }
   ]
 }
