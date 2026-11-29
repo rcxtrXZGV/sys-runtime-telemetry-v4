@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions unless the primary trade has achieved a minimum +$6.00 unrealized profit buffer and trailing stop is at breakeven.",
+  "pyramiding_rule": "Strict prohibition against adding contracts into active high-impact liquidity spikes or unconfirmed structural breaks.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a minimum 5-pip ATR volatility buffer away from obvious liquidity pools and zero execution during high-impact spread expansion wicks.",
-  "profit_harvest_threshold": "Aggressively secure profits via trailing mechanics once the position hits +$15.00, ensuring maximum win-to-loss asymmetry reaches the $15-$30 target band."
+  "new_mandatory_entry_filter": "Require a minimum 5-pip buffer beyond local liquidity pools before placing stop-loss orders on XAUUSD, and disable aggressive flat-line harvesting on crypto unless momentum indicators confirm a micro-reversal.",
+  "profit_harvest_threshold": "Scale partial profit takes dynamically between $15 and $30+, strictly barring early exits on trades showing clean trend continuation."
 }
