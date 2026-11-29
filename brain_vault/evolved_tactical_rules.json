@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions unless the primary order has achieved at least +$10 in floating profit and volatility expansion confirms trend continuation.",
+  "pyramiding_rule": "Zero pyramiding into falling knives; only scale into positions showing at least +$3.00 unrealized profit and structural breakout confirmation.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a confirmed volume delta spike and multi-timeframe structural break before authorizing any execution ticket.",
-  "profit_harvest_threshold": "Disable micro-harvest triggers; enforce trailing structural profit locks only after reaching a minimum threshold of +$15.00."
+  "new_mandatory_entry_filter": "Require minimum 14-period ATR volatility expansion filter and zero tier-1 high-impact news releases within a 15-minute window prior to entry.",
+  "profit_harvest_threshold": "Initiate trailing stop-loss locking once profit reaches +$5.00, letting runners expand to the $15-$30+ asymmetry window."
 }
