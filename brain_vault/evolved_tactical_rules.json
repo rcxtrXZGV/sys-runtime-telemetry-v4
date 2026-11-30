@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Zero pyramiding permitted within 15 minutes of a prior stopped order on the same asset symbol.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandatory volume delta confirmation and 5-minute EMA slope alignment before market execution, strictly prohibiting counter-trend limit entries.",
-  "profit_harvest_threshold": "Secure 50% of position size automatically once unrealized profit hits +$10.00 to guarantee a net positive session."
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strictly prohibit adding to losing positions or placing new trades within 10 minutes and 3 points of a recently triggered stop-loss on the same asset.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require a minimum 15-period ATR expansion and completion of a liquidity sweep candle before authorizing any entry in XAUUSD or BTCUSD.",
+  "profit_harvest_threshold": "Initiate trailing stops once floating profit exceeds +$10.00 to guarantee asymmetric $4-$6 risk vs $15-$30+ reward profiles."
 }

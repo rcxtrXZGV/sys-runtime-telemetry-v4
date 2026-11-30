@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-29T15:27:25.616698+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "XAUUSD stop-loss placed too tight against market micro-noise (0.12 pts) leading to premature invalidation, while BTCUSD suffered from early tactical panic-exit via Sentinel Peak Harvest rather than allowing trend expansion.",
-        "risk_asymmetry_flaw": "Wins are capped at microscopic profit levels (+1.40) while losses absorb absolute capital without asymmetric upside elongation, violating the $15-$30+ win target constraint.",
-        "market_regime_mismatch": "Executing blind limit/market stops into low-liquidity volatility wicks during session transitions without high-impact news filters."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of averaging down or scaling into falling momentum; add only on confirmed structural breakouts with trailing stops protecting realized gains.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Zero execution within 15 minutes of high-impact tier-1 macroeconomic data releases, requiring confirmed ATR expansion and institutional volume delta alignment.",
-        "profit_harvest_threshold": "Initiate aggressive trailing structural lock-in as soon as floating profit hits $4.00, scaling out partials to guarantee $15-$30+ run outcomes."
-      },
-      "synthesis_directive": "Enforce strict volatility-adjusted stop-wideners up to $5.00 max risk while locking in multi-tier scaling triggers to drive winning trades into the $15-$30+ asymmetric profit band."
-    },
-    {
       "evolution_timestamp": "2026-11-29T15:28:58.213471+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Stops placed too tight during high-volatility micro-pullbacks (XAUUSD hit at 3654.00) and premature algorithmic exhaustion on momentum assets (BTCUSD stopped out via sentinel peak harvest before major expansion).",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Secure 50% of position size automatically once unrealized profit hits +$10.00 to guarantee a net positive session."
       },
       "synthesis_directive": "Enforce a mandatory 30-minute cooldown and structural volume filter on XAUUSD to completely eliminate consecutive stop-loss clustering during low-liquidity windows."
+    },
+    {
+      "evolution_timestamp": "2026-11-30T08:47:06.969563+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Sequential entries during tight range consolidation on XAUUSD caused multiple consecutive stop-outs within minutes, coupled with a premature BTCUSD exit that cut a potential runner.",
+        "risk_asymmetry_flaw": "Stop-losses on consecutive XAUUSD trades were placed too tightly relative to market noise, resulting in clustered losses (-$3.03, -$3.23) that eroded the single large win (+$22.08).",
+        "market_regime_mismatch": "Entering during low-liquidity rollover hours (01:00-03:30 UTC) where algorithmic wicks hunt tight stops before true directional expansion."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding to losing positions or placing new trades within 10 minutes and 3 points of a recently triggered stop-loss on the same asset.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require a minimum 15-period ATR expansion and completion of a liquidity sweep candle before authorizing any entry in XAUUSD or BTCUSD.",
+        "profit_harvest_threshold": "Initiate trailing stops once floating profit exceeds +$10.00 to guarantee asymmetric $4-$6 risk vs $15-$30+ reward profiles."
+      },
+      "synthesis_directive": "Enforce a mandatory 15-minute cooldown and structural liquidity sweep filter after any stopped-out trade to eliminate clustered high-frequency losses."
     }
   ]
 }
