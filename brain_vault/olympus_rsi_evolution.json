@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-30T13:24:33.429357+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Uncapped drawdown slippage during high-velocity momentum shifts in XAUUSD (Ticket 1715071690 resulting in -$11.18 loss, exceeding the normal $3-$4 threshold), combined with rapid-fire over-leveraged entries in tight ranges resulting in consecutive stopped-out positions.",
-        "risk_asymmetry_flaw": "Loss capping failed on outlier volatility spikes; maximum allowable loss per trade breached $5.00 limit on Gold, corrupting the $4-$6 loss versus $15-$30+ win asymmetry goal.",
-        "market_regime_mismatch": "Entering counter-trend or chasing breakout wicks during high liquidity transition hours without volatility-adjusted ATR stops."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of scaling into consecutive failing positions within a 30-minute rolling window; maximum 1 primary unit per directional regime unless profit threshold of +$15.00 is locked via trailing stop.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Zero order execution permitted if 14-period ATR exceeds 3.5x historical baseline or if spread widens beyond 45 pips during liquidity rollover windows.",
-        "profit_harvest_threshold": "Initiate aggressive trailing stop locking at +$12.00 profit; execute full SENTINEL_PEAK_HARVEST automatically if momentum decelerates by 50% on lower timeframe RSI divergence."
-      },
-      "synthesis_directive": "Enforce a hard absolute stop-loss ceiling of $5.00 on all instruments with zero tolerance for manual override, ensuring all asymmetric return profiles achieve a minimum 3:1 reward-to-risk ratio."
-    },
-    {
       "evolution_timestamp": "2026-11-30T13:26:04.025325+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Uncontrolled slippage and runaway trend extension during Asian/European session overlaps on XAUUSD, coupled with premature trailing stops that breached hard limits (-$11.18 loss vs target -$4 to -$6 cap).",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Instant partial harvest at +$10.00 floating with trailing lock initiated at +$5.00 to eliminate evaporation risk."
       },
       "synthesis_directive": "Enforce an absolute $5.00 hard stop-loss ceiling per trade and lock in partial profits aggressively before floating gains evaporate."
+    },
+    {
+      "evolution_timestamp": "2026-11-30T15:06:18.776529+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Consecutive stop-loss hits on XAUUSD during tight range compression followed by a catastrophic outlier loss (-$11.18) where floating profits or drawdown management failed to exit early.",
+        "risk_asymmetry_flaw": "The system allowed a single XAUUSD loss (-$11.18) to consume nearly half of the entire win sum (+$22.08), violating the strict $4-$6 loss ceiling constraint.",
+        "market_regime_mismatch": "Repeated entry attempts during low-liquidity rollover hours (01:00-03:30 UTC) caused whipsaws against tight stop losses, followed by a failure to trail stops effectively on ticket 1715071690."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit sequential entries on XAUUSD within 15 minutes of a prior stopped-out order; no adding to losing positions under any circumstances.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Zero order execution allowed during low-liquidity Asian session rollover windows unless order book imbalance exceeds 3.5 standard deviations.",
+        "profit_harvest_threshold": "Trigger hard trailing stops immediately once floating profit crosses +$15.00 to prevent erosion back to negative territory."
+      },
+      "synthesis_directive": "Enforce a hard absolute risk cap of $5.00 per trade across all assets and mandate immediate profit locking when positions reach the +$15.00 threshold."
     }
   ]
 }

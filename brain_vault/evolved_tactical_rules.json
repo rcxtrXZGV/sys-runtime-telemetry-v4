@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding to consecutive losing sequences or scaling into widening spreads during high-volatility roll-over hours.",
+  "pyramiding_rule": "Strictly prohibit sequential entries on XAUUSD within 15 minutes of a prior stopped-out order; no adding to losing positions under any circumstances.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory order-flow imbalance confirmation via multi-timeframe ATR expansion bands before triggering any XAUUSD or BTCUSD market execution.",
-  "profit_harvest_threshold": "Instant partial harvest at +$10.00 floating with trailing lock initiated at +$5.00 to eliminate evaporation risk."
+  "new_mandatory_entry_filter": "Zero order execution allowed during low-liquidity Asian session rollover windows unless order book imbalance exceeds 3.5 standard deviations.",
+  "profit_harvest_threshold": "Trigger hard trailing stops immediately once floating profit crosses +$15.00 to prevent erosion back to negative territory."
 }
