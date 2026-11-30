@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-30T12:19:09.081438+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Rapid-fire consecutive entries into XAUUSD micro-pullbacks resulting in stop-losses being triggered within minutes during high-volatility tick sweeps.",
-        "risk_asymmetry_flaw": "Stop-loss distances in XAUUSD were clustered too tightly to local noise, turning minor market micro-reversals into full stop-out events while failing to scale out early.",
-        "market_regime_mismatch": "Attempting trend-continuation entries during low-liquidity, high-noise Asian session hours without accounting for wider spread and institutional liquidity hunting."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.5,
-        "pyramiding_rule": "Strictly prohibit adding to losing or flat positions within 15 minutes of a prior stop-out on the same asset.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require a validated 3-bar structural volume expansion and ATR threshold breach before authorizing execution.",
-        "profit_harvest_threshold": "Instantly initiate trailing lock at +$10.00 and execute full harmonic harvest at +$18.00 to +$25.00."
-      },
-      "synthesis_directive": "Enforce absolute blackout windows around high-noise tick sweeps and restrict XAUUSD maximum risk strictly to parameters ensuring a strict asymmetric 1:4 risk-to-reward ratio."
-    },
-    {
       "evolution_timestamp": "2026-11-30T12:20:57.099819+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Rapid-fire consecutive entries during low-liquidity Asian session openings in XAUUSD created structural over-exposure, hitting tight manual/automatic stops within minutes.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Instantly initiate trailing breakeven stops once floating profit hits +$10.00 and execute tranche harvesting at +$15.00 to prevent profit evaporation."
       },
       "synthesis_directive": "Enforce a hard structural circuit breaker capping maximum allowable losses strictly at $5.00 per trade while accelerating profit sweeps to lock in asymmetric $15+ gains."
+    },
+    {
+      "evolution_timestamp": "2026-11-30T13:41:27.872565+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Uncontrolled drawdown escalation during volatile XAUUSD counter-trend swings, evidenced by ticket 1715071690 resulting in an -11.18 loss, heavily violating the intended risk envelope.",
+        "risk_asymmetry_flaw": "Losses (-$18.39 total across 5 deals) were not capped tightly enough relative to the single win (+$22.08), with individual outlier losses exceeding the $6 maximum threshold due to delayed stop executions and runaway slippage.",
+        "market_regime_mismatch": "Entering sequential short-duration trades in XAUUSD during high-frequency liquidity sweeps, leading to repeated stop-loss hits followed by severe directional slippage."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Zero pyramiding authorized within 60 seconds of a prior stop-out; consecutive entries on the same symbol require a minimum 0.5 ATR separation and verified momentum confirmation.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Hard volatility block: no market orders allowed when the 5-period ATR exceeds 150% of the 50-period baseline, and strict multi-timeframe volume delta alignment is required.",
+        "profit_harvest_threshold": "Aggressively trigger partial profit locks at +$15.00 and enforce trailing breakeven stops instantly to prevent profitable runs from decaying into losses."
+      },
+      "synthesis_directive": "Enforce a strict hard cap of $5.00 maximum risk per trade on XAUUSD and Crypto, locking breakeven stops instantly upon reaching +$10.00 floating profit."
     }
   ]
 }
