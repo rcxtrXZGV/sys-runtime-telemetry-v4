@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-30T00:32:09.104214+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Premature exit via SENTINEL_PEAK_HARVEST on BTCUSD during intra-bar noise, closing position at -$0.84 before market direction confirmed.",
-        "risk_asymmetry_flaw": "Sentinel dynamic exit engaged below the minimum threshold, converting a normal variance retracement into an uncompensated realized loss.",
-        "market_regime_mismatch": "High-volatility noise regime misidentified as a structural trend reversal due to lack of ATR-adjusted trailing offset."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly forbid adding to positions until primary entry reaches +$10.00 unrealized gain and stop-loss is locked at breakeven.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require 15-minute ATR expansion and directional volume alignment before authorizing trade entries on BTCUSD and Gold.",
-        "profit_harvest_threshold": "Sentinel trail activation strictly deferred until position unrealized profit crosses +$6.00 (1.0 R threshold)."
-      },
-      "synthesis_directive": "Enforce a mandatory +$6.00 minimum gain buffer before activating Sentinel Peak Trailing to prevent standard noise from triggering premature micro-losses."
-    },
-    {
       "evolution_timestamp": "2026-11-30T02:14:33.022852+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Rapid post-harvest re-entry fatigue and over-trading during Asian session liquidity exhaustion, taking consecutive stops (-$3.03, -$3.23) immediately following a massive peak harvest (+$22.08).",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Aggressively trail stop-losses to break-even once floating profit reaches +$8.00 and execute partial harvests at +$15.00."
       },
       "synthesis_directive": "Enforce a strict temporal blackout on XAUUSD during low-liquidity shift windows and mandate ATR-scaled stops to eliminate consecutive tight stop-outs."
+    },
+    {
+      "evolution_timestamp": "2026-11-30T09:18:29.023682+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Tight stop-loss clustering combined with anti-trend counter-scalping in high-volatility XAUUSD rollover sessions, triggering consecutive stop-outs (-$3.03, -$3.23) right before localized direction validation.",
+        "risk_asymmetry_flaw": "Loss concentration during low-liquidity market hours where spreads and micro-wicks easily pierce fixed dollar stops before asymmetric payout expansion can activate.",
+        "market_regime_mismatch": "Executing mean-reversion stop-loss orders in strong directional momentum bursts, resulting in whipsaws where floating profits evaporated and immediate stop-losses were hit."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against adding positions within 15 minutes of a prior stop-out or during sub-optimal session volume windows.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require a minimum 3-bar structural volume confirmation and ATR-based volatility buffer before authorizing any entry on XAUUSD or BTCUSD.",
+        "profit_harvest_threshold": "Initiate aggressive trailing profit harvest triggers once an open position crosses +$10.00 to prevent positive run evaporation."
+      },
+      "synthesis_directive": "Enforce strict volatility-adjusted stop-loss buffers and ban counter-trend scalps during low-liquidity rollover hours to preserve an asymmetric $5 max risk versus $20+ profit reward profile."
     }
   ]
 }
