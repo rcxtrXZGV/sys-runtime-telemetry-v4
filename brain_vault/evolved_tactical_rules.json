@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of adding to positions within 15 minutes of a prior loss or during expanding Average True Range (ATR) spikes.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero-tolerance rule requiring multi-timeframe volume-weighted momentum alignment and order book imbalance confirmation prior to execution.",
-  "profit_harvest_threshold": "Aggressively lock in partial gains via trailing stops once profit reaches +$10.00 to prevent evaporation of floating gains."
+  "pyramiding_rule": "Strict prohibition against pyramiding into consecutive losses; sequence gating must require a confirmed macro impulse before re-engaging.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Mandatory order block validation combined with ATR volatility dampening before any execution ticket is dispatched.",
+  "profit_harvest_threshold": "Aggressive trailing lock-in at +$15 to prevent profit erosion and secure the asymmetric reward profile."
 }
