@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly prohibit sequential entries within 10 minutes of a prior stop-out on the same asset symbol.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "ATR(14) on M1 must exceed 1.25x the 50-period moving average of ATR before order placement is authorized.",
-  "profit_harvest_threshold": "Initiate trailing stops once floating profit hits +$12.00 to prevent degradation into losses."
+  "pyramiding_rule": "Strictly prohibit adding to losing or flat positions within 10 minutes of a previous stop-out; enforce a minimum 3R profit cushion on the primary tranche before any scale-in.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require a validated multi-timeframe liquidity sweep confirmation and an absolute spread filter below 25 points prior to any order execution.",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in once open trades reach +$12.00 to guarantee the $15-$30+ asymmetry target."
 }
