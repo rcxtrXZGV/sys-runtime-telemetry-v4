@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding to losing positions; secondary entries on XAUUSD require a minimum +$10.00 floating profit cushion on the primary tranche.",
+  "pyramiding_rule": "Strict prohibition against re-entering the same asset within 15 minutes of a stopped-out trade to prevent cascading revenge losses.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero execution permitted on XAUUSD and BTCUSD within 30 minutes of session rollovers unless order flow imbalance exceeds 3.5 standard deviations.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stops once open profit reaches +$12.00 to protect against sudden peak evaporation."
+  "new_mandatory_entry_filter": "Require order book imbalance confirmation and ATR-based volatility expansion filters before firing any micro-lot order.",
+  "profit_harvest_threshold": "Initiate trailing profit locks at +$10.00 and full structural liquidation at +$25.00 to guarantee asymmetric win-to-loss ratios."
 }
