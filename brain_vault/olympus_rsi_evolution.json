@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-30T09:51:51.998808+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Consecutive rapid entries on XAUUSD during low-liquidity session opens triggered tight stop-losses within seconds, compounded by pyramiding into micro-reversals.",
-        "risk_asymmetry_flaw": "Loss cluster of -$3.03 and -$3.23 occurred because stops were placed too tight relative to local high-frequency spread and volatility noise while lacking trailing structural locks.",
-        "market_regime_mismatch": "Executing breakout entries during chop conditions without confirming directional momentum persistence caused immediate whip-sawing against fixed stop-losses."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding to positions on XAUUSD and BTCUSD until the initial position has achieved at least +$10.00 floating profit and moved stop-loss to breakeven.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a minimum 3-bar structural liquidity sweep and volume confirmation on a 1-minute chart before executing any entry, banning consecutive entries within 3 minutes of a prior loss.",
-        "profit_harvest_threshold": "Aggressively secure 50% of open profit once the trade reaches +$15.00 and lock remaining exposure with a tight trailing stop to ensure asymmetric $5 risk to $25+ reward."
-      },
-      "synthesis_directive": "Enforce absolute capital preservation by capping max loss at $5.00 per trade, eliminating rapid-fire consecutive entries, and demanding strict liquidity confirmation before deploying capital."
-    },
-    {
       "evolution_timestamp": "2026-11-30T09:53:38.983589+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Tight stop-losses placed inside market noise bands on XAUUSD combined with consecutive micro-scalp re-entries (pyramiding into immediate reversals) during low-liquidity Asian session chop.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Secure 50% of floating profits dynamically via trailing stops once the position reaches +$10.00."
       },
       "synthesis_directive": "Enforce a mandatory 15-minute cooldown and volume breakout filter after any XAUUSD stop-loss to eliminate micro-re-entry bleed."
+    },
+    {
+      "evolution_timestamp": "2026-11-30T11:24:08.290207+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Rapid-fire consecutive entries on XAUUSD during a tight volatility squeeze led to whipsaw stop-loss hits and multiple small-to-medium drawdowns, compounded by an ill-timed BTCUSD peak harvest stop-out.",
+        "risk_asymmetry_flaw": "Loss cluster on XAUUSD (-$3.03, -$3.23) directly threatened the positive expectancy gained from the sole winner, violating the $4-$6 loss ceiling relative to the $15-$30 win profile due to overlapping micro-scalping positions.",
+        "market_regime_mismatch": "Entering XAUUSD short positions in quick succession at 01:32 and 01:41 UTC during low-liquidity Asian session consolidation caused immediate reversion into tight stop-loss boundaries."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit consecutive entries in the same direction within a 10-minute window on XAUUSD; require a verified structural break before scaling into existing profitable or breakeven positions.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Mandatory 15-minute cooldown period and ATR-based volatility threshold check following any closed XAUUSD stop-loss event to prevent revenge scaling and whipsaw accumulation.",
+        "profit_harvest_threshold": "Lock in partial profits at +$10.00 and execute trailing structural stops to guarantee +$15.00 to +$30.00 runner captures without giving back float."
+      },
+      "synthesis_directive": "Enforce a strict 15-minute symbol cooldown and ban multi-entry pyramiding within tight consolidation zones to safeguard the asymmetry ratio."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibited to scale into losing positions or open new positions within 15 minutes of a stopped-out trade on the same instrument.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a 3-bar volume confirmation and an ATR breakout threshold exceeding 1.2x before authorizing any market order.",
-  "profit_harvest_threshold": "Secure 50% of floating profits dynamically via trailing stops once the position reaches +$10.00."
+  "pyramiding_rule": "Strictly prohibit consecutive entries in the same direction within a 10-minute window on XAUUSD; require a verified structural break before scaling into existing profitable or breakeven positions.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Mandatory 15-minute cooldown period and ATR-based volatility threshold check following any closed XAUUSD stop-loss event to prevent revenge scaling and whipsaw accumulation.",
+  "profit_harvest_threshold": "Lock in partial profits at +$10.00 and execute trailing structural stops to guarantee +$15.00 to +$30.00 runner captures without giving back float."
 }
