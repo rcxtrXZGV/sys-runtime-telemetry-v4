@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-30T13:05:21.593283+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Consecutive rapid entries on XAUUSD during low-liquidity session rollover resulted in clustered stop-loss triggers totaling -$6.37.",
-        "risk_asymmetry_flaw": "Stop-loss placement in tight succession created stacked risk exposure without adequate pullback breathing room, eroding the benefit of the single +$22.08 win.",
-        "market_regime_mismatch": "Executing micro-scalps during early Asian session spread widening and low-volatility chop caused premature mechanical stop-out hits."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding to losing positions; secondary entries on XAUUSD require a minimum 1500ms time buffer and a confirmed 3-pip impulse in favor of the primary trend.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "No XAUUSD or crypto order shall execute if the 5-period ATR is below the 50-period moving average of ATR, filtering out low-liquidity range chop.",
-        "profit_harvest_threshold": "Initiate trailing stop-lock activation once open profit exceeds +$10.00 to guarantee net green outcomes."
-      },
-      "synthesis_directive": "Enforce strict session volatility filters and a mandatory time-buffer between consecutive XAUUSD entries to eliminate clustered stop-loss bleed."
-    },
-    {
       "evolution_timestamp": "2026-11-30T13:07:02.299657+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Consecutive rapid-fire entries in XAUUSD during tight range compression led to multiple stop-losses being clipped (-3.03 and -3.23) right before a profitable move, exhibiting classic over-trading and premature scaling.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing stop-locks immediately when profit reaches +$12.00 to prevent evaporation of floating gains and ensure asymmetric $15-$30+ win distribution."
       },
       "synthesis_directive": "Enforce a hard absolute risk cap of $5.00 per trade and mandatory aggressive profit locking at +$12.00 to eliminate tail-risk drawdowns and ensure positive expectancy."
+    },
+    {
+      "evolution_timestamp": "2026-11-30T14:35:51.391059+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Uncapped drawdown during sudden trend reversals, exemplified by ticket 1715071690 resulting in an $11.18 loss due to delayed exit execution and inappropriate stop placement.",
+        "risk_asymmetry_flaw": "Losses exceeded strict risk parameters because trailing stops failed to lock in floating profits rapidly enough during volatile XAUUSD sessions, leading to a negative risk-reward skew despite a single $22.08 win.",
+        "market_regime_mismatch": "System attempted multiple counter-trend entries in high-momentum XAUUSD liquidity sweeps, getting repeatedly clipped by tight initial stop-losses before a massive adverse excursion breach."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition on adding to positions within 15 minutes of a prior stopped-out trade; pyramiding only permitted after a verified 2R unrealized profit threshold is locked via breakeven stops.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Mandatory volumetric Delta and Order Book imbalance confirmation; block all trades occurring during top-tier high-impact news wicks.",
+        "profit_harvest_threshold": "Aggressive scaling out of 50% position size at +$10.00 profit, trailing the remaining balance dynamically to capture asymmetric moves up to +$30.00."
+      },
+      "synthesis_directive": "Enforce a hard absolute dollar stop-loss cap of $5.00 across all assets with instant partial profit harvesting at +$10.00 to eliminate catastrophic drawdown slippage."
     }
   ]
 }
