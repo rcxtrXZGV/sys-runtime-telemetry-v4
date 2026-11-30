@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of consecutive averaging or pyramiding into the same structural price node within a 15-minute window.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require minimum ATR(14) expansion and order book imbalance confirmation before entry during low-liquidity sessions.",
-  "profit_harvest_threshold": "Scale out 50% of volume at +$10.00 and trail the remainder with a volatility-adjusted ATR stop to capture +$15.00 to +$30.00 runs."
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; multi-entry sequences only authorized when preceding positions are at least +$10 in profit with stop-losses moved to breakeven.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Mandate a 3-tick volume confirmation and an ATR-based buffer outside of immediate micro-support/resistance levels before order execution.",
+  "profit_harvest_threshold": "Aggressively trigger trailing profit locks at +$15.00 to guarantee asymmetric $4-$6 risk vs $15-$30 reward parameters."
 }
