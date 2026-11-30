@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing or flat positions; pyramiding is limited to profitable momentum runs only after a minimum +$10 unrealized gain is locked.",
+  "pyramiding_rule": "Zero pyramiding into losing positions or micro-pullbacks; subsequent entries are strictly forbidden unless the initial position has achieved a minimum +$10 floating profit and moved to breakeven.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero order execution during high-impact spread expansion windows; require mandatory ATR volatility confirmation and structural liquidity sweep validation.",
-  "profit_harvest_threshold": "Aggressively trigger trailing stop activation once profit crosses +$12, forcing a guaranteed positive close between $15 and $30+."
+  "new_mandatory_entry_filter": "Mandatory order block and volume delta confirmation filter; no trade execution permitted within 15 minutes of high-impact macroeconomic data prints.",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit harvest triggers once an asset reaches +$15.00 to prevent floating profits from evaporating."
 }
