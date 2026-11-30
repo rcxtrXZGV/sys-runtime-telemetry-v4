@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; subsequent entries on the same asset are blocked until the initial ticket achieves a minimum +$10 floating profit.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "ATR(14) expansion threshold must exceed 1.5x the 20-period moving average of ATR, and order execution is locked out during the first 15 minutes of session opens.",
-  "profit_harvest_threshold": "Initiate trailing profit locks at +$12.00, executing full scale-out or sentinel harvest between +$15.00 and +$30.00."
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Strictly prohibit sequential entries within 10 minutes of a prior stop-out on the same asset symbol.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "ATR(14) on M1 must exceed 1.25x the 50-period moving average of ATR before order placement is authorized.",
+  "profit_harvest_threshold": "Initiate trailing stops once floating profit hits +$12.00 to prevent degradation into losses."
 }
