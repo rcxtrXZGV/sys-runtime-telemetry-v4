@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-30T13:18:00.092333+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Uncontrolled drawdown escalation on ticket 1715071690 (-$11.18) due to delayed exit execution and a flawed breakout continuation assumption during a false liquidity sweep.",
-        "risk_asymmetry_flaw": "Loss magnitude breached the target threshold -$4 to -$6 cap, reaching -$11.18, entirely negating the risk-reward ratio despite a successful +$22.08 winner.",
-        "market_regime_mismatch": "Entering XAUUSD short/long positions during tight session opens without accounting for micro-volatility wicks, causing repetitive stop-out cascades followed by runaway losses."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition on averaging down or opening consecutive entries within 5 minutes of a prior loss ticket on the same asset.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require confirmation of order flow imbalance and localized volume delta spike before any 0.01 lot execution.",
-        "profit_harvest_threshold": "Instant partial or full trailing lock once floating profit exceeds +$10.00 to prevent erosion into negative territory."
-      },
-      "synthesis_directive": "Enforce a hard structural circuit breaker capping individual loss at $5.00 and forcing immediate trailing profit triggers on any green run over $10.00."
-    },
-    {
       "evolution_timestamp": "2026-11-30T13:25:00.000000+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Uncontrolled slippage and runaway trend exposure during Asian session low-liquidity spikes, compounded by an unhedged -$11.18 outlier loss on XAUUSD where the trailing sentinel failed to preempt a sharp volatility expansion.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate trailing profit locks once unrealized gains cross +$15.00 to guarantee asymmetric payouts of +$15 to +$30+."
       },
       "synthesis_directive": "Enforce a hard maximum risk ceiling of $5.00 per trade across all instruments and immediately trigger dynamic trailing stops the moment floating profits reach +$15.00."
+    },
+    {
+      "evolution_timestamp": "2026-11-30T14:56:06.445821+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Consecutive scalping entries in XAUUSD during erratic session changes with trailing stops set too tight, resulting in multiple minor tick-outs followed by a catastrophic -$11.18 drawdown when a runaway volatility wick bypassed the protective structural boundary.",
+        "risk_asymmetry_flaw": "Allowed a single outlier loss (-$11.18) to obliterate the profit margin of the single winning trade (+$22.08) due to unmanaged slippage and delayed exit triggers during sudden trend exhaustion.",
+        "market_regime_mismatch": "Attempted mean-reversion and peak-harvest tracking inside high-velocity breakout regimes where stop-losses were placed directly inside localized liquidity pools."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit consecutive entries in the same direction within a 15-minute window; absolute ban on adding to losing positions (no averaging down).",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require a validated ATR volatility contraction check and zero Tier-1 macroeconomic news impact within a 30-minute window prior to execution.",
+        "profit_harvest_threshold": "Initiate mandatory trailing profit locks once floating gains hit +$12.00 to guarantee asymmetric retention of winning trades."
+      },
+      "synthesis_directive": "Enforce a strict hard cap of $5.00 maximum risk per trade with an immediate trailing profit lock at +$12.00, permanently banning consecutive averaging into active drawdowns."
     }
   ]
 }
