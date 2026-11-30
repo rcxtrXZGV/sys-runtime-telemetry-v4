@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-11-30T02:31:56.535433+00:00",
-  "verdict": "WAIT",
+  "timestamp": "2026-11-30T02:42:01.664505+00:00",
+  "verdict": "SELL",
   "symbol": "XAUUSD",
-  "confidence_score": 85,
+  "confidence_score": 86,
   "trade_style": "INTRADAY",
   "lot_size": 0.01,
-  "sl_price": 0.0,
-  "tp_price": 0.0,
+  "sl_price": 3704.5,
+  "tp_price": 3665.0,
   "trailing_activation_profit": 5.0,
-  "reversal_sentinel_assessment": "Zero active broker positions currently detected. No open exposure requires harvest protection or sentinel intervention.",
-  "trade_thesis": "XAUUSD is currently trapped in a post-liquidation compression regime between 3688 and 3695 following the rejection from 3731.3. Volume has collapsed during early Asian trading (V=316 falling to 0), and recent feedback shows repeated whip-stops around the 3692-3694 zone. With DXY plateauing at 104.19 and US10Y yields flatlining at 4.936%, directional asymmetry is temporarily neutralized. Capital preservation mandate dictates waiting for a confirmed liquidity sweep or London open volume expansion before deploying risk."
+  "reversal_sentinel_assessment": "No open positions active. Broker status clean. Sentinel standing by for fresh position execution.",
+  "trade_thesis": "Gold (XAUUSD) executed a massive top-wick rejection sweep at intraday high $3731.30 on heavy volume (4,002 ticks), triggering a sustained lower-high/lower-low cascade. Concurrently, US10Y yields remain firmly elevated at 4.936% and DXY has broken above 104.15, creating macro headwinds for XAUUSD. The breakdown below $3694 targets the lower intraday liquidity pool near $3665. Risk managed strictly above $3704.50."
 }
