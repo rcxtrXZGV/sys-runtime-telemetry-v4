@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding permitted within 15 minutes of a previous stop-out on the same asset; mandate a mandatory cool-down period.",
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Strictly prohibit adding to losing positions or placing new trades on the same symbol within 15 minutes of a stopped-out order.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Block all XAUUSD and BTCUSD executions during the 23:00 to 04:00 UTC liquidity vacuum unless spread narrows below 20 pips and volume exceeds the 50-period moving average.",
-  "profit_harvest_threshold": "Instantly initiate trailing lock-in when unrealized profit hits +$15.00 to guarantee asymmetric $15-$30+ distribution."
+  "new_mandatory_entry_filter": "Mandate a 5-period ATR volatility expansion filter and session time check (exclude 00:00-04:00 UTC rollover window) prior to order execution.",
+  "profit_harvest_threshold": "Scale out 50% of position at +$10.00 and trail remaining volume with a tight volatility stop to target +$25.00+ runs."
 }
