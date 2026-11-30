@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Absolute prohibition against averaging down or scaling into consecutive losing sequences; scale-ins restricted strictly to confirmed momentum extensions.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Volume-weighted average price (VWAP) divergence confirmation and multi-timeframe ATR volatility check prior to execution.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit locks at +$15.00 to protect open gains from evaporating."
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; zero pyramiding permitted unless the base position has achieved a minimum +$15.00 unrealized profit and moved to trailing breakeven.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require a validated multi-timeframe liquidity sweep confirmation and a minimum 3-pip impulse displacement away from the sweep zone before order authorization.",
+  "profit_harvest_threshold": "Instantly lock trailing profit stops at +$10.00 whenever unrealized gains cross +$15.00 to guarantee asymmetrical $15-$30+ outcomes."
 }
