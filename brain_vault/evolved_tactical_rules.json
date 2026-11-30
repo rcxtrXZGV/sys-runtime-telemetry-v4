@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding permitted within 15 minutes of a previous stop-out on the same asset symbol.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Strict ban on entering XAUUSD and BTCUSD trades between 00:00 and 04:00 UTC unless volume exceeds 3x the 20-period moving average.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stop activation at +$10.00 profit to protect gains and guarantee $15-$30+ asymmetry."
+  "pyramiding_rule": "Strictly prohibit entering consecutive counter-trend or secondary orders within 30 seconds of a stopped-out transaction on the same symbol.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require a confirmed volume delta spike and minimum 1.5 ATR spread expansion away from recent swing highs/lows before order placement.",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit harvest when floating profit crosses +$15.00 to lock in asymmetrical risk-reward."
 }
