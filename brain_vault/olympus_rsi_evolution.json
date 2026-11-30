@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-30T12:24:24.914660+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Consecutive rapid short-interval entries in XAUUSD during tight low-liquidity ranges, causing compounding stop-loss hits totaling -$6.37.",
-        "risk_asymmetry_flaw": "Stop-losses were positioned too close to market noise without sufficient volatility buffer, triggering immediate stop-outs before asymmetric expansion could occur.",
-        "market_regime_mismatch": "Attempting mean-reversion and peak harvests during choppy Asian session tick scalping without confirming directional macro momentum."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.5,
-        "pyramiding_rule": "Strictly prohibit sequential entries within 10 minutes of a prior stop-out on the same asset symbol.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "ATR(14) on M1 must exceed 1.25x the 50-period moving average of ATR before order placement is authorized.",
-        "profit_harvest_threshold": "Initiate trailing stops once floating profit hits +$12.00 to prevent degradation into losses."
-      },
-      "synthesis_directive": "Enforce a 10-minute cooldown and mandatory ATR expansion filter after any stopped-out trade to prevent compounding drawdown."
-    },
-    {
       "evolution_timestamp": "2026-11-30T12:25:58.541699+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Tight, reactive stop-losses on sequential XAUUSD entries triggered by standard market noise and spread widening during low-liquidity session rollovers.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate partial trailing stops and take-profit scaling immediately when floating profit hits +$15.00 to guarantee asymmetric $15-$30+ outcomes."
       },
       "synthesis_directive": "Enforce a hard maximum risk ceiling of $5.00 per trade while utilizing dynamic ATR trailing triggers to lock in asymmetric wins between $15.00 and $30.00."
+    },
+    {
+      "evolution_timestamp": "2026-11-30T13:46:10.054914+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Uncapped drawdown in XAUUSD during erratic scalping loops where a stop-loss failed to trigger cleanly or lagged past structural thresholds, resulting in an outlier loss of -$11.18.",
+        "risk_asymmetry_flaw": "Allowed consecutive tight-stop entries to bleed small amounts (-$3.03, -$3.23) while a single runaway loss completely wiped out the positive expectancy established by the solitary +$22.08 win.",
+        "market_regime_mismatch": "Entered trending/reversal loops on XAUUSD during high volatility sessions without filtering out micro-wicks, leading to premature stop-outs followed by a catastrophic breach on ticket 1715071690."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Zero pyramiding allowed within 30 minutes of a prior stopped order; absolute ban on averaging down into falling XAUUSD knives.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Volume and ATR expansion filter must confirm trend momentum prior to entry, blocking low-liquidity micro-consolidation break-ins.",
+        "profit_harvest_threshold": "Instant partial or full trail lock once floating profit exceeds +$15.00 to prevent evaporation back to negative zones."
+      },
+      "synthesis_directive": "Enforce a strict hard cap of $5.00 max loss per trade and immediate trailing profit locking above +$15.00 to preserve structural expectancy."
     }
   ]
 }
