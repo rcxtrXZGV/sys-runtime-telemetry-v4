@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Zero pyramiding allowed within 15 minutes of a prior stop-loss event on the same instrument; scale-ins require a confirmed 1.5 ATR breakout.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strict prohibition on adding to losing positions; pyramiding only permitted after existing position reaches +$15.00 floating profit.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "No order placement during the first 10 minutes of the hourly candle close; require volume confirmation via Tick Delta exceeding the 20-period moving average.",
-  "profit_harvest_threshold": "Trigger partial profit harvest at $15.00 and trailing stop-lock at breakeven plus $5.00."
+  "new_mandatory_entry_filter": "Mandatory ATR-based buffer zone and time-of-day filter blocking trades during low-liquidity rollover windows.",
+  "profit_harvest_threshold": "Trigger trailing stop-lock once floating profit crosses +$15.00 to guarantee asymmetric $15-$30+ outcomes."
 }
