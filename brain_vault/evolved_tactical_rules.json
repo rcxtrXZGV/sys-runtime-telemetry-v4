@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding permitted within 15 minutes of a prior stopped-out order on the same asset symbol.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandatory ATR(14) volatility filter combined with volume delta confirmation; block all entries if spread exceeds 3x normal baseline.",
-  "profit_harvest_threshold": "Scale out 50% of position at +$15.00, lock remaining position at breakeven + commission, and let run to target +$30.00."
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; require a minimum +$10 floating profit on the primary tranche before permitting any secondary scale-in.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require a 3-bar structural break confirmation on the 1M chart combined with an ATR filter exceeding 1.5 before order placement.",
+  "profit_harvest_threshold": "Trigger partial profit harvest at +$15 and trail remaining position aggressively to lock in gains."
 }
