@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; multi-entry scaling is only authorized after the initial position has moved at least +$10 in unrealized profit.",
+  "pyramiding_rule": "Strictly prohibit adding to positions within 15 minutes of a prior stop-out or during sub-session liquidity transitions.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require an ATR(14) volatility expansion filter and zero active high-impact liquidity sweeps within a 15-minute window prior to execution.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in via SENTINEL_PEAK_HARVEST once unrealized gains cross +$15.00 to protect asymmetric payout ratios."
+  "new_mandatory_entry_filter": "Require an ATR-based volatility expansion confirmation and a minimum spread check before executing orders in XAUUSD and BTCUSD.",
+  "profit_harvest_threshold": "Aggressively trail stop-losses to break-even once floating profit reaches +$8.00 and execute partial harvests at +$15.00."
 }
