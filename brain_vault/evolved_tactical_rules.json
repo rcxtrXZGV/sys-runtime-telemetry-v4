@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions or placing new orders within 3 pips of a recent stopped-out level for at least 15 minutes.",
+  "pyramiding_rule": "Strictly prohibit adding to losing XAUUSD positions; require a minimum +$10 unrealized profit on the foundational lot and a confirmed 15-minute structural break before scaling in.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require an Order Flow Imbalance (OFI) delta > 65% and multi-timeframe ATR expansion confirmation before executing any XAUUSD or BTCUSD order.",
-  "profit_harvest_threshold": "Initiate aggressive trailing or partial scaling when unrealized profit crosses the +$12.00 mark to protect gains from rapid retracements."
+  "new_mandatory_entry_filter": "Zero new entries permitted within 15 minutes of a prior stopped-out order on the same symbol to eliminate revenge-trading whipsaw cascades.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stops once open profit crosses +$12.00, securing minimum +$8.00 to guarantee the $15-$30+ win target asymmetric payout profile."
 }
