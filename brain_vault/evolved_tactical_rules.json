@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding new positions within 15 minutes or 3 dollars of a previous stop-loss hit on the same asset.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a minimum 5-period ATR consolidation breakout filter and zero high-impact spread anomalies before order execution.",
-  "profit_harvest_threshold": "Instantly initiate trailing lock-steps once floating profit crosses +$12.00 to guarantee asymmetric $15-$30+ outcomes."
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Strictly prohibit sequential entries on the same asset within a 15-minute window following a realized win or loss to prevent revenge scaling.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require a minimum 1.5 ATR breakout confirmation outside the current 10-period Bollinger Band before placing directional orders on XAUUSD and BTCUSD.",
+  "profit_harvest_threshold": "Initiate trailing profit capture on the first sign of volume divergence or when reaching the +$15.00 threshold."
 }
