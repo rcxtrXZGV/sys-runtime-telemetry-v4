@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding permitted within 15 minutes of a prior consecutive stop-out on the same asset class.",
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Zero pyramiding allowed within 15 minutes of a prior stop-loss event on the same instrument; scale-ins require a confirmed 1.5 ATR breakout.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandatory ATR expansion multiplier > 1.5 and verified order book imbalance before ticket execution to avoid low-liquidity wick traps.",
-  "profit_harvest_threshold": "Initiate trailing stop protection at +$10.00 and execute full sentinel harvest on any 50% retracement of floating peak profits."
+  "new_mandatory_entry_filter": "No order placement during the first 10 minutes of the hourly candle close; require volume confirmation via Tick Delta exceeding the 20-period moving average.",
+  "profit_harvest_threshold": "Trigger partial profit harvest at $15.00 and trailing stop-lock at breakeven plus $5.00."
 }
