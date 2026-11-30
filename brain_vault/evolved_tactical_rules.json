@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of consecutive entries on the same symbol within 15 minutes of a stopped-out order.",
+  "pyramiding_rule": "Strictly prohibit consecutive re-entries in the same direction within 15 minutes of a stopped-out order on XAUUSD.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "No order execution allowed during session transition windows (23:00-02:00 UTC) unless spread is below 35% of the 14-period average ATR.",
-  "profit_harvest_threshold": "Lock in 50% of floating profit once gain reaches +$10.00 to prevent evaporation."
+  "new_mandatory_entry_filter": "Require confirmed volume expansion and order book imbalance exceeding 1.5x rolling 20-period average before executing entries during Asian session hours.",
+  "profit_harvest_threshold": "Aggressively trigger trailing stop activation once floating profit exceeds +$15.00 to guarantee asymmetric $15-$30+ outcomes."
 }
