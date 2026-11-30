@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; pyramiding is limited to scale-ins only after a minimum of +$15.00 floating profit is secured with a breakeven trailing stop.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strict prohibition on adding to losing positions; zero pyramiding until the primary position has achieved +$10.00 in floating profit and trailing stop is locked at breakeven.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandatory order block confirmation and ATR-based volatility buffer filter to prevent entry during high-impact spread-widening windows.",
-  "profit_harvest_threshold": "Aggressively trigger partial profit locks at +$12.00 and full trailing stops at +$20.00 to prevent profit evaporation."
+  "new_mandatory_entry_filter": "Mandatory ATR(14) expansion filter: no entries authorized unless current bar range exceeds 1.5x the 20-period average true range, eliminating low-liquidity chop.",
+  "profit_harvest_threshold": "Aggressively trigger trailing profit locks starting at +$12.00 to guarantee asymmetric $4-$6 risk vs $15-$30+ reward outcomes."
 }
