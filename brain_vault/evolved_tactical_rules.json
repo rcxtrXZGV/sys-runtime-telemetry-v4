@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strict prohibition on adding to losing positions; new XAUUSD entries require a minimum 15-minute structural confirmation candle break and cannot trigger within 60 seconds of a prior stopped order.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strictly prohibit adding to losing or flat positions within 15 minutes of a prior stop-out; mandatory 3-bar confirmation on higher timeframes before re-engagement.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Volume-weighted spread expansion check combined with ATR(14) volatility filter to block entries during low-liquidity whipsaw periods.",
-  "profit_harvest_threshold": "Initiate trailing profit locks at +$12.00, escalating to aggressive market exit if momentum diverges by 2 consecutive bars."
+  "new_mandatory_entry_filter": "ATR(14) on M5 must exceed the 20-period median before order execution to avoid low-liquidity whipsaws.",
+  "profit_harvest_threshold": "Initiate trailing stop-loss locking at +$10.00 floating profit to ensure asymmetric +$15 to +$30+ wins."
 }
