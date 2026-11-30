@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly prohibit consecutive re-entries in the same direction within a 10-minute window following a stop-out; require confirmed structural break before re-engaging XAUUSD.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory ATR volatility expansion filter and volume tick-cluster confirmation before order placement to avoid executing inside high-noise wicks.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stop activation once profit crosses +$15.00 to lock in gains and ensure asymmetric $15-$30+ distributions."
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strictly prohibited to scale into losing positions or open new positions within 15 minutes of a stopped-out trade on the same instrument.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require a 3-bar volume confirmation and an ATR breakout threshold exceeding 1.2x before authorizing any market order.",
+  "profit_harvest_threshold": "Secure 50% of floating profits dynamically via trailing stops once the position reaches +$10.00."
 }
