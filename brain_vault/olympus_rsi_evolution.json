@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-30T08:37:48.983443+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Tight stop-losses placed inside market noise bands on XAUUSD combined with consecutive high-frequency executions during low-liquidity session opens, triggering premature stop-outs before the macro move occurred.",
-        "risk_asymmetry_flaw": "Loss cluster density (-$7.21 across 4 trades) relative to a single outlier win (+$22.08) indicates serial re-entry attempts in choppy micro-ranges without waiting for structural volatility expansion.",
-        "market_regime_mismatch": "Entering high-frequency mean-reversion sequences during expanding Asian session liquidity wicks on Gold, causing sequential stop-hunting."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against adding positions within 15 minutes or 2 points of a previous stop-out level on the same asset.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require a minimum 3-ATR volatility expansion and confirmed volume spike before parsing any breakout or breakout-pullback entry on XAUUSD and BTCUSD.",
-        "profit_harvest_threshold": "Initiate aggressive trailing stops once floating profit crosses +$10.00, securing minimum +$4.00 and locking out give-backs."
-      },
-      "synthesis_directive": "Enforce strict volatility-gated entry filters and zero sequential re-entries after stop-outs to cap maximum downside at $5.00 while letting asymmetric winners run past $20.00."
-    },
-    {
       "evolution_timestamp": "2026-11-30T08:39:24.819863+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Tight stop-losses placed directly inside high-frequency market noise zones during early Asian session liquidity voids on XAUUSD, causing premature stop-outs followed by immediate price reversions in the intended direction.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing stop once floating profit crosses +$12.00 to lock in wins toward the $15-$30+ target."
       },
       "synthesis_directive": "Enforce a strict 4.5 dollar max stop-loss cap on XAUUSD and mandate a 30-minute cooldown after any consecutive loss."
+    },
+    {
+      "evolution_timestamp": "2026-11-30T10:15:18.426836+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Tight stop-losses placed directly inside high-frequency market noise zones on XAUUSD during low-liquidity rollover hours, resulting in repeated mechanical stop-outs followed by immediate price reversion to target.",
+        "risk_asymmetry_flaw": "Loss clustering on XAUUSD occurred because consecutive entries re-engaged the same broken volatility band without expanding stop parameters or waiting for structural confirmation.",
+        "market_regime_mismatch": "Entering mean-reverting scalps during an active high-volatility micro-trend without accounting for aggressive spread widening and wick-hunting around round-number psychological thresholds."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against pyramiding or re-entering within 15 minutes of a stopped-out position on the same instrument; require a structural higher-high or lower-low break.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Zero order execution during the 23:00-02:00 UTC rollover window unless volume exceeds the 50-period moving average by 200%.",
+        "profit_harvest_threshold": "Scale out 50% of position at +$10.00, trail remainder with a dynamic ATR-based stop to capture asymmetric $15 to $30+ runners."
+      },
+      "synthesis_directive": "Enforce a strict 15-minute cool-down blackout on XAUUSD after any stop-out and mandate volatility-adjusted buffer zones to eliminate micro-wick stop hunts."
     }
   ]
 }
