@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition on adding to positions in the same direction within 15 minutes of a stopped-out order on the same instrument.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a minimum 3-tick volatility expansion index and structural breakout confirmation outside the immediate 10-period high/low range prior to order execution.",
-  "profit_harvest_threshold": "Initiate trailing stop-loss locking once floating profit exceeds +$10.00 to guarantee asymmetric retention ($15-$30+ target)."
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Strict prohibition of adding positions in the same direction within 300 seconds or 2.0 ATR of a previous stopped-out order on the same asset.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Mandatory multi-timeframe micro-structure confirmation and minimum 1.5 ATR distance from the nearest institutional liquidity pool before order authorization.",
+  "profit_harvest_threshold": "Instant partial profit scaling at +$10.00 with trailing stop activation to ensure guaranteed asymmetric $15-$30 runner outcomes."
 }
