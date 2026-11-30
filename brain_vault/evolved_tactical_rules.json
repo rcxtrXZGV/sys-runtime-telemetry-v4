@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly prohibit adding to losing or flat positions within 10 minutes of a previous stop-out; enforce a minimum 3R profit cushion on the primary tranche before any scale-in.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; secondary entries on XAUUSD require a minimum 15-minute price separation and confirmed structural momentum continuation.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a validated multi-timeframe liquidity sweep confirmation and an absolute spread filter below 25 points prior to any order execution.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in once open trades reach +$12.00 to guarantee the $15-$30+ asymmetry target."
+  "new_mandatory_entry_filter": "ATR(14) volatility expansion confirmation and zero-spread-spike verification prior to executing breakout or retracement orders.",
+  "profit_harvest_threshold": "Initiate trailing stops or partial scaling immediately upon reaching +$15.00 floating profit to lock in asymmetric payouts."
 }
