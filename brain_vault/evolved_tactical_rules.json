@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding into losing positions; incremental additions only permitted when primary position has crossed +$15.00 unrealized profit and trailing stop is locked at break-even.",
+  "gold_max_allowed_sl_dollars": 4.0,
+  "pyramiding_rule": "Absolute ban on adding positions within 5 pips of a previous stopped-out level; mandatory 15-minute cooldown per symbol after any realized loss.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Strict avoidance of XAUUSD entries within 15 minutes of session opens unless order book imbalance exceeds 3.5x standard deviation.",
-  "profit_harvest_threshold": "Initiate partial profit harvest at +$15.00 and lock trailing stop aggressively to secure minimum +$10.00 on all runners reaching the target window."
+  "new_mandatory_entry_filter": "Volume profile delta and order book imbalance must exceed +1.5 standard deviations in the direction of the trade before execution is authorized.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stop activation once unrealized PnL crosses +$10.00 to prevent open profits from evaporating."
 }
