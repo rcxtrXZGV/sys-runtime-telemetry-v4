@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against pyramiding within 15 minutes of a prior stop-out on the same asset symbol.",
+  "pyramiding_rule": "Strict prohibition of pyramiding into losing positions or adding to trades within 10 pips of previous stop-out levels.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandatory ATR-based volatility filter requiring spread-to-ATR ratio to be below 0.15 before order placement.",
-  "profit_harvest_threshold": "Aggressively secure profits via trailing stops once unrealized gain hits +$15.00 to protect against evaporation."
+  "new_mandatory_entry_filter": "Require mandatory multi-timeframe structural alignment and confirmation of volume exhaustion before order execution.",
+  "profit_harvest_threshold": "Aggressively trigger trailing locks as soon as open profit reaches +$15.00 to guarantee asymmetric outcomes."
 }
