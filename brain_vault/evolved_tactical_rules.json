@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Zero pyramiding permitted within 15 minutes of a prior stopped-out order on the same instrument.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a minimum 2-ATR volatility expansion confirmation and zero spread-widening alerts prior to execution.",
-  "profit_harvest_threshold": "Secure 50% of position size at +$10.00 floating profit and trail remaining balance aggressively."
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strictly prohibit consecutive entries on the same symbol within a 15-minute window; only pyramid when the initial position is in profit by at least +$10.00.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require a minimum ATR(14) volatility contraction check and zero high-impact news windows within 30 minutes before placing any order.",
+  "profit_harvest_threshold": "Initiate aggressive trailing or partial harvest whenever open profit crosses +$15.00 to prevent evaporation of floating gains."
 }
