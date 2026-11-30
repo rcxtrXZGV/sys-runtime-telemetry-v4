@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing or flat XAUUSD positions within 15 minutes of a stopped-out ticket to avoid cascading micro-losses.",
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Strict prohibition on adding to losing or flat positions; pyramiding is authorized only when the initial trade is in open profit greater than +$10.00 and trailing stop is at breakeven.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require minimum 3-bar volatility expansion beyond the 20-period Bollinger Band and positive tick-volume delta before order execution.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stop activation once unrealized profit reaches +$12.00, locking in a minimum +$6.00 floor."
+  "new_mandatory_entry_filter": "Zero order execution permitted without prior confirmation from the order-flow imbalance indicator and a minimum 3-ATR volatility filter to avoid micro-wicks.",
+  "profit_harvest_threshold": "Initiate aggressive trailing or partial scaling when floating profits reach +$15.00 to guarantee asymmetric $15-$30+ outcomes."
 }
