@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly forbid adding positions within 15 minutes of a prior stop-out or during sub-optimal ATR compression windows; scale-in only after 2R favorable displacement.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require minimum 14-period ADX > 25 and volume profile confirmation away from round psychological handles before order placement.",
-  "profit_harvest_threshold": "Initiate trailing structural lock-in once unrealized profit crosses +$10.00 to prevent evaporation back to flat or negative."
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Strict prohibition of consecutive orders in the same direction within a 10-pip band to prevent compounding into localized mean-reversion wicks.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require confirmed Order Flow Imbalance and multi-timeframe ATR expansion before order placement, bypassing low-liquidity chop zones.",
+  "profit_harvest_threshold": "Scale out 50% of volume at +$10.00 floating profit and trail remaining position with an institutional dynamic volatility stop."
 }
