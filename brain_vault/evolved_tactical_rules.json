@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding permitted within 30 minutes of a prior stopped-out order on the same instrument; prohibit averaging down.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory ATR expansion factor > 1.5 combined with volume profile confirmation prior to executing limit or market orders.",
-  "profit_harvest_threshold": "Aggressively lock in gains via trailing stops once floating profit surpasses +$15.00 to prevent evaporation."
+  "pyramiding_rule": "Strict prohibition against adding to losing or flat positions; pyramiding is limited exclusively to positions currently in profit by at least 2.5x the dollar risk.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Zero order placement within 15 minutes of high-impact macroeconomic tier-1 prints and strict ATR volatility contraction requirements.",
+  "profit_harvest_threshold": "Aggressive trailing hard stop-lock triggered at +$15.00 floating profit to lock in asymmetric gains without waiting for full reversal signals."
 }
