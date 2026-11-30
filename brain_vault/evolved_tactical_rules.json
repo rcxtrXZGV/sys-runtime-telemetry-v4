@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding to positions within 15 minutes of a prior stopped-out order on the same symbol.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require institutional volume delta confirmation and minimum spread validation before order placement.",
-  "profit_harvest_threshold": "Secure partial profits at +$15.00 and trail stops aggressively to lock in asymmetric gains."
+  "pyramiding_rule": "Zero pyramiding permitted within 15 minutes of a prior stopped-out ticket on the same asset symbol.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Mandatory ATR volatility expansion filter and strict session-liquidity gating before opening any new order.",
+  "profit_harvest_threshold": "Secure trailing profit locks dynamically once floating gain exceeds $15.00 to protect upside windows up to $30.00+."
 }
