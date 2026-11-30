@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-30T13:25:00.000000+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Uncontrolled slippage and runaway trend exposure during Asian session low-liquidity spikes, compounded by an unhedged -$11.18 outlier loss on XAUUSD where the trailing sentinel failed to preempt a sharp volatility expansion.",
-        "risk_asymmetry_flaw": "Stop-losses on consecutive XAUUSD trades were placed too close to noise thresholds while failing to hard-cap downside execution, resulting in an outlier loss (-$11.18) that completely negated the net value of prior wins.",
-        "market_regime_mismatch": "Entering high-beta instruments (XAUUSD and BTCUSD) during compressed volatility windows without factoring in immediate book thinning and aggressive spread-widening."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition on sequential averaging or adding to losing positions; zero pyramiding until the primary position achieves a +$15.00 unrealized profit cushion and moves stop-loss to breakeven.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "No order execution allowed unless order book imbalance exceeds 65% and ATR expansion confirms directional momentum away from institutional liquidity pools.",
-        "profit_harvest_threshold": "Initiate aggressive trailing stop-lock once floating profit touches +$15.00, forcing immediate structural exit before any retracement exceeds 30% of peak gains."
-      },
-      "synthesis_directive": "Enforce a strict $5.00 maximum dollar loss cap per trade across all instruments and immediately trigger peak-harvest protocols when floating profits reach +$15.00 to eliminate outlier drawdowns."
-    },
-    {
       "evolution_timestamp": "2026-11-30T13:21:18.142677+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Uncapped drawdown extensions on XAUUSD due to lagging breakout confirmations and failure to lock in peak floating profits before sudden mean-reversion wicks.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate mandatory trailing profit locks once floating gains hit +$12.00 to guarantee asymmetric retention of winning trades."
       },
       "synthesis_directive": "Enforce a strict hard cap of $5.00 maximum risk per trade with an immediate trailing profit lock at +$12.00, permanently banning consecutive averaging into active drawdowns."
+    },
+    {
+      "evolution_timestamp": "2026-11-30T14:57:51.047498+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Uncapped drawdown slippage during localized high-volatility liquidity cascades on XAUUSD, coupled with tight premature stop-losses that triggered right before the singular winning breakout.",
+        "risk_asymmetry_flaw": "Losses exceeded winning payouts due to a catastrophic outlier (-$11.18) where the stop-loss mechanism failed to execute cleanly or was bypassed by volatile price gaps.",
+        "market_regime_mismatch": "Attempting mean-reversion entries in aggressive directional trend expansions, resulting in repeated stop-outs followed by missing the optimal expansion window."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition on adding to losing positions; zero pyramiding permitted unless the base trade has moved +$15.00 in profit and stop-loss is locked at break-even.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Zero order execution during high-impact liquidity wicks; require confirmation of tick-volume exhaustion and order-book imbalance alignment prior to entry.",
+        "profit_harvest_threshold": "Aggressively secure 50% of floating profits once a +$15.00 threshold is crossed, trailing the remainder with a tight dynamic structural stop."
+      },
+      "synthesis_directive": "Enforce a hard absolute dollar cap of -$5.00 on all individual trade stops and scale out immediately when profit reaches +$15.00 to restore mathematical asymmetry."
     }
   ]
 }
