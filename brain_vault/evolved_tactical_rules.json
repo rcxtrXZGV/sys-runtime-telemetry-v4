@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; pyramiding is authorized only after a minimum of +$10.00 floating profit is secured and trailing stops lock in breakeven.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero-order execution within 15 minutes of high-impact macroeconomic print windows and mandatory ATR-based volatility expansion confirmation.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stop compression once profit hits +$15.00 to prevent positive runs from evaporating into drawdowns."
+  "pyramiding_rule": "Strict prohibition against adding positions within 15 minutes of a prior loss; zero averaging down into falling XAUUSD knives.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Volume delta and order-book imbalance must confirm directional momentum before a 0.01 lot order is authorized on XAUUSD or BTCUSD.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stop-locks as soon as floating profit crosses +$8.00 to guarantee net positive asymmetry."
 }
