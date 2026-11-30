@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit sequential entries within 15 minutes of a prior loss or during expanding volatility wicks; no averaging down into falling XAUUSD knives.",
+  "pyramiding_rule": "Strictly prohibit sequential entries on the same asset within 15 minutes to prevent compounding losses into a localized volatility wick.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require confirmed multi-timeframe order book imbalance and ATR volatility contraction before placing any 0.01 lot order on XAUUSD or BTCUSD.",
-  "profit_harvest_threshold": "Instantly lock in trailing stops or execute partial harvests when floating profit reaches +$15.00 to prevent evaporation."
+  "new_mandatory_entry_filter": "Mandatory multi-timeframe order book imbalance and ATR expansion validation prior to order execution.",
+  "profit_harvest_threshold": "Aggressively trigger trailing profit locks at +$10.00 to guarantee asymmetric win preservation."
 }
