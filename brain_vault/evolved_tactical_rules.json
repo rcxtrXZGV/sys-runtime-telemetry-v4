@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly forbid consecutive re-entries in the same direction within 10 minutes of a stopped-out position on XAUUSD.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Multi-timeframe ATR expansion confirmation plus a 3-bar structural volume break before order execution.",
-  "profit_harvest_threshold": "Scale out 50% of position at +$12.00, trail remainder with structural parabolic SAR to target +$25.00 to +$30.00."
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; secondary entries in XAUUSD require a minimum 1.5 ATR displacement and confirmed volume expansion.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require zero-spread momentum confirmation and multi-timeframe RSI alignment before firing execution orders on XAUUSD and BTCUSD.",
+  "profit_harvest_threshold": "Initiate partial scaling at +$10.00 and dynamic trailing stops to guarantee no floating win reverts below +$5.00."
 }
