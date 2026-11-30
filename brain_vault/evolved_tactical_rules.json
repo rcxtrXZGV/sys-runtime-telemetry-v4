@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against pyramiding or re-entering within 15 minutes of a stopped-out position on the same instrument; require a structural higher-high or lower-low break.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero order execution during the 23:00-02:00 UTC rollover window unless volume exceeds the 50-period moving average by 200%.",
-  "profit_harvest_threshold": "Scale out 50% of position at +$10.00, trail remainder with a dynamic ATR-based stop to capture asymmetric $15 to $30+ runners."
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Strictly prohibit adding to positions within 2.0 dollars of an existing active stop-loss zone to prevent localized cascade liquidations.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require confirmed 15-minute structural liquidity sweep and volume expansion candle before initializing any XAUUSD or BTCUSD order.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stop activation once unrealized profit crosses +$10.00 to prevent erosion of floating gains."
 }
