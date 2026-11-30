@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition on pyramiding or re-entering within 15 minutes of a stopped-out order on the same instrument; require a confirmed structural break of a 1-hour high/low.",
+  "pyramiding_rule": "Strictly prohibit adding new positions within 15 minutes or 3 dollars of a previous stop-loss hit on the same asset.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandatory order block or Volume Profile POC alignment check; zero entries allowed during sub-optimal liquidity hours without a 3x ATR confirmation wick.",
-  "profit_harvest_threshold": "Aggressively trigger trailing profit lock (SENTINEL_PEAK_HARVEST) once floating profit crosses +$15.00 to guarantee asymmetric $15-$30+ wins."
+  "new_mandatory_entry_filter": "Require a minimum 5-period ATR consolidation breakout filter and zero high-impact spread anomalies before order execution.",
+  "profit_harvest_threshold": "Instantly initiate trailing lock-steps once floating profit crosses +$12.00 to guarantee asymmetric $15-$30+ outcomes."
 }
