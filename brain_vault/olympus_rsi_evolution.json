@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-30T12:32:04.554430+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Tight scalp stop-losses on consecutive XAUUSD orders within a 10-minute window triggered immediately during local micro-pullbacks before trend expansion.",
-        "risk_asymmetry_flaw": "Frequent consecutive small losses (-$3.03, -$3.23) eroded the buffer of the single win (+$22.08) due to over-clustering entries in the exact same price zone.",
-        "market_regime_mismatch": "Entering XAUUSD momentum continuation patterns during low-liquidity rollover hours where wide spread noise and tick-hunting sweeps hit tight stops."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Zero pyramiding within 15 minutes of a prior stopped-out order on the same asset; require a clean structural break of the 15-minute high before re-entry.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Mandatory ATR volatility filter ensuring spread is less than 15% of the intended stop-loss distance prior to order execution.",
-        "profit_harvest_threshold": "Initiate trailing stop locking at +$10.00 profit and trigger full scale-out (SENTINEL_PEAK_HARVEST) if momentum decelerates by 50% on the 1-minute RSI."
-      },
-      "synthesis_directive": "Enforce a mandatory 15-minute cool-down blackout on any asset immediately following a consecutive stop-out to completely eliminate revenge-clustering."
-    },
-    {
       "evolution_timestamp": "2026-11-30T12:33:34.527355+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Tight stop-losses placed directly inside the micro-noise band of XAUUSD during active early-session liquidity expansion, causing consecutive whipsaw stop-outs followed by a directional move.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Instant partial profit lock-in required at +$8.00 with trailing stop aggressively tightened to break-even plus commission."
       },
       "synthesis_directive": "Enforce a hard absolute loss cap of $5.00 per trade across all instruments and mandate immediate profit-locking triggers once floating profit reaches +$8.00."
+    },
+    {
+      "evolution_timestamp": "2026-11-30T13:54:06.247196+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Execution drift during high-volatility XAUUSD sessions caused stop-losses to over-widen, turning minor pullbacks into catastrophic -$11.18 losses while wins capped at +$22.08.",
+        "risk_asymmetry_flaw": "Stop-loss placement failed to hard-cap downside within the mandatory $4-$6 band, allowing ticket 1715071690 to bleed out to -$11.18 before intervention.",
+        "market_regime_mismatch": "Attempting tight high-frequency scalping and consecutive re-entries into XAUUSD chop without accounting for spread expansion and liquidity voids."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition on re-entering or pyramiding within 120 seconds of a stopped-out order on the same instrument.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Zero-tolerance volatility threshold check: reject entry if ATR(14) exceeds 3x standard deviation of the moving average.",
+        "profit_harvest_threshold": "Immediate partial harvest activation when floating profit hits +$15.00 to lock in asymmetric return profiles."
+      },
+      "synthesis_directive": "Enforce a strict, non-negotiable $5.00 maximum stop-loss ceiling across all asset classes and instantly harvest floating profits at +$15.00."
     }
   ]
 }

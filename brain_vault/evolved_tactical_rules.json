@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against opening consecutive identical direction positions within a 10-minute window to eliminate cascading execution failures.",
+  "pyramiding_rule": "Strict prohibition on re-entering or pyramiding within 120 seconds of a stopped-out order on the same instrument.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero order execution permitted if average true range (ATR) exceeds 3x the 20-period median unless volume confirms directional continuation.",
-  "profit_harvest_threshold": "Instant partial profit lock-in required at +$8.00 with trailing stop aggressively tightened to break-even plus commission."
+  "new_mandatory_entry_filter": "Zero-tolerance volatility threshold check: reject entry if ATR(14) exceeds 3x standard deviation of the moving average.",
+  "profit_harvest_threshold": "Immediate partial harvest activation when floating profit hits +$15.00 to lock in asymmetric return profiles."
 }
