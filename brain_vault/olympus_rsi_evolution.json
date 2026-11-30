@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-30T09:28:58.949152+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Consecutive rapid entries on XAUUSD during tight consolidation generated whipsaw stop-losses right before major directional moves.",
-        "risk_asymmetry_flaw": "Stop-losses were placed too tight relative to local micro-volatility, causing multiple sequential $3.03+ losses that eroded capital faster than the single +$22.08 win could buffer.",
-        "market_regime_mismatch": "Entering breakout orders during low-liquidity Asian session transitions on Gold, leading to false breakout traps."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Zero pyramiding allowed within 15 minutes of a previous stop-loss hit on the same symbol.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a minimum 3-bar structural volume confirmation and ATR-based volatility buffer before parsing any market entry.",
-        "profit_harvest_threshold": "Instantly scale out 50% of volume at +$10.00 profit and trail remaining position with a locked-in breakeven stop."
-      },
-      "synthesis_directive": "Enforce strict anti-whipsaw cooldown periods on XAUUSD and mandate asymmetrical risk-reward where risk is strictly capped below $5.00."
-    },
-    {
       "evolution_timestamp": "2026-11-30T09:31:57.404567+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Tight stop-losses placed directly inside noisy micro-consolidation ranges led to repeated premature triggering during standard market noise in XAUUSD.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Aggressively trail stop-loss to breakeven + commission once floating profit exceeds $8.00 to prevent evaporation."
       },
       "synthesis_directive": "Enforce strict time-based and volatility-based spacing between XAUUSD entries to eliminate cluster stop-outs during low-liquidity wicks."
+    },
+    {
+      "evolution_timestamp": "2026-11-30T11:12:29.659781+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Over-leveraged consecutive entries in XAUUSD during tight range compression, resulting in repeated stop-loss hits (-3.03, -3.23) before a successful directional breakout harvest (+22.08).",
+        "risk_asymmetry_flaw": "Clustered micro-losses on XAUUSD accumulated due to premature scalping entries placed too close to natural noise boundaries without volatility adjustment.",
+        "market_regime_mismatch": "Entering during low-liquidity Asian session transitions where wick volatility easily triggered tight structural stop-losses."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Prohibit consecutive scaling into the same direction within a 15-minute window unless the prior entry has achieved breakeven plus 1x ATR.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require Volume Delta confirmation and a 5-minute structural sweep candle closure before order authorization on XAUUSD and BTCUSD.",
+        "profit_harvest_threshold": "Trigger immediate partial trailing stops or scale-out when floating profit hits +$12.00 to guarantee risk-free runner states targeting +$20.00 to +$30.00."
+      },
+      "synthesis_directive": "Enforce strict spatial and temporal separation between consecutive entries on XAUUSD, capping maximum risk per trade strictly below $5.00 while aggressively trailing winners past +$12.00."
     }
   ]
 }

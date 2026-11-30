@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against opening consecutive counter-trend or tight-grid positions within 5 minutes of a prior stop-out on the same asset.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a minimum ATR(14) expansion threshold and zero spread dilation above 30 points before any XAUUSD order execution.",
-  "profit_harvest_threshold": "Aggressively trail stop-loss to breakeven + commission once floating profit exceeds $8.00 to prevent evaporation."
+  "pyramiding_rule": "Prohibit consecutive scaling into the same direction within a 15-minute window unless the prior entry has achieved breakeven plus 1x ATR.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require Volume Delta confirmation and a 5-minute structural sweep candle closure before order authorization on XAUUSD and BTCUSD.",
+  "profit_harvest_threshold": "Trigger immediate partial trailing stops or scale-out when floating profit hits +$12.00 to guarantee risk-free runner states targeting +$20.00 to +$30.00."
 }
