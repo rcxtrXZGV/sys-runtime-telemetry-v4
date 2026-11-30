@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; pyramiding is only authorized after a minimum of +$10.00 floating profit is locked via trailing stop.",
+  "pyramiding_rule": "Strictly prohibit adding to positions within 15 minutes of a prior stopped order on the same instrument; require a verified structural break of the prior swing high/low.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandatory ATR volatility expansion filter and spread-check barrier; no order execution allowed if current bid-ask spread exceeds 30% of the calculated 14-period ATR.",
-  "profit_harvest_threshold": "Aggressively scale out 50% of position at +$10.00 and trail the remainder with a tight dynamic step to protect against profit evaporation."
+  "new_mandatory_entry_filter": "No XAUUSD or BTCUSD order shall execute unless the current 5-minute ATR is greater than the 20-period moving average of ATR, filtering out choppy micro-ranges.",
+  "profit_harvest_threshold": "Activate aggressive trailing stops or take 50% partial harvest as soon as floating profit reaches +$15.00 to guarantee asymmetric outcomes."
 }
