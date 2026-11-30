@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-30T11:24:08.290207+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Rapid-fire consecutive entries on XAUUSD during a tight volatility squeeze led to whipsaw stop-loss hits and multiple small-to-medium drawdowns, compounded by an ill-timed BTCUSD peak harvest stop-out.",
-        "risk_asymmetry_flaw": "Loss cluster on XAUUSD (-$3.03, -$3.23) directly threatened the positive expectancy gained from the sole winner, violating the $4-$6 loss ceiling relative to the $15-$30 win profile due to overlapping micro-scalping positions.",
-        "market_regime_mismatch": "Entering XAUUSD short positions in quick succession at 01:32 and 01:41 UTC during low-liquidity Asian session consolidation caused immediate reversion into tight stop-loss boundaries."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit consecutive entries in the same direction within a 10-minute window on XAUUSD; require a verified structural break before scaling into existing profitable or breakeven positions.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Mandatory 15-minute cooldown period and ATR-based volatility threshold check following any closed XAUUSD stop-loss event to prevent revenge scaling and whipsaw accumulation.",
-        "profit_harvest_threshold": "Lock in partial profits at +$10.00 and execute trailing structural stops to guarantee +$15.00 to +$30.00 runner captures without giving back float."
-      },
-      "synthesis_directive": "Enforce a strict 15-minute symbol cooldown and ban multi-entry pyramiding within tight consolidation zones to safeguard the asymmetry ratio."
-    },
-    {
       "evolution_timestamp": "2026-11-30T11:25:44.479549+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Immediate consecutive re-entry attempts in XAUUSD during high-frequency micro-volatility wicks triggered tight stop losses (-$3.03 and -$3.23) before the broader trend could materialize.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing harvest when floating profit crosses +$15.00 to lock in wins toward the $15-$30+ asymmetric target band."
       },
       "synthesis_directive": "Enforce a mandatory 3-minute cooldown and a $5 hard stop ceiling per trade across all instruments to eliminate clustered XAUUSD slippage losses."
+    },
+    {
+      "evolution_timestamp": "2026-11-30T12:43:18.859729+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Consecutive scalping entries in XAUUSD during tight spread/low liquidity Asian hours resulting in cascading stop-losses (-$3.03, -$3.23), alongside premature truncation of BTCUSD upside due to rigid peak harvesting.",
+        "risk_asymmetry_flaw": "Loss cluster in XAUUSD matched the magnitude of the single win due to consecutive failed breakout entries without cooling-off intervals, violating risk containment.",
+        "market_regime_mismatch": "Entering mean-reversion counter-trend positions during high-velocity micro-trends without accounting for spread widening."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 4.5,
+        "pyramiding_rule": "Strictly prohibit consecutive re-entries in the same direction within a 15-minute window following a stopped-out order.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require micro-structure volume confirmation and a minimum 3-pip pullback from structural liquidity before ticket generation.",
+        "profit_harvest_threshold": "Initiate aggressive trailing stop activation once profit crosses the +$12.00 threshold to secure asymmetric $15-$30+ runs."
+      },
+      "synthesis_directive": "Enforce a mandatory 15-minute cooldown and structural liquidity validation after any stopped-out XAUUSD transaction to eliminate clustered failure loops."
     }
   ]
 }
