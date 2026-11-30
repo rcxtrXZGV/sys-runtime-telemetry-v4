@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding consecutive orders in the same directional vector within 15 minutes of a prior stop-out or during expanding Average True Range (ATR) regimes.",
+  "pyramiding_rule": "Strict prohibition of adding to positions within 15 minutes of a prior loss or during expanding Average True Range (ATR) spikes.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a validated multi-timeframe micro-structure confirmation and zero-spread execution buffer before order authorization.",
-  "profit_harvest_threshold": "Aggressively lock in gains using a trailing step-stop whenever floating profit crosses +$15.00 to guarantee asymmetric $15-$30+ outcomes."
+  "new_mandatory_entry_filter": "Zero-tolerance rule requiring multi-timeframe volume-weighted momentum alignment and order book imbalance confirmation prior to execution.",
+  "profit_harvest_threshold": "Aggressively lock in partial gains via trailing stops once profit reaches +$10.00 to prevent evaporation of floating gains."
 }
