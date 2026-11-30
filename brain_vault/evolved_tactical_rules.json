@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit sequential entries on XAUUSD within 15 minutes of a prior stopped-out order; no adding to losing positions under any circumstances.",
+  "pyramiding_rule": "Zero pyramiding authorized into moving momentum candles; mandatory 3-bar consolidation confirmation required before scaling.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero order execution allowed during low-liquidity Asian session rollover windows unless order book imbalance exceeds 3.5 standard deviations.",
-  "profit_harvest_threshold": "Trigger hard trailing stops immediately once floating profit crosses +$15.00 to prevent erosion back to negative territory."
+  "new_mandatory_entry_filter": "ATR expansion filter must be below the 90th percentile to prevent entry during violent expansion wicks.",
+  "profit_harvest_threshold": "Instant trailing stop activation at +$10.00 profit with aggressive partial scaling to lock in asymmetric R:R."
 }
