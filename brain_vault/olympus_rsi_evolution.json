@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-30T08:31:12.096302+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Tight stop-losses placed inside local high-frequency liquidity sweeps during early Asian session XAUUSD openings, causing consecutive mechanical stop-outs before direction confirmation.",
-        "risk_asymmetry_flaw": "Failure to decouple stop-loss widths from tick volatility, resulting in multiple consecutive -$3.00 losses nearly matching the scale of the single +$22.08 win.",
-        "market_regime_mismatch": "Entering XAUUSD during low-liquidity rollover windows where algorithmic spread widening and wicks easily breach rigid manual stop placements."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition on adding to losing positions; zero pyramiding until the foundational trade achieves at least +$10.00 floating profit and locks breakeven.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "No order execution allowed within 15 minutes of session opens or if the absolute spread exceeds 35% of the average 14-period true range.",
-        "profit_harvest_threshold": "Trigger trailing partial harvests at +$15.00 to protect open gains and eliminate drawdown conversion."
-      },
-      "synthesis_directive": "Enforce absolute structural distance on initial stop-losses for XAUUSD to prevent premature liquidity hunting while strictly capping max dollar risk per trade between $4.00 and $6.00."
-    },
-    {
       "evolution_timestamp": "2026-11-30T08:33:09.053426+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Consecutive rapid short-interval entries in XAUUSD triggered stop-losses during tight consolidation noise, reflecting over-trading and premature execution.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing stop activation once unrealized PnL crosses +$10.00 to prevent open profits from evaporating."
       },
       "synthesis_directive": "Enforce a strict 15-minute symbol cooldown after any stopped-out trade and cap maximum gold risk at exactly $4.00 per unit execution."
+    },
+    {
+      "evolution_timestamp": "2026-11-30T10:08:42.781845+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Consecutive rapid short-interval entries in XAUUSD during range-bound session open resulted in clustered stop-loss triggers while attempting counter-trend scalps.",
+        "risk_asymmetry_flaw": "Stop-losses on consecutive XAUUSD failures were clustered tightly around $3.00-$3.23 while the single win produced +$22.08, indicating acceptable tail-ratio but excessive entry frequency during chop.",
+        "market_regime_mismatch": "Entering XAUUSD during low-liquidity rollover hours (01:30-03:30 UTC) with tight manual stop placement led to spread widening and immediate stop-hunt executions."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit consecutive scaling into the same direction within a 10-minute window unless floating profit of the initial tranche exceeds +$10.00.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Mandatory ATR expansion confirmation and zero-spread-spike verification before any XAUUSD execution during Asian session rollover.",
+        "profit_harvest_threshold": "Initiate aggressive trailing stop locking when floating profits reach +$15.00 to guarantee asymmetric $4-$6 loss capping against $15-$30+ winners."
+      },
+      "synthesis_directive": "Enforce a mandatory 15-minute cooldown between consecutive losses on the same asset and lock dynamic stops to $5.00 max risk."
     }
   ]
 }
