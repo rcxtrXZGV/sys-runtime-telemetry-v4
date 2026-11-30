@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-30T09:08:30.199037+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Tight stop-losses placed inside market noise bands on XAUUSD combined with consecutive re-entries (pyramiding into falling/rising micro-wicks) triggering multiple rapid stop-outs (-$3.03, -$3.23), alongside a premature exit on BTCUSD (-$0.84) due to erratic peak harvest triggers.",
-        "risk_asymmetry_flaw": "Loss concentration on clustered XAUUSD stop hits outpaced the frequency of asymmetric risk-reward capture, with commissions compounding small drawdown nodes.",
-        "market_regime_mismatch": "Low-liquidity early Asian session open for XAUUSD featured high-frequency spread widening and stop-hunting wicks that invalidated ultra-tight structural stops."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding to losing XAUUSD or crypto positions within 15 minutes of a prior stop-out; mandate a minimum 1.5x ATR separation before scaling into momentum.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Multi-timeframe liquidity sweep confirmation via order book imbalance metrics combined with a 5-period EMA slope filter prior to order dispatch.",
-        "profit_harvest_threshold": "Initiate trailing stops and scale out 50% of volume once open profit reaches +$15.00, letting the remainder run to +$30.00+"
-      },
-      "synthesis_directive": "Enforce strict anti-pyramiding cooldowns after stop hits and widen structural stop placements to survive micro-session noise wicks while locking in wins at +$15.00."
-    },
-    {
       "evolution_timestamp": "2026-11-30T09:09:58.727670+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Tight stop-losses placed inside local high-frequency market noise and overlapping structural wicks during early Asian session thin liquidity on XAUUSD, resulting in consecutive stop-outs (-$3.03, -$3.23) followed immediately by high-magnitude directional expansion.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Trigger trailing sentinel harvest immediately upon reaching +$15.00 floating profit to lock in asymmetric rewards."
       },
       "synthesis_directive": "Enforce a 15-minute cooldown timer and a dynamic volatility gate on XAUUSD to completely eliminate consecutive micro-stop-loss clustering."
+    },
+    {
+      "evolution_timestamp": "2026-11-30T10:53:14.140874+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Tight stop-losses placed directly inside institutional liquidity sweeps on XAUUSD during low-liquidity Asian session openings, causing repeated triggering right before impulsive trend movement.",
+        "risk_asymmetry_flaw": "Consecutive rapid-fire entries on XAUUSD resulted in a cluster of overlapping losses (-$3.03, -$3.23) that nearly wiped out the singular win's advantage due to micro-structure stop hunting.",
+        "market_regime_mismatch": "Entering breakout orders during high-spread, low-depth hourly rollovers where algorithmic stop-hunting wicks easily pierce tight structural stops."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against adding to losing or flat positions within 15 minutes of a prior stopped order on the same instrument.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Zero order execution allowed within 10 minutes of hourly candle opens on XAUUSD and BTCUSD to filter session rollover wicks and spread widening spikes.",
+        "profit_harvest_threshold": "Trigger immediate trailing lock-in once floating profit on 0.01 lot exceeds $10.00 to guarantee asymmetric $15-$30+ targets without round-trip decay."
+      },
+      "synthesis_directive": "Enforce mandatory temporal execution filters to block session rollover entries and hard-cap individual XAUUSD risk strictly below $5.00."
     }
   ]
 }
