@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions or placing consecutive counter-trend recovery trades within 10 minutes of a stopped-out order.",
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Zero pyramiding permitted within 30 minutes of a prior stop-loss hit on the same symbol.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a minimum ATR(14) volatility threshold and zero high-impact calendar events within 30 minutes prior to execution.",
-  "profit_harvest_threshold": "Instantly secure partial or full profit when open equity hits +$15.00 to protect against floating profit evaporation."
+  "new_mandatory_entry_filter": "Require a validated 1-minute order block retest combined with volume delta expansion before execution.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stop once floating profit crosses +$12.00 to lock in wins toward the $15-$30+ target."
 }
