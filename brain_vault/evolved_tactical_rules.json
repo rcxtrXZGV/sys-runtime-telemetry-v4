@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding permitted within 15 minutes of a closed harvest on the same asset class.",
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Zero pyramiding permitted within 15 minutes of a prior stopped-out order on the same instrument; martingale and revenge-entry scaling are strictly locked out.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory ATR volatility envelope check ensuring stop-loss is placed outside the 3-period 1-minute high-low range.",
-  "profit_harvest_threshold": "Initiate trailing profit lock when unrealized gains reach +$15.00 to prevent evaporation."
+  "new_mandatory_entry_filter": "Require confirmed volume expansion and order-book imbalance delta exceeding +1.5 standard deviations from the 20-period mean before order dispatch.",
+  "profit_harvest_threshold": "Trigger trailing micro-harvest locks once floating profit crosses +$12.00 to guarantee net positive retention and prevent target evaporation."
 }
