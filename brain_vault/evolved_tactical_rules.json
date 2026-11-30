@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit consecutive entries in the same direction within a 15-minute window if previous trades are hovering near breakeven or minor drawdown to prevent cascading exposure.",
+  "pyramiding_rule": "Strict prohibition against opening consecutive identical direction trades within a 5-pip range (no averaging down or compounding losing clusters).",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory ATR-based volatility filter and order-book depth check; zero entries allowed during high-impact spread-widening windows or when distance to hard stop-loss exceeds $5.00 equivalent in asset terms.",
-  "profit_harvest_threshold": "Aggressively trigger trailing profit locks and scale out partials the moment floating profit hits +$12.00 to protect gains from evaporating."
+  "new_mandatory_entry_filter": "Multi-timeframe ATR volatility expansion check combined with an absolute block on entries 15 minutes before and after major macroeconomic data releases.",
+  "profit_harvest_threshold": "Immediate partial or full trail lock-in once floating profit hits +$15.00 to prevent vaporization."
 }
