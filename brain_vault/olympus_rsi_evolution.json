@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-30T12:22:36.336906+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Repeated entry clustering in XAUUSD during tight consolidation windows, triggering immediate stop-outs from localized micro-wicks before trend expansion.",
-        "risk_asymmetry_flaw": "Loss cluster across XAUUSD ($3.03, $3.23) wiped out a significant percentage of the single win profit due to static stop placement within market noise rather than volatility-adjusted bands.",
-        "market_regime_mismatch": "Entering breakout orders during low-liquidity Asian session opens where mean-reversion whipsaws override directional continuation models."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding to losing positions; subsequent entries on the same asset are blocked until the initial ticket achieves a minimum +$10 floating profit.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "ATR(14) expansion threshold must exceed 1.5x the 20-period moving average of ATR, and order execution is locked out during the first 15 minutes of session opens.",
-        "profit_harvest_threshold": "Initiate trailing profit locks at +$12.00, executing full scale-out or sentinel harvest between +$15.00 and +$30.00."
-      },
-      "synthesis_directive": "Enforce absolute volatility-gated entry filters and hard-cap maximum drawdown at $5.00 per trade while ensuring asymmetric extension to $25.00+."
-    },
-    {
       "evolution_timestamp": "2026-11-30T12:24:24.914660+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Consecutive rapid short-interval entries in XAUUSD during tight low-liquidity ranges, causing compounding stop-loss hits totaling -$6.37.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Aggressively scale out 50% of volume at +$10.00 and lock trailing stops to break-even to protect against floating profit evaporation."
       },
       "synthesis_directive": "Enforce a hard maximum dollar loss cap of $5.00 on all instruments with mandatory partial profit harvesting at +$10.00 to guarantee risk-asymmetry compliance."
+    },
+    {
+      "evolution_timestamp": "2026-11-30T13:44:45.658612+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Uncontrolled slippage and runaway trend extension during Asian-to-London session transitions in XAUUSD caused a catastrophic -$11.18 breach, while aggressive retries (tickets 1713688592, 1713710353) suffered from tight structural stop-losses sitting squarely inside normal high-frequency market noise wicks.",
+        "risk_asymmetry_flaw": "Stop-losses and profit harvests failed to maintain the required 4:1 reward-to-risk ratio; a massive -$11.18 loss completely eclipsed the typical small win distribution, violating hard risk boundaries.",
+        "market_regime_mismatch": "The trading engine attempted counter-trend scaling and premature 'SENTINEL_PEAK_HARVEST' exits during high-volatility directional expansion regimes, leading to chopped accounts and severe downside tail risk."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of scaling into losing positions or opening consecutive trades within 5 minutes of a stopped-out order on the same asset.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require multi-timeframe ATR expansion confirmation and a zero-cross on the primary momentum oscillator before order execution to avoid high-impact liquidity wicks.",
+        "profit_harvest_threshold": "Initiate partial trailing stops and take-profit scaling immediately when floating profit hits +$15.00 to guarantee asymmetric $15-$30+ outcomes."
+      },
+      "synthesis_directive": "Enforce a hard maximum risk ceiling of $5.00 per trade while utilizing dynamic ATR trailing triggers to lock in asymmetric wins between $15.00 and $30.00."
     }
   ]
 }
