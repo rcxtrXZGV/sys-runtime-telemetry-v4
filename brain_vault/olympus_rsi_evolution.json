@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-29T15:25:48.471079+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Tight structural stop placement on XAUUSD combined with premature sentinel triggers on BTCUSD choked out macro trend development before asymmetric reward profiles could materialize.",
-        "risk_asymmetry_flaw": "Losses (-$1.53 total across 2 trades) exceeded the single win (+$1.40), completely violating the asymmetric $4-$6 risk to $15-$30+ reward mathematical mandate.",
-        "market_regime_mismatch": "Executing trades into high-noise localized liquidity pools without volatility-adjusted buffer zones, causing micro-wicks to trigger stops instantly."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against adding to losing or flat positions; pyramiding is authorized only after price action proves a minimum 2R continuation move in favor of the primary trend.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Mandatory ATR-based volatility envelope filter; no order execution permitted unless the entry price sits outside the immediate 15-minute high-frequency noise band.",
-        "profit_harvest_threshold": "Initiate trailing stop protection as soon as floating profit reaches +$5.00, allowing runners to stretch unhindered toward the $15.00-$30.00 target window."
-      },
-      "synthesis_directive": "Enforce strict volatility-adjusted stop-loss buffers and refuse all low-magnitude profit harvesting to guarantee the $4-$6 loss versus $15-$30+ win structural asymmetry."
-    },
-    {
       "evolution_timestamp": "2026-11-29T15:27:25.616698+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "XAUUSD stop-loss placed too tight against market micro-noise (0.12 pts) leading to premature invalidation, while BTCUSD suffered from early tactical panic-exit via Sentinel Peak Harvest rather than allowing trend expansion.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing stops once open profit crosses +$12.00, securing minimum +$8.00 to guarantee the $15-$30+ win target asymmetric payout profile."
       },
       "synthesis_directive": "Enforce a mandatory 15-minute cooldown freeze after any stop-loss event and strictly cap maximum allowable risk to $5.00 per trade."
+    },
+    {
+      "evolution_timestamp": "2026-11-30T08:45:31.057903+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Immediate consecutive re-entries (revenge scalping) in XAUUSD within minutes of stops being hit, combined with a tight stop-loss placement directly in the noise band of institutional liquidity sweeps.",
+        "risk_asymmetry_flaw": "Losses clustered tightly around negative $3.03 to -$3.23 while operating on the same structural size as the singular +$22.08 win, showing failure to scale out or protect floating gains prior to structural reversals.",
+        "market_regime_mismatch": "Executing micro-scalps during Asian session low-liquidity transition hours where high-frequency spread widenings and erratic wicks trigger fixed stop-loss parameters prematurely."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 4.5,
+        "pyramiding_rule": "Zero pyramiding permitted within 15 minutes of a prior stopped order on the same asset symbol.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Mandatory volume delta confirmation and 5-minute EMA slope alignment before market execution, strictly prohibiting counter-trend limit entries.",
+        "profit_harvest_threshold": "Secure 50% of position size automatically once unrealized profit hits +$10.00 to guarantee a net positive session."
+      },
+      "synthesis_directive": "Enforce a mandatory 30-minute cooldown and structural volume filter on XAUUSD to completely eliminate consecutive stop-loss clustering during low-liquidity windows."
     }
   ]
 }

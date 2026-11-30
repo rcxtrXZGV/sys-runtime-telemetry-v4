@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing XAUUSD positions; require a minimum +$10 unrealized profit on the foundational lot and a confirmed 15-minute structural break before scaling in.",
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Zero pyramiding permitted within 15 minutes of a prior stopped order on the same asset symbol.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero new entries permitted within 15 minutes of a prior stopped-out order on the same symbol to eliminate revenge-trading whipsaw cascades.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stops once open profit crosses +$12.00, securing minimum +$8.00 to guarantee the $15-$30+ win target asymmetric payout profile."
+  "new_mandatory_entry_filter": "Mandatory volume delta confirmation and 5-minute EMA slope alignment before market execution, strictly prohibiting counter-trend limit entries.",
+  "profit_harvest_threshold": "Secure 50% of position size automatically once unrealized profit hits +$10.00 to guarantee a net positive session."
 }
