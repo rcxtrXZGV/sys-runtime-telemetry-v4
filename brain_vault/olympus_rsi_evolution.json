@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-29T14:13:43.861147+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Stops were prematurely hunted by high-frequency liquidity sweeps on XAUUSD and premature profit harvesting on BTCUSD trapped the system before asymmetric expansion.",
-        "risk_asymmetry_flaw": "Losses (-$1.53 across 2 deals) outpaced the single win (+$1.40) due to micro-stops placed within natural market noise bands without accounting for spread and commission drag.",
-        "market_regime_mismatch": "Executing fixed-pip stops during high-volatility micro-consolidations where range expansion wick-checks prior to directional continuation."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly forbid adding to positions until initial order achieves at least 2.5x the dollar risk distance in un-drawn floating profit.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a validated multi-timeframe liquidity sweep confirmation candle before entry execution to bypass high-impact wick zones.",
-        "profit_harvest_threshold": "Scale out 50% of position at $8.00 floating profit and trail remainder to secure $15-$30 asymmetric runs."
-      },
-      "synthesis_directive": "Enforce strict volatility-adjusted stop placements outside localized liquidity pockets while forcing winners to run past the $15-$30 target threshold."
-    },
-    {
       "evolution_timestamp": "2026-11-29T14:18:35.778946+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Premature profit truncation on wins (+$1.40) combined with tight stop-out triggers on volatile momentum wicks in XAUUSD and BTCUSD.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Scale out 50% of position at +$15.00, trail remaining position with an aggressive parabolic SAR to capture target runs up to +$30.00."
       },
       "synthesis_directive": "Enforce strict volatility filters to ban Asian session XAUUSD noise trades, cap maximum dollar loss strictly at $5.00, and aggressively harvest floating profits at $15.00+."
+    },
+    {
+      "evolution_timestamp": "2026-11-30T08:16:27.724584+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Consecutive rapid short-stop triggers on XAUUSD during low-liquidity session rollover (01:00-03:30 UTC), where tight manual-like stops ($3.03 and $3.23) were continuously swept by standard market microstructure noise before the directional thesis could play out.",
+        "risk_asymmetry_flaw": "Stop-losses were set too tight relative to XAUUSD's immediate tick volatility at that hour, resulting in a cluster of small-to-medium losses that ate into the singular large win (+22.08), while BTCUSD suffered from premature peak harvest on a minor fluctuation (-0.84).",
+        "market_regime_mismatch": "Executing breakout/scalp entries during early Asian session thin liquidity on Gold without accounting for wide spread widening and immediate mean-reversion wicks."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly forbid adding to positions in the same direction within 10 minutes of a stopped-out order on the same asset; no averaging down into falling knives.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Zero new orders permitted during the 23:00 to 02:00 UTC rollover window unless volume exceeds 3x the 20-period moving average of volume.",
+        "profit_harvest_threshold": "Initiate trailing stops once floating profit hits +$10.00 and execute hard exit via SENTINEL_PEAK_HARVEST if momentum stalls for 2 consecutive bars."
+      },
+      "synthesis_directive": "Enforce a strict 2-hour liquidity blackout window around session rollovers and widen initial XAUUSD structural stop-losses to a minimum of $4.50 to prevent noise hunting."
     }
   ]
 }
