@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-29T16:50:26.817619+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "XAUUSD entry placed too close to liquidity clusters resulting in immediate micro-stop hunting at 3654.00, while BTCUSD suffered premature exit execution via SENTINEL_PEAK_HARVEST before a valid asymmetric swing could develop.",
-        "risk_asymmetry_flaw": "Losses (-$0.69 and -$0.84) approached or exceeded the small win magnitude (+$1.40), violating the strict $4-$6 loss to $15-$30+ win distribution model.",
-        "market_regime_mismatch": "High-frequency volatility wicks during session transitions triggered tight trailing stops prematurely before macro trend propagation."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition on adding to losing positions; new lots authorized only after existing position achieves +$10.00 floating profit and structural break of structure.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a minimum 15-minute ATR volatility confirmation and zero high-impact macroeconomic news releases within a +/- 30 minute window before order authorization.",
-        "profit_harvest_threshold": "Scale out 50% at +$10.00 and trail remaining position aggressively to capture asymmetric $15-$30+ runs."
-      },
-      "synthesis_directive": "Enforce wider structural stops bounded under $5.00 while expanding profit targets to guarantee a minimum 3:1 asymmetric payoff ratio on every execution."
-    },
-    {
       "evolution_timestamp": "2026-11-29T16:52:03.506511+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Stops placed too tightly relative to local noise in XAUUSD resulting in premature termination, combined with premature exits in BTCUSD during high volatility wicks.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate trailing stops and scale out 50% of volume once open profit reaches +$15.00, letting the remainder run to +$30.00+"
       },
       "synthesis_directive": "Enforce strict anti-pyramiding cooldowns after stop hits and widen structural stop placements to survive micro-session noise wicks while locking in wins at +$15.00."
+    },
+    {
+      "evolution_timestamp": "2026-11-30T09:09:58.727670+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Tight stop-losses placed inside local high-frequency market noise and overlapping structural wicks during early Asian session thin liquidity on XAUUSD, resulting in consecutive stop-outs (-$3.03, -$3.23) followed immediately by high-magnitude directional expansion.",
+        "risk_asymmetry_flaw": "Stop-losses were positioned too close to entry price relative to market volatility, causing premature exits before asymmetric $15-$30+ runners could materialize, skewing the risk-reward ratio negatively on XAUUSD losing streaks.",
+        "market_regime_mismatch": "Executing breakout and trend entries during low-liquidity rollover and structural consolidation bands without confirming momentum expansion filters, causing whipsaws."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding positions within 15 minutes of a prior stop-out or during sub-ATR consolidation bands.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require Volume Delta confirmation and ATR expansion exceeding 1.2x the 14-period average prior to order placement on all XAUUSD and Crypto instruments.",
+        "profit_harvest_threshold": "Initiate aggressive trailing stop activation once unrealized profit hits +$12.00 to protect gains from evaporating before reaching the $15-$30 target band."
+      },
+      "synthesis_directive": "Enforce wider structural stop-losses combined with strict ATR expansion filters to eliminate low-liquidity whipsaws while allowing winning asymmetric runs to scale."
     }
   ]
 }
