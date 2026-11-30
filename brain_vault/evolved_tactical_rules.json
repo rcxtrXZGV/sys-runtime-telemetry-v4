@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of consecutive short-interval entry clustering on XAUUSD; require a minimum 15-minute cool-down and confirmed structural market shift before re-engaging.",
+  "pyramiding_rule": "Strict prohibition against adding to losing positions; zero pyramiding permitted unless the initial position is already at +1R floating profit with stop-loss locked at breakeven.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Multi-timeframe ATR volatility envelope validation plus zero high-impact macroeconomic event windows within +/- 30 minutes of order execution.",
-  "profit_harvest_threshold": "Instant partial profit lock at +$10.00 with trailing stop activation to ensure floating gains never revert to negative territory."
+  "new_mandatory_entry_filter": "Mandatory ATR volatility expansion filter and zero-trade window 15 minutes before and after high-impact macro news releases.",
+  "profit_harvest_threshold": "Scale out 50% of position at +$10.00 floating profit and trail remaining half with a tight 1.5 ATR trailing stop to lock in gains."
 }
