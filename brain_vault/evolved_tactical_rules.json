@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to any losing position or opening sequential positions within 5 pips/dollars of a recent stop-out on the same asset.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require confirmation of a 3-tick volume imbalance and a completed micro-structure liquidity sweep before any order execution.",
-  "profit_harvest_threshold": "Initiate partial profit scaling at +$10 and enforce hard trailing stops once floating profit exceeds +$15 to guarantee the $15-$30+ asymmetric win profile."
+  "pyramiding_rule": "Zero pyramiding permitted within 15 minutes of a prior stopped-out order on the same asset.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "ATR(14) must exceed 1.5 times the 50-period average before opening any XAUUSD position during Asian hours.",
+  "profit_harvest_threshold": "Scale out 50% of position at +$15.00 and lock remaining with a trailing stop at break-even plus commission."
 }

@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-29T16:19:35.116156+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Execution timing during high-volatility wicks and premature structural exit in BTCUSD causing truncation of asymmetric profit run.",
-        "risk_asymmetry_flaw": "Losses (-$0.84 and -$0.69) exceeded the average win magnitude (+$1.40) relative to volume constraints, failing the $15-$30 target ratio.",
-        "market_regime_mismatch": "XAUUSD stop-loss placed too tight against local micro-noise liquidity clusters, resulting in immediate stop-hunting before trend realization."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of adding to positions during high-frequency liquidity sweeps; scale-in only permitted after confirmation of 3-candle momentum continuation.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Mandatory ATR-based volatility filter ensuring stop-loss distance exceeds 1.5x local noise band while respecting the absolute $5 dollar risk cap.",
-        "profit_harvest_threshold": "Initiate trailing stops and partial scale-outs once floating profit surpasses +$4.00, forcing the remaining allocation to run toward the +$15-$30 bracket."
-      },
-      "synthesis_directive": "Enforce strict asymmetry by capping risk at $5.00 while expanding profit targets and locking out entries during high-impact micro-wicks."
-    },
-    {
       "evolution_timestamp": "2026-11-29T16:26:30.698011+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Stops placed too tight during high volatility (XAUUSD ticket 1712539926) and premature breakout exhaustion exits failing to capture asymmetric upside (BTCUSD ticket 1712949401).",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate partial profit scaling at +$10 and enforce hard trailing stops once floating profit exceeds +$15 to guarantee the $15-$30+ asymmetric win profile."
       },
       "synthesis_directive": "Enforce a mandatory cooldown window and wider structural volatility-based stop-losses on XAUUSD to completely eliminate consecutive micro-stop-outs."
+    },
+    {
+      "evolution_timestamp": "2026-11-30T08:56:59.144194+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Sequential entries during low-liquidity Asian session hours (01:30-03:30) on XAUUSD caused immediate stop-loss hits due to tight micro-wicks against the position.",
+        "risk_asymmetry_flaw": "Consecutive XAUUSD losses (-$3.03 and -$3.23) nearly wiped out the benefit of the sole winning trade, failing to adhere to the $4-$6 loss cap versus $15-$30+ win target constraint.",
+        "market_regime_mismatch": "Entering trending continuation orders directly into mean-reverting tight rangechop without volatility filters."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Zero pyramiding permitted within 15 minutes of a prior stopped-out order on the same asset.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "ATR(14) must exceed 1.5 times the 50-period average before opening any XAUUSD position during Asian hours.",
+        "profit_harvest_threshold": "Scale out 50% of position at +$15.00 and lock remaining with a trailing stop at break-even plus commission."
+      },
+      "synthesis_directive": "Enforce strict volatility filters during Asian sessions and instantly halt execution after two consecutive losses on XAUUSD."
     }
   ]
 }
