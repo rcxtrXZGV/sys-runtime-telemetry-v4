@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against re-entering the same asset within 15 minutes of a stopped-out trade to prevent cascading revenge losses.",
+  "pyramiding_rule": "Strictly prohibit adding to losing XAUUSD or BTCUSD positions; pyramiding is authorized only after the primary trade achieves +$10.00 floating profit and locks breakeven.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require order book imbalance confirmation and ATR-based volatility expansion filters before firing any micro-lot order.",
-  "profit_harvest_threshold": "Initiate trailing profit locks at +$10.00 and full structural liquidation at +$25.00 to guarantee asymmetric win-to-loss ratios."
+  "new_mandatory_entry_filter": "Require an ATR(14) volatility expansion filter and zero high-impact news candle overlap within a 15-minute window prior to order execution.",
+  "profit_harvest_threshold": "Aggressively trigger partial profit harvests at +$15.00 and trail remaining volume using a tight parabolic SAR until exhaustion."
 }
