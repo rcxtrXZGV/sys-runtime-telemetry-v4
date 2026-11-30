@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-29T15:05:18.245548+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "XAUUSD stop loss hit due to premature micro-scalping placement (sl 3654.00) while BTCUSD suffered from premature sentiment exhaustion close under 'SENTINEL_PEAK_HARVEST' before asymmetric expansion could occur.",
-        "risk_asymmetry_flaw": "Win-to-loss dollar ratio is inverted; losses (-$1.53) outweighed the single win (+$1.40) due to constrained profit running and rigid structural stop placements that lacked volatility buffer.",
-        "market_regime_mismatch": "Entering high-frequency noise bands without accounting for institutional spread/commission drags (-$0.04 per trade) which eat heavily into micro-volume (0.01 lot) edges."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly forbid adding to positions until price clears a 2R structural threshold; zero averaging down into falling knives.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a validated 15-minute structural liquidity sweep and ATR expansion filter before any order execution is authorized.",
-        "profit_harvest_threshold": "Initiate trailing stop protection at +$4.00 profit and allow winners to run toward the +$15.00 to +$30.00 asymmetric target."
-      },
-      "synthesis_directive": "Enforce strict asymmetry by widening profit targets to $15-$30 while capping max risk at $5, eliminating micro-harvesting on volatile wicks."
-    },
-    {
       "evolution_timestamp": "2026-11-29T15:06:49.756212+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "XAUUSD entry was clipped by a tight micro stop-loss (0.12 pts away), while BTCUSD suffered premature hard-harvest closure before full asymmetry could materialize due to a rigid sentinel peak trigger.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Scale out 50% of position at +$10.00 and trail remaining position with an institutional volatility stop to secure +$15.00 to +$30.00 runs."
       },
       "synthesis_directive": "Enforce strict session-based volatility filters on XAUUSD to eliminate tight-stop micro-whipsaws and ensure risk per trade never breaches the $4-$6 institutional ceiling."
+    },
+    {
+      "evolution_timestamp": "2026-11-30T08:27:39.270701+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Tight stop-losses placed inside high-frequency institutional liquidity sweeps during early Asian session XAUUSD openings, causing consecutive mechanical tick-outs before the primary trend continuation.",
+        "risk_asymmetry_flaw": "Multiple entries clustered within a narrow price range (-$3.03, -$3.23) without proper volatility buffer spacing, resulting in compounded slippage and commission drag that outweighed individual sizing metrics.",
+        "market_regime_mismatch": "Executing mean-reversion and tight scalar stop orders during low-liquidity session crossovers where wide spreads and institutional algorithmic hunting triggers micro-stop clusters."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding to losing positions; subsequent entries on XAUUSD require a minimum 3.0 ATR distance from previous entry and absolute structural confirmation.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Mandatory order block validation using 5-minute volume delta confirmation, bypassing all entries during sub-threshold liquidity windows.",
+        "profit_harvest_threshold": "Initiate trailing profit locks at +$12.00 with aggressive step-locking to secure asymmetric +$15 to +$30 runs."
+      },
+      "synthesis_directive": "Enforce strict spatial separation between consecutive XAUUSD entries and mandate volume-weighted structural stop buffers to eliminate micro-stop hunting."
     }
   ]
 }

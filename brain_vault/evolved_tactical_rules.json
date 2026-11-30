@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of adding to positions within 30 minutes of a prior stop-out or during sub-ATR volatility compression regimes.",
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; subsequent entries on XAUUSD require a minimum 3.0 ATR distance from previous entry and absolute structural confirmation.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory ATR expansion factor > 1.2 and volume profile delta confirmation prior to order execution to avoid low-liquidity wick traps.",
-  "profit_harvest_threshold": "Scale out 50% of position at +$10.00 and trail remaining position with an institutional volatility stop to secure +$15.00 to +$30.00 runs."
+  "new_mandatory_entry_filter": "Mandatory order block validation using 5-minute volume delta confirmation, bypassing all entries during sub-threshold liquidity windows.",
+  "profit_harvest_threshold": "Initiate trailing profit locks at +$12.00 with aggressive step-locking to secure asymmetric +$15 to +$30 runs."
 }
