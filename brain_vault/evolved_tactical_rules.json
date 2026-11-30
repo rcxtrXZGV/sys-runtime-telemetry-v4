@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions during high-impact expansion candles or when floating unrealized loss exceeds 1.5 ATR.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require multi-timeframe order book imbalance confirmation and a minimum 3-point buffer from key liquidity nodes prior to execution.",
-  "profit_harvest_threshold": "Aggressively secure profits via trailing activation at +$12.00 to prevent positive runs from evaporating into negative territory."
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; zero pyramiding until initial trade achieves +$10.00 floating profit.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require volumetric delta confirmation and Bollinger band extremity break before opening any XAUUSD order.",
+  "profit_harvest_threshold": "Instantly lock in 50% of floating profits when a position crosses +$15.00, trailing the remainder tightly."
 }
