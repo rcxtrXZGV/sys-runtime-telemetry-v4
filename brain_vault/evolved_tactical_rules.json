@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Absolute ban on adding positions into descending or ascending micro-wicks; require confirmation of order book imbalance stability before any scale-in.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandatory zero-spread momentum divergence check combined with an ATR-based volatility filter prior to ticket execution.",
-  "profit_harvest_threshold": "Aggressive trailing lock-in triggered at +$12.00 to guarantee asymmetric retention before macro reversion events."
+  "pyramiding_rule": "Strictly prohibit adding to losing positions or pyramiding into high-velocity volatility wicks; only scale in upon confirmed structural consolidation breaks.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require volatility-adjusted ATR contraction confirmation and zero high-impact news windows within 15 minutes before order dispatch.",
+  "profit_harvest_threshold": "Instantly initiate trailing lock-in protocols when floating profits cross +$15.00 to prevent erosion down to micro-wins."
 }
