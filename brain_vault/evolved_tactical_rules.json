@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of adding to positions once floating profit drops below +$5.00 or during active trend reversals.",
+  "pyramiding_rule": "Strict prohibition against adding to positions when open profit on the lead ticket is below +$10.00; zero tolerance for scaling into falling knives.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero entry authorized within 15 minutes of high-impact macroeconomic prints or without a confirmed 3-bar multi-timeframe directional closure.",
-  "profit_harvest_threshold": "Instantly lock in profit via TRAIL_STOP when unrealized gains cross +$15.00 to prevent re-entry into drawdown."
+  "new_mandatory_entry_filter": "Volume-weighted order flow confirmation combined with a 5-period exponential moving average slope check to eliminate noise wicks prior to execution.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stop compression once floating profit crosses +$12.00 to guarantee minimum +$4.00 net capture and prevent evaporation."
 }
