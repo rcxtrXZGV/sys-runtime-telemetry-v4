@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of consecutive scaling into XAUUSD within a 10-minute window unless the primary trade has achieved a minimum +$10.00 floating profit and moved stop-loss to breakeven.",
+  "pyramiding_rule": "Strict prohibition against adding to losing positions; mandatory 15-minute cooldown and structural break confirmation before any subsequent entry on the same symbol.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandatory ATR(14) expansion filter: Entry is blocked if current candle range exceeds 2.5x the 14-period average true range, preventing chase-entries on high-impact wicks.",
-  "profit_harvest_threshold": "Aggressively trigger trailing stops or scale out 50% of volume once open profit reaches +$15.00 to prevent profit evaporation seen in past sessions."
+  "new_mandatory_entry_filter": "ATR-based volatility expansion check and zero open positions on the same asset class within a 15-minute rolling window.",
+  "profit_harvest_threshold": "Lock in partials dynamically at +$10.00 and enforce trailing stops once floating profit crosses +$15.00 to protect against evaporation."
 }

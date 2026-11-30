@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-30T10:54:43.930322+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Rapid-fire consecutive entries on XAUUSD during tight range volatility resulted in consecutive stop-loss triggers (-$3.03 and -$3.23) due to stop placements sitting directly inside institutional noise wicks.",
-        "risk_asymmetry_flaw": "Stop-losses were positioned too close to market execution price during high-frequency micro-pullbacks without adequate confirmation filters, causing cluster exits before the macro trend manifested.",
-        "market_regime_mismatch": "Executing consecutive counter-trend or late breakout orders in low-liquidity transition sessions (early Asian hours) where erratic pip-hunting wicks invalidate tight structural stops."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding to losing positions; multi-entry sequences on the same asset must be separated by a minimum of 15 minutes and require a verified 1R profit cushion on the primary tranche.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Zero-entry cooldown period of 10 minutes following any stopped-out order on the same symbol to eliminate revenge trading and erratic wick traps.",
-        "profit_harvest_threshold": "Initiate aggressive trailing stop-lock or partial scale-out once floating profits reach +$15.00 to guarantee absolute retention of asymmetric gains."
-      },
-      "synthesis_directive": "Enforce a mandatory 10-minute cooldown and structural volatility filter after every stopped-out trade to completely eliminate consecutive cluster losses on XAUUSD."
-    },
-    {
       "evolution_timestamp": "2026-11-30T10:56:26.165259+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Tight manual stop-losses placed too close to market noise on XAUUSD combined with consecutive reentry attempts (pyramiding/averaging down) into an expanding spread and volatile Asian session reversal wicks.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Aggressively trigger trailing stops or scale out 50% of volume once open profit reaches +$15.00 to prevent profit evaporation seen in past sessions."
       },
       "synthesis_directive": "Enforce a mandatory 15-minute cooldown and ATR volatility ceiling between consecutive XAUUSD order executions to eliminate clustered stop-out cascades."
+    },
+    {
+      "evolution_timestamp": "2026-11-30T12:14:11.926386+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Rapid-fire consecutive entries (averaging down/pyramiding into a tight range on XAUUSD) triggered multiple compounding stop-loss hits during local noise wicks.",
+        "risk_asymmetry_flaw": "Loss cluster in XAUUSD (-$3.03, -$3.23) wiped out a significant fraction of the single win (+ $22.08) because multiple correlated micro-lots were opened within minutes of each other without a volatility cooldown period.",
+        "market_regime_mismatch": "Entering high-frequency counter-trend orders during low-liquidity Asian session openings where wider spread and tight stop placements create high stop-hunt vulnerability."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against adding to losing positions; mandatory 15-minute cooldown and structural break confirmation before any subsequent entry on the same symbol.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "ATR-based volatility expansion check and zero open positions on the same asset class within a 15-minute rolling window.",
+        "profit_harvest_threshold": "Lock in partials dynamically at +$10.00 and enforce trailing stops once floating profit crosses +$15.00 to protect against evaporation."
+      },
+      "synthesis_directive": "Enforce a mandatory 15-minute symbol cooldown between consecutive trades to prevent cluster-stop losses in XAUUSD."
     }
   ]
 }
