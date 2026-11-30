@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions or opening new positions within 15 minutes and 50 pips of a recent stopped-out ticket on the same asset.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a minimum Average True Range (ATR 14) threshold of $2.50 on XAUUSD and 1.5% on BTCUSD before order authorization to avoid low-volatility chop zones.",
-  "profit_harvest_threshold": "Aggressively lock in partials at +$10.00 and trail stops to break-even plus commission to guarantee asymmetrical $15-$30+ runners."
+  "pyramiding_rule": "Strictly prohibit adding to losing positions or placing new orders within 10 minutes of a stopped-out trade on the same asset.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Mandate a 5-minute EMA slope alignment and an ATR volatility filter to bypass low-liquidity whipsaws before order execution.",
+  "profit_harvest_threshold": "Secure partials or trigger trailing stops aggressively once floating profit hits +$10.00 to protect against evaporation."
 }
