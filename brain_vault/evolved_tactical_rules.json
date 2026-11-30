@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of averaging or pyramiding into losing positions within 15 minutes of a prior stopped order on the same instrument.",
+  "pyramiding_rule": "Strict prohibition on sequential averaging or re-entering within 5 minutes of a stop-out in the same directional bias.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Order execution requires multi-timeframe ATR volatility contraction confirmation and a zero-spread liquidity buffer to avoid high-impact micro-wicks.",
-  "profit_harvest_threshold": "Instantly initiate trailing lock when floating profit exceeds +$10.00, forcing execution of SENTINEL_PEAK_HARVEST before retracements erode gains."
+  "new_mandatory_entry_filter": "Require mandatory multi-timeframe volume-weighted momentum alignment and spread-adjusted ATR buffer before any order execution.",
+  "profit_harvest_threshold": "Aggressively lock in trailing profits via Sentinel Peak Harvest once unrealized gains exceed +$12.00 to prevent profit evaporation."
 }
