@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-30T12:25:58.541699+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Tight, reactive stop-losses on sequential XAUUSD entries triggered by standard market noise and spread widening during low-liquidity session rollovers.",
-        "risk_asymmetry_flaw": "Entering multiple consecutive positions in rapid succession without sufficient dispersion allowed localized volatility to cluster and sweep multiple stops.",
-        "market_regime_mismatch": "Attempting directional continuations in XAUUSD during a range-bound, whip-saw session characterized by high-frequency liquidity grabs."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.5,
-        "pyramiding_rule": "Strictly prohibit adding to losing or flat positions within 10 minutes of a previous stop-out; enforce a minimum 3R profit cushion on the primary tranche before any scale-in.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a validated multi-timeframe liquidity sweep confirmation and an absolute spread filter below 25 points prior to any order execution.",
-        "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in once open trades reach +$12.00 to guarantee the $15-$30+ asymmetry target."
-      },
-      "synthesis_directive": "Enforce strict time and price dispersion between sequential XAUUSD entries to prevent cluster stop-outs while strictly capping single-trade losses under $5."
-    },
-    {
       "evolution_timestamp": "2026-11-30T12:27:32.282575+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Consecutive rapid entries into high-volatility XAUUSD micro-pullbacks resulted in cascading stop-loss hits during tight mean-reversion chop.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Instant partial or full trail lock once floating profit exceeds +$15.00 to prevent evaporation back to negative zones."
       },
       "synthesis_directive": "Enforce a strict hard cap of $5.00 max loss per trade and immediate trailing profit locking above +$15.00 to preserve structural expectancy."
+    },
+    {
+      "evolution_timestamp": "2026-11-30T13:47:47.386399+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Uncapped drawdown slippage on XAUUSD during low-liquidity rollover and structural volatility breakouts, notably evidenced by Ticket 1715071690 producing an unacceptable -$11.18 loss that violated the strict $4-$6 risk containment boundary.",
+        "risk_asymmetry_flaw": "Stop-loss mechanisms failed to execute tightly within micro-structures, leading to wide manual or lagging automated exits that dwarfed the target $4-$6 loss limit, despite individual wins reaching +$22.08.",
+        "market_regime_mismatch": "System entered consecutive counter-trend and scalping positions during high-noise Asian session retests in XAUUSD without accounting for immediate liquidity sweeps and spread widening."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit consecutive entries in the same direction within a 15-minute window if previous trades are hovering near breakeven or minor drawdown to prevent cascading exposure.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Mandatory ATR-based volatility filter and order-book depth check; zero entries allowed during high-impact spread-widening windows or when distance to hard stop-loss exceeds $5.00 equivalent in asset terms.",
+        "profit_harvest_threshold": "Aggressively trigger trailing profit locks and scale out partials the moment floating profit hits +$12.00 to protect gains from evaporating."
+      },
+      "synthesis_directive": "Enforce an absolute hard stop-loss cap of $5.00 across all assets with immediate aggressive profit-taking at +$12.00 to preserve systemic edge and eliminate outlier tail losses."
     }
   ]
 }

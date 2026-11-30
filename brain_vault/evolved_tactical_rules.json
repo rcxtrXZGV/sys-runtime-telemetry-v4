@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding allowed within 30 minutes of a prior stopped order; absolute ban on averaging down into falling XAUUSD knives.",
+  "pyramiding_rule": "Strictly prohibit consecutive entries in the same direction within a 15-minute window if previous trades are hovering near breakeven or minor drawdown to prevent cascading exposure.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Volume and ATR expansion filter must confirm trend momentum prior to entry, blocking low-liquidity micro-consolidation break-ins.",
-  "profit_harvest_threshold": "Instant partial or full trail lock once floating profit exceeds +$15.00 to prevent evaporation back to negative zones."
+  "new_mandatory_entry_filter": "Mandatory ATR-based volatility filter and order-book depth check; zero entries allowed during high-impact spread-widening windows or when distance to hard stop-loss exceeds $5.00 equivalent in asset terms.",
+  "profit_harvest_threshold": "Aggressively trigger trailing profit locks and scale out partials the moment floating profit hits +$12.00 to protect gains from evaporating."
 }
