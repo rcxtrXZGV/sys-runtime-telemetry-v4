@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Absolute ban on entering new positions within 15 minutes of a prior stopped-out order on the same instrument; no scaling into falling knives.",
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; pyramiding is limited to green positions exceeding +$15.00 profit with trailing stops locked at breakeven.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require confirmed volume expansion and order-flow imbalance outside of spread widening windows before any order placement.",
-  "profit_harvest_threshold": "Trigger trailing sentinel harvest immediately when floating profit reaches +$15.00 to lock in asymmetric payouts."
+  "new_mandatory_entry_filter": "Require multi-timeframe volume confirmation and an explicit 14-period ATR buffer away from psychological round numbers prior to order placement.",
+  "profit_harvest_threshold": "Initiate aggressive scale-out and partial profit-locking at +$15.00 to eliminate floating profit evaporation."
 }

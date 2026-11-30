@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-30T12:57:34.119486+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Tight stop-losses placed directly inside the high-frequency market noise band on XAUUSD, coupled with consecutive re-entries (pyramiding into a retracement wick) leading to multiple clustered losses that completely neutralized the single win.",
-        "risk_asymmetry_flaw": "Stop-loss placement allowed individual losses (-$3.03, -$3.23) to approach the maximum allowed risk threshold too quickly, while the win-to-loss dollar ratio degraded due to premature exits on secondary pairs and choppy session execution.",
-        "market_regime_mismatch": "Executing micro-scalping entries during late-night low-liquidity/high-volatility rollover periods in XAUUSD where spreads and micro-wicks aggressively hunt structural stop placements."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.5,
-        "pyramiding_rule": "Strict prohibition against re-entering the exact same price level or scaling into a losing direction within 15 minutes of a stopped-out order.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Mandate a 3-bar ATR volatility expansion confirmation and zero-spread cross-check before opening any XAUUSD or BTCUSD order.",
-        "profit_harvest_threshold": "Initiate aggressive trailing stop activation at +$10.00 floating profit to lock in green runs before structural pullbacks occur."
-      },
-      "synthesis_directive": "Enforce absolute immunity to revenge scaling by banning consecutive re-entries within 15 minutes and hard-capping all XAUUSD risk at $4.50."
-    },
-    {
       "evolution_timestamp": "2026-11-30T12:59:11.705610+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Tight stop-losses placed directly inside high-frequency market noise zones, combined with rapid succession re-entries (revenge scalping) in XAUUSD during low-liquidity session opens.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Trigger trailing sentinel harvest immediately when floating profit reaches +$15.00 to lock in asymmetric payouts."
       },
       "synthesis_directive": "Enforce strict $5.00 maximum hard stop-loss limits per trade and mandate immediate trailing profit grabs at +$15.00 to eliminate outsized tail losses."
+    },
+    {
+      "evolution_timestamp": "2026-11-30T14:30:57.755170+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Uncapped drawdown slippage during volatile XAUUSD structural breaks, evidenced by ticket 1715071690 taking an unmonitored -$11.18 hit while smaller tickets clustered tightly around stop-loss boundaries.",
+        "risk_asymmetry_flaw": "Stop-loss placement in XAUUSD was overlapping local high-frequency liquidity pools, resulting in repeated tight-stop hits (-$3.03, -$3.23) before an outlier tail-risk event breached risk tolerances entirely (-$11.18).",
+        "market_regime_mismatch": "Entering counter-trend liquidity sweeps without enforcing volatility-adjusted ATR bands, causing premature entries into high-noise wicks during early Asian session opens."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding to losing positions; pyramiding is limited to green positions exceeding +$15.00 profit with trailing stops locked at breakeven.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require multi-timeframe volume confirmation and an explicit 14-period ATR buffer away from psychological round numbers prior to order placement.",
+        "profit_harvest_threshold": "Initiate aggressive scale-out and partial profit-locking at +$15.00 to eliminate floating profit evaporation."
+      },
+      "synthesis_directive": "Enforce a hard stop-loss ceiling of $5.00 across all assets and mandate partial profit locking at +$15.00 to protect asymmetric return profiles."
     }
   ]
 }
