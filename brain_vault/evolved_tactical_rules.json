@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit consecutive entries in the exact same micro-price zone within a 10-minute window to avoid compounding losses into consolidation ranges or falling knives.",
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Strictly prohibit adding to losing or flat positions within 15 minutes of a previous stop-out on the same asset.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "No execution permitted during rollover hours (22:00-02:00 UTC) unless confirmed by a multi-timeframe structural volume breakout threshold.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit harvest triggers once floating profit hits +$15.00 to protect gains from evaporating."
+  "new_mandatory_entry_filter": "Require a minimum 3-bar ATR expansion confirmation and zero spread-widening anomalies prior to order execution.",
+  "profit_harvest_threshold": "Trigger scale-out execution when floating profit hits +$15.00 to lock in gains and eliminate round-trip risk."
 }
