@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-30T13:21:18.142677+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Uncapped drawdown extensions on XAUUSD due to lagging breakout confirmations and failure to lock in peak floating profits before sudden mean-reversion wicks.",
-        "risk_asymmetry_flaw": "Loss magnitude on ticket 1715071690 (-$11.18) heavily breached the $4-$6 risk control constraint, eclipsing smaller wins and invalidating the target risk-reward skew.",
-        "market_regime_mismatch": "Entering sequential short/long scalps during high-volatility liquidity sweeps around psychological gold levels without hard structural invalidation boundaries."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of averaging or pyramiding into losing positions within 15 minutes of a prior stopped order on the same instrument.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Order execution requires multi-timeframe ATR volatility contraction confirmation and a zero-spread liquidity buffer to avoid high-impact micro-wicks.",
-        "profit_harvest_threshold": "Instantly initiate trailing lock when floating profit exceeds +$10.00, forcing execution of SENTINEL_PEAK_HARVEST before retracements erode gains."
-      },
-      "synthesis_directive": "Enforce an absolute hard stop-loss ceiling of $5.00 across all assets and mandate immediate profit trailing whenever positions enter double-digit green territory."
-    },
-    {
       "evolution_timestamp": "2026-11-30T13:30:00.000000+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Uncapped drawdown on ticket 1715071690 (-$11.18) due to trailing stop lag during an aggressive trend reversal, combined with consecutive tight-stop scalping entries on XAUUSD that suffered from spread and commission friction.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Aggressively secure 50% of floating profits once a +$15.00 threshold is crossed, trailing the remainder with a tight dynamic structural stop."
       },
       "synthesis_directive": "Enforce a hard absolute dollar cap of -$5.00 on all individual trade stops and scale out immediately when profit reaches +$15.00 to restore mathematical asymmetry."
+    },
+    {
+      "evolution_timestamp": "2026-11-30T14:59:25.773863+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Uncontrolled slippage and high-impact volatility wicks during Asian/Early European session crossovers on XAUUSD, coupled with delayed exit tracking leading to a catastrophic -$11.18 drawdown.",
+        "risk_asymmetry_flaw": "Losses (-$18.39 total across 5 deals, peaking at -$11.18 on a single deal) breached the strict $4-$6 containment threshold, completely neutralizing the profit advantage of the single +$22.08 winner.",
+        "market_regime_mismatch": "Entering tight trailing stop-losses directly inside choppy microstructure noise zones without filtering out high-frequency mean-reversion whipsaws."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against consecutive entries within 10 minutes or 5 dollars of prior losing tickets to eliminate cascading losses into falling/rising knives.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Zero entry authorization during high-spread rollover minutes and absolute requirement for a 3-period ATR volatility expansion confirmation before order execution.",
+        "profit_harvest_threshold": "Instant partial or full scale-out whenever floating profits hit +$15.00 to prevent erosion back into negative territory."
+      },
+      "synthesis_directive": "Enforce a hard maximum risk ceiling of $5.00 per trade with mandatory hard stops and instant profit locks at +$15.00 across all asset classes."
     }
   ]
 }
