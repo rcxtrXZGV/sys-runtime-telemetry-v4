@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding within 15 minutes of a prior stopped-out order on the same asset; require a clean structural break of the 15-minute high before re-entry.",
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Zero pyramiding allowed within 15 minutes of a previous stop-out on the same asset; forbid averaging down or scaling into high-frequency retracement wicks.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandatory ATR volatility filter ensuring spread is less than 15% of the intended stop-loss distance prior to order execution.",
-  "profit_harvest_threshold": "Initiate trailing stop locking at +$10.00 profit and trigger full scale-out (SENTINEL_PEAK_HARVEST) if momentum decelerates by 50% on the 1-minute RSI."
+  "new_mandatory_entry_filter": "Require a 3-bar structural volume and ATR expansion confirmation before entry, completely banning counter-trend scalps during Asian session rollover hours.",
+  "profit_harvest_threshold": "Scale out 50% of position at +$10.00 and trail remaining volume aggressively to secure wins in the $15-$30+ band."
 }
