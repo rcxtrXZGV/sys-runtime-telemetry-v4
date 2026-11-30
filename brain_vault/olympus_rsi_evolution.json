@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-29T15:55:09.094276+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Stops placed too aggressively tight within micro-volatility noise bands, combined with premature sentinels closing trades before asymmetric risk-reward targets were realized.",
-        "risk_asymmetry_flaw": "Inverted risk-reward profile where wins were capped at +$1.40 while losses ranged from -$0.69 to -$0.84, failing to achieve the mandated $15-$30+ win distribution.",
-        "market_regime_mismatch": "Entering high-frequency liquidity sweeps on XAUUSD and BTCUSD without filtering local order book imbalances, resulting in instant stop-hunting hits."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding to losing positions; pyramiding only allowed in the direction of the primary trend after a confirmed 2R local profit cushion is locked.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require multi-timeframe volume profile confirmation and zero high-impact macroeconomic news releases within a 15-minute window prior to execution.",
-        "profit_harvest_threshold": "Scale out 50% of position at +$10.00 and trail the remainder to capture extended runs up to +$30.00."
-      },
-      "synthesis_directive": "Enforce strict risk asymmetry by widening structural stop-losses to a safe $4-$5 band while letting profitable runs expand unimpeded toward $15-$30+."
-    },
-    {
       "evolution_timestamp": "2026-11-29T15:58:46.628347+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Premature exit on BTCUSD via SENTINEL_PEAK_HARVEST triggered a negative realization of -$0.84 during normal volatility wicks, combined with a tight stop-loss violation on XAUUSD that clipped a valid retracement.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Secure trailing profit locks dynamically once floating gain exceeds $15.00 to protect upside windows up to $30.00+."
       },
       "synthesis_directive": "Enforce strict temporal spacing between XAUUSD entries and cap maximum risk drawdown per trade strictly within the $4-$6 window."
+    },
+    {
+      "evolution_timestamp": "2026-11-30T08:53:36.517221+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Sequential entries in XAUUSD during tight session-open volatility wicks caused consecutive tight stop-losses (-$3.03 and -$3.23) to be clipped immediately before a valid directional move occurred.",
+        "risk_asymmetry_flaw": "Loss frequency clustering on XAUUSD counter-trend micro-pullbacks negated the single large win due to rigid stop placements sitting inside normal noise bands.",
+        "market_regime_mismatch": "Executing micro-lots during low-liquidity Asian hour transition phases with fixed sub-dollar stops against high-amplitude gold spikes."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against re-entering the same price level within 15 minutes of a stop-out; no averaging into falling knives or volatile wicks.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Mandatory ATR(14) expansion filter: minimum 1.5x baseline volatility and alignment with 5-minute EMA slope before order execution.",
+        "profit_harvest_threshold": "Scale out 50% of position at +$10.00 and trail remaining with a tight structural volatility stop to protect the $15-$30+ asymmetric payout profile."
+      },
+      "synthesis_directive": "Enforce strict spatial and temporal separation between consecutive entries on XAUUSD, banning rapid-fire re-entries following localized stop-outs."
     }
   ]
 }
