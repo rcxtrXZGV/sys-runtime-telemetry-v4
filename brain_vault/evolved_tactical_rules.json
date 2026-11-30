@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions or consecutive re-entries in XAUUSD within a 15-minute window following a stop-loss event.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a confirmed volume-weighted average price (VWAP) cross and multi-timeframe structural break before initiating any XAUUSD order.",
-  "profit_harvest_threshold": "Aggressively trail and secure profits once floating gains reach $15.00 using a dynamic volatility step-stop."
+  "pyramiding_rule": "Strictly forbid adding to positions in the same direction within 15 minutes of a prior stop-loss event on the same symbol.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require a minimum ATR(14) volatility expansion threshold and zero spread-widening anomalies before order placement.",
+  "profit_harvest_threshold": "Trigger trailing sentinel harvest immediately upon reaching +$15.00 floating profit to lock in asymmetric rewards."
 }
