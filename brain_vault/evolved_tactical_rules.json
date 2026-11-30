@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit consecutive re-entries in the same direction within 15 minutes of a stopped-out order on XAUUSD.",
+  "pyramiding_rule": "Strictly prohibit adding to positions within 15 minutes of a prior stop-out or during flat, low-volume consolidation ranges.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require confirmed volume expansion and order book imbalance exceeding 1.5x rolling 20-period average before executing entries during Asian session hours.",
-  "profit_harvest_threshold": "Aggressively trigger trailing stop activation once floating profit exceeds +$15.00 to guarantee asymmetric $15-$30+ outcomes."
+  "new_mandatory_entry_filter": "Require a confirmed multi-timeframe volume delta breakout or an ATR-adjusted buffer (minimum 1.5x 14-period ATR) beyond structural swing points before order execution.",
+  "profit_harvest_threshold": "Scale out 50% of position size upon hitting +$10.00 floating profit and trail the remaining position with a structural breakeven stop."
 }
