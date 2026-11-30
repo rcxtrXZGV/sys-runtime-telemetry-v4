@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-30T10:48:42.494282+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Consecutive rapid short-stop triggers on XAUUSD during an overlapping liquidity expansion phase, compounding execution drag and fixed-point stop-outs before directional continuity could be established.",
-        "risk_asymmetry_flaw": "Stop-losses were positioned too tightly within immediate localized noise bands ($3.03 and $3.23 losses) while the single winning trade achieved +$22.08, confirming that while the asymmetric profit objective is functional, initial execution placement is susceptible to micro-wicks.",
-        "market_regime_mismatch": "Entering during high-frequency spread expansion windows without accounting for localized order-book imbalances on XAUUSD."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.5,
-        "pyramiding_rule": "Strict prohibition of consecutive averaging or pyramiding into the same micro-level within a 5-minute rolling window; subsequent entries require a verified structural liquidity sweep.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Zero entry execution allowed unless the 14-period ATR volatility envelope is fully stabilized and order-flow delta confirms directional persistence away from the recent high-impact wick.",
-        "profit_harvest_threshold": "Initiate aggressive trailing profit harvest triggers once open equity on 0.01 lots reaches +$12.00 to lock in gains before mean-reversion pullbacks."
-      },
-      "synthesis_directive": "Enforce strict spatial separation between consecutive XAUUSD entries and mandate wide structural stop integration to eliminate micro-wick stop-hunts."
-    },
-    {
       "evolution_timestamp": "2026-11-30T10:50:14.584912+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Consecutive rapid short-interval entries in XAUUSD during high-volatility micro-pullbacks resulted in tight stop-outs immediately preceding directional continuation.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Trigger trailing micro-harvest locks once floating profit crosses +$12.00 to guarantee net positive retention and prevent target evaporation."
       },
       "synthesis_directive": "Enforce strict volatility-adjusted stop buffers and block rapid-fire re-entries on XAUUSD to permanently eliminate cluster stop-out leakage."
+    },
+    {
+      "evolution_timestamp": "2026-11-30T12:07:41.040514+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Rapid-fire consecutive entries in XAUUSD during an early Asian session liquidity vacuum, resulting in three tight stop-loss hits totaling -$6.37 before a single positive recovery cycle.",
+        "risk_asymmetry_flaw": "Stop-losses were clustered too tightly inside market noise bands (approx 10-30 pips), triggering mechanical exits right before price action could materialize the intended asymmetric $15-$30 target.",
+        "market_regime_mismatch": "Entering mean-reversion and breakout structures during low-liquidity Tokyo open rollovers where erratic wicks hunt retail stop placements."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Zero pyramiding permitted within 15 minutes of a previous stop-out on the same asset symbol.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Mandatory ATR expansion filter (>1.5x 20-period average) and structural liquidity sweep confirmation before order execution.",
+        "profit_harvest_threshold": "Initiate aggressive trailing or partial scaling when floating profit hits +$12.00 to guarantee minimum asymmetric capture."
+      },
+      "synthesis_directive": "Enforce strict volatility-adjusted stop widths and ban consecutive re-entries within a 15-minute window to eliminate micro-stop whipsaws."
     }
   ]
 }
