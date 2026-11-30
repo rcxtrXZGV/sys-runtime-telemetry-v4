@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions or placing consecutive trades within 10 minutes of a stopped-out order.",
+  "pyramiding_rule": "Zero pyramiding authorized within 5 minutes of a prior stop-out; prohibit adding to any position currently exhibiting negative drift.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a minimum 15-minute ATR expansion and a confirmed order book imbalance before executing XAUUSD or BTCUSD orders.",
-  "profit_harvest_threshold": "Aggressively secure profits at +$15.00 via trailing stops to prevent the evaporation of floating gains."
+  "new_mandatory_entry_filter": "Require minimum 15-second order flow imbalance confirmation and zero spread expansion past 30 points before execution.",
+  "profit_harvest_threshold": "Trigger trailing partial harvests at +$12.00 to lock baseline gains while letting runners target +$25.00+."
 }
