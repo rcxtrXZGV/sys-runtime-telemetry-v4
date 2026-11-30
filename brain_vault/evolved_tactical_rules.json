@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions or placing new orders within 10 minutes of a stopped-out trade on the same asset.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandate a 5-minute EMA slope alignment and an ATR volatility filter to bypass low-liquidity whipsaws before order execution.",
-  "profit_harvest_threshold": "Secure partials or trigger trailing stops aggressively once floating profit hits +$10.00 to protect against evaporation."
+  "pyramiding_rule": "Zero pyramiding permitted within 15 minutes of a prior stopped-out order on the exact same asset to prevent revenge averaging and falling knife traps.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require institutional volume-weighted average spread confirmation and ATR expansion above the 14-period median prior to execution.",
+  "profit_harvest_threshold": "Initiate trailing stop-lock step-ups once floating profit hits +$12.00 to guarantee minimum asymmetric capture ($15-$30+ target zone)."
 }
