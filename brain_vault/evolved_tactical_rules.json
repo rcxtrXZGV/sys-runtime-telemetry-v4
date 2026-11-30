@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against re-entering the same price level within 15 minutes of a stop-out; no averaging into falling knives or volatile wicks.",
+  "pyramiding_rule": "Strictly prohibit adding to any losing position or opening sequential positions within 5 pips/dollars of a recent stop-out on the same asset.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory ATR(14) expansion filter: minimum 1.5x baseline volatility and alignment with 5-minute EMA slope before order execution.",
-  "profit_harvest_threshold": "Scale out 50% of position at +$10.00 and trail remaining with a tight structural volatility stop to protect the $15-$30+ asymmetric payout profile."
+  "new_mandatory_entry_filter": "Require confirmation of a 3-tick volume imbalance and a completed micro-structure liquidity sweep before any order execution.",
+  "profit_harvest_threshold": "Initiate partial profit scaling at +$10 and enforce hard trailing stops once floating profit exceeds +$15 to guarantee the $15-$30+ asymmetric win profile."
 }
