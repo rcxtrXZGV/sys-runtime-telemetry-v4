@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit sequential averaging or re-entering within 15 minutes of a stopped-out order on the same instrument.",
+  "pyramiding_rule": "Strict prohibition of adding to positions (no scaling into falling knives); single-ticket execution per directional wave only.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Multi-timeframe volume profile and ATR expansion confirmation must align prior to ticket generation.",
-  "profit_harvest_threshold": "Scale out 50% of position size upon hitting +$10.00 floating profit and trail remaining stops to break-even."
+  "new_mandatory_entry_filter": "Mandatory 14-period ATR expansion check and zero-spread window validation prior to order submission to avoid high-impact spread widening.",
+  "profit_harvest_threshold": "Aggressively secure partial profits at +$15.00 and lock remaining exposure at breakeven."
 }
