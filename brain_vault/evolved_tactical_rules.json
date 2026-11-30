@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; zero pyramiding permitted unless the base position has achieved a minimum +$15.00 unrealized profit and moved to trailing breakeven.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a validated multi-timeframe liquidity sweep confirmation and a minimum 3-pip impulse displacement away from the sweep zone before order authorization.",
-  "profit_harvest_threshold": "Instantly lock trailing profit stops at +$10.00 whenever unrealized gains cross +$15.00 to guarantee asymmetrical $15-$30+ outcomes."
+  "pyramiding_rule": "Strict prohibition of pyramiding within 15 minutes of a stopped-out order; scaling allowed only after 2R positive floating confirmation.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Zero entry authorized unless the 5-minute ATR volatility expansion ratio is below 1.8 and order flow imbalance confirms direction.",
+  "profit_harvest_threshold": "Initiate trailing stop locking at +$10.00 and execute hard harvest if momentum stalls below the +$22.00 peak target."
 }
