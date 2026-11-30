@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit consecutive secondary entries on the same asset within a 15-minute window unless the primary trade has achieved a minimum trailing profit offset of +$10.00.",
+  "pyramiding_rule": "Absolute prohibition of secondary entries on the same asset within 10 minutes of a prior stop-loss event to prevent cascading losses.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory order block confirmation and volume delta threshold exceedance prior to execution; absolute blackout on entries during low-liquidity transition minutes.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stop-lock at +$12.00 floating profit to ensure secure capture toward the $15-$30+ target zone."
+  "new_mandatory_entry_filter": "Require an order-flow imbalance confirmation and zero spread-expansion anomalies before order execution.",
+  "profit_harvest_threshold": "Instantly initiate trailing stop activation once floating profit surpasses +$10.00 to lock in asymmetric risk-reward profiles."
 }
