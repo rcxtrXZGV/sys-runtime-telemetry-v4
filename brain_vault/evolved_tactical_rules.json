@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit adding to positions within 15 minutes or 1.50 points of an active stop-out zone; require a confirmed structural high-low break before scaling.",
+  "pyramiding_rule": "Strictly prohibit adding to losing XAUUSD or crypto positions within 15 minutes of a prior stop-out; mandate a minimum 1.5x ATR separation before scaling into momentum.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory ATR-based volatility buffer check; entries must clear a 2.0x 14-period ATR threshold from recent consolidation extremes to avoid structural sweep wicks.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in once unrealized profit crosses +$15.00, ensuring asymmetric return capture up to +$30.00+."
+  "new_mandatory_entry_filter": "Multi-timeframe liquidity sweep confirmation via order book imbalance metrics combined with a 5-period EMA slope filter prior to order dispatch.",
+  "profit_harvest_threshold": "Initiate trailing stops and scale out 50% of volume once open profit reaches +$15.00, letting the remainder run to +$30.00+"
 }

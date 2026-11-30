@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-29T16:46:28.250889+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Premature triggering of SENTINEL_PEAK_HARVEST on BTCUSD during intra-candle noise pullbacks resulting in negative realization (-$0.84), combined with rigid sub-pip stop-loss placement on XAUUSD.",
-        "risk_asymmetry_flaw": "Static take-profit targets capped winning trade upside at $1.40, while micro-losses (-$1.53 cumulative) exceeded total realized profit yield due to uncalibrated exit sensitivity.",
-        "market_regime_mismatch": "Deploying tight trailing/harvest mechanisms in high-volatility regimes (BTCUSD & XAUUSD) during low-volume session transitions, triggering stops on spread expansion."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly forbid adding to negative float positions; permit lot expansion only after initial order locks minimum +1.5 R-multiple in profit.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require 15M ATR structural liquidity sweep and volume confirmation filter before authorizing order placement on XAUUSD and BTCUSD.",
-        "profit_harvest_threshold": "Lock dynamic trailing stop at entry + 1.0 ATR once floating equity reaches +$3.00, disabling hard TPs to capture asymmetric macro expansions."
-      },
-      "synthesis_directive": "Abolish static micro-TP caps, suppress Sentinel exit triggers when net position equity is negative, and mandate a 3:1 minimum reward-to-risk asymmetry filter on all entries."
-    },
-    {
       "evolution_timestamp": "2026-11-29T16:50:26.817619+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "XAUUSD entry placed too close to liquidity clusters resulting in immediate micro-stop hunting at 3654.00, while BTCUSD suffered premature exit execution via SENTINEL_PEAK_HARVEST before a valid asymmetric swing could develop.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in once unrealized profit crosses +$15.00, ensuring asymmetric return capture up to +$30.00+."
       },
       "synthesis_directive": "Enforce strict spatial and temporal separation between entries on XAUUSD and lock minimum asymmetric risk-reward ratios to insulate capital from localized liquidity wicks."
+    },
+    {
+      "evolution_timestamp": "2026-11-30T09:08:30.199037+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Tight stop-losses placed inside market noise bands on XAUUSD combined with consecutive re-entries (pyramiding into falling/rising micro-wicks) triggering multiple rapid stop-outs (-$3.03, -$3.23), alongside a premature exit on BTCUSD (-$0.84) due to erratic peak harvest triggers.",
+        "risk_asymmetry_flaw": "Loss concentration on clustered XAUUSD stop hits outpaced the frequency of asymmetric risk-reward capture, with commissions compounding small drawdown nodes.",
+        "market_regime_mismatch": "Low-liquidity early Asian session open for XAUUSD featured high-frequency spread widening and stop-hunting wicks that invalidated ultra-tight structural stops."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding to losing XAUUSD or crypto positions within 15 minutes of a prior stop-out; mandate a minimum 1.5x ATR separation before scaling into momentum.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Multi-timeframe liquidity sweep confirmation via order book imbalance metrics combined with a 5-period EMA slope filter prior to order dispatch.",
+        "profit_harvest_threshold": "Initiate trailing stops and scale out 50% of volume once open profit reaches +$15.00, letting the remainder run to +$30.00+"
+      },
+      "synthesis_directive": "Enforce strict anti-pyramiding cooldowns after stop hits and widen structural stop placements to survive micro-session noise wicks while locking in wins at +$15.00."
     }
   ]
 }
