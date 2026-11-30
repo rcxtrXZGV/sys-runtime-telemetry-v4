@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-29T14:24:11.456871+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Premature exit via SENTINEL_PEAK_HARVEST during crypto consolidation chop combined with micro-scalping fixed TP on XAUUSD that capped winning potential.",
-        "risk_asymmetry_flaw": "Winning trade realized only +$1.40 while cumulative losses totaled -$1.53, violating the core institutional mandate of 1:3 minimum asymmetric payoff.",
-        "market_regime_mismatch": "Trading high-noise lower-timeframe wicks without ATR dynamic volatility expansion filters, causing tight stops to get hit before directional trend expansion."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibited unless initial position is in >1.5R floating profit with stop-loss locked at breakeven plus slippage buffer.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Mandatory 14-period ATR volatility threshold check and minimum 1:3 structural R:R authorization before order release.",
-        "profit_harvest_threshold": "Lock 50% position at 2.0R floating profit; trail remaining balance with dynamic chandelier stop targeting minimum $15+ upside."
-      },
-      "synthesis_directive": "Enforce mandatory 1:3 minimum structural R:R filters on all entries to eliminate micro-profit cap papercuts and let winners run."
-    },
-    {
       "evolution_timestamp": "2026-11-29T15:00:26.571367+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Premature profit truncation combined with high-frequency noise stop-outs, where fixed micro TP targets ($1.40) choked off explosive asymmetry while trailing sentinel logic prematurely cut positions at a loss during BTCUSD pullbacks.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing stop locking at +$10.00 floating profit to ensure profits never fully evaporate into negative closures."
       },
       "synthesis_directive": "Enforce strict anti-martingale cooldown periods after any stopped trade and hard-cap maximum drawdown per trade at $4.00."
+    },
+    {
+      "evolution_timestamp": "2026-11-30T08:22:46.644407+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Over-clustering XAUUSD short-term entries during Asian session low-liquidity whipsaws, resulting in immediate stop-loss sweeps (-$3.03, -$3.23) right before or after a isolated outlier win.",
+        "risk_asymmetry_flaw": "Stop-losses were placed too tight relative to local tick volatility on Gold, allowing standard market noise to trigger them before the directional thesis could play out, while consecutive entries created a cumulative loss cluster.",
+        "market_regime_mismatch": "Entering XAUUSD during erratic sub-hourly mean-reversion wicks instead of waiting for established directional momentum blocks."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 4.5,
+        "pyramiding_rule": "Strict prohibition of consecutive averaging or pyramiding within 15 minutes of a stopped-out position on the same asset.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Mandate a 3-bar structural liquidity sweep confirmation and ATR volatility filter before order execution to avoid low-liquidity session wicks.",
+        "profit_harvest_threshold": "Scale out 50% of position at +$10.00 and trail remaining strictly to break-even to protect against profit evaporation."
+      },
+      "synthesis_directive": "Enforce a mandatory 15-minute cooldown and structural liquidity confirmation after any XAUUSD stop-out to eliminate sequential whip losses."
     }
   ]
 }
