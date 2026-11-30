@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-30T10:05:25.700326+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Tight stop-losses placed inside aggressive market noise and micro-wicks during early Asian session liquidity vacuums on XAUUSD, coupled with premature trailing stops that choked valid signals.",
-        "risk_asymmetry_flaw": "Loss cluster in XAUUSD (-$3.03, -$3.23) bypassed the strict $4-$6 risk control due to rapid slippage and tight tick-level stops triggering back-to-back without allowing the distribution edge to materialize.",
-        "market_regime_mismatch": "Entering mean-reversion counter-trend trades during high-volatility session openings without factoring in expanded spread and local liquidity sweeps."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Zero pyramiding into losing positions; incremental additions only permitted when primary position has crossed +$15.00 unrealized profit and trailing stop is locked at break-even.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Strict avoidance of XAUUSD entries within 15 minutes of session opens unless order book imbalance exceeds 3.5x standard deviation.",
-        "profit_harvest_threshold": "Initiate partial profit harvest at +$15.00 and lock trailing stop aggressively to secure minimum +$10.00 on all runners reaching the target window."
-      },
-      "synthesis_directive": "Enforce absolute $5.00 maximum hard stop-loss boundaries on XAUUSD while expanding entry confirmation filters to completely filter out low-liquidity micro-wicks."
-    },
-    {
       "evolution_timestamp": "2026-11-30T10:07:05.571605+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Rapid sequential execution of entries during tight consolidation ranges in XAUUSD led to repeated stop-loss hits (-3.03 and -3.23) compounded by micro-pyramiding into structural chop.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Trigger partial scaling or aggressive trailing stops as soon as unrealized gains hit +$15.00 to guarantee asymmetric +$15 to +$30 payouts."
       },
       "synthesis_directive": "Enforce strict volatility-adjusted stop-distances on XAUUSD to eliminate premature wick-outs while capping maximum loss strictly below $5."
+    },
+    {
+      "evolution_timestamp": "2026-11-30T11:33:28.801532+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Tight stop-losses placed directly inside intense micro-volatility noise bands on XAUUSD during low-liquidity rollover sessions, causing repeated premature stop-outs followed by immediate price reversions in the intended direction.",
+        "risk_asymmetry_flaw": "Multiple consecutive micro-losses on XAUUSD (-$3.03, -$3.23) nearly neutralized the single high-performing win ($22.08), demonstrating cluster entry flaw where failed attempts preceded the eventual successful run.",
+        "market_regime_mismatch": "Entering high-frequency mean-reversion scalp orders during choppy session-open wicks without sufficient ATR buffer, leading to avoidable stop-hunting execution."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 4.5,
+        "pyramiding_rule": "Strict prohibition against re-entering the exact same price level within 15 minutes of a stop-out; consecutive entries must require a confirmed structural breakout or higher timeframe momentum shift.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Mandatory multi-timeframe order block validation and absolute ATR buffer check ensuring stop-loss is placed beyond the 14-period high/low wick extreme before order execution.",
+        "profit_harvest_threshold": "Initiate aggressive trailing stops once open profit crosses +$12.00 to guarantee risk-free asymmetry targeting the +$15.00 to +$30.00 bracket."
+      },
+      "synthesis_directive": "Enforce strict volatility-adjusted stop buffers on XAUUSD to eliminate tight stop-hunting, while strictly locking in asymmetric profit runs between $15 and $30."
     }
   ]
 }
