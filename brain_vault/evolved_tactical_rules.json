@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit sequential entries on the same asset within a 15-minute window following a stop-loss trigger to prevent cascading loss clusters.",
+  "pyramiding_rule": "Zero pyramiding permitted within 15 minutes of a prior consecutive stop-out on the same asset class.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require minimum ATR(14) volatility expansion confirmation and zero spread anomalies before placing any 0.01 lot order on XAUUSD or BTCUSD.",
-  "profit_harvest_threshold": "Secure floating gains instantly via SENTINEL_PEAK_HARVEST whenever profit exceeds +$15.00 to guarantee asymmetrical reward-to-risk ratios."
+  "new_mandatory_entry_filter": "Mandatory ATR expansion multiplier > 1.5 and verified order book imbalance before ticket execution to avoid low-liquidity wick traps.",
+  "profit_harvest_threshold": "Initiate trailing stop protection at +$10.00 and execute full sentinel harvest on any 50% retracement of floating peak profits."
 }
