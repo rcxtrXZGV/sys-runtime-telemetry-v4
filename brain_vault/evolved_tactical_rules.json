@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding permitted within 5 pips of an existing stop-loss zone; sequential entries must show at least 15 pips of unhedged profit on the primary ticket.",
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Strictly prohibit consecutive re-entries in the same direction within 15 minutes of a stopped-out order to eliminate revenge scaling and falling-knife additions.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandatory 3-bar volatility expansion confirmation and ATR filter validation prior to execution; absolute ban on entering within 15 minutes of session opens with thin order books.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stop activation at +$10.00 and execute hard structural scaling out when reaching +$15.00 to +$30.00 targets."
+  "new_mandatory_entry_filter": "Mandatory ATR expansion multiplier greater than 1.5 above the 20-period moving average and zero high-impact calendar events within +/- 15 minutes before order execution.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stop activation as soon as floating profit crosses +$10.00 to prevent retrace erosion."
 }
