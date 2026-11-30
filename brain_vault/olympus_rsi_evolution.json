@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-30T11:57:49.061264+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Tight stop-losses placed directly inside high-frequency liquidity sweeps during early Asian session XAUUSD openings, compounded by consecutive re-entry into a falling knife without trend confirmation.",
-        "risk_asymmetry_flaw": "Stop-losses on consecutive XAUUSD failures permitted aggregate drawdowns near the winning profit profile (-$3.03, -$3.23) because entries were triggered without sufficient buffer against algorithmic market maker wicks.",
-        "market_regime_mismatch": "Low-liquidity range-bound market conditions mistaken for directional breakouts, causing premature entries immediately clipped by stop-hunting algorithms."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition on re-entering the same price level within 15 minutes of a stop-out; mandatory trend continuity confirmation via multi-timeframe moving average slope before any scale-in.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Zero order execution allowed during the first 15 minutes of any major hourly candle close; require ATR-based volatility expansion confirmation prior to entry.",
-        "profit_harvest_threshold": "Initiate trailing stop protection once profit hits +$10.00 and execute full harvest on any 3-sigma momentum exhaustion candle."
-      },
-      "synthesis_directive": "Enforce strict anti-revenge trading cool-downs, widen structural stop buffers beyond immediate liquidity wicks, and lock in asymmetric risk-reward profiles where losses are strictly capped under $5.00."
-    },
-    {
       "evolution_timestamp": "2026-11-30T11:59:32.481574+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Tight scalp stop-losses on XAUUSD were repeatedly clipped by high-frequency spread widening and micro-wicks during late-night low-liquidity rollover hours.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing stop-lock once floating profit touches +$15.00, forcing immediate structural exit before any retracement exceeds 30% of peak gains."
       },
       "synthesis_directive": "Enforce a strict $5.00 maximum dollar loss cap per trade across all instruments and immediately trigger peak-harvest protocols when floating profits reach +$15.00 to eliminate outlier drawdowns."
+    },
+    {
+      "evolution_timestamp": "2026-11-30T13:21:18.142677+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Uncapped drawdown extensions on XAUUSD due to lagging breakout confirmations and failure to lock in peak floating profits before sudden mean-reversion wicks.",
+        "risk_asymmetry_flaw": "Loss magnitude on ticket 1715071690 (-$11.18) heavily breached the $4-$6 risk control constraint, eclipsing smaller wins and invalidating the target risk-reward skew.",
+        "market_regime_mismatch": "Entering sequential short/long scalps during high-volatility liquidity sweeps around psychological gold levels without hard structural invalidation boundaries."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of averaging or pyramiding into losing positions within 15 minutes of a prior stopped order on the same instrument.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Order execution requires multi-timeframe ATR volatility contraction confirmation and a zero-spread liquidity buffer to avoid high-impact micro-wicks.",
+        "profit_harvest_threshold": "Instantly initiate trailing lock when floating profit exceeds +$10.00, forcing execution of SENTINEL_PEAK_HARVEST before retracements erode gains."
+      },
+      "synthesis_directive": "Enforce an absolute hard stop-loss ceiling of $5.00 across all assets and mandate immediate profit trailing whenever positions enter double-digit green territory."
     }
   ]
 }
