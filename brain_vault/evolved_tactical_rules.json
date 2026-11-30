@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding authorized unless the base position has already locked in a minimum trailing profit equal to 1.5x the initial risk unit.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Strict order rejection during high-impact spread expansion windows and absolute requirement for multi-timeframe ATR confirmation prior to execution.",
-  "profit_harvest_threshold": "Aggressively trigger partial profit locks at +$15.00 and enforce trailing stop activation at break-even immediately upon touching +$8.00."
+  "pyramiding_rule": "Strict prohibition against pyramiding or re-entering consecutive losing positions within 15 minutes of a stop-out in the same asset.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require mandatory ATR-based volatility expansion confirmation and zero high-impact news window overlap before order dispatch.",
+  "profit_harvest_threshold": "Aggressively scale out or lock in breakeven once floating profit hits +$15.00 to guarantee asymmetric $15-$30+ wins."
 }

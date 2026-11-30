@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-30T13:11:24.508025+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Tight scalp stop-losses on consecutive XAUUSD orders were triggered in rapid succession during high-frequency noise wicks around the 01:30 UTC liquidity transition, neutralizing the prior win.",
-        "risk_asymmetry_flaw": "Loss cluster frequency ($3.03 + $3.23) severely degraded the single-win edge ($22.08) because consecutive entries lacked micro-structural cool-down spacing.",
-        "market_regime_mismatch": "Entering XAUUSD momentum continuation patterns directly into tight spread expansions during low-liquidity session opens caused premature stop-hunting."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against re-entering the same asset within 15 minutes of a stopped-out trade to prevent cascading revenge losses.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require order book imbalance confirmation and ATR-based volatility expansion filters before firing any micro-lot order.",
-        "profit_harvest_threshold": "Initiate trailing profit locks at +$10.00 and full structural liquidation at +$25.00 to guarantee asymmetric win-to-loss ratios."
-      },
-      "synthesis_directive": "Enforce a mandatory 15-minute cool-down lock on any symbol immediately following a stop-out to completely eliminate cascading re-entry failures."
-    },
-    {
       "evolution_timestamp": "2026-11-30T13:13:02.909571+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Tight scalping stop-losses clustered in high-frequency XAUUSD noise bands triggered consecutive stop-outs (-$3.03, -$3.23) during micro-reversals, while BTCUSD suffered minor evaporation due to premature trail termination.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Aggressively trigger partial profit locks at +$15.00 and enforce trailing stop activation at break-even immediately upon touching +$8.00."
       },
       "synthesis_directive": "Enforce strict $5.00 maximum risk limits across all assets, instantly severing any position that breaches localized volatility bands while forcing winners to stretch past +$15.00."
+    },
+    {
+      "evolution_timestamp": "2026-11-30T14:42:21.757500+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Consecutive scalping entries in XAUUSD resulted in tight stop-loss clustering, causing repeated hit-outs (-$3.03, -$3.23) followed by a runaway downside breakout (-$11.18) due to delayed trailing closure.",
+        "risk_asymmetry_flaw": "Stop-loss placement allowed drawdowns to exceed the strict $4-$6 target boundary during high-volatility cascade moves, while float profit harvesting was either premature or completely overrun by sudden trend reversals.",
+        "market_regime_mismatch": "The trading engine attempted counter-trend or tight consolidation scalping during expanding directional volatility in Gold (XAUUSD), resulting in whipsaws and one massive unmitigated tail-risk loss."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against pyramiding or re-entering consecutive losing positions within 15 minutes of a stop-out in the same asset.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require mandatory ATR-based volatility expansion confirmation and zero high-impact news window overlap before order dispatch.",
+        "profit_harvest_threshold": "Aggressively scale out or lock in breakeven once floating profit hits +$15.00 to guarantee asymmetric $15-$30+ wins."
+      },
+      "synthesis_directive": "Enforce strict $5 maximum stop-losses on all XAUUSD trades and mandate immediate trailing profit locks when trades enter positive territory to prevent floating gains from eroding into major losses."
     }
   ]
 }
