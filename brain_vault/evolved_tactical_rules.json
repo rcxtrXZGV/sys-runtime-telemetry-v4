@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Zero pyramiding allowed within 15 minutes of a previous stop-out on the same asset; forbid averaging down or scaling into high-frequency retracement wicks.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a 3-bar structural volume and ATR expansion confirmation before entry, completely banning counter-trend scalps during Asian session rollover hours.",
-  "profit_harvest_threshold": "Scale out 50% of position at +$10.00 and trail remaining volume aggressively to secure wins in the $15-$30+ band."
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strictly prohibit adding to losing or flat XAUUSD/BTCUSD positions within 15 minutes of a prior closed trade; require a 5-pip structural breakout confirmation before scaling.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Mandate an ATR(14) volatility expansion filter and forbid entries when the current 5-minute candle spread is below the 20-period median range.",
+  "profit_harvest_threshold": "Instantly lock trailing stops to breakeven +$2.00 once floating profit touches $8.00, and execute partial harvests at $15.00 to guarantee asymmetric $4-$6 loss limits vs $15-$30+ wins."
 }
