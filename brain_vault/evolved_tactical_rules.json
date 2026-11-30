@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions or placing consecutive trades within 3 minutes of a stopped-out order on the same instrument.",
+  "gold_max_allowed_sl_dollars": 2.0,
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; secondary entries on XAUUSD are barred unless the primary trade has achieved at least +$5.00 in floating profit and moved to breakeven.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require minimum ATR expansion threshold of 1.5x and volume confirmation above the 20-period moving average before order dispatch.",
-  "profit_harvest_threshold": "Initiate aggressive trailing harvest triggers at +$15.00 floating profit to protect gains from rapid retracement."
+  "new_mandatory_entry_filter": "Require a validated 3-period ATR volatility expansion confirmation and zero spread-widening anomalies before order execution.",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit harvest triggers once open profits exceed +$10.00 to prevent a repeat of profit evaporation."
 }

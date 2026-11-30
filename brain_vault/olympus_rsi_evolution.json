@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-30T11:19:04.373402+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Tight stop-losses placed directly inside high-frequency market noise zones during Asian session liquidity voids on XAUUSD, coupled with micro-scalp retries that compounded directional errors.",
-        "risk_asymmetry_flaw": "Consecutive rapid-fire XAUUSD losses (-$3.03, -$3.23) nearly wiped out the entirety of the single massive win (+$22.08), reflecting premature re-entry attempts without cooldown buffers.",
-        "market_regime_mismatch": "Executing breakout-style or tight-stop strategies during low-volatility, mean-reverting chop windows where whipsaw wicks trigger stop-losses prior to actual trend propagation."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Zero pyramiding permitted within 15 minutes of a stopped-out trade on the same instrument; scale-ins require a minimum +$10 floating profit cushion on the primary tranche.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Strict order-flow confirmation via multi-timeframe volume-weighted momentum alignment; absolute ban on entering trades when spread exceeds 3x normal pip values.",
-        "profit_harvest_threshold": "Initiate trailing profit locks at +$12.00 and execute full Sentinel Peak Harvest if momentum decelerates by 40% from peak velocity."
-      },
-      "synthesis_directive": "Enforce a mandatory 30-minute instrument lockout following any stopped-out trade and restrict maximum risk exposure strictly between $4.00 and $6.00 per execution."
-    },
-    {
       "evolution_timestamp": "2026-11-30T11:20:36.413121+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Tight stop-losses placed inside market noise bands on XAUUSD combined with consecutive re-entries during adverse momentum phases, resulting in multiple rapid stop-outs (-$3.03, -$3.23) directly preceding a massive expansion leg.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing harvest triggers at +$15.00 floating profit to protect gains from rapid retracement."
       },
       "synthesis_directive": "Enforce a mandatory 5-minute cooling period and structural ATR filter after any stopped-out XAUUSD trade to eliminate rapid-fire loss clustering."
+    },
+    {
+      "evolution_timestamp": "2026-11-30T12:37:59.917240+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Tight stop-losses placed directly inside the intra-candle noise of high-frequency XAUUSD mean-reversion swings, resulting in consecutive premature stop-outs followed by price continuation.",
+        "risk_asymmetry_flaw": "Loss cluster on XAUUSD (-$3.03, -$3.23) severely eroded the single winning trade buffer, violating the asymmetric target of keeping losses strictly bounded below $2 while allowing winners to scale to $15-$30+.",
+        "market_regime_mismatch": "Entering counter-trend liquidity sweeps during early Asian session thin-liquidity windows without sufficient structural volatility filters."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 2.0,
+        "pyramiding_rule": "Strictly prohibit adding to losing positions; secondary entries on XAUUSD are barred unless the primary trade has achieved at least +$5.00 in floating profit and moved to breakeven.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require a validated 3-period ATR volatility expansion confirmation and zero spread-widening anomalies before order execution.",
+        "profit_harvest_threshold": "Initiate aggressive trailing profit harvest triggers once open profits exceed +$10.00 to prevent a repeat of profit evaporation."
+      },
+      "synthesis_directive": "Cap maximum XAUUSD stop-losses strictly at $2.00, enforce micro-structural entry filters, and ban sequential re-entries after stop-outs within a 15-minute window."
     }
   ]
 }
