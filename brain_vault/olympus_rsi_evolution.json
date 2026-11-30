@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-30T10:07:05.571605+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Rapid sequential execution of entries during tight consolidation ranges in XAUUSD led to repeated stop-loss hits (-3.03 and -3.23) compounded by micro-pyramiding into structural chop.",
-        "risk_asymmetry_flaw": "Loss concentration on sequential XAUUSD failed breakouts approached $6.37 combined, whereas the single win generated $22.08, showing positive payout skew but an overly permissive entry frequency during high noise periods.",
-        "market_regime_mismatch": "Entering XAUUSD short-term momentum orders during low-volatility Asian session opens without higher-timeframe trend confirmation caused immediate mean-reversion whipsaws into fixed stop-losses."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.0,
-        "pyramiding_rule": "Absolute ban on adding positions within 5 pips of a previous stopped-out level; mandatory 15-minute cooldown per symbol after any realized loss.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Volume profile delta and order book imbalance must exceed +1.5 standard deviations in the direction of the trade before execution is authorized.",
-        "profit_harvest_threshold": "Initiate aggressive trailing stop activation once unrealized PnL crosses +$10.00 to prevent open profits from evaporating."
-      },
-      "synthesis_directive": "Enforce a strict 15-minute symbol cooldown after any stopped-out trade and cap maximum gold risk at exactly $4.00 per unit execution."
-    },
-    {
       "evolution_timestamp": "2026-11-30T10:08:42.781845+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Consecutive rapid short-interval entries in XAUUSD during range-bound session open resulted in clustered stop-loss triggers while attempting counter-trend scalps.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing stops once open profit crosses +$12.00 to guarantee risk-free asymmetry targeting the +$15.00 to +$30.00 bracket."
       },
       "synthesis_directive": "Enforce strict volatility-adjusted stop buffers on XAUUSD to eliminate tight stop-hunting, while strictly locking in asymmetric profit runs between $15 and $30."
+    },
+    {
+      "evolution_timestamp": "2026-11-30T11:34:53.038650+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Tight clustering of multiple XAUUSD loss tickets (-$3.03, -$3.23) indicates chasing a consolidating range and getting caught in whipsaw stop hunts during low-liquidity Asian session hours.",
+        "risk_asymmetry_flaw": "Stop-losses were placed too rigidly inside normal micro-noise bands without accounting for immediate spread and commission drag (-$0.04 per trade).",
+        "market_regime_mismatch": "Executing consecutive counter-trend or late breakout entries on XAUUSD during a tight consolidation zone instead of waiting for expansion volatility."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding to losing positions or opening new positions within 15 minutes and 50 pips of a recent stopped-out ticket on the same asset.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require a minimum Average True Range (ATR 14) threshold of $2.50 on XAUUSD and 1.5% on BTCUSD before order authorization to avoid low-volatility chop zones.",
+        "profit_harvest_threshold": "Aggressively lock in partials at +$10.00 and trail stops to break-even plus commission to guarantee asymmetrical $15-$30+ runners."
+      },
+      "synthesis_directive": "Enforce a mandatory 30-minute cooldown and structural volatility filter (ATR check) after any XAUUSD stop-loss event to eradicate sequential whipsaw losses."
     }
   ]
 }
