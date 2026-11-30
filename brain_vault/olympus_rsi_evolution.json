@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-30T08:21:08.238384+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Consecutive rapid-fire entries into XAUUSD high-volatility tick micro-structures during tight range compression, causing repeated stop-loss hits before a winning expansion could hold.",
-        "risk_asymmetry_flaw": "Stop-loss distances were incorrectly calibrated to immediate market noise, resulting in multiple small dollar losses (-$3.03, -$3.23) that eroded the singular major win (+$22.08).",
-        "market_regime_mismatch": "Entering breakout positions during low-liquidity Asian session transitions on Gold, where spread widening and tight wick sweeps trigger stop runs."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.5,
-        "pyramiding_rule": "Strictly prohibit sequential entries within 10 minutes of a prior stopped order on the same instrument; require a verified structural higher-low or lower-high break.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "No XAUUSD or BTCUSD order execution permitted unless the ATR(14) exceeds the 50-period moving average of the spread by at least a 3:1 ratio.",
-        "profit_harvest_threshold": "Initiate aggressive trailing stop locking at +$10.00 floating profit to ensure profits never fully evaporate into negative closures."
-      },
-      "synthesis_directive": "Enforce strict anti-martingale cooldown periods after any stopped trade and hard-cap maximum drawdown per trade at $4.00."
-    },
-    {
       "evolution_timestamp": "2026-11-30T08:22:46.644407+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Over-clustering XAUUSD short-term entries during Asian session low-liquidity whipsaws, resulting in immediate stop-loss sweeps (-$3.03, -$3.23) right before or after a isolated outlier win.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Aggressively trigger trailing locks as soon as open profit hits +$15.00 to prevent evaporation."
       },
       "synthesis_directive": "Enforce absolute capital preservation on XAUUSD by widening initial structural stop-space to true volatility boundaries while capping hard risk strictly below $5.00."
+    },
+    {
+      "evolution_timestamp": "2026-11-30T09:55:13.607824+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Consecutive rapid entries into high-volatility XAUUSD minor pullbacks triggered clustered stop-losses, compounded by fixed tight-dollar dollar risk without spread adjustment.",
+        "risk_asymmetry_flaw": "Multiple small stop-outs (-$3.03, -$3.23) offset the single major win (+$22.08), showing inadequate lockout periods following an initial peak harvest.",
+        "market_regime_mismatch": "Entering during tight-range Asian session gold liquidity voids where spread-widening and minor wicks effortlessly clip structural tight stops."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 4.5,
+        "pyramiding_rule": "Strictly prohibit consecutive entries on the same asset within 15 minutes of a harvested peak or stopped position to prevent revenge compounding.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require minimum 3-ATR impulse break outside the immediate 10-bar consolidation range and verified positive order-flow imbalance before order dispatch.",
+        "profit_harvest_threshold": "Initiate aggressive trailing stop activation at +$12.00 floating profit to lock in asymmetry targeting +$15.00 to +$30.00."
+      },
+      "synthesis_directive": "Enforce a mandatory 15-minute cooldown and structural volume confirmation filter on XAUUSD to eliminate clustered stop-out sequences."
     }
   ]
 }
