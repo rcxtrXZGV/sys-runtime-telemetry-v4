@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit sequential entries on the same asset within 15 minutes to prevent compounding losses into a localized volatility wick.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandatory multi-timeframe order book imbalance and ATR expansion validation prior to order execution.",
-  "profit_harvest_threshold": "Aggressively trigger trailing profit locks at +$10.00 to guarantee asymmetric win preservation."
+  "pyramiding_rule": "Strictly prohibit adding to losing or flat positions; pyramiding is limited to profitable momentum runs only after a minimum +$10 unrealized gain is locked.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Zero order execution during high-impact spread expansion windows; require mandatory ATR volatility confirmation and structural liquidity sweep validation.",
+  "profit_harvest_threshold": "Aggressively trigger trailing stop activation once profit crosses +$12, forcing a guaranteed positive close between $15 and $30+."
 }
