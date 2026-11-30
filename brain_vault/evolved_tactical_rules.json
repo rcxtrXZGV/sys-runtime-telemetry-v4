@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against opening consecutive identical direction trades within a 5-pip range (no averaging down or compounding losing clusters).",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Multi-timeframe ATR volatility expansion check combined with an absolute block on entries 15 minutes before and after major macroeconomic data releases.",
-  "profit_harvest_threshold": "Immediate partial or full trail lock-in once floating profit hits +$15.00 to prevent vaporization."
+  "pyramiding_rule": "Strictly prohibit consecutive entries in the same direction within a 15-minute window or when floating drawdowns exceed 30% of total risk allocation.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require volumetric delta confirmation and 5-period ATR expansion alignment prior to submitting any order on XAUUSD or BTCUSD.",
+  "profit_harvest_threshold": "Aggressively secure 50% of floating profits when gain hits +$15.00, trailing the remainder with a tight ATR step-lock to guarantee a $15-$30+ payout profile."
 }
