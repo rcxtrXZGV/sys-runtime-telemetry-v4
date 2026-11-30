@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-30T08:27:39.270701+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Tight stop-losses placed inside high-frequency institutional liquidity sweeps during early Asian session XAUUSD openings, causing consecutive mechanical tick-outs before the primary trend continuation.",
-        "risk_asymmetry_flaw": "Multiple entries clustered within a narrow price range (-$3.03, -$3.23) without proper volatility buffer spacing, resulting in compounded slippage and commission drag that outweighed individual sizing metrics.",
-        "market_regime_mismatch": "Executing mean-reversion and tight scalar stop orders during low-liquidity session crossovers where wide spreads and institutional algorithmic hunting triggers micro-stop clusters."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding to losing positions; subsequent entries on XAUUSD require a minimum 3.0 ATR distance from previous entry and absolute structural confirmation.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Mandatory order block validation using 5-minute volume delta confirmation, bypassing all entries during sub-threshold liquidity windows.",
-        "profit_harvest_threshold": "Initiate trailing profit locks at +$12.00 with aggressive step-locking to secure asymmetric +$15 to +$30 runs."
-      },
-      "synthesis_directive": "Enforce strict spatial separation between consecutive XAUUSD entries and mandate volume-weighted structural stop buffers to eliminate micro-stop hunting."
-    },
-    {
       "evolution_timestamp": "2026-11-30T08:29:14.661359+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Tight manual stop-losses placed inside high-frequency market noise during low-liquidity Asian rollover hours on XAUUSD, resulting in consecutive premature stop-outs followed by immediate price reversion in the direction of the original thesis.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Aggressively trigger trailing profit locks starting at +$12.00 to guarantee asymmetric $4-$6 risk vs $15-$30+ reward outcomes."
       },
       "synthesis_directive": "Enforce strict volatility filters during Asian rollover hours and lock breakeven stops immediately upon reaching +$10.00 floating profit on XAUUSD."
+    },
+    {
+      "evolution_timestamp": "2026-11-30T10:05:25.700326+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Tight stop-losses placed inside aggressive market noise and micro-wicks during early Asian session liquidity vacuums on XAUUSD, coupled with premature trailing stops that choked valid signals.",
+        "risk_asymmetry_flaw": "Loss cluster in XAUUSD (-$3.03, -$3.23) bypassed the strict $4-$6 risk control due to rapid slippage and tight tick-level stops triggering back-to-back without allowing the distribution edge to materialize.",
+        "market_regime_mismatch": "Entering mean-reversion counter-trend trades during high-volatility session openings without factoring in expanded spread and local liquidity sweeps."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Zero pyramiding into losing positions; incremental additions only permitted when primary position has crossed +$15.00 unrealized profit and trailing stop is locked at break-even.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Strict avoidance of XAUUSD entries within 15 minutes of session opens unless order book imbalance exceeds 3.5x standard deviation.",
+        "profit_harvest_threshold": "Initiate partial profit harvest at +$15.00 and lock trailing stop aggressively to secure minimum +$10.00 on all runners reaching the target window."
+      },
+      "synthesis_directive": "Enforce absolute $5.00 maximum hard stop-loss boundaries on XAUUSD while expanding entry confirmation filters to completely filter out low-liquidity micro-wicks."
     }
   ]
 }
