@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly forbid adding to positions in the same direction within 10 minutes of a stopped-out order on the same asset; no averaging down into falling knives.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero new orders permitted during the 23:00 to 02:00 UTC rollover window unless volume exceeds 3x the 20-period moving average of volume.",
-  "profit_harvest_threshold": "Initiate trailing stops once floating profit hits +$10.00 and execute hard exit via SENTINEL_PEAK_HARVEST if momentum stalls for 2 consecutive bars."
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Zero pyramiding permitted within 15 minutes of a prior stopped-out ticket on the same asset symbol.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "No order execution unless order book imbalance exceeds 1.65x and spread is under 30% of average 5-minute ATR.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stop activation once unrealized profit crosses +$12.00 to prevent evaporation."
 }
