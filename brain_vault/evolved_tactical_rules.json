@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit entering consecutive counter-trend or secondary orders within 30 seconds of a stopped-out transaction on the same symbol.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a confirmed volume delta spike and minimum 1.5 ATR spread expansion away from recent swing highs/lows before order placement.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit harvest when floating profit crosses +$15.00 to lock in asymmetrical risk-reward."
+  "pyramiding_rule": "Strict prohibition of consecutive order stacking within a 10-minute window on the same symbol to prevent cascading drawdowns during localized whipsaws.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Mandatory ATR-based structural filter requiring price to break the 15-minute high/low wick extreme before order placement is authorized.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stop and partial profit locks when floating profit hits +$15.00 to guarantee asymmetric $+15 to $+30 execution profiles."
 }
