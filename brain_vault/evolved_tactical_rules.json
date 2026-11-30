@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strict prohibition of scaling into consecutive orders within 15 minutes of a prior stopped order on the same instrument; require a verified structural pivot breakout before any re-entry.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "No XAUUSD or BTCUSD order shall execute unless the ATR(14) exceeds the rolling 5-period average spread by a factor of 3, entirely blocking low-liquidity session rollover wicks.",
-  "profit_harvest_threshold": "Initiate aggressive trailing harvest whenever floating profit surpasses $15.00 to lock in wins matching the historical +$22.08 peak profile."
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strictly prohibit re-entry on the same asset within 30 minutes or 6 M5 bars following a SENTINEL_PEAK_HARVEST event.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require Post-Harvest Cooldown Lockout (30m) AND M5 Volatility Compression Filter (ATR < 1.2x average) prior to authorizing subsequent orders.",
+  "profit_harvest_threshold": "Lock 50% position size at +$10.00 profit step and activate dynamic tight-trail on remaining balance."
 }
