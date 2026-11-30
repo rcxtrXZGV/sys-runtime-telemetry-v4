@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit sequential entries on the same asset within a 15-minute window following a stopped-out order to eliminate revenge scaling.",
+  "pyramiding_rule": "Zero pyramiding permitted within 15 minutes of a stopped-out trade on the same instrument; scale-ins require a minimum +$10 floating profit cushion on the primary tranche.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandate a 3-bar ATR expansion check and zero high-impact spread anomalies before executing orders on XAUUSD and BTCUSD.",
-  "profit_harvest_threshold": "Trigger aggressive trailing stops or partial closure the moment open profit crosses +$10.00 to protect against volatile retracements."
+  "new_mandatory_entry_filter": "Strict order-flow confirmation via multi-timeframe volume-weighted momentum alignment; absolute ban on entering trades when spread exceeds 3x normal pip values.",
+  "profit_harvest_threshold": "Initiate trailing profit locks at +$12.00 and execute full Sentinel Peak Harvest if momentum decelerates by 40% from peak velocity."
 }

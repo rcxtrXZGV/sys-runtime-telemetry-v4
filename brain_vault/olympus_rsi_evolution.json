@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-30T09:46:21.458369+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Consecutive rapid-fire entries in XAUUSD during tight low-liquidity ranges triggered immediate micro-stop-outs (-$3.03 and -$3.23) prior to the explosive move, while BTCUSD suffered from a premature peak harvest comment failure.",
-        "risk_asymmetry_flaw": "Stop-losses were placed too tight relative to the immediate noise band, allowing market makers to hunt liquidity directly above/below the tight stop-loss thresholds before the primary directional move could mature.",
-        "market_regime_mismatch": "Executing mean-reverting tight stops during early Asian session low-liquidity spikes in Gold where standard volatility wicks routinely exceed 3-4 dollars."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.5,
-        "pyramiding_rule": "Strict prohibition on adding to losing positions; new XAUUSD entries require a minimum 15-minute structural confirmation candle break and cannot trigger within 60 seconds of a prior stopped order.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Volume-weighted spread expansion check combined with ATR(14) volatility filter to block entries during low-liquidity whipsaw periods.",
-        "profit_harvest_threshold": "Initiate trailing profit locks at +$12.00, escalating to aggressive market exit if momentum diverges by 2 consecutive bars."
-      },
-      "synthesis_directive": "Enforce a mandatory 60-second cooldown and structural candle filter between consecutive trades on the same instrument to eliminate liquidity-hunt stop-outs."
-    },
-    {
       "evolution_timestamp": "2026-11-30T09:48:14.902350+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Consecutive rapid-fire scaling into XAUUSD mean-reversion zones during Asian session tight consolidation wicks, combined with excessively tight stop-losses that triggered immediately before the true structural move.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Trigger aggressive trailing stops or partial closure the moment open profit crosses +$10.00 to protect against volatile retracements."
       },
       "synthesis_directive": "Enforce a mandatory 15-minute cool-down period and strict volatility filter after any XAUUSD stop-loss to completely eliminate clustered sequential drawdowns."
+    },
+    {
+      "evolution_timestamp": "2026-11-30T11:19:04.373402+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Tight stop-losses placed directly inside high-frequency market noise zones during Asian session liquidity voids on XAUUSD, coupled with micro-scalp retries that compounded directional errors.",
+        "risk_asymmetry_flaw": "Consecutive rapid-fire XAUUSD losses (-$3.03, -$3.23) nearly wiped out the entirety of the single massive win (+$22.08), reflecting premature re-entry attempts without cooldown buffers.",
+        "market_regime_mismatch": "Executing breakout-style or tight-stop strategies during low-volatility, mean-reverting chop windows where whipsaw wicks trigger stop-losses prior to actual trend propagation."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Zero pyramiding permitted within 15 minutes of a stopped-out trade on the same instrument; scale-ins require a minimum +$10 floating profit cushion on the primary tranche.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Strict order-flow confirmation via multi-timeframe volume-weighted momentum alignment; absolute ban on entering trades when spread exceeds 3x normal pip values.",
+        "profit_harvest_threshold": "Initiate trailing profit locks at +$12.00 and execute full Sentinel Peak Harvest if momentum decelerates by 40% from peak velocity."
+      },
+      "synthesis_directive": "Enforce a mandatory 30-minute instrument lockout following any stopped-out trade and restrict maximum risk exposure strictly between $4.00 and $6.00 per execution."
     }
   ]
 }
