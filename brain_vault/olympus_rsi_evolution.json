@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-30T12:01:04.708303+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Tight stop-losses placed directly in high-frequency liquidity sweeps during early Asian session XAUUSD openings, causing consecutive mechanical stop-outs before directional continuation.",
-        "risk_asymmetry_flaw": "Stop-losses were positioned too close to entry prices relative to the volatility of the instruments, resulting in a cluster of -$3.03 and -$3.23 losses that eroded the singular +$22.08 win.",
-        "market_regime_mismatch": "Entering during low-liquidity rollover hours where wide algorithmic spreads and stop-hunting wicks trigger static price stops."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit sequential entries within 10 minutes of a prior loss on the same asset to prevent rapid compounding into volatile counter-trend wicks.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require confirmed volume expansion and price closure beyond the previous 5-minute candle extreme before order authorization.",
-        "profit_harvest_threshold": "Initiate trailing profit locks dynamically once unrealized gain reaches +$10.00 to guarantee risk-free asymmetric closure toward +$15.00 - $30.00."
-      },
-      "synthesis_directive": "Enforce wider structural stop-losses combined with aggressive trailing profit harvesting to permanently eliminate clustered micro-stop leaks in XAUUSD."
-    },
-    {
       "evolution_timestamp": "2026-11-30T12:02:35.299457+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Tight stop-losses placed inside market noise bands on XAUUSD during high-frequency scalp cycles, causing repeated premature stops immediately before mean-reversion in favor of original direction.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Aggressively lock in trailing profits via Sentinel Peak Harvest once unrealized gains exceed +$12.00 to prevent profit evaporation."
       },
       "synthesis_directive": "Enforce a hard absolute maximum loss cap of $5.00 per trade across all assets and instantly terminate any sequence exhibiting serial stop-outs."
+    },
+    {
+      "evolution_timestamp": "2026-11-30T13:24:33.429357+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Uncapped drawdown slippage during high-velocity momentum shifts in XAUUSD (Ticket 1715071690 resulting in -$11.18 loss, exceeding the normal $3-$4 threshold), combined with rapid-fire over-leveraged entries in tight ranges resulting in consecutive stopped-out positions.",
+        "risk_asymmetry_flaw": "Loss capping failed on outlier volatility spikes; maximum allowable loss per trade breached $5.00 limit on Gold, corrupting the $4-$6 loss versus $15-$30+ win asymmetry goal.",
+        "market_regime_mismatch": "Entering counter-trend or chasing breakout wicks during high liquidity transition hours without volatility-adjusted ATR stops."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of scaling into consecutive failing positions within a 30-minute rolling window; maximum 1 primary unit per directional regime unless profit threshold of +$15.00 is locked via trailing stop.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Zero order execution permitted if 14-period ATR exceeds 3.5x historical baseline or if spread widens beyond 45 pips during liquidity rollover windows.",
+        "profit_harvest_threshold": "Initiate aggressive trailing stop locking at +$12.00 profit; execute full SENTINEL_PEAK_HARVEST automatically if momentum decelerates by 50% on lower timeframe RSI divergence."
+      },
+      "synthesis_directive": "Enforce a hard absolute stop-loss ceiling of $5.00 on all instruments with zero tolerance for manual override, ensuring all asymmetric return profiles achieve a minimum 3:1 reward-to-risk ratio."
     }
   ]
 }
