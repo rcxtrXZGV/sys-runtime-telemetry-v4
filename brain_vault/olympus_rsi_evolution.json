@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-30T10:36:47.378874+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Consecutive rapid-fire entries in XAUUSD during tight spread consolidation ranges triggered consecutive stop-outs (-$3.03 and -$3.23) due to over-tight structural stop-placements intersecting with local noise wicks.",
-        "risk_asymmetry_flaw": "Loss concentration occurred in clustered short-term retracements while the sole win (+[22.08]) captured the broader directional impulse, indicating that poor entry timing rather than structural trend failure caused the minor losses.",
-        "market_regime_mismatch": "Low-liquidity Asian session chop in XAUUSD generated false breakout triggers, while BTCUSD minor stop (-$0.84) reflected premature profit harvesting before macro impulse realization."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.5,
-        "pyramiding_rule": "Strictly prohibit adding to losing positions; secondary entries in XAUUSD require a minimum 1.5 ATR displacement and confirmed volume expansion.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require zero-spread momentum confirmation and multi-timeframe RSI alignment before firing execution orders on XAUUSD and BTCUSD.",
-        "profit_harvest_threshold": "Initiate partial scaling at +$10.00 and dynamic trailing stops to guarantee no floating win reverts below +$5.00."
-      },
-      "synthesis_directive": "Enforce strict time-based and price-action confirmation filters to eliminate clustered session-open stop hunts while aggressively scaling winning structural expansions."
-    },
-    {
       "evolution_timestamp": "2026-11-30T10:40:30.714139+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Tight clustering of multiple failed XAUUSD short-interval stop-loss hits indicating rapid counter-trend whipsaws and micro-breakout fakeouts during low-liquidity Asian session openings.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Aggressively secure partial or full profits using SENTINEL_PEAK_HARVEST whenever open profit exceeds +$15.00 to protect against rapid mean-reversion wicks."
       },
       "synthesis_directive": "Enforce a strict 15-minute cooldown and structural volatility filter between consecutive trades to completely eliminate rapid succession stop-outs."
+    },
+    {
+      "evolution_timestamp": "2026-11-30T11:57:49.061264+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Tight stop-losses placed directly inside high-frequency liquidity sweeps during early Asian session XAUUSD openings, compounded by consecutive re-entry into a falling knife without trend confirmation.",
+        "risk_asymmetry_flaw": "Stop-losses on consecutive XAUUSD failures permitted aggregate drawdowns near the winning profit profile (-$3.03, -$3.23) because entries were triggered without sufficient buffer against algorithmic market maker wicks.",
+        "market_regime_mismatch": "Low-liquidity range-bound market conditions mistaken for directional breakouts, causing premature entries immediately clipped by stop-hunting algorithms."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition on re-entering the same price level within 15 minutes of a stop-out; mandatory trend continuity confirmation via multi-timeframe moving average slope before any scale-in.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Zero order execution allowed during the first 15 minutes of any major hourly candle close; require ATR-based volatility expansion confirmation prior to entry.",
+        "profit_harvest_threshold": "Initiate trailing stop protection once profit hits +$10.00 and execute full harvest on any 3-sigma momentum exhaustion candle."
+      },
+      "synthesis_directive": "Enforce strict anti-revenge trading cool-downs, widen structural stop buffers beyond immediate liquidity wicks, and lock in asymmetric risk-reward profiles where losses are strictly capped under $5.00."
     }
   ]
 }
