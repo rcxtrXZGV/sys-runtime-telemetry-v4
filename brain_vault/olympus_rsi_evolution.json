@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-30T08:04:38.846254+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Impulse re-entry into post-harvest liquidity exhaustion chop immediately following a SENTINEL_PEAK_HARVEST.",
-        "risk_asymmetry_flaw": "Rapid sequential stop-outs ($3.03 and $3.23) eroded 28% of the $22.08 peak gain within 15 minutes of profit taking.",
-        "market_regime_mismatch": "Attempting momentum continuum during post-expansion Asian session mean-reversion consolidation."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit re-entry on the same asset within 30 minutes or 6 M5 bars following a SENTINEL_PEAK_HARVEST event.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require Post-Harvest Cooldown Lockout (30m) AND M5 Volatility Compression Filter (ATR < 1.2x average) prior to authorizing subsequent orders.",
-        "profit_harvest_threshold": "Lock 50% position size at +$10.00 profit step and activate dynamic tight-trail on remaining balance."
-      },
-      "synthesis_directive": "Enforce a mandatory 30-minute post-peak harvest lockout on XAUUSD to eliminate overtrading in post-expansion exhaustion regimes."
-    },
-    {
       "evolution_timestamp": "2026-11-30T08:06:40.810203+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Consecutive stop-loss hits on XAUUSD during tight range compression, exacerbated by entering multiple positions in rapid succession without spacing out volatility adjustments.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Aggressively trail stop-loss to breakeven +$2 once floating profit touches +$8, and execute scale-out harvests at +$15 and +$30."
       },
       "synthesis_directive": "Enforce strict cooldown timers and ATR-based structural buffers on XAUUSD to eliminate consecutive stop-out clusters and protect asymmetric payout ratios."
+    },
+    {
+      "evolution_timestamp": "2026-11-30T09:26:56.065812+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Post-harvest overtrading and premature re-entry into XAUUSD immediately following a peak profit harvest ($22.08 win), entering during trend exhaustion pullbacks.",
+        "risk_asymmetry_flaw": "Executing rapid consecutive orders within minutes of a major exit, giving back ~$6.26 of profit across two back-to-back stop-outs before market stabilization.",
+        "market_regime_mismatch": "Attempting momentum expansion trades in XAUUSD while the market transitioned into post-spike consolidation and mean-reversion chop."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit re-entering or pyramiding into the same asset within 15 minutes of a SENTINEL_PEAK_HARVEST exit.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require dynamic ATR break-confirmation and a minimum post-exit cooldown period before authorizing new orders on XAUUSD.",
+        "profit_harvest_threshold": "Trigger initial partial lock at +$10.00 unrealized profit and activate trailing break-even stop to preserve win equity."
+      },
+      "synthesis_directive": "Enforce a mandatory post-harvest cooldown timer to eliminate immediate re-entry givebacks on XAUUSD."
     }
   ]
 }
