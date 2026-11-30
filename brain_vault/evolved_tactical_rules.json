@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding allowed when price action is within 3 pips of a major liquidity pool or high-impact session opening.",
+  "pyramiding_rule": "Strictly prohibit sequential averaging or re-entry scaling in XAUUSD within 15 minutes of a stopped-out position to prevent cascading drawdown.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory ATR-based volatility expansion filter and zero execution during spread-widening windows.",
-  "profit_harvest_threshold": "Secure 50% of floating profits upon reaching +$10.00 to prevent evaporation of gains."
+  "new_mandatory_entry_filter": "Mandatory multi-timeframe volatility band confirmation and zero-spread execution validation to filter out micro-wicks during session transitions.",
+  "profit_harvest_threshold": "Aggressively trigger trailing stop activation once unrealized profit reaches +$12.00 to lock in gains and prevent evaporation."
 }
