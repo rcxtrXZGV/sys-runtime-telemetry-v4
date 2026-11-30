@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit consecutive entries on the same symbol within a 15-minute window; only pyramid when the initial position is in profit by at least +$10.00.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a minimum ATR(14) volatility contraction check and zero high-impact news windows within 30 minutes before placing any order.",
-  "profit_harvest_threshold": "Initiate aggressive trailing or partial harvest whenever open profit crosses +$15.00 to prevent evaporation of floating gains."
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Zero pyramiding on XAUUSD or BTCUSD until floating profit exceeds +$10.00 and trailing stop locks in breakeven + commission.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require a 3-bar structural liquidity sweep confirmation and an institutional volume delta imbalance before firing market orders.",
+  "profit_harvest_threshold": "Trigger partial scaling or aggressive trailing stops as soon as unrealized gains hit +$15.00 to guarantee asymmetric +$15 to +$30 payouts."
 }
