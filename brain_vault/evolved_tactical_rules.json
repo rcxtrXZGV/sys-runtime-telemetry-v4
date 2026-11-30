@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions on XAUUSD and BTCUSD until the initial position has achieved at least +$10.00 floating profit and moved stop-loss to breakeven.",
+  "pyramiding_rule": "Strict prohibition on re-entering the same direction within 15 minutes of a stop-out; no consecutive scaling into falling/rising wicks.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a minimum 3-bar structural liquidity sweep and volume confirmation on a 1-minute chart before executing any entry, banning consecutive entries within 3 minutes of a prior loss.",
-  "profit_harvest_threshold": "Aggressively secure 50% of open profit once the trade reaches +$15.00 and lock remaining exposure with a tight trailing stop to ensure asymmetric $5 risk to $25+ reward."
+  "new_mandatory_entry_filter": "Zero order execution during sub-optimal volatility bands; require confirmed volume delta and order-book imbalance before entry.",
+  "profit_harvest_threshold": "Aggressively trigger trailing locks as soon as open profit hits +$15.00 to prevent evaporation."
 }
