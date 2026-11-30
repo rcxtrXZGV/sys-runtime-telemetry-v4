@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Prohibit consecutive entries within 10 minutes on the same symbol to prevent compounding losses during localized sweep events.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a minimum 3-ATR volatility expansion and order-book imbalance confirmation prior to order dispatch.",
-  "profit_harvest_threshold": "Trigger trailing breakeven lock at +$5.00 and execute scale-out harvests starting at +$15.00."
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strictly prohibit sequential entries on the same asset within a 15-minute window; subsequent layers require a minimum 3R displacement in profit of the initial entry.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Mandatory ATR-based volatility expansion filter and zero-spread-spike confirmation before routing any 0.01 lot order to prevent wick-trap executions.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stop locking once floating profit hits +$12.00 to guarantee risk-free management toward +$20-$30 targets."
 }
