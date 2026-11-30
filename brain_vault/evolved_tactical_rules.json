@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding to losing positions; mandatory 15-minute cooldown and structural break confirmation before any subsequent entry on the same symbol.",
+  "pyramiding_rule": "Strictly prohibit sequential scaling into losing structural levels within 30 minutes of a prior stop-out; only pyramid when unrealized profit exceeds +$10.00.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "ATR-based volatility expansion check and zero open positions on the same asset class within a 15-minute rolling window.",
-  "profit_harvest_threshold": "Lock in partials dynamically at +$10.00 and enforce trailing stops once floating profit crosses +$15.00 to protect against evaporation."
+  "new_mandatory_entry_filter": "Require a validated ATR-based volatility expansion confirmation and a 3-bar structural rejection wick before authorizing any XAUUSD order.",
+  "profit_harvest_threshold": "Aggressively trigger partial profit locks at +$10.00 and trailing stops at +$15.00 to guarantee asymmetric $15-$30+ wins."
 }

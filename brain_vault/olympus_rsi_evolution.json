@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-30T10:56:26.165259+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Tight manual stop-losses placed too close to market noise on XAUUSD combined with consecutive reentry attempts (pyramiding/averaging down) into an expanding spread and volatile Asian session reversal wicks.",
-        "risk_asymmetry_flaw": "Multiple consecutive small-to-medium losses (-3.03, -3.23) on XAUUSD directly eroded the gains from the singular winning trade (+22.08), indicating a lack of immediate cool-down periods after a stop-out.",
-        "market_regime_mismatch": "Entering XAUUSD momentum continuation patterns during low-liquidity or high-volatility session openings where stop-hunts trigger structural tight stops immediately."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against adding positions within 15 minutes of a stopped-out order on the same instrument; zero averaging down.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Mandatory ATR-based volatility buffer check; entries are blocked if the distance to the structural stop-loss violates the $4.00-$5.00 dollar boundary condition.",
-        "profit_harvest_threshold": "Initiate aggressive trailing or partial profit locking whenever floating profits exceed +$15.00 to prevent evaporation back to baseline."
-      },
-      "synthesis_directive": "Enforce a mandatory 30-minute lockout on any asset after a stopped-out trade and lock in partial profits automatically once floating gains cross +$15.00."
-    },
-    {
       "evolution_timestamp": "2026-11-30T10:57:57.709190+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Tight stop-losses placed inside low-timeframe micro-noise on XAUUSD resulted in repeated stop-hunting wicks, while BTCUSD suffered from mean-reversion failure during a peak harvest sequence.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Lock in partials dynamically at +$10.00 and enforce trailing stops once floating profit crosses +$15.00 to protect against evaporation."
       },
       "synthesis_directive": "Enforce a mandatory 15-minute symbol cooldown between consecutive trades to prevent cluster-stop losses in XAUUSD."
+    },
+    {
+      "evolution_timestamp": "2026-11-30T12:15:47.335644+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Tight structural stop-losses in high-volatility Asian/Early-London XAUUSD sessions causing immediate consecutive shakeouts, combined with a premature BTCUSD peak harvest entry.",
+        "risk_asymmetry_flaw": "Stop-losses and entries were clustered too tightly during micro-consolidations, leading to repetitive stop-hunting executions while letting only one major winning run escape to +$22.08.",
+        "market_regime_mismatch": "Executing mean-reversion entries during erratic low-liquidity liquidity sweeps in gold, resulting in whipsaws hitting the exact 0.01 lot stop-loss thresholds (-$3.03 and -$3.23)."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit sequential scaling into losing structural levels within 30 minutes of a prior stop-out; only pyramid when unrealized profit exceeds +$10.00.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require a validated ATR-based volatility expansion confirmation and a 3-bar structural rejection wick before authorizing any XAUUSD order.",
+        "profit_harvest_threshold": "Aggressively trigger partial profit locks at +$10.00 and trailing stops at +$15.00 to guarantee asymmetric $15-$30+ wins."
+      },
+      "synthesis_directive": "Enforce a mandatory 30-minute cooling period after any XAUUSD stop-out and widen micro-structural stop distances to safely cap maximum losses between $4.00 and $6.00."
     }
   ]
 }
