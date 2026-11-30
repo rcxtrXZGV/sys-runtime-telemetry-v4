@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; secondary entries on XAUUSD require a minimum 1500ms time buffer and a confirmed 3-pip impulse in favor of the primary trend.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "No XAUUSD or crypto order shall execute if the 5-period ATR is below the 50-period moving average of ATR, filtering out low-liquidity range chop.",
-  "profit_harvest_threshold": "Initiate trailing stop-lock activation once open profit exceeds +$10.00 to guarantee net green outcomes."
+  "pyramiding_rule": "Absolute prohibition against adding to losing positions; subsequent entries on the same symbol require a minimum 30-minute cooling period and a verified structural break of the previous high/low.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Enforce ATR-based volatility expansion filter and deny entries if the current 5-minute bar range exceeds 2.5x the 20-period average true range.",
+  "profit_harvest_threshold": "Scale out 50% of position size upon reaching +$15.00 floating profit and trail remaining half with a tight structural stop."
 }
