@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against pyramiding or re-entering consecutive losing positions within 15 minutes of a stop-out in the same asset.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require mandatory ATR-based volatility expansion confirmation and zero high-impact news window overlap before order dispatch.",
-  "profit_harvest_threshold": "Aggressively scale out or lock in breakeven once floating profit hits +$15.00 to guarantee asymmetric $15-$30+ wins."
+  "pyramiding_rule": "Strictly prohibit consecutive entries in the same direction within a 15-minute window to avoid compounding losses on localized fakeouts.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require dynamic ATR expansion greater than 1.5x baseline and zero high-impact calendar event windows within +/- 15 minutes before executing order.",
+  "profit_harvest_threshold": "Instantly lock trailing profit stops at +$10.00 floating gain to prevent profit evaporation on sudden trend exhaustion."
 }
