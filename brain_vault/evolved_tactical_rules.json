@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Zero pyramiding permitted within 15 minutes of a prior stopped order on the same instrument; require a verified structural liquidity sweep first.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; subsequent entries on the same asset are blocked until the initial ticket achieves a minimum +$10 floating profit.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandatory 30-minute cooldown and spread-normalization check following any closed loss on XAUUSD or BTCUSD.",
-  "profit_harvest_threshold": "Secure 50% of floating profits instantly upon reaching +$15.00, trailing the remaining position to lock in a minimum +$10.00 outcome."
+  "new_mandatory_entry_filter": "ATR(14) expansion threshold must exceed 1.5x the 20-period moving average of ATR, and order execution is locked out during the first 15 minutes of session opens.",
+  "profit_harvest_threshold": "Initiate trailing profit locks at +$12.00, executing full scale-out or sentinel harvest between +$15.00 and +$30.00."
 }
