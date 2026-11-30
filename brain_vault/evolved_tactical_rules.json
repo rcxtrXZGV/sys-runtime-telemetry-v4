@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of adding to positions (no scaling into falling knives); single-ticket execution per directional wave only.",
+  "pyramiding_rule": "Strict prohibition of consecutive averaging or pyramiding within 15 minutes of an initial stop-out on the same asset symbol.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory 14-period ATR expansion check and zero-spread window validation prior to order submission to avoid high-impact spread widening.",
-  "profit_harvest_threshold": "Aggressively secure partial profits at +$15.00 and lock remaining exposure at breakeven."
+  "new_mandatory_entry_filter": "Require a validated 3-bar structural volume delta confirmation and zero-spread baseline check prior to order execution to avoid high-impact spread widening wicks.",
+  "profit_harvest_threshold": "Trigger partial profit scaling at +$10.00 and enforce aggressive trailing stops once floating profit reaches +$15.00."
 }
