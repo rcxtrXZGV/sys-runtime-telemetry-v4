@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit re-entering or pyramiding into the same asset within 15 minutes of a SENTINEL_PEAK_HARVEST exit.",
+  "pyramiding_rule": "Zero pyramiding allowed within 15 minutes of a previous stop-loss hit on the same symbol.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require dynamic ATR break-confirmation and a minimum post-exit cooldown period before authorizing new orders on XAUUSD.",
-  "profit_harvest_threshold": "Trigger initial partial lock at +$10.00 unrealized profit and activate trailing break-even stop to preserve win equity."
+  "new_mandatory_entry_filter": "Require a minimum 3-bar structural volume confirmation and ATR-based volatility buffer before parsing any market entry.",
+  "profit_harvest_threshold": "Instantly scale out 50% of volume at +$10.00 profit and trail remaining position with a locked-in breakeven stop."
 }
