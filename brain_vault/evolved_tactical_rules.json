@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding positions within 15 minutes of a prior stopped order on the same instrument; require a structural break of the 15-minute high/low before pyramiding.",
+  "pyramiding_rule": "Strictly prohibited to scale into consecutive positions on the same asset within a 15-minute rolling window; subsequent scale-in entries require a confirmed 1R displacement in favor of the primary trend.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandatory ATR(14) expansion filter: Entry prohibited if current candle range is less than 0.5x of the 14-period average range.",
-  "profit_harvest_threshold": "Initiate trailing stop locking at +$10.00 profit, with mandatory partial harvest if momentum oscillators show 3-bar divergence."
+  "new_mandatory_entry_filter": "Zero order execution allowed unless the 5-period ATR exceeds the median 50-period spread and order flow imbalance confirms directional breakout past local session extremes.",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in via SENTINEL_PEAK_HARVEST whenever unrealized PnL crosses +$10.00 on 0.01 lot sizes to prevent profit evaporation."
 }
