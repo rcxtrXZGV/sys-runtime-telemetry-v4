@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-30T11:12:29.659781+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Over-leveraged consecutive entries in XAUUSD during tight range compression, resulting in repeated stop-loss hits (-3.03, -3.23) before a successful directional breakout harvest (+22.08).",
-        "risk_asymmetry_flaw": "Clustered micro-losses on XAUUSD accumulated due to premature scalping entries placed too close to natural noise boundaries without volatility adjustment.",
-        "market_regime_mismatch": "Entering during low-liquidity Asian session transitions where wick volatility easily triggered tight structural stop-losses."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Prohibit consecutive scaling into the same direction within a 15-minute window unless the prior entry has achieved breakeven plus 1x ATR.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require Volume Delta confirmation and a 5-minute structural sweep candle closure before order authorization on XAUUSD and BTCUSD.",
-        "profit_harvest_threshold": "Trigger immediate partial trailing stops or scale-out when floating profit hits +$12.00 to guarantee risk-free runner states targeting +$20.00 to +$30.00."
-      },
-      "synthesis_directive": "Enforce strict spatial and temporal separation between consecutive entries on XAUUSD, capping maximum risk per trade strictly below $5.00 while aggressively trailing winners past +$12.00."
-    },
-    {
       "evolution_timestamp": "2026-11-30T11:14:16.581685+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Tight stop-losses placed directly inside high-frequency market noise zones on XAUUSD during low-liquidity rollover hours, resulting in repeated consecutive stop-hunts.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Scale out 50% of position at +$10.00 and trail remaining volume with a tight volatility stop to target +$25.00+ runs."
       },
       "synthesis_directive": "Halt all XAUUSD rollover entries during Asian session low-liquidity windows and enforce a 15-minute cooldown following any stop-loss hit."
+    },
+    {
+      "evolution_timestamp": "2026-11-30T12:32:04.554430+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Tight scalp stop-losses on consecutive XAUUSD orders within a 10-minute window triggered immediately during local micro-pullbacks before trend expansion.",
+        "risk_asymmetry_flaw": "Frequent consecutive small losses (-$3.03, -$3.23) eroded the buffer of the single win (+$22.08) due to over-clustering entries in the exact same price zone.",
+        "market_regime_mismatch": "Entering XAUUSD momentum continuation patterns during low-liquidity rollover hours where wide spread noise and tick-hunting sweeps hit tight stops."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Zero pyramiding within 15 minutes of a prior stopped-out order on the same asset; require a clean structural break of the 15-minute high before re-entry.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Mandatory ATR volatility filter ensuring spread is less than 15% of the intended stop-loss distance prior to order execution.",
+        "profit_harvest_threshold": "Initiate trailing stop locking at +$10.00 profit and trigger full scale-out (SENTINEL_PEAK_HARVEST) if momentum decelerates by 50% on the 1-minute RSI."
+      },
+      "synthesis_directive": "Enforce a mandatory 15-minute cool-down blackout on any asset immediately following a consecutive stop-out to completely eliminate revenge-clustering."
     }
   ]
 }
