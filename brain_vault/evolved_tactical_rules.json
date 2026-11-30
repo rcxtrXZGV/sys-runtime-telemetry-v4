@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing or flat positions within 30 minutes of a prior stop-out on the same asset symbol.",
+  "pyramiding_rule": "Strictly prohibit sequential entries within 10 minutes of a prior loss on the same asset to prevent rapid compounding into volatile counter-trend wicks.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require minimum 3-tick volume acceleration and order book imbalance > 60% in the direction of the trade before execution.",
-  "profit_harvest_threshold": "Trigger trailing stop-lock once floating profit crosses +$12.00 to guarantee asymmetric win-to-loss ratios of 4:1 or greater."
+  "new_mandatory_entry_filter": "Require confirmed volume expansion and price closure beyond the previous 5-minute candle extreme before order authorization.",
+  "profit_harvest_threshold": "Initiate trailing profit locks dynamically once unrealized gain reaches +$10.00 to guarantee risk-free asymmetric closure toward +$15.00 - $30.00."
 }
