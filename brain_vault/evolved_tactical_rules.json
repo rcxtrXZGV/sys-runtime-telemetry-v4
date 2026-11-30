@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly prohibit adding to losing or flat positions within 15 minutes of a prior stop-out on the same asset.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a validated 3-bar structural volume expansion and ATR threshold breach before authorizing execution.",
-  "profit_harvest_threshold": "Instantly initiate trailing lock at +$10.00 and execute full harmonic harvest at +$18.00 to +$25.00."
+  "pyramiding_rule": "Zero pyramiding permitted within 15 minutes of a prior stopped order on the same instrument; require a verified structural liquidity sweep first.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Mandatory 30-minute cooldown and spread-normalization check following any closed loss on XAUUSD or BTCUSD.",
+  "profit_harvest_threshold": "Secure 50% of floating profits instantly upon reaching +$15.00, trailing the remaining position to lock in a minimum +$10.00 outcome."
 }
