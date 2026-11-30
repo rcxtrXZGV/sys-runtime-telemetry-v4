@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding authorized into moving momentum candles; mandatory 3-bar consolidation confirmation required before scaling.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "ATR expansion filter must be below the 90th percentile to prevent entry during violent expansion wicks.",
-  "profit_harvest_threshold": "Instant trailing stop activation at +$10.00 profit with aggressive partial scaling to lock in asymmetric R:R."
+  "pyramiding_rule": "Strict prohibition against averaging down or adding to losing XAUUSD and BTCUSD positions; maximum one entry per liquidity node.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require a 3-bar order block confirmation and ATR expansion filter before any execution to avoid high-impact spread widening wicks.",
+  "profit_harvest_threshold": "Instantly trigger trailing take-profits when open profit crosses +$15.00 to lock in asymmetric gains and prevent profit evaporation."
 }
