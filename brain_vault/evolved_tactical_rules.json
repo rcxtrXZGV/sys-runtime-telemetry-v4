@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit consecutive entries in the same direction within a 15-minute window to avoid compounding losses on localized fakeouts.",
+  "pyramiding_rule": "Strict prohibition on averaging down or opening consecutive orders within 5 points of a prior stopped order; add only in the direction of confirmed 15-minute structural momentum.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require dynamic ATR expansion greater than 1.5x baseline and zero high-impact calendar event windows within +/- 15 minutes before executing order.",
-  "profit_harvest_threshold": "Instantly lock trailing profit stops at +$10.00 floating gain to prevent profit evaporation on sudden trend exhaustion."
+  "new_mandatory_entry_filter": "Zero order execution allowed unless the 1-minute order flow imbalance exceeds 3.5x and the spread is less than or equal to 25 points.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stop activation once unrealized profit crosses +$10.00, securing minimum +$4.00 and locking in remaining gains dynamically."
 }
