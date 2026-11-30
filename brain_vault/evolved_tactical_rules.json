@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly prohibit consecutive position additions within 15 minutes of a prior stop-loss execution on the same symbol.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a confirmed 3-bar structural volume breakout outside the immediate 15-minute high/low range before executing an order.",
-  "profit_harvest_threshold": "Initiate trailing stop protocol or aggressive partial harvest once floating profit hits +$12.00 to protect gains from evaporation."
+  "pyramiding_rule": "Strictly prohibit adding to losing or flat positions within 15 minutes of a prior stop-out on the same asset.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require a validated 3-bar structural volume expansion and ATR threshold breach before authorizing execution.",
+  "profit_harvest_threshold": "Instantly initiate trailing lock at +$10.00 and execute full harmonic harvest at +$18.00 to +$25.00."
 }
