@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; multi-entry scaling into XAUUSD is banned unless the initial position has achieved at least +$10.00 floating profit and moved to break-even.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandatory ATR expansion filter and spread check: no entry permitted if the current 5-minute ATR exceeds 1.5x the 20-period average or if spread widens beyond 35 points on XAUUSD and BTCUSD.",
-  "profit_harvest_threshold": "Aggressively trigger trailing stop activation once profit crosses +$10.00, securing minimum +$4.00 and allowing runners to test +$15.00-$30.00 targets."
+  "pyramiding_rule": "Zero pyramiding permitted within 15 minutes of a prior stop-out on the same asset symbol.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require ATR(14) expansion above the 5-period moving average of ATR before executing market orders on XAUUSD and BTCUSD.",
+  "profit_harvest_threshold": "Scale out 50% of position at +$10.00 and trail remaining volume with a strict breakeven plus commission lock."
 }
