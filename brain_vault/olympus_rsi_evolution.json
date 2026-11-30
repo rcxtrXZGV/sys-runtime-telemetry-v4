@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-30T09:18:29.023682+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Tight stop-loss clustering combined with anti-trend counter-scalping in high-volatility XAUUSD rollover sessions, triggering consecutive stop-outs (-$3.03, -$3.23) right before localized direction validation.",
-        "risk_asymmetry_flaw": "Loss concentration during low-liquidity market hours where spreads and micro-wicks easily pierce fixed dollar stops before asymmetric payout expansion can activate.",
-        "market_regime_mismatch": "Executing mean-reversion stop-loss orders in strong directional momentum bursts, resulting in whipsaws where floating profits evaporated and immediate stop-losses were hit."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against adding positions within 15 minutes of a prior stop-out or during sub-optimal session volume windows.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a minimum 3-bar structural volume confirmation and ATR-based volatility buffer before authorizing any entry on XAUUSD or BTCUSD.",
-        "profit_harvest_threshold": "Initiate aggressive trailing profit harvest triggers once an open position crosses +$10.00 to prevent positive run evaporation."
-      },
-      "synthesis_directive": "Enforce strict volatility-adjusted stop-loss buffers and ban counter-trend scalps during low-liquidity rollover hours to preserve an asymmetric $5 max risk versus $20+ profit reward profile."
-    },
-    {
       "evolution_timestamp": "2026-11-30T09:20:05.020909+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Consecutive rapid entries on XAUUSD during tight consolidation generated whipsaw stop-loss hits (-$3.03, -$3.23) right before a macro directional expansion, exacerbated by attempting to average into micro wicks.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate partial scaling at +$10.00 and aggressive trailing stops once floating profit crosses +$15.00 to prevent evaporation."
       },
       "synthesis_directive": "Enforce mandatory ATR buffer zones for all XAUUSD stop-losses and ban order execution during low-liquidity rollover windows to preserve asymmetric $5/$25 risk-reward parameters."
+    },
+    {
+      "evolution_timestamp": "2026-11-30T11:02:46.171088+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Tight scalp stop-losses on XAUUSD were repeatedly hunted during low-liquidity Asian session mean-reversion wicks, while BTCUSD suffered from premature peak harvest execution near local noise bands.",
+        "risk_asymmetry_flaw": "Consecutive rapid-fire entries on XAUUSD stacked overlapping risks (-$3.03 and -$3.23) without adequate time buffer, temporarily violating the max risk ceiling when aggregated.",
+        "market_regime_mismatch": "Entering continuation models during choppy, range-bound early Asian session price action where liquidity sweeps invalidate tight institutional stops."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Prohibit consecutive secondary entries on the same asset within a 15-minute window unless the primary trade has achieved a minimum trailing profit offset of +$10.00.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Mandatory order block confirmation and volume delta threshold exceedance prior to execution; absolute blackout on entries during low-liquidity transition minutes.",
+        "profit_harvest_threshold": "Initiate aggressive trailing stop-lock at +$12.00 floating profit to ensure secure capture toward the $15-$30+ target zone."
+      },
+      "synthesis_directive": "Enforce strict temporal spacing between XAUUSD entries and lock maximum risk per asset strictly below $5.00 while letting asymmetric winners run past $15.00."
     }
   ]
 }
