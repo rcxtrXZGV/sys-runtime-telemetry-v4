@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions (pyramiding) when floating drawdowns or volatility expansions breach the 2.5 ATR threshold; consecutive entries on the same asset must be separated by a minimum of 15 minutes and clear structural breaks.",
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; only scale into winning positions when the primary order achieves a +$5.00 unrealized gain with trailing stop locked at breakeven.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a validated multi-timeframe volume-weighted momentum confirmation and a 5-pip buffer away from known liquidity sweep zones before order execution is authorized.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit harvest triggers once an open trade reaches +$10.00, ensuring maximum profit capture up to +$30.00 while immediately cutting any position that retraces 40% from its peak."
+  "new_mandatory_entry_filter": "Require a 3-bar multi-timeframe volume and spread confirmation delta before order submission, bypassing low-liquidity macro candles.",
+  "profit_harvest_threshold": "Initiate automated partial harvesting when floating profit hits +$10.00, securing profit floors and preventing evaporative drawdowns."
 }
