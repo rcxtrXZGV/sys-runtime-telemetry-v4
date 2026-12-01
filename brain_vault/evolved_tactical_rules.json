@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding to positions when floating drawdowns exceed 30% of the maximum risk budget.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Multi-timeframe ATR volatility expansion filter combined with order book imbalance confirmation before order placement.",
-  "profit_harvest_threshold": "Initiate trailing stop protection immediately when unrealized profit reaches +$10.00 to lock in asymmetric $15-$30+ distributions."
+  "pyramiding_rule": "Prohibit all secondary additions to positions experiencing intraday volatility expansion greater than 2 ATR.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Zero order initiation within 15 minutes of high-impact macroeconomic tier-1 prints combined with a mandatory 5-tick order book imbalance confirmation.",
+  "profit_harvest_threshold": "Scale out 50% of position at +$10.00 and trail remaining position aggressively using parabolic SAR."
 }
