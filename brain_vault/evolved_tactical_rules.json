@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding into aggressive trend continuations; only add risk on verified pullback retests with positive momentum divergence confirmation.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require minimum 3-timeframe volume-weighted momentum alignment and an ATR-based volatility buffer before authorizing any XAUUSD order.",
-  "profit_harvest_threshold": "Instantly activate trailing dynamic lock when floating profit hits +$10 to secure wins within the target $15-$30+ asymmetry window."
+  "pyramiding_rule": "Strict prohibition of adding to positions during high-impact expansion candles or falling knife scenarios.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require volumetric delta confirmation and Bollinger Band expansion check before firing order execution on XAUUSD.",
+  "profit_harvest_threshold": "Instantly initiate partial scaling and trail hard stops to breakeven once floating profit hits +$8.00."
 }
