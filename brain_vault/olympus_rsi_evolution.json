@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-01T21:29:18.704189+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Execution drift during high-volatility pullbacks caused larger-than-expected drawdowns up to -$11.18 on XAUUSD, where manual or trailing sentinel harvest algorithms failed to lock in floating profits before sharp mean-reversion wicks.",
-        "risk_asymmetry_flaw": "Several losing positions breached the strict $4-$6 loss boundary (reaching -$11.18 and -$6.49), while multiple winning trades were prematurely clipped for tiny gains ($1.51, $0.30) instead of running toward the $15-$30+ target.",
-        "market_regime_mismatch": "Sudden liquidity vacuums and aggressive intraday reversals in XAUUSD triggered stop-losses that were placed too tight relative to local noise, combined with a failure to dynamically trail profit peaks."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding positions into falling knives or rapid spikes; only pyramid when price confirms continuation above a 15-period volume-weighted moving average with zero momentum divergence.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require a confirmed multi-timeframe liquidity sweep and a 5-minute ATR expansion filter before any XAUUSD order execution is authorized.",
-        "profit_harvest_threshold": "Initiate aggressive trailing profit locks once unrealized gains exceed +$10.00 to guarantee asymmetrical runner profiles targeting +$15.00 to +$30.00+."
-      },
-      "synthesis_directive": "Enforce a hard maximum risk boundary of $5.00 per trade while strictly prohibiting premature micro-exits on winning runners."
-    },
-    {
       "evolution_timestamp": "2026-12-01T21:30:55.716505+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Execution drift during high-volatility trend acceleration caused stops to overshoot ($11.18 and $6.49 losses), while early scalps truncated profit potential.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Instantly lock in trailing stop-loss to breakeven once floating profit reaches +$5.00, and trigger aggressive partial/full harvest if momentum decelerates by 50%."
       },
       "synthesis_directive": "Enforce a rigid $5 max loss cap per trade across all instruments while prioritizing asymmetric runner management to consistently capture $15-$30+ moves."
+    },
+    {
+      "evolution_timestamp": "2026-12-01T22:54:20.476970+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Execution during erratic micro-structure wicks and high-volatility cascade moves where stop-losses were placed inside the local noise band, and structural trend exhaustion hits (-$11.18 and -$6.49 losses via SENTINEL_PEAK_HARVEST) wiped out previous gains.",
+        "risk_asymmetry_flaw": "Several major drawdowns breached the targeted $4-$6 risk threshold due to lagging trailing stop adjustment during high-velocity downward momentum on XAUUSD.",
+        "market_regime_mismatch": "System attempted counter-trend or tight scalp entries in expanding volatility regimes without respecting order-book liquidity gaps."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding positions into falling or rising momentum knives; allow pyramiding only after a confirmed 2-bar consolidation breakout with positive floating delta.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require Order Flow Imbalance and multi-timeframe ATR confirmation before ticket generation to filter out liquidity wicks.",
+        "profit_harvest_threshold": "Instantly trigger hard profit locks when floating profit hits +$15.00 to prevent evaporation down to minor gains."
+      },
+      "synthesis_directive": "Enforce a hard maximum risk ceiling of $5.00 per trade on XAUUSD and mandate immediate partial profit harvesting once trades cross +$15.00."
     }
   ]
 }
