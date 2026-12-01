@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding positions during high-impact expansion wicks or counter-trend corrections.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require multi-timeframe structural alignment and volatility-band confirmation before order execution.",
-  "profit_harvest_threshold": "Lock in partial gains at +$10 and aggressively trail stops to ensure runners extend to the $15-$30+ zone."
+  "pyramiding_rule": "Strict prohibition against averaging down or adding to positions during high-impact expansion candles or unconfirmed trend reversals.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require volatility-adjusted ATR breakout confirmation combined with zero high-impact macroeconomic news releases within a +/- 15-minute window before order authorization.",
+  "profit_harvest_threshold": "Instantly lock in dynamic profit halts when open positions exceed +$10.00 to eliminate floating profit evaporation."
 }
