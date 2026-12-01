@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; pyramiding is limited to profitable positions only when momentum exceeds 2 standard deviations and trailing stop is locked at breakeven.",
+  "pyramiding_rule": "Strict prohibition against adding to positions during high ATR expansion regimes to prevent compounding downside exposure.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require 14-period ATR volatility expansion confirmation and a multi-timeframe volume-weighted MACD directional alignment before order placement.",
-  "profit_harvest_threshold": "Secure 50% of floating profits when position reaches +$10.00 and execute full trail liquidation if momentum decelerates by 30% from peak."
+  "new_mandatory_entry_filter": "Require a confirmed multi-timeframe volume delta divergence and structural price rejection wick before placing any XAUUSD order.",
+  "profit_harvest_threshold": "Trigger trailing profit locks immediately upon reaching +$8.00 floating gain to ensure asymmetric capture between $15 and $30."
 }
