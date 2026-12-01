@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding into unconfirmed local extremes; only add to positions when momentum velocity confirms continuation and floating profit covers cumulative risk.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a minimum 3-period volume-weighted momentum delta and zero-spread confirmation prior to executing any XAUUSD order.",
-  "profit_harvest_threshold": "Initiate trailing stop-lock once floating profit crosses +$8.00, ensuring maximum capture toward the $15-$30+ asymmetric target band while locking in baseline gains."
+  "pyramiding_rule": "Absolute prohibition against pyramiding or adding volume into an active drawdown; scaling into positions is restricted exclusively to confirmed momentum expansion phases with minimum 2:1 unrealized R:R.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Mandatory multi-timeframe ATR volatility check and structural liquidity sweep confirmation prior to order dispatch; entries are strictly prohibited during anomalous expansion wicks.",
+  "profit_harvest_threshold": "Aggressively secure profits via trailing dynamic stops once unrealized gains exceed +$10.00, ensuring maximum win retention within the +$15.00 to +$30.00 bracket."
 }
