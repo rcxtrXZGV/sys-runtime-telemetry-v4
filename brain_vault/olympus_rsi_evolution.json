@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-01T22:12:07.047937+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Execution drift during high-volatility trend continuation runs, specifically in XAUUSD where trailing stops or SENTINEL_PEAK_HARVEST algorithms triggered prematurely or reacted too late to sharp retracement wicks, resulting in individual drawdowns scaling up to -$11.18.",
-        "risk_asymmetry_flaw": "Several macro-volatility exits breached the absolute ceiling of the intended -$4 to -$6 risk boundary (hitting -$11.18), while multiple small wins (+0.30 to +1.51) were choked off prematurely before letting asymmetric runners hit the $15-$30 target profile.",
-        "market_regime_mismatch": "The trading engine attempted tight scalping strategies during aggressive institutional liquidity sweeps, causing entries to be hunted by high-impact session wicks right before directional expansion."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of adding positions during high-velocity momentum extensions; scaling into a trend is only permitted after a confirmed 15-minute structural pullback and volume stabilization.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Zero-execution window during major liquidity open intervals unless order flow imbalance exceeds 3.5x rolling 20-period volume average with confirmed multi-timeframe structural alignment.",
-        "profit_harvest_threshold": "Lock in partial trailing profits at +$5.00, while enforcing a dynamic breakeven step-lock that guarantees remaining runner legs expand unimpeded toward the $15-$30 asymmetric profit band."
-      },
-      "synthesis_directive": "Enforce a hard stop-loss ceiling of $5.00 max on all XAUUSD instruments while forbidding early profit truncation to guarantee asymmetric $15-$30 win captures."
-    },
-    {
       "evolution_timestamp": "2026-12-01T22:13:39.996417+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Stops were placed too tight during early Asian sessions resulting in micro-whips, while London/NY session trades suffered from runaway momentum when Sentinel Peak Harvest failed to clamp down on dropping prices quickly enough (-$11.18 and -$6.49).",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate trailing profit protection as soon as open trade profit hits +$10.00 to guarantee lock-in toward the $15-$30+ asymmetry target."
       },
       "synthesis_directive": "Enforce strict $5.00 maximum stop-loss boundaries on all XAUUSD positions while dynamically trailing profit harvest triggers once upside momentum crosses +$10.00."
+    },
+    {
+      "evolution_timestamp": "2026-12-01T23:33:03.607429+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Execution during volatile macro wicks with stop-losses positioned inside normal market noise bands, causing premature stops (-$11.18 and -$6.49) on corrective retracements before major trend continuations.",
+        "risk_asymmetry_flaw": "Several losing trades exceeded the hard risk ceiling of $4-$6 due to erratic slippage and failed sentinel harvesting triggers during fast market expansions.",
+        "market_regime_mismatch": "Attempting tight scalping bands during aggressive XAUUSD institutional liquidity sweeps, resulting in whipsaws where stops were clipped prior to target fulfillment."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against adding to losing or flat positions; pyramiding is exclusively permitted after a trade has moved +$10 in unrealized profit and formed a validated micro-consolidation structure.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require a multi-timeframe liquidity sweep confirmation combined with order-flow imbalance before executing any XAUUSD order.",
+        "profit_harvest_threshold": "Secure 50% of position size automatically upon hitting +$12 profit and trail remaining stops to breakeven + commission."
+      },
+      "synthesis_directive": "Enforce a strict maximum loss ceiling of $5.00 on all gold instruments while mandating automated partial profit locking at $12.00 to guarantee asymmetric return profiles."
     }
   ]
 }

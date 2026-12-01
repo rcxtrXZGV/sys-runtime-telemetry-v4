@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; pyramiding is authorized only after a confirmed 1R profit cushion is secured on the base position.",
+  "pyramiding_rule": "Strict prohibition against adding to losing or flat positions; pyramiding is exclusively permitted after a trade has moved +$10 in unrealized profit and formed a validated micro-consolidation structure.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "No XAUUSD order execution without a multi-timeframe ATR volatility check and rejection of entries occurring within 5 minutes of high-impact news wicks.",
-  "profit_harvest_threshold": "Initiate trailing profit protection as soon as open trade profit hits +$10.00 to guarantee lock-in toward the $15-$30+ asymmetry target."
+  "new_mandatory_entry_filter": "Require a multi-timeframe liquidity sweep confirmation combined with order-flow imbalance before executing any XAUUSD order.",
+  "profit_harvest_threshold": "Secure 50% of position size automatically upon hitting +$12 profit and trail remaining stops to breakeven + commission."
 }
