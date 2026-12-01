@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-30T14:26:09.862840+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Uncapped drawdown slippage on XAUUSD during liquidity vacuum sessions combined with tight discretionary stop-losses that failed to respect local market microstructure volatility.",
-        "risk_asymmetry_flaw": "The largest loss (-$11.18) completely wiped out the efficiency of the positive expectancy profile, violating the strict risk constraint of keeping individual losses bounded within $4-$6.",
-        "market_regime_mismatch": "Entering high-frequency breakout attempts on XAUUSD during low-liquidity rollover or session transition phases, exposing positions to wide wick whipsaws."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Zero pyramiding into losing positions or micro-pullbacks; subsequent entries are strictly forbidden unless the initial position has achieved a minimum +$10 floating profit and moved to breakeven.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Mandatory order block and volume delta confirmation filter; no trade execution permitted within 15 minutes of high-impact macroeconomic data prints.",
-        "profit_harvest_threshold": "Initiate aggressive trailing profit harvest triggers once an asset reaches +$15.00 to prevent floating profits from evaporating."
-      },
-      "synthesis_directive": "Enforce a hard absolute dollar stop-loss ceiling of $5.00 across all assets with immediate volatility-adjusted trailing triggers to eliminate catastrophic tail-end drawdowns."
-    },
-    {
       "evolution_timestamp": "2026-11-30T14:27:50.042065+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Cascading entries during high-volatility XAUUSD retracements combined with a catastrophic failure to respect strict $4-$6 loss limits on ticket 1715071690 (-$11.18), indicating a lagging stop execution or ill-timed peak harvest comment on a major adverse slippage event.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Trigger partial profit-taking dynamically once floating returns reach +$10.00, converting the remaining position to a guaranteed zero-loss trail."
       },
       "synthesis_directive": "Enforce hard structural caps limiting absolute trade loss to under $5.00 by deploying rapid volatility-adjusted trailing stops and disabling manual overrides."
+    },
+    {
+      "evolution_timestamp": "2026-12-01T20:42:39.294067+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Execution during volatile London/NY crossover hours led to premature stop-loss triggers on tight scalps and heavy drawdown absorption (-$11.18 and -$6.49) due to delayed sentinel harvest signals during sharp trend reversals.",
+        "risk_asymmetry_flaw": "Stop-losses on multiple consecutive XAUUSD scalps were clustered too tightly within standard noise bands, resulting in high-frequency small losses, while two major losses bypassed expected risk thresholds because trailing exit triggers lagged behind high-velocity price spikes.",
+        "market_regime_mismatch": "System attempted range-bound scalping and early counter-trend entries during high-momentum directional impulses, causing immediate stop-outs on micro-wicks."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding to losing positions; pyramiding is limited to profitable positions only when momentum exceeds 2 standard deviations and trailing stop is locked at breakeven.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require 14-period ATR volatility expansion confirmation and a multi-timeframe volume-weighted MACD directional alignment before order placement.",
+        "profit_harvest_threshold": "Secure 50% of floating profits when position reaches +$10.00 and execute full trail liquidation if momentum decelerates by 30% from peak."
+      },
+      "synthesis_directive": "Enforce strict $5.00 maximum dollar risk per trade, eliminate counter-trend scalps during high ATR regimes, and lock in partial profits immediately upon crossing +$10.00."
     }
   ]
 }

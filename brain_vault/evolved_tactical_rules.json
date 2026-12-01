@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding positions into falling or rising momentum knives; scale-in only on verified 5-minute liquidity sweeps with a locked-in breakeven trail.",
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; pyramiding is limited to profitable positions only when momentum exceeds 2 standard deviations and trailing stop is locked at breakeven.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Block all XAUUSD executions if the 14-period ATR exceeds 3.5x normal baseline or during the first 15 minutes of major hourly candle opens.",
-  "profit_harvest_threshold": "Trigger partial profit-taking dynamically once floating returns reach +$10.00, converting the remaining position to a guaranteed zero-loss trail."
+  "new_mandatory_entry_filter": "Require 14-period ATR volatility expansion confirmation and a multi-timeframe volume-weighted MACD directional alignment before order placement.",
+  "profit_harvest_threshold": "Secure 50% of floating profits when position reaches +$10.00 and execute full trail liquidation if momentum decelerates by 30% from peak."
 }
