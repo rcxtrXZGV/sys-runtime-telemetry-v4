@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding to losing positions; pyramiding only authorized on confirmed momentum continuation after a +$10 unrealized float lock-in.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Multi-timeframe ATR volatility expansion block coupled with Order Book imbalance confirmation; zero entries during high-impact news release windows.",
-  "profit_harvest_threshold": "Initiate aggressive trailing structural locks as soon as position profit reaches +$12.00 to guarantee a final capture between $15-$30."
+  "pyramiding_rule": "Strict prohibition on adding to positions when price action exhibits high-frequency wicks or fails to maintain a 3-bar directional confirmation.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Block all entries if the 14-period ATR exceeds 3.5 times its moving average, and require RSI divergence confirmation on the 5-minute timeframe prior to execution.",
+  "profit_harvest_threshold": "Instantly lock in trailing stop-loss to breakeven once floating profit reaches +$5.00, and trigger aggressive partial/full harvest if momentum decelerates by 50%."
 }
