@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition on pyramiding into falling knives or momentum spikes; additions only permitted after a confirmed 15-minute structural breakout and retest.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require volumetric delta confirmation and 5-period ATR expansion threshold check before placing any XAUUSD order.",
-  "profit_harvest_threshold": "Instant partial profit lock-in at +$8.00 with trailing stop activation to ensure winning trades scale up to +$15.00-$30.00."
+  "pyramiding_rule": "Strict prohibition against adding to losing or flat positions; scale-ins are only permitted when the initial position is in-the-money by at least +$8.00 with trailing stop locked at breakeven.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Zero order execution during high-impact liquidity wicks; require multi-timeframe volume confirmation and an ATR expansion filter before placement.",
+  "profit_harvest_threshold": "Aggressively trigger partial profit locks at +$10.00 and full structural harvest if momentum wanes by more than 38.2% from the peak."
 }
