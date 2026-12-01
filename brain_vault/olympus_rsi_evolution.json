@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-01T22:38:04.254662+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Execution during high-volatility liquidity sweeps caused wider slippage and stop-losses (-11.18 and -6.49) to breach maximum acceptable capital thresholds.",
-        "risk_asymmetry_flaw": "Stop-losses and adverse slippage on macro trend continuations exceeded normal micro-scalp ranges while profit targets were prematurely truncated.",
-        "market_regime_mismatch": "Sudden intraday trend reversals on XAUUSD trapped trailing logic during aggressive momentum wicks."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against adding positions during high-velocity directional wicks or within 15 minutes of tier-1 macroeconomic releases.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a validated 3-bar order block rejection and volatility compression confirmation on lower timeframes before submitting orders.",
-        "profit_harvest_threshold": "Initiate aggressive trailing profit lock at $15.00 floating gain to ensure asymmetric upside capture."
-      },
-      "synthesis_directive": "Enforce a hard maximum loss ceiling of $5.00 per trade across all instruments while forcing winners to run past the $15.00 threshold using dynamic volatility brackets."
-    },
-    {
       "evolution_timestamp": "2026-12-01T22:39:44.386368+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Execution during volatile London/NY crossover hours triggered wider high-impact whipsaws, leading to large stop breaches (-$11.18 and -$6.49) under SENTINEL_PEAK_HARVEST logic.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing stop activation at +$8.00 floating profit to lock in asymmetry targeting $15-$30+ runs."
       },
       "synthesis_directive": "Enforce a hard stop-loss cap of $5.00 across all XAUUSD orders while activating trailing harvest protocols exclusively when trades cross +$8.00."
+    },
+    {
+      "evolution_timestamp": "2026-12-01T23:58:51.037074+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Execution during high-volatility XAUUSD liquidity sweeps where tight stop-losses ($3.03 to $11.18) were routinely hunted by institutional market makers before trend continuation.",
+        "risk_asymmetry_flaw": "Failure of trailing logic during heavy downward momentum spikes (e.g., tickets 1715071690 and 1715650189), allowing unrealized optimal peaks to decay into larger -$6.49 to -$11.18 losses rather than locking in asymmetric targets.",
+        "market_regime_mismatch": "Entering counter-trend or late-stage breakouts in early Asian and active New York crossover sessions without accounting for micro-structural liquidity voids."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of averaging down or scaling into falling/rising knives; subsequent entries only authorized on validated structural pullbacks with confirmed volume divergence.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Mandatory multi-timeframe ATR volatility filter and order-book imbalance confirmation before any XAUUSD market execution.",
+        "profit_harvest_threshold": "Trigger trailing lock-in whenever unrealized profit crosses +$5.00, guaranteeing a minimum floor of +$1.50 and preventing peak evaporation."
+      },
+      "synthesis_directive": "Enforce a strict hard cap of $5.00 on all maximum dollar losses while instituting immediate profit-locking protocols once green runs exceed +$5.00 to permanently eliminate oversized drawdown anomalies."
     }
   ]
 }
