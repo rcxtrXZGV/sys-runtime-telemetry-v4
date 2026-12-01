@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-30T15:34:16.796164+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Uncapped drawdown slippage during high-volatility liquidity sweeps in XAUUSD, where a single catastrophic loss (-$11.18) wiped out multiple prior gains due to a lagging trailing stop and lack of hard structural invalidation thresholds.",
-        "risk_asymmetry_flaw": "The reward-to-risk ratio collapsed because losing trades were allowed to drift past the strict $4-$6 target boundary (peaking at -$11.18), while consecutive tight scalps in XAUUSD showed evidence of over-trading and pyramiding into adverse momentum.",
-        "market_regime_mismatch": "Executing rapid-fire entries during low-liquidity rollover hours or aggressive breakout wicks without verifying local order book imbalances, leading to immediate stop-loss triggers followed by continuation."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against adding to losing positions; pyramiding is authorized only when the initial position has achieved a minimum +$10.00 floating profit and moved to break-even.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Zero execution allowed during high-impact spread expansion zones; entries require confluence between volume delta imbalance and micro-structure liquidity sweep confirmation.",
-        "profit_harvest_threshold": "Aggressively secure partial profits at +$15.00 and lock trailing stops to guarantee a minimum +$4.00 net gain, preventing any winning run from collapsing back into a loss."
-      },
-      "synthesis_directive": "Enforce an absolute hard cap of $5.00 on all stop-losses and mandate immediate partial profit harvesting once trades cross +$15.00 to permanently eliminate rogue drawdown outliers."
-    },
-    {
       "evolution_timestamp": "2026-11-30T15:35:50.764410+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Uncontrolled slippage and lagging exit execution during high-volatility liquidity sweeps in XAUUSD, causing catastrophic drawdown (-$11.18) on a single leg that erased multiple winning cycles.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate automated scaling and aggressive trail when floating profit hits +$10.00 to lock in $15-$30+ targets safely."
       },
       "synthesis_directive": "Enforce a hard maximum risk ceiling of $5.00 per trade on XAUUSD and immediately engage trailing profit protection when gains exceed +$10.00."
+    },
+    {
+      "evolution_timestamp": "2026-12-01T21:36:38.097478+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Execution during high-volatility XAUUSD intraday reversals with excessively tight noise stops (-$11.18 and -$6.49 losses due to erratic peak harvests on structural trend breaks).",
+        "risk_asymmetry_flaw": "System occasionally allowed outlier losses (-$11.18) to breach the hard maximum $6 loss constraint while letting high-potential winners cut short prematurely.",
+        "market_regime_mismatch": "Entering range-bound scalping setups during aggressive macroeconomic liquidity wicks, triggering stop-loss hunting before trend continuity could establish."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against adding volume to positions during high-velocity directional spikes; scale-in only on confirmed consolidation breakouts.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require a 3-bar multi-timeframe volume and ATR expansion confirmation before dispatching any live order on XAUUSD.",
+        "profit_harvest_threshold": "Initiate trailing profit capture dynamically when floating gains exceed $12.00 to guarantee asymmetric $15-$30+ distributions."
+      },
+      "synthesis_directive": "Enforce a hard maximum risk ceiling of $5.00 per trade on Gold, ban sub-optimal noise stops, and strictly require volatility-confirmed asymmetry on all executions."
     }
   ]
 }
