@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibited during floating drawdown; position scaling is only authorized when existing position is at +1.5 ATR in floating profit with stop-loss moved to breakeven.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Hard stop-loss capping maximum loss to $5.00 per 0.01 lot must be hard-coded into order structure prior to entry authorization.",
-  "profit_harvest_threshold": "Lock 50% profits at +$5.00 floating gain and activate tight 1.0 ATR trailing stop to preserve winning runs up to $15-$30+."
+  "pyramiding_rule": "Prohibit all secondary additions into losing positions; incremental scale-ins are permitted only after a minimum of +$10.00 floating profit has been locked via trailing stop mechanics.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require a 3-bar volume-weighted average price (VWAP) confirmation and zero high-impact macroeconomic news releases within a 15-minute window prior to order execution.",
+  "profit_harvest_threshold": "Initiate automated partial profit harvesting at +$8.00 and lock trailing stops to breakeven +$2.00 to guarantee asymmetric outcomes ranging between $15.00 and $30.00."
 }
