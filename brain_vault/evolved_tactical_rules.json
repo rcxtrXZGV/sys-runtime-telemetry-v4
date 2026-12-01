@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing or flat positions; scale-in only allowed after the primary trade achieves +$8.00 floating profit and breaks even.",
+  "pyramiding_rule": "Strictly prohibit adding positions into falling or rising momentum knives; scale-in only on verified 5-minute liquidity sweeps with a locked-in breakeven trail.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a confirmed multi-timeframe liquidity sweep and 5-minute volume delta divergence before executing any XAUUSD breakout order.",
-  "profit_harvest_threshold": "Initiate automated partial profit harvesting at +$10.00 and enforce a hard trailing stop that locks in a minimum of +$5.00 once the +$15.00 mark is breached."
+  "new_mandatory_entry_filter": "Block all XAUUSD executions if the 14-period ATR exceeds 3.5x normal baseline or during the first 15 minutes of major hourly candle opens.",
+  "profit_harvest_threshold": "Trigger partial profit-taking dynamically once floating returns reach +$10.00, converting the remaining position to a guaranteed zero-loss trail."
 }
