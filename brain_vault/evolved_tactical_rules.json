@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding volume to negative positions; pyramiding is limited to breakout momentum only after the primary trade achieves +$10.00 floating profit.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero order execution within 15 minutes before and after Tier-1 macro news releases; volume confirmation via order-flow imbalance must exceed 1.618 prior to entry.",
-  "profit_harvest_threshold": "Trigger partial capital extraction at +$12.00 and lock remaining exposure with a tight trailing stop to consistently capture +$15.00 to +$30.00 asymmetric wins."
+  "pyramiding_rule": "Strictly prohibited to pyramid into trades experiencing negative drift; add positions only when the initial trade has secured at least +$10.00 in floating profit and pulled back to the 8-period EMA.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Multi-timeframe momentum alignment: 1-minute ATR expansion must exceed the 20-period median by 1.5x, and the 5-minute RSI must not be overbought (>70) or oversold (<30) at the moment of order execution.",
+  "profit_harvest_threshold": "Trigger trailing micro-harvest locks once floating profit reaches +$12.00 to guarantee a minimum +$8.00 net return, preventing structural evaporation."
 }
