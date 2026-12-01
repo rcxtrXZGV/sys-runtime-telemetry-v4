@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding volume to any descending or ascending node unless the primary position has achieved at least +$12.00 in floating profit and trailing stop is locked at break-even.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero order execution permitted unless multi-timeframe order book imbalance confirms directional tape reading and spread is at or below baseline median.",
-  "profit_harvest_threshold": "Trigger partial profit-taking at +$10.00 and full structural exit on any 1-minute RSI divergence to guarantee asymmetric win-to-loss ratios of $15-$30+."
+  "pyramiding_rule": "Zero pyramiding into negative floating positions; scale-ins are strictly prohibited unless the primary position is secured at breakeven with a minimum +$8.00 locked profit.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Mandatory multi-timeframe volume-weighted momentum alignment check combined with a minimum 1.5 ATR buffer before order authorization.",
+  "profit_harvest_threshold": "Aggressively trail and harvest 50% of open volume upon reaching +$10.00, letting the remaining tranche run to targets between $15.00 and $30.00."
 }
