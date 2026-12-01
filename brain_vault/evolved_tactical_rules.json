@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Absolute prohibition against averaging down or adding volume into an active drawdown; scaling into positions is exclusively permitted only in the direction of confirmed momentum after the initial entry is safely in profit.",
+  "pyramiding_rule": "Zero pyramiding into active momentum wicks; subsequent entries require confirmed retest and consolidation phases.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a 3-period exponential moving average alignment paired with a volume delta confirmation spike before authorizing any XAUUSD market execution.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit locks as soon as floating PnL crosses +$8.00 to protect gains from evaporating before reaching the $15-$30+ asymmetry target."
+  "new_mandatory_entry_filter": "Volume delta confirmation and zero-spread slippage threshold verification before order execution.",
+  "profit_harvest_threshold": "Lock in aggressive trailing stops the moment floating profit hits +$10.00 to guarantee asymmetric outcomes between $15-$30+."
 }
