@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly forbid adding to positions during aggressive directional moves or high-impact news windows to prevent compounding drawdowns.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require confirmation via multi-timeframe ATR expansion bands and volume-weighted order block alignment prior to market order dispatch.",
-  "profit_harvest_threshold": "Instantly lock in trailing profit stops once floating P&L reaches +$12.00 to guarantee asymmetric $15-$30 payouts."
+  "pyramiding_rule": "Strictly prohibit adding to positions during high-impact expansion wicks; allow scaling only upon a confirmed retest of a validated microstructure swing level.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require mandatory multi-timeframe ATR confirmation and zero active high-impact liquidity sweeps in the immediate 5-minute window before order submission.",
+  "profit_harvest_threshold": "Aggressively trail and secure partial profits once floating PnL crosses +$10.00 to prevent evaporation into negative territory."
 }
