@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding to positions (no pyramiding into falling knives) unless price action shows verified higher-low structural breaks backed by volume delta.",
+  "pyramiding_rule": "Strictly prohibit averaging down or adding volume into unconfirmed intraday reversals; scale-ins are permitted only upon structural breakout confirmation.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory order block confirmation and ATR expansion filter; no market entry permitted during high-impact news wicks or sub-optimal liquidity windows.",
-  "profit_harvest_threshold": "Instantly lock trailing stops to breakeven at +$5.00 and execute scale-out harvesting at +$15.00 to +$30.00 zones."
+  "new_mandatory_entry_filter": "Require a validated multi-timeframe liquidity sweep and order-block confirmation prior to entry, disabling execution during high-spread Asian-to-London open windows.",
+  "profit_harvest_threshold": "Instantly initiate trailing lock protocols once unrealized gains cross +$12.00 to guarantee asymmetric retention targeting +$15 to +$30 runs."
 }

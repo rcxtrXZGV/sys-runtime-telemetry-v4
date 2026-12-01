@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-01T21:06:53.492108+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Execution during volatile London/NY crossover hours without accounting for rapid liquidity sweeps, resulting in stops being clipped and peak harvesting triggering premature structural closures during deep drawdowns (-$11.18 and -$6.49).",
-        "risk_asymmetry_flaw": "Stop-loss parameters failed to clamp maximum risk on high-volatility XAUUSD swings, allowing individual outlier losses to breach the strict $4-$6 target boundary.",
-        "market_regime_mismatch": "High-frequency micro-scalping during chaotic trend reversals caused floating profits to evaporate and flipped trades into negative net results due to fixed-pip stop mechanisms catching noise wicks."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Zero pyramiding into falling knives; incremental scaling is prohibited unless price action confirms a 3-bar higher-low structure on the 5-minute chart with declining volume.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Strict volatility-adjusted entry filter requiring 14-period ATR confirmation and zero high-impact macroeconomic news releases within a 15-minute window.",
-        "profit_harvest_threshold": "Immediate partial profit lockdown at +$10.00 with trailing stop engagement to ensure winners routinely stretch to the $15-$30 target envelope."
-      },
-      "synthesis_directive": "Enforce strict $5.00 absolute hard-stop limits on every XAUUSD ticket and ban all unconfirmed mean-reversion entries during high-volatility crossover regimes."
-    },
-    {
       "evolution_timestamp": "2026-12-01T21:08:28.654150+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Execution during erratic high-velocity XAUUSD liquidity sweeps where tight stop losses (-$3.03 to -$3.23) were hunted, alongside unmanaged volatility swings leading to tail losses (-$11.18 and -$6.49) exceeding the maximum risk threshold.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Instantly lock trailing stops to breakeven at +$5.00 and execute scale-out harvesting at +$15.00 to +$30.00 zones."
       },
       "synthesis_directive": "Enforce a strict $5.00 maximum risk ceiling per trade with mandatory ATR-based structural stops and zero tolerance for news-wick entries."
+    },
+    {
+      "evolution_timestamp": "2026-12-01T22:33:32.047232+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Execution during volatile London/NY liquidity transitions resulted in wide slippage on stops, breaching target risk bounds up to -$11.18 on XAUUSD.",
+        "risk_asymmetry_flaw": "Allowed floating losses on trending intraday reversals to expand beyond the $4-$6 strict risk envelope before structural exit triggers engaged.",
+        "market_regime_mismatch": "Sudden momentum exhaustion wicks during high-impact expansion trapped micro-lots in retracements, clipping profits prematurely while letting adverse excursions run."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit averaging down or adding volume into unconfirmed intraday reversals; scale-ins are permitted only upon structural breakout confirmation.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require a validated multi-timeframe liquidity sweep and order-block confirmation prior to entry, disabling execution during high-spread Asian-to-London open windows.",
+        "profit_harvest_threshold": "Instantly initiate trailing lock protocols once unrealized gains cross +$12.00 to guarantee asymmetric retention targeting +$15 to +$30 runs."
+      },
+      "synthesis_directive": "Enforce an unyielding hard cap of $5.00 maximum risk per trade on XAUUSD with aggressive trailing locks to keep winners scaling toward the +$30 target."
     }
   ]
 }
