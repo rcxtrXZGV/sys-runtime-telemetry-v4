@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding to positions during high-velocity directional wicks or falling knives.",
+  "pyramiding_rule": "Strict prohibition against adding positions during accelerating price velocity or into falling knives; sequence entries only on verified liquidity sweeps.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require confirmed volume expansion and ATR multi-timeframe alignment before committing capital to XAUUSD orders.",
-  "profit_harvest_threshold": "Instantly initiate trailing lock when unrealized gains cross +$12.00 to guarantee net expansion toward the +$15-$30 target band."
+  "new_mandatory_entry_filter": "Zero entry execution unless ATR-normalized volume expansion confirms directional breakout and structural spread is within normal parameters.",
+  "profit_harvest_threshold": "Initiate trailing profit capture or scale out via Sentinel Peak Harvest once position profit hits +$15.00 to prevent evaporation of floating gains."
 }
