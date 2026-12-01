@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding to positions during active downward momentum wicks or falling knife phases; scaling in is only permitted upon confirmed higher-low structural breaks.",
+  "pyramiding_rule": "Strict prohibition against adding to positions when floating unrealized losses or entering high-impact macro news wicks.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a multi-timeframe micro-structure confirmation and volume delta alignment before order execution to avoid high-impact spread wicks.",
-  "profit_harvest_threshold": "Instantly lock in trailing profit stops once open trade returns breach +$15.00 to guarantee asymmetric win-to-loss ratios ($15-$30+ gains versus strict $4-$6 loss limits)."
+  "new_mandatory_entry_filter": "Require a confirmed 3-bar structural volume expansion and multi-timeframe ATR volatility alignment prior to order placement.",
+  "profit_harvest_threshold": "Instantly lock in 50% of position size once profit hits +$10.00 and trail remaining structure with a hard $4.00 profit floor."
 }
