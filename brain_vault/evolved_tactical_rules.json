@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding positions into falling or rising momentum knives; allow pyramiding only after a confirmed 2-bar consolidation breakout with positive floating delta.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require Order Flow Imbalance and multi-timeframe ATR confirmation before ticket generation to filter out liquidity wicks.",
-  "profit_harvest_threshold": "Instantly trigger hard profit locks when floating profit hits +$15.00 to prevent evaporation down to minor gains."
+  "pyramiding_rule": "Strictly prohibit adding positions during high-impact volume spikes or within 15 minutes of major macroeconomic data releases.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require confirmation from multi-timeframe volume-weighted average price (VWAP) slope alignment and structural liquidity sweep detection before execution.",
+  "profit_harvest_threshold": "Initiate trailing profit capture once floating profit exceeds $10.00 to guarantee asymmetric $15-$30 payouts while locking in floors."
 }
