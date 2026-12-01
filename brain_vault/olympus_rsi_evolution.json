@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-30T19:49:58.686129+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Execution slippage and trailing stop misalignments during high-velocity directional liquidations on XAUUSD, resulting in catastrophic -$11.18 and -$6.49 stops that violated the core risk bracket.",
-        "risk_asymmetry_flaw": "Stop-loss bounds were allowed to expand past the strict $6 threshold during high-volatility peak sessions, failing to clip losses early while winners were prematurely truncated.",
-        "market_regime_mismatch": "Algorithmic entries were triggered during high-impact spread widening windows where retail liquidity traps invalidated micro-channel directional assumptions."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Absolute ban on adding positions into descending or ascending micro-wicks; require confirmation of order book imbalance stability before any scale-in.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Mandatory zero-spread momentum divergence check combined with an ATR-based volatility filter prior to ticket execution.",
-        "profit_harvest_threshold": "Aggressive trailing lock-in triggered at +$12.00 to guarantee asymmetric retention before macro reversion events."
-      },
-      "synthesis_directive": "Enforce a strict hard cap of $5.00 maximum stop-loss on all XAUUSD instruments and reject any entry matching high-impact spread expansion profiles."
-    },
-    {
       "evolution_timestamp": "2026-11-30T20:57:06.600069+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Unchecked slippage and structural breakdown during sharp XAUUSD momentum shifts caused losses of -$11.18 and -$6.49, vastly exceeding our targeted risk boundaries.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing stop activation as soon as open profit hits +$10, securing guaranteed minimums before scaling toward +$30 targets."
       },
       "synthesis_directive": "Enforce absolute hard caps on every XAUUSD stop-loss not to exceed $5.00 while aggressively trailing winners toward the $15-$30 target zone."
+    },
+    {
+      "evolution_timestamp": "2026-12-01T21:50:55.182803+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Excessively tight initial stop-losses in early Asian session noise (tickets 1713688592, 1713710353) combined with runaway slippage/volatility during US session manual/sentinel closures (tickets 1715071690 at -$11.18 and 1715650189 at -$6.49) violating the $4-$6 loss ceiling.",
+        "risk_asymmetry_flaw": "The largest losses (-$11.18 and -$6.49) breached the explicit risk ceiling of $4-$6 due to delayed Sentinel Harvest exits during high-velocity structural trend breaks on XAUUSD.",
+        "market_regime_mismatch": "Attempting tight scalping boundaries during high-impact expansion candles, causing multiple stop-outs before major directional moves materialized."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding to losing positions; multi-entry scaling is only authorized in the direction of an established 15-minute ATR breakout with minimum +$3.00 unrealized profit on the foundational block.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Zero execution allowed within 15 minutes prior to and following high-impact tier-1 USD news events; entries must align with the 1-hour Bollinger Band expansion slope.",
+        "profit_harvest_threshold": "Initiate aggressive trailing stop activation at +$5.00 profit, locking in guaranteed wins and completely eliminating the decay of floating profits."
+      },
+      "synthesis_directive": "Enforce a hard maximum loss cap of $5.00 per trade via hard stop-loss placement and program the Sentinel to auto-harvest at $15.00+ targets without exception."
     }
   ]
 }

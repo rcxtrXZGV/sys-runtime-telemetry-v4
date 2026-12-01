@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; pyramiding is authorized only after a minimum of +$10 floating profit is secured on the parent order.",
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; multi-entry scaling is only authorized in the direction of an established 15-minute ATR breakout with minimum +$3.00 unrealized profit on the foundational block.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero entry authorization during the first 15 minutes of major hourly session changes and absolute requirement for multi-timeframe ATR confirmation before market execution.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stop activation as soon as open profit hits +$10, securing guaranteed minimums before scaling toward +$30 targets."
+  "new_mandatory_entry_filter": "Zero execution allowed within 15 minutes prior to and following high-impact tier-1 USD news events; entries must align with the 1-hour Bollinger Band expansion slope.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stop activation at +$5.00 profit, locking in guaranteed wins and completely eliminating the decay of floating profits."
 }
