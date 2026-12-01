@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions or pyramiding into falling knives; sequential entries allowed only after confirmed structural breakout and +$10 unrealized profit on the parent order.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero new market orders authorized during high-impact news windows or the 00:00-04:00 UTC low-liquidity session without a validated 5-minute volume delta confirmation.",
-  "profit_harvest_threshold": "Aggressively trail and secure profits once floating gain crosses +$15 using a dynamic ATR-based trailing stop to lock in value before retracements."
+  "pyramiding_rule": "Strict prohibition of adding to positions when localized ATR expands by greater than 150%",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Mandatory multi-timeframe order book imbalance confirmation and zero-spread volatility pause filter before market execution",
+  "profit_harvest_threshold": "Trigger immediate partial securement when floating profit hits +$10.00 with a trailing lock of +$4.00"
 }
