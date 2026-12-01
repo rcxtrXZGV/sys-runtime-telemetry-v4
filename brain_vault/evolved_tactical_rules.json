@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Absolute ban on averaging down or adding volume into adverse price movements; pyramid only on confirmed continuation breaks with locked-in breakeven stops.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require minimum 14-period ATR volatility expansion confirmation and zero high-impact liquidity sweeps detected in the past 3 candles before order submission.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in once open position profit crosses $10.00 to guarantee asymmetric $15-$30+ targets without giving back peak value."
+  "pyramiding_rule": "Strict prohibition against adding to positions when current unrealized drawdown exceeds 1.5x average true range or during high-impact session opening wicks.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Multi-timeframe liquidity sweep confirmation combined with order-flow imbalance metrics before triggering any XAUUSD order.",
+  "profit_harvest_threshold": "Instant partial harvest at +$10.00 with remaining allocation trailed dynamically to lock in symmetric gains between $15.00 and $30.00."
 }

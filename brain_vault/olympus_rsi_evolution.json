@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-01T21:38:05.993721+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Execution during high-volatility European/US market overlaps and rapid trend reversals triggered trailing stops and premature SENTINEL_PEAK_HARVEST closures, resulting in outsized losses up to -$11.18.",
-        "risk_asymmetry_flaw": "Stop-loss bands were occasionally placed too wide relative to immediate local liquidity pockets during high-impact momentum wicks, violating the strict $4-$6 loss ceiling.",
-        "market_regime_mismatch": "Sudden localized intraday liquidity sweeps on XAUUSD trapped early breakout entries, causing consecutive small structural stopouts before capturing larger expansion moves."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against adding to positions during active downward momentum wicks or falling knife phases; scaling in is only permitted upon confirmed higher-low structural breaks.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require a multi-timeframe micro-structure confirmation and volume delta alignment before order execution to avoid high-impact spread wicks.",
-        "profit_harvest_threshold": "Instantly lock in trailing profit stops once open trade returns breach +$15.00 to guarantee asymmetric win-to-loss ratios ($15-$30+ gains versus strict $4-$6 loss limits)."
-      },
-      "synthesis_directive": "Enforce a rigid $5.00 maximum dollar loss threshold on all XAUUSD executions while scaling aggressive profit locks to ensure upside symmetry."
-    },
-    {
       "evolution_timestamp": "2026-12-01T21:39:44.086568+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Execution during volatile London/NY crossover hours triggered wider stops, and SENTINEL_PEAK_HARVEST logic allowed deep drawdowns (-$11.18 and -$6.49) before forced exit.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in once open position profit crosses $10.00 to guarantee asymmetric $15-$30+ targets without giving back peak value."
       },
       "synthesis_directive": "Enforce a rigid $5.00 maximum dollar loss threshold per trade and immediately harvest green runs once open profit exceeds $10.00."
+    },
+    {
+      "evolution_timestamp": "2026-12-01T23:02:35.614101+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Execution during volatile London/NY crossover session wicks led to premature stop-loss harvesting and slippage on XAUUSD, particularly tickets 1715071690 (-$11.18) and 1715650189 (-$6.49) exceeding target risk parameters.",
+        "risk_asymmetry_flaw": "Stop-losses and trailing exits failed to hard-cap downside within the $4-$6 target band on high-momentum macro retracements, allowing outlier drawdowns to breach maximum loss limits.",
+        "market_regime_mismatch": "System entered counter-trend micro-pullbacks during aggressive directional expansion vectors, exposing positions to immediate structural sweeps."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against adding to positions when current unrealized drawdown exceeds 1.5x average true range or during high-impact session opening wicks.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Multi-timeframe liquidity sweep confirmation combined with order-flow imbalance metrics before triggering any XAUUSD order.",
+        "profit_harvest_threshold": "Instant partial harvest at +$10.00 with remaining allocation trailed dynamically to lock in symmetric gains between $15.00 and $30.00."
+      },
+      "synthesis_directive": "Enforce absolute hard stops strictly capped at $5.00 per trade while locking in profits dynamically at +$10.00 to achieve optimal SIMONS-style risk asymmetry."
     }
   ]
 }
