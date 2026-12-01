@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions during high-velocity price displacement phases; only pyramid after a confirmed higher-timeframe structural retest.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require minimum 14-period ATR expansion confirmation and zero high-impact macroeconomic news windows within +/- 15 minutes of execution.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stop activation once unrealized profit reaches +$6.00 to lock in gains and prevent evaporation."
+  "pyramiding_rule": "Strictly prohibited during floating drawdown; position scaling is only authorized when existing position is at +1.5 ATR in floating profit with stop-loss moved to breakeven.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Hard stop-loss capping maximum loss to $5.00 per 0.01 lot must be hard-coded into order structure prior to entry authorization.",
+  "profit_harvest_threshold": "Lock 50% profits at +$5.00 floating gain and activate tight 1.0 ATR trailing stop to preserve winning runs up to $15-$30+."
 }
