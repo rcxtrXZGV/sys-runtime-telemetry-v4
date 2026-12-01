@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of pyramiding into falling knives or momentum spikes; additions only permitted after a confirmed 15-minute structural retest and positive floating cushion.",
+  "pyramiding_rule": "Zero pyramiding into unconfirmed local extremes; only add to positions when momentum velocity confirms continuation and floating profit covers cumulative risk.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory ATR volatility envelope check and zero-trade window 5 minutes before and after top-tier macro news wicks.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit locks as soon as open trade profit reaches +$10.00 to guarantee the $15-$30+ win target without evaporation."
+  "new_mandatory_entry_filter": "Require a minimum 3-period volume-weighted momentum delta and zero-spread confirmation prior to executing any XAUUSD order.",
+  "profit_harvest_threshold": "Initiate trailing stop-lock once floating profit crosses +$8.00, ensuring maximum capture toward the $15-$30+ asymmetric target band while locking in baseline gains."
 }
