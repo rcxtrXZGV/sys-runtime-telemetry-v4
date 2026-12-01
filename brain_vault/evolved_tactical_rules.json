@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions during aggressive directional momentum wicks; only pyramid on confirmed volatility contraction breakouts.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a multi-timeframe volume-weighted average price (VWAP) cross confirmation and zero high-impact liquidity sweeps within the past 15 candles before order authorization.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit locks once unrealized gains cross $12.00 to guarantee final execution yields fall within the $15-$30+ asymmetry window."
+  "pyramiding_rule": "Zero pyramiding into falling knives; incremental scaling is prohibited unless price action confirms a 3-bar higher-low structure on the 5-minute chart with declining volume.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Strict volatility-adjusted entry filter requiring 14-period ATR confirmation and zero high-impact macroeconomic news releases within a 15-minute window.",
+  "profit_harvest_threshold": "Immediate partial profit lockdown at +$10.00 with trailing stop engagement to ensure winners routinely stretch to the $15-$30 target envelope."
 }
