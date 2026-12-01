@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions or pyramiding into falling knives; zero secondary entries allowed until the initial position achieves a +$10.00 floating profit.",
+  "pyramiding_rule": "Strictly prohibit adding to positions during active downward momentum spikes or falling knife regimes; require confirmation of localized volume consolidation before scaling.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandatory multi-timeframe volatility band confirmation and absolute block on entries within 15 minutes of high-impact macroeconomic news wicks.",
-  "profit_harvest_threshold": "Aggressively secure partial profits at +$10.00 and execute full trail-lock when momentum oscillators exhibit divergence."
+  "new_mandatory_entry_filter": "Require a volatility-adjusted ATR buffer and an active order book liquidity check to prevent entry within 3 minutes of high-impact news wicks.",
+  "profit_harvest_threshold": "Aggressively lock in gains when floating profit crosses +$10.00, utilizing trailing micro-steps to secure runs heading toward the +$15-$30+ target zone."
 }
