@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding into active momentum wicks; subsequent entries require confirmed retest and consolidation phases.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Volume delta confirmation and zero-spread slippage threshold verification before order execution.",
-  "profit_harvest_threshold": "Lock in aggressive trailing stops the moment floating profit hits +$10.00 to guarantee asymmetric outcomes between $15-$30+."
+  "pyramiding_rule": "Zero pyramiding into falling knives; incremental volume additions are strictly prohibited until the primary position reaches +$10.00 floating profit and breaks even.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require a confirmed multi-timeframe volume delta spike and rejection wick outside the previous 15-minute range before triggering execution.",
+  "profit_harvest_threshold": "Trigger trailing partial harvests immediately upon hitting +$12.00 to lock in gains and eliminate evaporation risk."
 }
