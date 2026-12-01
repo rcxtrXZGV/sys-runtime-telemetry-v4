@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of averaging or pyramiding into trades exhibiting high volatility wicks without volume delta support.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory order block confirmation paired with ATR-based volatility expansion filters prior to execution.",
-  "profit_harvest_threshold": "Lock in partial gains dynamically when floating profit crosses +$10.00 to prevent evaporation into negative territory."
+  "pyramiding_rule": "Strict prohibition of adding positions during high-velocity momentum extensions; scaling into a trend is only permitted after a confirmed 15-minute structural pullback and volume stabilization.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Zero-execution window during major liquidity open intervals unless order flow imbalance exceeds 3.5x rolling 20-period volume average with confirmed multi-timeframe structural alignment.",
+  "profit_harvest_threshold": "Lock in partial trailing profits at +$5.00, while enforcing a dynamic breakeven step-lock that guarantees remaining runner legs expand unimpeded toward the $15-$30 asymmetric profit band."
 }
