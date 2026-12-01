@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding to positions when floating loss exceeds -$2.00 or during expanding ATR volatility bands.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandatory order-flow imbalance confirmation and micro-structure sweep filter prior to execution.",
-  "profit_harvest_threshold": "Trigger trailing partial closure when floating profit reaches +$12.00 to lock in gains before reversal wicks."
+  "pyramiding_rule": "Strict prohibition against adding volume into counter-trend impulses or expanding positions when floating profit has dipped more than 30% from its peak.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require multi-timeframe ATR expansion confirmation and zero high-impact news window overlap before order dispatch.",
+  "profit_harvest_threshold": "Trigger immediate partial or full structural harvest whenever unrealized profit crosses +$15 to secure asymmetric $15-$30 returns."
 }
