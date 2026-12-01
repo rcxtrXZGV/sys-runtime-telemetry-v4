@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against averaging down or pyramiding into high-velocity impulse candles; add positions only on confirmed structural pullbacks with volatility contraction.",
+  "pyramiding_rule": "Strict prohibition against adding volume into unconfirmed momentum phases or falling knives; scale-in strictly prohibited unless price action confirms order-book depth parity.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a minimum 3-bar volume confirmation and an ATR-based buffer before placing entry orders on XAUUSD to avoid false breakout wicks.",
-  "profit_harvest_threshold": "Activate trailing stop-loss protection when floating profit crosses +$10.00 to guarantee a secure capture corridor of $15-$30+."
+  "new_mandatory_entry_filter": "Zero order execution allowed within 15 minutes of tier-1 macroeconomic data releases or when the 5-minute ATR expands by more than 250% above the 20-period baseline.",
+  "profit_harvest_threshold": "Instantly lock trailing stops to breakeven at +$4.00 and execute aggressive partial or full harvest if floating profit reaches +$15.00 to +$30.00."
 }
