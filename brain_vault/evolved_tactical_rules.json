@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; only scale into winning positions when the primary order achieves a +$5.00 unrealized gain with trailing stop locked at breakeven.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a 3-bar multi-timeframe volume and spread confirmation delta before order submission, bypassing low-liquidity macro candles.",
-  "profit_harvest_threshold": "Initiate automated partial harvesting when floating profit hits +$10.00, securing profit floors and preventing evaporative drawdowns."
+  "pyramiding_rule": "Zero pyramiding into active momentum expansions; new sizing is strictly locked until price demonstrates structural retracement confirmation.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require minimum 14-period ATR volatility normalization and volume-weighted order block alignment prior to market order authorization.",
+  "profit_harvest_threshold": "Instantly lock trailing profit stops to break-even the moment floating profit hits +$6.00 to guarantee risk-free management toward +$15.00+ targets."
 }
