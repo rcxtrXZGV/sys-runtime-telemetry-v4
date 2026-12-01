@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-30T15:25:58.254746+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Uncapped drawdown excursion on XAUUSD ticket 1715071690 (-$11.18) caused by entering into high-volatility liquidity sweeps without an immediate micro-stop, coupled with sequential clustering of consecutive tight stop-outs during Asian session chop.",
-        "risk_asymmetry_flaw": "Loss magnitude on outlier failures (-$11.18) severely breached the $4-$6 safety ceiling, completely wiping out the efficiency of winning distributions due to lack of hard catastrophic circuit breakers.",
-        "market_regime_mismatch": "System executed repetitive trend-following entries inside a mean-reverting, highly volatile chop zone, leading to whipsaws and premature stop-loss harvesting."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of consecutive averaging or pyramiding within 15 minutes of an initial stop-out on the same asset symbol.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require a validated 3-bar structural volume delta confirmation and zero-spread baseline check prior to order execution to avoid high-impact spread widening wicks.",
-        "profit_harvest_threshold": "Trigger partial profit scaling at +$10.00 and enforce aggressive trailing stops once floating profit reaches +$15.00."
-      },
-      "synthesis_directive": "Enforce absolute $5.00 hard stop-loss caps per asset ticket and instantly veto any trade setup occurring during anomalous volatility spikes."
-    },
-    {
       "evolution_timestamp": "2026-11-30T15:27:51.586958+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Over-leveraged averaging down in XAUUSD during an expanding volatility regime, coupled with fixed micro stop-losses that were quickly run by institutional liquidity sweeps.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing stop compression as soon as floating profit crosses +$8.00 to lock in $15-$30+ asymmetry."
       },
       "synthesis_directive": "Enforce a hard stop-loss ceiling of $5.00 on all XAUUSD trades and deploy aggressive profit harvesting parameters to capture asymmetric $15-$30+ winning distributions."
+    },
+    {
+      "evolution_timestamp": "2026-12-01T21:29:18.704189+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Execution drift during high-volatility pullbacks caused larger-than-expected drawdowns up to -$11.18 on XAUUSD, where manual or trailing sentinel harvest algorithms failed to lock in floating profits before sharp mean-reversion wicks.",
+        "risk_asymmetry_flaw": "Several losing positions breached the strict $4-$6 loss boundary (reaching -$11.18 and -$6.49), while multiple winning trades were prematurely clipped for tiny gains ($1.51, $0.30) instead of running toward the $15-$30+ target.",
+        "market_regime_mismatch": "Sudden liquidity vacuums and aggressive intraday reversals in XAUUSD triggered stop-losses that were placed too tight relative to local noise, combined with a failure to dynamically trail profit peaks."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding positions into falling knives or rapid spikes; only pyramid when price confirms continuation above a 15-period volume-weighted moving average with zero momentum divergence.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require a confirmed multi-timeframe liquidity sweep and a 5-minute ATR expansion filter before any XAUUSD order execution is authorized.",
+        "profit_harvest_threshold": "Initiate aggressive trailing profit locks once unrealized gains exceed +$10.00 to guarantee asymmetrical runner profiles targeting +$15.00 to +$30.00+."
+      },
+      "synthesis_directive": "Enforce a hard maximum risk boundary of $5.00 per trade while strictly prohibiting premature micro-exits on winning runners."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding positions during high-velocity momentum extensions or falling knife scenarios.",
+  "pyramiding_rule": "Strictly prohibit adding positions into falling knives or rapid spikes; only pyramid when price confirms continuation above a 15-period volume-weighted moving average with zero momentum divergence.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a multi-timeframe volume-weighted average price (VWAP) convergence and an order book liquidity vacuum check before order execution.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stop compression as soon as floating profit crosses +$8.00 to lock in $15-$30+ asymmetry."
+  "new_mandatory_entry_filter": "Require a confirmed multi-timeframe liquidity sweep and a 5-minute ATR expansion filter before any XAUUSD order execution is authorized.",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit locks once unrealized gains exceed +$10.00 to guarantee asymmetrical runner profiles targeting +$15.00 to +$30.00+."
 }
