@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibited to pyramid into trades experiencing negative drift; add positions only when the initial trade has secured at least +$10.00 in floating profit and pulled back to the 8-period EMA.",
+  "pyramiding_rule": "Strict prohibition of adding exposure during high ATR expansion regimes; pyramiding only authorized after confirmed structural break and retrenchment.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Multi-timeframe momentum alignment: 1-minute ATR expansion must exceed the 20-period median by 1.5x, and the 5-minute RSI must not be overbought (>70) or oversold (<30) at the moment of order execution.",
-  "profit_harvest_threshold": "Trigger trailing micro-harvest locks once floating profit reaches +$12.00 to guarantee a minimum +$8.00 net return, preventing structural evaporation."
+  "new_mandatory_entry_filter": "Volume profile delta and multi-timeframe order block alignment required prior to order dispatch.",
+  "profit_harvest_threshold": "Trigger trailing drawdown stop once floating profit reaches +$10.00 to guarantee lock-in of asymmetric rewards."
 }
