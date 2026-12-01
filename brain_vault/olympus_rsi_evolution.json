@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-01T21:08:28.654150+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Execution during erratic high-velocity XAUUSD liquidity sweeps where tight stop losses (-$3.03 to -$3.23) were hunted, alongside unmanaged volatility swings leading to tail losses (-$11.18 and -$6.49) exceeding the maximum risk threshold.",
-        "risk_asymmetry_flaw": "Losses breached the targeted $4-$6 ceiling due to delayed stop-loss execution during adverse momentum expansion, whereas multiple winning trades were prematurely truncated for nominal gains before realizing full expansion asymmetry.",
-        "market_regime_mismatch": "System entered counter-trend or late-stage breakout slots during low-liquidity rollover hours (01:00-03:30 UTC) where erratic wicks triggered stop-losses instantly."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against adding to positions during high-volatility expansions; scaling in is only authorized after price clears a 1.5 ATR structural liquidity node in profit.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Zero orders authorized during low-liquidity Tokyo/Sydney rollovers (00:00-04:00 UTC); require confirmed multi-timeframe order book imbalance and minimum 14-period ATR expansion before execution.",
-        "profit_harvest_threshold": "Trigger trailing breakeven lock-in instantly upon reaching +$6.00 floating profit, scaling out partial volume incrementally up to the +$15.00-$30.00 target zone."
-      },
-      "synthesis_directive": "Enforce a hard $5.00 maximum stop-loss cap on XAUUSD, ban entries during low-liquidity rollover sessions, and dynamically secure profits at +$6.00 to eliminate tail losses."
-    },
-    {
       "evolution_timestamp": "2026-12-01T21:10:09.312809+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Execution drift during high-volatility cascade events resulting in extreme slippage beyond predefined stops (e.g., ticket 1715071690 costing -$11.18).",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Instantly initiate trailing lock protocols once unrealized gains cross +$12.00 to guarantee asymmetric retention targeting +$15 to +$30 runs."
       },
       "synthesis_directive": "Enforce an unyielding hard cap of $5.00 maximum risk per trade on XAUUSD with aggressive trailing locks to keep winners scaling toward the +$30 target."
+    },
+    {
+      "evolution_timestamp": "2026-12-01T22:35:02.192520+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Excessive slippage and trailing stop erosion during high-volatility cascade moves on XAUUSD, resulting in oversized losses up to -$11.18.",
+        "risk_asymmetry_flaw": "Stop-losses and emergency harvest exits failed to hard-cap maximum drawdown at the strict -$6 limit on structural trend breaks.",
+        "market_regime_mismatch": "Early Asian session micro-scalps suffered from tight noise-level stop hunts, while high-impact New York session trend reversals breached arbitrary sentinel thresholds."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of adding to losing positions; multi-entry scaling only permitted on confirmed momentum continuation with locked-in breakeven stops.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Multi-timeframe volatility band confirmation and zero-spread liquidity validation required prior to order execution.",
+        "profit_harvest_threshold": "Initiate automated trailing profit locks immediately upon reaching +$15.00 unrealized gain to guarantee asymmetric return profiles."
+      },
+      "synthesis_directive": "Enforce an absolute structural loss ceiling of $5.00 per trade while locking in profits dynamically at $15.00+ to maintain absolute mathematical asymmetry."
     }
   ]
 }
