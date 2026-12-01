@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding into falling knives; mandatory pullback confirmation of 15-pip minimum before scaling.",
+  "pyramiding_rule": "Absolute ban on averaging down or adding volume into adverse price movements; pyramid only on confirmed continuation breaks with locked-in breakeven stops.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "ATR expansion validation coupled with order-book imbalance index exceeding 65% prior to market entry.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stop activation once unrealized profit reaches +$10.00 to lock in $15-$30 targets."
+  "new_mandatory_entry_filter": "Require minimum 14-period ATR volatility expansion confirmation and zero high-impact liquidity sweeps detected in the past 3 candles before order submission.",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in once open position profit crosses $10.00 to guarantee asymmetric $15-$30+ targets without giving back peak value."
 }
