@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition on adding to losing positions; pyramiding is only authorized after existing positions have hit at least +$10.00 floating profit and secured a trailing break-even stop.",
+  "pyramiding_rule": "Strict prohibition on adding to losing positions or pyramiding during high-ATR expansion phases.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero order execution allowed within 15 minutes of high-impact macroeconomic data releases and without ATR-normalized volatility confirmation.",
-  "profit_harvest_threshold": "Initiate aggressive partial or full harvest triggers whenever floating profit hits +$15.00 to prevent evaporation during sudden mean-reversion wicks."
+  "new_mandatory_entry_filter": "Require RSI divergence confirmation and a suppressed Volatility Index threshold before executing any XAUUSD order.",
+  "profit_harvest_threshold": "Instantly initiate trailing mitigation stops once floating profit hits +$10.00 to guarantee asymmetric $15-$30 payouts."
 }
