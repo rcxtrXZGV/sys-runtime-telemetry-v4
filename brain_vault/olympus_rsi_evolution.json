@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-30T14:40:45.265157+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Uncontrolled slippage and runaway trend extension during Asian-Open XAUUSD volatility spikes, compounded by premature execution against structural momentum.",
-        "risk_asymmetry_flaw": "Max loss (-$11.18) vastly outstripped average minor losses due to failed stop-loss execution catching delayed market liquidity, violating the $4-$6 risk containment envelope.",
-        "market_regime_mismatch": "The trading engine attempted counter-trend scaling and tight stops inside high-velocity breakout regimes, triggering cascading stop-outs and erratic peak harvests."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Zero pyramiding authorized unless the base position has already locked in a minimum trailing profit equal to 1.5x the initial risk unit.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Strict order rejection during high-impact spread expansion windows and absolute requirement for multi-timeframe ATR confirmation prior to execution.",
-        "profit_harvest_threshold": "Aggressively trigger partial profit locks at +$15.00 and enforce trailing stop activation at break-even immediately upon touching +$8.00."
-      },
-      "synthesis_directive": "Enforce strict $5.00 maximum risk limits across all assets, instantly severing any position that breaches localized volatility bands while forcing winners to stretch past +$15.00."
-    },
-    {
       "evolution_timestamp": "2026-11-30T14:42:21.757500+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Consecutive scalping entries in XAUUSD resulted in tight stop-loss clustering, causing repeated hit-outs (-$3.03, -$3.23) followed by a runaway downside breakout (-$11.18) due to delayed trailing closure.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Aggressively trigger partial profit locks at +$10.00 and full structural harvest if momentum wanes by more than 38.2% from the peak."
       },
       "synthesis_directive": "Enforce a hard absolute dollar loss cap of $5.00 on all XAUUSD trades while aggressively harvesting profits once +$15.00 is achieved."
+    },
+    {
+      "evolution_timestamp": "2026-12-01T20:57:38.893886+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Execution of orders during volatile market sessions without accounting for wide spread expansion and premature stop-loss placement, leading to slippage and forced liquidations up to -$11.18.",
+        "risk_asymmetry_flaw": "Stop-loss parameters failed to cap downside strictly within the $4-$6 target bound, allowing outliers like tickets 1715071690 (-$11.18) and 1715650189 (-$6.49) to breach risk allocations.",
+        "market_regime_mismatch": "Entering trending structures on XAUUSD during high-momentum wicks without dynamic volatility adjustments, causing premature stop hunting followed by strong directional continuations."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding to losing positions; pyramiding is authorized only when floating profit exceeds +$10.00 with trailing stop locked at break-even.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require confirmed ATR-based volatility expansion and zero high-impact news candle wicks within the preceding 15-minute window before order execution.",
+        "profit_harvest_threshold": "Initiate aggressive trailing stop activation once profit reaches +$12.00 to guarantee asymmetrical capture targeting +$15 to +$30+ wins."
+      },
+      "synthesis_directive": "Enforce an absolute hard stop ceiling of $5.00 per trade on XAUUSD and mandate aggressive profit harvesting once trades cross +$12.00 to eliminate outsized drawdowns."
     }
   ]
 }
