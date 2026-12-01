@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; multi-entry scaling only permitted after the initial order achieves +$10.00 floating profit and structural break-even.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require structural multi-timeframe volume confirmation and Bollinger Band expansion breakout confirmation prior to firing any XAUUSD order.",
-  "profit_harvest_threshold": "Trigger hard partial profit lock at +$10.00 and initiate aggressive trailing stops to guarantee net green outcomes between $15-$30+."
+  "pyramiding_rule": "Strictly prohibit adding to positions (no pyramiding) when price action displays high ATR velocity against the primary trend or during pre-news liquidity compression.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require a validated multi-timeframe liquidity sweep confirmation plus a volume delta divergence before authorizing any XAUUSD market entry.",
+  "profit_harvest_threshold": "Instantly initiate trailing lock-in whenever floating profit crosses +$10.00, ensuring immediate conversion of upside spikes into guaranteed wins."
 }
