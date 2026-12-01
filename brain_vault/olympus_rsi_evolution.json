@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-01T22:13:39.996417+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Stops were placed too tight during early Asian sessions resulting in micro-whips, while London/NY session trades suffered from runaway momentum when Sentinel Peak Harvest failed to clamp down on dropping prices quickly enough (-$11.18 and -$6.49).",
-        "risk_asymmetry_flaw": "Losses reached -$11.18 due to late manual or lagging trailing exits, violating the maximum risk box of $4-$6, whereas several wins were truncated prematurely at +$1.51 and +$2.83.",
-        "market_regime_mismatch": "Executing continuous entries into volatile directional breaks in XAUUSD without filtering for localized ATR expansion, causing whipsaws right past tight manual structural stops."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Zero pyramiding into falling knives; subsequent entries are strictly forbidden unless the initial position is already at +$5.00 floating and break-even stop is locked.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require a 3-bar structural volume and momentum confirmation divergence check before opening any XAUUSD position, banning all entries during sub-optimal Asian liquidity voids.",
-        "profit_harvest_threshold": "Initiate automated trailing profit locks at +$10.00 and execute hard terminal closure on any 50% retracement from peak equity to guarantee asymmetric $15-$30+ outcomes."
-      },
-      "synthesis_directive": "Hard-cap absolute trade risk strictly between $4.00 and $6.00 while forcing winning XAUUSD trades to scale past $15.00 using aggressive trailing profit harvesting."
-    },
-    {
       "evolution_timestamp": "2026-12-01T22:15:16.596636+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Stops placed too tight during early Asian liquidity sessions (tickets 1713688592, 1713710353) and runaway slippage/volatility during US afternoon peaks (-$11.18 and -$6.49 on SENTINEL_PEAK_HARVEST).",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Secure 50% of position size automatically upon hitting +$12 profit and trail remaining stops to breakeven + commission."
       },
       "synthesis_directive": "Enforce a strict maximum loss ceiling of $5.00 on all gold instruments while mandating automated partial profit locking at $12.00 to guarantee asymmetric return profiles."
+    },
+    {
+      "evolution_timestamp": "2026-12-01T23:34:29.216980+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Execution during high-volatility XAUUSD liquidity sweeps where structural stops were positioned too tight relative to micro-noise, compounded by failure to exit fading momentum before Sentinel Peak Harvest forced deep negative liquidations up to -$11.18.",
+        "risk_asymmetry_flaw": "Stop-losses and trailing exits occasionally breached the target $4-$6 containment threshold, allowing single-trade drawdowns (-$11.18) to heavily outweigh standard micro-wins (+1.51 to +2.83).",
+        "market_regime_mismatch": "Attempting mean-reversion and scalping mechanics during aggressive directional trend continuations, resulting in premature stop-outs followed by adverse runaway drift."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of averaging down or adding to floating losers; pyramiding only authorized on confirmed momentum breakouts with an immediate breakeven lock.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Multi-timeframe ATR volatility expansion check combined with an order-flow imbalance filter to prevent entry directly into liquidity sweep wicks.",
+        "profit_harvest_threshold": "Instant partial harvest at +$5.00 with trailing stop activation to ensure winning runs scale toward +$15.00-$30.00 without relinquishing floating gains."
+      },
+      "synthesis_directive": "Enforce a strict hard cap of $5.00 maximum risk per trade on XAUUSD and mandate aggressive profit-locking whenever floating gains exceed the initial risk unit."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding to losing or flat positions; pyramiding is exclusively permitted after a trade has moved +$10 in unrealized profit and formed a validated micro-consolidation structure.",
+  "pyramiding_rule": "Strict prohibition of averaging down or adding to floating losers; pyramiding only authorized on confirmed momentum breakouts with an immediate breakeven lock.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a multi-timeframe liquidity sweep confirmation combined with order-flow imbalance before executing any XAUUSD order.",
-  "profit_harvest_threshold": "Secure 50% of position size automatically upon hitting +$12 profit and trail remaining stops to breakeven + commission."
+  "new_mandatory_entry_filter": "Multi-timeframe ATR volatility expansion check combined with an order-flow imbalance filter to prevent entry directly into liquidity sweep wicks.",
+  "profit_harvest_threshold": "Instant partial harvest at +$5.00 with trailing stop activation to ensure winning runs scale toward +$15.00-$30.00 without relinquishing floating gains."
 }
