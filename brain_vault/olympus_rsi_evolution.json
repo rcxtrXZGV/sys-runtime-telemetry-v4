@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-01T20:39:22.758044+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Stops were placed too tight during early session volatility, causing premature hunting, while large directional moves in XAUUSD breached the Sentinel Peak Harvest threshold with -$11.18 and -$6.49 drawdowns before structural reversal confirmation.",
-        "risk_asymmetry_flaw": "Losses like -$11.18 violated the target -$4-$6 boundary due to delayed trailing stops failing to lock in floating profits before aggressive liquidity wicks.",
-        "market_regime_mismatch": "High-frequency micro-scalp stops placed under 50 pips on XAUUSD were consistently clipped by tight algorithmic spreads and session-open noise wicks."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding to losing or flat positions; scale-in only allowed after the primary trade achieves +$8.00 floating profit and breaks even.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require a confirmed multi-timeframe liquidity sweep and 5-minute volume delta divergence before executing any XAUUSD breakout order.",
-        "profit_harvest_threshold": "Initiate automated partial profit harvesting at +$10.00 and enforce a hard trailing stop that locks in a minimum of +$5.00 once the +$15.00 mark is breached."
-      },
-      "synthesis_directive": "Enforce an unyielding -$5.00 hard stop ceiling on all XAUUSD positions and activate dynamic trailing locks at +$10.00 to guarantee asymmetric profit distribution."
-    },
-    {
       "evolution_timestamp": "2026-12-01T20:41:05.943017+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Execution during volatile London/NY liquidity shifts caused wide slippage and stop-hunts exceeding the target -$5.00 limit on tickets 1715071690 (-$11.18) and 1715650189 (-$6.49).",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Trigger immediate partial or full structural harvest whenever unrealized profit crosses +$15 to secure asymmetric $15-$30 returns."
       },
       "synthesis_directive": "Enforce an absolute hard cap of $5.00 maximum stop-loss on XAUUSD and mandate aggressive profit locking once positions reach +$15.00."
+    },
+    {
+      "evolution_timestamp": "2026-12-01T22:08:56.894711+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Execution during volatile session transitions with overly tight stop-losses getting swept by liquidity wicks followed by catastrophic runaway drawdowns (-$11.18 and -$6.49) when trailing stops failed to harvest peak floating profits.",
+        "risk_asymmetry_flaw": "Stop-losses and peak-harvest slippage occasionally breached the $4-$6 risk threshold on high-volatility XAUUSD thrusts, while minor wins were clipped too early by micro-targets (+mathrm{US\\$}1.51).",
+        "market_regime_mismatch": "Entering mean-reversion trades during strong directional impulse momentum, resulting in premature stop-outs followed by aggressive trend continuation against the position."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of adding to positions during high-velocity directional wicks; scaling in is only permitted after a 15-minute consolidation breakout with confirmed volume expansion.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Zero order execution during the first 15 minutes of major hourly closes and mandatory ATR-based volatility expansion confirmation via the multi-timeframe trend matrix.",
+        "profit_harvest_threshold": "Aggressively lock in half of open positions at +$10.00 floating profit and trail the remainder dynamically using a 5-period exponential moving average envelope to capture $15-$30+ runs."
+      },
+      "synthesis_directive": "Enforce a rigid $5.00 maximum hard stop-loss ceiling per trade and mandate parabolic profit-locking once floating gains reach +$10.00 to eliminate unharvested drawdown slippage."
     }
   ]
 }
