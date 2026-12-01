@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of adding to positions during active momentum spikes or high-impact spread widening windows.",
+  "pyramiding_rule": "Strict prohibition against adding positions during high-velocity momentum extensions or falling knife scenarios.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a confirmed multi-timeframe liquidity sweep and RSI mean-reversion confirmation prior to order dispatch.",
-  "profit_harvest_threshold": "Lock in partial gains dynamically via trailing stops as soon as floating profit exceeds $10.00 to prevent evaporation."
+  "new_mandatory_entry_filter": "Require a multi-timeframe volume-weighted average price (VWAP) convergence and an order book liquidity vacuum check before order execution.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stop compression as soon as floating profit crosses +$8.00 to lock in $15-$30+ asymmetry."
 }
