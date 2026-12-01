@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-01T21:32:33.876063+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Execution during high-volatility liquidity sweeps caused wider slippage on sentinel peak harvests (-11.18 and -6.49), while early algorithmic stop-outs cut potential run-ups prematurely.",
-        "risk_asymmetry_flaw": "Losses exceeded the optimal $4-$6 target boundary during sharp trend acceleration because trailing structural stops failed to tighten symmetrically with parabolic price expansion.",
-        "market_regime_mismatch": "XAUUSD macro liquidity transitions triggered high-impact news wicks during Asian/London crossovers, trapping breakout entries into false directional expansions."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of averaging down or adding volume into falling knives; sequential scaling is restricted exclusively to confirmed momentum expansion above 1-ATR bands.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Mandatory structural volume-weighted order block confirmation and zero-spread high-impact news blackout windows (15 minutes pre/post major data releases).",
-        "profit_harvest_threshold": "Initiate dynamic trailing profit-locking at +$10.00 to prevent unrealized green runs from evaporating into negative territory."
-      },
-      "synthesis_directive": "Enforce a hard maximum risk boundary of $5.00 per trade on XAUUSD and lock in asymmetric profits instantly once the $15.00 threshold is breached."
-    },
-    {
       "evolution_timestamp": "2026-12-01T21:34:59.925340+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Execution during volatile London/NY crossover phases triggered premature stop-outs followed by aggressive trend continuation without protection against wide institutional whipsaws.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate trailing profit capture once floating profit exceeds $10.00 to guarantee asymmetric $15-$30 payouts while locking in floors."
       },
       "synthesis_directive": "Enforce strict ATR-volatility bands for stop placement and mandate trailing profit harvesting to permanently eliminate drawdowns exceeding $6.00 on XAUUSD."
+    },
+    {
+      "evolution_timestamp": "2026-12-01T22:57:39.276075+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Execution during volatile London/New York transition wicks with stop-losses set too tight (-$3 to -$11 outliers on XAUUSD), compounded by premature harvest exits and failure to ride strong multi-dollar trend legs.",
+        "risk_asymmetry_flaw": "Losses like -$11.18 and -$6.49 severely breached the hard risk ceiling of $4-$6, while several wins were truncated at micro-profits (+Rs under $3) before hitting the target $15-$30 asymmetric return profile.",
+        "market_regime_mismatch": "Entering tight mean-reversion trades during high-momentum breakout wicks on Gold, causing immediate stop-hunting and negative slippage."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against adding positions during high-velocity downward or upward structural wicks; require 15-minute structural confirmation before scale-in.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Mandatory ATR-based volatility filter and order-block confirmation; zero entries permitted during high-impact structural expansion windows without a confirmed trailing stop.",
+        "profit_harvest_threshold": "Secure partials at +$10 and trail remaining volume dynamically to force run extensions toward the $15-$30 target band."
+      },
+      "synthesis_directive": "Enforce an absolute $5 maximum stop-loss ceiling on Gold and lock in trailing mechanics to eliminate runaway negative outlier trades."
     }
   ]
 }
