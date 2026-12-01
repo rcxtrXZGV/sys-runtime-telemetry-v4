@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-11-30T15:32:37.834922+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Uncontrolled slippage and runaway drawdown during high-volatility XAUUSD momentum shifts, highlighted by ticket 1715071690 resulting in an unacceptable -$11.18 loss due to delayed sentinel harvest or wide structural gaps.",
-        "risk_asymmetry_flaw": "Losses exceeded maximum risk parameters because consecutive micro-scalps in XAUUSD compounded into a directional bias against the primary trend, capping wins at +$22.08 while unmitigated stops bled equity.",
-        "market_regime_mismatch": "Entering breakout orders during low-liquidity Asian session transitions in XAUUSD caused immediate mean-reversion wicks that clipped tight stop-losses before structural expansion could materialize."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against adding positions within 15 minutes of a prior loss; zero averaging down into falling XAUUSD knives.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Volume delta and order-book imbalance must confirm directional momentum before a 0.01 lot order is authorized on XAUUSD or BTCUSD.",
-        "profit_harvest_threshold": "Initiate aggressive trailing stop-locks as soon as floating profit crosses +$8.00 to guarantee net positive asymmetry."
-      },
-      "synthesis_directive": "Hard-cap individual trade maximum loss at $5.00 absolutely, and enforce aggressive profit-locking locks on XAUUSD before variance erodes floating gains."
-    },
-    {
       "evolution_timestamp": "2026-11-30T15:34:16.796164+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Uncapped drawdown slippage during high-volatility liquidity sweeps in XAUUSD, where a single catastrophic loss (-$11.18) wiped out multiple prior gains due to a lagging trailing stop and lack of hard structural invalidation thresholds.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate dynamic trailing profit-locking at +$10.00 to prevent unrealized green runs from evaporating into negative territory."
       },
       "synthesis_directive": "Enforce a hard maximum risk boundary of $5.00 per trade on XAUUSD and lock in asymmetric profits instantly once the $15.00 threshold is breached."
+    },
+    {
+      "evolution_timestamp": "2026-12-01T21:34:59.925340+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Execution during volatile London/NY crossover phases triggered premature stop-outs followed by aggressive trend continuation without protection against wide institutional whipsaws.",
+        "risk_asymmetry_flaw": "Losses on tickets 1715071690 (-$11.18) and 1715650189 (-$6.49) breached the optimal $4-$6 risk threshold due to delayed trailing stop activation during high-velocity cascade drops.",
+        "market_regime_mismatch": "Static stop-loss placements failed to adjust for expanding local ATR in XAUUSD, causing routine intraday noise wicks to hit stops before directional expansion occurred."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of adding positions during high-velocity momentum candles; require a 15-minute consolidation base before scaling into existing trends.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Mandatory multi-timeframe liquidity sweep confirmation combined with RSI mean-reversion filter before order execution.",
+        "profit_harvest_threshold": "Initiate automated scaling and aggressive trail when floating profit hits +$10.00 to lock in $15-$30+ targets safely."
+      },
+      "synthesis_directive": "Enforce a hard maximum risk ceiling of $5.00 per trade on XAUUSD and immediately engage trailing profit protection when gains exceed +$10.00."
     }
   ]
 }
