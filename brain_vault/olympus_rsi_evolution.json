@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-01T22:16:49.743747+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Stops were placed too close during low-liquidity sessions resulting in micro-whipsaw, and larger losses (-$11.18, -$6.49) occurred due to late-stage trend exhaustion where trailing stops failed to lock in floating peaks during high volatility.",
-        "risk_asymmetry_flaw": "Maximum losses breached the $4-$6 target boundary reaching up to -$11.18, while multiple wins were clipped prematurely for negligible amounts ($0.30 to $1.51), inverting the desired $4-$6 risk to $15-$30 reward profile.",
-        "market_regime_mismatch": "Executing breakout and continuation models inside choppy Asian session ranges and overlapping high-impact volatility spikes on XAUUSD."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of averaging down or pyramiding into negative positions; only scale into positions showing an uncommitted minimum of +$8.00 unrealized profit.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a validated 3-period volume delta confirmation combined with an ATR-adjusted buffer before order submission to filter micro-whipsaws.",
-        "profit_harvest_threshold": "Initiate aggressive trailing profit harvest triggers once unrealized gains exceed +$10.00 to prevent peak evaporation."
-      },
-      "synthesis_directive": "Enforce a hard maximum risk boundary of $5.00 per trade while locking in profits dynamically at +$10.00+ to guarantee asymmetric $4-$6 loss versus $15-$30 win outcomes."
-    },
-    {
       "evolution_timestamp": "2026-12-01T22:18:30.912208+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Execution of entries directly into high-volatility liquidity wicks during major session openings, compounded by trailing stop-loss algorithms failing to lock in peak floating profits before reversals.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Scale out 50% of position at +$10.00 and let remainder run to the +$15-$30 asymmetric target with a trailing lock."
       },
       "synthesis_directive": "Enforce a hard structural cap limiting all initial Gold losses to exactly $5.00 while aggressively trailing winners to capture $15.00+ returns."
+    },
+    {
+      "evolution_timestamp": "2026-12-01T23:37:40.868908+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Execution during volatile London/NY transitional wicks and aggressive momentum exhaustion phases caused stops to be breached prematurely (-$11.18 and -$6.49), while tight scalp stops were hunted by high-frequency spread widenings.",
+        "risk_asymmetry_flaw": "Max loss events exceeded the normal parameter boundary because sentinel peak harvests failed to lock in floating profits instantly upon momentum divergence, allowing adverse slippage to turn green trades red.",
+        "market_regime_mismatch": "Entering XAUUSD counter-trend micro-pullbacks during high institutional liquidity expansions without confirming ATR expansion limits."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against adding volume to any descending or ascending node unless the primary position has achieved at least +$12.00 in floating profit and trailing stop is locked at break-even.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Zero order execution permitted unless multi-timeframe order book imbalance confirms directional tape reading and spread is at or below baseline median.",
+        "profit_harvest_threshold": "Trigger partial profit-taking at +$10.00 and full structural exit on any 1-minute RSI divergence to guarantee asymmetric win-to-loss ratios of $15-$30+."
+      },
+      "synthesis_directive": "Enforce strict $5.00 maximum stop-loss caps on XAUUSD while accelerating profit harvest triggers to lock in asymmetric $15-$30+ wins immediately upon momentum exhaustion."
     }
   ]
 }
