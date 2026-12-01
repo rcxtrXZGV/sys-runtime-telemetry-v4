@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding to positions when floating unrealized losses exceed $2.00 or during high-impact session opening wicks.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require multi-timeframe ATR expansion confirmation and zero-spread slippage check before order execution on XAUUSD.",
-  "profit_harvest_threshold": "Trigger trailing take-profit locks immediately when floating profits reach +$10.00 to prevent evaporation down to minor gains."
+  "pyramiding_rule": "Strict prohibition against adding volume into falling knives or negative floating sequences; scale-in only permitted on confirmed higher-low retests with positive momentum divergence.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Mandate a 5-period ATR volatility check and rejection of entry if spread exceeds 30% of the calculated average true range.",
+  "profit_harvest_threshold": "Secure 50% of open volume immediately when profit hits +$10.00 and lock remaining position to break-even plus commission."
 }
