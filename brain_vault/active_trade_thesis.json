@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-01T21:47:48.095114+00:00",
+  "timestamp": "2026-12-01T21:49:28.522603+00:00",
   "verdict": "WAIT",
   "symbol": "XAUUSD",
-  "confidence_score": 50,
+  "confidence_score": 42,
   "trade_style": "INTRADAY",
   "lot_size": 0.01,
   "sl_price": 0.0,
   "tp_price": 0.0,
   "trailing_activation_profit": 5.0,
-  "reversal_sentinel_assessment": "No open positions to monitor. Market is currently consolidating in a narrow range around 3630.89 after a rejection from intraday high of 3644.7.",
-  "trade_thesis": "Gold (XAUUSD) has experienced recent volatility with a sharp spike and subsequent pullback. Current 15-minute candles show low volume and tight ranges, indicating indecision and choppy consolidation. Following our strict mandate, we hold fire and output WAIT until a high-asymmetric momentum breakout or clear liquidity sweep manifests."
+  "reversal_sentinel_assessment": "No active open positions on broker; Sentinel is on standby monitoring liquidity sweeps and volatility bands.",
+  "trade_thesis": "Gold (XAUUSD) has pulled back from intraday highs near 3644.7 and is currently consolidating around 3631.5 with diminishing volume on recent 15-minute candles. The lack of clean directional momentum and mixed candles following the failed test of upper resistance dictates a patient stance. AWAITING a clearer high-asymmetric liquidity sweep or breakout confirmation before deploying capital."
 }
