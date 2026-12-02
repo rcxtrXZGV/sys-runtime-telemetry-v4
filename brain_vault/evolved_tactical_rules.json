@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding to positions unless the initial trade has secured at least +$10.00 in floating profit with stop-loss locked at breakeven.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require order-flow imbalance confirmation and a minimum 1.5 ATR buffer away from major liquidity pools prior to execution.",
-  "profit_harvest_threshold": "Initiate scaling out and trailing protection dynamically once unrealized profit crosses +$15.00, targeting a terminal harvest at +$30.00+."
+  "pyramiding_rule": "Strict prohibition against adding volume to negative floating positions; scale-ins are authorized only after an existing trade reaches +$10.00 floating profit and prints a confirmed 5-period EMA retest.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Mandatory 14-period ATR volatility normalization check combined with order-book imbalance confirmation; no market entry if spread exceeds 0.35 on XAUUSD.",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit lock at +$12.00, ensuring minimum realized floor of +$8.00 while allowing runners to scale toward +$25.00-$30.00."
 }

@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-02T03:53:56.907851+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Stops on XAUUSD were hit because entries chased high-velocity momentum wicks without verifying local order book depth, causing the engine to absorb drawdown of -$11.18 and -$6.49 before triggering defensive exits.",
-        "risk_asymmetry_flaw": "Losses (-$17.67 total across 2 trades) significantly exceeded the average win size because volatility expansions violated fixed spatial tolerances before asymmetric trailing could lock in profits.",
-        "market_regime_mismatch": "High-frequency intraday noise and impulsive liquidity sweeps in XAUUSD triggered stop-losses prematurely during consolidation breakout attempts."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding to losing positions; only scale into positions when unrealized profit reaches +$5.00 and trailing stop protects breakeven.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a 3-period multi-timeframe volume-weighted momentum confirmation and ATR-based volatility envelope check prior to order execution.",
-        "profit_harvest_threshold": "Aggressively scale out or lock in 50% of the position when floating profit hits +$10.00 to prevent evaporation of gains."
-      },
-      "synthesis_directive": "Enforce a hard maximum stop-loss cap of $5.00 on all XAUUSD positions and require multi-timeframe volume confirmation to eliminate oversized drawdowns."
-    },
-    {
       "evolution_timestamp": "2026-12-02T03:57:24.779467+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "XAUUSD high-volatility whipsaws triggered wider stops before reaching intended mean-reversion targets, culminating in massive -$11.18 and -$6.49 drawdowns.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate scaling out and trailing protection dynamically once unrealized profit crosses +$15.00, targeting a terminal harvest at +$30.00+."
       },
       "synthesis_directive": "Enforce a strict hard cap of $5.00 on all initial stop-losses while locking in asymmetric trailing mechanisms to drive wins into the $15.00-$30.00+ bracket."
+    },
+    {
+      "evolution_timestamp": "2026-12-02T09:01:37.426898+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Stops were placed too wide relative to high-volatility XAUUSD micro-pullbacks, leading to severe drawdowns (-$11.18 and -$6.49) before manual or sentinel liquidation, completely violating the $4-$6 loss ceiling.",
+        "risk_asymmetry_flaw": "Losses (-$17.67 total across 2 trades) vastly outweighed average wins (e.g., +$0.30, +$0.54, +$0.21) because minor winning exits were clipped prematurely while losing positions were allowed to bleed past the tactical threshold.",
+        "market_regime_mismatch": "The trading engine entered high-velocity trend exhaustion zones during NY and Asian session overlaps without volatility-adjusted trailing filters, getting caught in sharp liquidity retrace wicks."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against adding volume to negative floating positions; scale-ins are authorized only after an existing trade reaches +$10.00 floating profit and prints a confirmed 5-period EMA retest.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Mandatory 14-period ATR volatility normalization check combined with order-book imbalance confirmation; no market entry if spread exceeds 0.35 on XAUUSD.",
+        "profit_harvest_threshold": "Initiate aggressive trailing profit lock at +$12.00, ensuring minimum realized floor of +$8.00 while allowing runners to scale toward +$25.00-$30.00."
+      },
+      "synthesis_directive": "Hard-cap all individual trade losses strictly at $5.00 via automated hard stops and enforce asymmetric reward-to-risk sizing so that winning trades expand toward the $15.00-$30.00 target bracket."
     }
   ]
 }
