@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; subsequent entries on XAUUSD require a minimum +$3.00 unrealized profit buffer on the primary tranche.",
+  "pyramiding_rule": "Strict prohibition of adding to losing positions during aggressive trend acceleration or news wicks.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory order-flow imbalance confirmation and zero-spread confirmation on the 1-minute chart prior to market execution.",
-  "profit_harvest_threshold": "Trigger partial capital lock-in at +$8.00 and full trailing liquidation if momentum retracts 38.2% from the high-water mark."
+  "new_mandatory_entry_filter": "Multi-timeframe liquidity sweep confirmation combined with order-flow imbalance metrics before trade execution.",
+  "profit_harvest_threshold": "Scale out 50% of position at +$10, trail remaining balance aggressively to capture up to +$30 runs."
 }
