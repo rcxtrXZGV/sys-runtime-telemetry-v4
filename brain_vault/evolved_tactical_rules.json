@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding to positions when floating unrealized loss exceeds $1.00; pyramiding authorized only after primary position reaches +$15.00 trailing stop protection.",
+  "pyramiding_rule": "Strict prohibition of pyramiding into positions showing floating drawdowns; only scale into positions already in +$10 or greater net profit.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero execution permitted within 15 minutes before or after tier-1 high-impact macroeconomic data releases combined with mandatory order-flow imbalance confirmation.",
-  "profit_harvest_threshold": "Initiate automated partial profit lock at +$10.00 and aggressive trailing stop engagement for remaining volume targeting the +$15.00 to +$30.00 asymmetry band."
+  "new_mandatory_entry_filter": "Require confirmed multi-timeframe order block rejection and zero-spread volatility pause before order authorization on XAUUSD.",
+  "profit_harvest_threshold": "Scale out 50% of position at +$15 and trail remainder to secure $30+ asymmetric runs."
 }
