@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-02T11:41:26.065773+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Stops were placed too wide relative to high-frequency XAUUSD volatility wicks, resulting in large -$11.18 and -$6.49 drawdowns while micro-wins were clipped prematurely at +$0.21 to +$2.84.",
-        "risk_asymmetry_flaw": "Inverted asymmetry: average losses (-$8.83) heavily exceeded average wins (~+$1.46), completely violating the $4-$6 loss constraint and failing to allow winners to stretch to $15-$30.",
-        "market_regime_mismatch": "Executing blind peak harvests during high-velocity directional breakouts in XAUUSD caused premature exits on micro-gains while holding through adverse retracements that breached rigid stop limits."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of averaging down or adding to positions during active directional wicks; scaling allowed only after a confirmed 15-pip structural breakout.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Mandatory multi-timeframe ATR volatility check combined with order-book imbalance confirmation prior to execution to filter out high-impact news wicks.",
-        "profit_harvest_threshold": "Dynamic trailing stop activation at +$5.00 profit to lock in baseline gains, letting asymmetric runners scale up to the +$15-$30 target range."
-      },
-      "synthesis_directive": "Enforce a hard maximum stop-loss cap of $5.00 on all XAUUSD orders while mandating dynamic trailing activation to systematically drive winning trades into the $15-$30 bracket."
-    },
-    {
       "evolution_timestamp": "2026-12-02T11:42:59.660714+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Execution of 'SENTINEL_PEAK_HARVEST' comments during high-volatility liquidity sweeps on XAUUSD resulted in premature exits on winners and delayed recognition of trend reversals, letting losses reach -$11.18 and -$6.49 while wins were clipped at micro-amounts.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Scale out 50% of position at +$10.00 profit and trail remaining stop to break-even immediately."
       },
       "synthesis_directive": "Enforce strict risk caps with a maximum $4.50 stop-loss on Gold and require asymmetric scaling where profit targets must exceed losses by at least 3x."
+    },
+    {
+      "evolution_timestamp": "2026-12-02T13:04:08.079053+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Delayed exit execution during adverse price drift, allowing open drawdowns on 0.01 XAUUSD to reach -$11.18 due to lack of a hard initial stop-loss cap.",
+        "risk_asymmetry_flaw": "Severe payoff skew inversion where winners were cut micro-short ($0.21 - $2.84) while losing trades were allowed to run 2x-4x larger than the intended maximum risk tolerance.",
+        "market_regime_mismatch": "Entering during high-volatility directional expansions in XAUUSD without adapting dynamic ATR stop limits, resulting in peak harvest triggers taking the loss at maximum adverse excursion."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of adding to losing trades; pyramiding is authorized only when the existing position is in profit by at least +1.5x ATR and the stop-loss is moved to locked profit.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Mandatory Pre-Trade Volatility Check: Reject any XAUUSD order entry where the 14-period M5 ATR calculated risk distance exceeds $5.00 per 0.01 lot.",
+        "profit_harvest_threshold": "Lock hard break-even at +$3.50 profit; initiate trailing step-harvest at +$6.00 to let winning positions run toward $15-$30 targets."
+      },
+      "synthesis_directive": "Enforce an absolute hard stop-loss limit of $5.00 per 0.01 lot on XAUUSD and cease early micro-profit harvesting to restore institutional risk-reward asymmetry."
     }
   ]
 }

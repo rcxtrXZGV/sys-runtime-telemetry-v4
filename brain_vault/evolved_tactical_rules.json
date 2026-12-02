@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strict prohibition against adding volume to any position where floating profit is under +$10.00; zero tolerance for scaling into retracements.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strict prohibition of adding to losing trades; pyramiding is authorized only when the existing position is in profit by at least +1.5x ATR and the stop-loss is moved to locked profit.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a 3-bar order-flow volume confirmation and minimum 1.5 ATR distance from the 20 EMA before any XAUUSD market execution is authorized.",
-  "profit_harvest_threshold": "Scale out 50% of position at +$10.00 profit and trail remaining stop to break-even immediately."
+  "new_mandatory_entry_filter": "Mandatory Pre-Trade Volatility Check: Reject any XAUUSD order entry where the 14-period M5 ATR calculated risk distance exceeds $5.00 per 0.01 lot.",
+  "profit_harvest_threshold": "Lock hard break-even at +$3.50 profit; initiate trailing step-harvest at +$6.00 to let winning positions run toward $15-$30 targets."
 }
