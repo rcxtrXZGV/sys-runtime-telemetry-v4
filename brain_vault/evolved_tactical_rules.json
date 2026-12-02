@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition on adding to losing positions; zero pyramiding permitted unless the primary trade is secured at breakeven plus commission.",
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Strict prohibition against adding to positions unless the initial trade is in profit by at least 2.5x the dollar risk amount.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a 1-minute order flow exhaustion delta confirmation prior to trade execution to avoid entering directly into liquidity sweeps.",
-  "profit_harvest_threshold": "Initiate tiered profit scaling immediately upon crossing +$10.00 floating profit to guarantee asymmetric $15-$30+ wins."
+  "new_mandatory_entry_filter": "Require a 1-minute volume exhaustion spike and confirmation of order book imbalance away from the liquidity sweep zone before execution.",
+  "profit_harvest_threshold": "Scale out 50% of volume at +$10.00 and trail the remaining half using a tight volatility envelope to capture $15-$30+ runs."
 }
