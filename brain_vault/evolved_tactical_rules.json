@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition on adding to losing positions; multi-order scaling only permitted when primary entry is in at least +$5.00 profit with break-even stop locked.",
+  "pyramiding_rule": "Strictly prohibited unless the initial position is floating at minimum +$10.00 profit with stop-loss locked at breakeven.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero new market orders during the first 15 minutes of major New York and London session openings; require a validated liquidity sweep and order-book imbalance confirmation.",
-  "profit_harvest_threshold": "Initiate dynamic partial profit scaling and aggressive trailing stops once floating profit hits +$10.00 to prevent erosion of green runs."
+  "new_mandatory_entry_filter": "Require 15-minute ATR compression confirmation and hard-check that mandatory SL distance does not exceed $5.00 per 0.01 lot before order issuance.",
+  "profit_harvest_threshold": "Lock +$3.00 profit minimum once floating gain hits +$6.00; enable parabolic trailing stop to secure $15.00+ runs."
 }
