@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strict prohibition on averaging down or pyramiding into high-volatility impulses; scale-ins only allowed after confirmed structural break with in-profit trailing stops.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require 15-minute order book imbalance confirmation and ATR-bounded volatility filters before entry execution.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit harvest when open P&L reaches +$8.00 to prevent evaporation into negative territory."
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strict prohibition against adding to positions when floating unrealized loss exceeds $1.00; pyramiding authorized only after primary position reaches +$15.00 trailing stop protection.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Zero execution permitted within 15 minutes before or after tier-1 high-impact macroeconomic data releases combined with mandatory order-flow imbalance confirmation.",
+  "profit_harvest_threshold": "Initiate automated partial profit lock at +$10.00 and aggressive trailing stop engagement for remaining volume targeting the +$15.00 to +$30.00 asymmetry band."
 }

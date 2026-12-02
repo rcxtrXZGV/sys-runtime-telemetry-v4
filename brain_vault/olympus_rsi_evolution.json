@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-02T09:13:16.096250+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "XAUUSD high-volatility wicks breached structural stop-losses during peak momentum phases, resulting in outsized -$11.18 and -$6.49 draws.",
-        "risk_asymmetry_flaw": "Risk-to-reward ratio inverted because early trailing stops were clamped too tight on winning trades (+0.30 to +2.84), while losing trades were allowed to hit full fixed risk boundaries.",
-        "market_regime_mismatch": "Entering during aggressive intraday liquidity expansions without factoring local ATR spikes caused instant stop-loss hunting on minor retracements."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of averaging down or adding volume into an active high-volatility directional drawdown; pyramid only on confirmed structural higher lows with locked-in trailing profit.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require 1-minute order flow imbalance confirmation and zero-spread entry filter during high-impact session opens to avoid wick entrapment.",
-        "profit_harvest_threshold": "Scale out 50% of position at +$10.00 and trail remaining strictly to ensure asymmetrical run potential up to +$30.00."
-      },
-      "synthesis_directive": "Hard-cap individual trade risk at $5.00 maximum while enforcing multi-tier profit scaling to unlock asymmetric $15-$30+ winning distributions."
-    },
-    {
       "evolution_timestamp": "2026-12-02T09:14:49.589896+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Stops were placed too wide during high-volatility XAUUSD momentum shifts, resulting in disproportionate $11.18 and $6.49 drawdowns while micro-wins of +$0.30 to +$2.84 prematurely truncated positive expectancy.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing profit harvest when open P&L reaches +$8.00 to prevent evaporation into negative territory."
       },
       "synthesis_directive": "Hard-cap maximum stop-loss strictly at $4.50 on XAUUSD and enforce aggressive partial profit harvesting at +$8.00 to guarantee asymmetric return profiles."
+    },
+    {
+      "evolution_timestamp": "2026-12-02T10:38:08.622687+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "High-impact session volatility wicks breached fixed architectural stops during major liquidity hunts on XAUUSD, resulting in unhedged -$11.18 and -$6.49 drawdowns that dwarfed micro-scalp wins.",
+        "risk_asymmetry_flaw": "Losses exceeded individual wins by up to 50x because minor scalps were closed prematurely for sub-dollar gains while larger trend-continuation bets suffered full stop-loss executions without trailing defense.",
+        "market_regime_mismatch": "Static volatility modeling failed during London/New York session crossovers where XAUUSD spread widening and predatory algorithmic sweep wicks triggered premature liquidations."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against adding to positions when floating unrealized loss exceeds $1.00; pyramiding authorized only after primary position reaches +$15.00 trailing stop protection.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Zero execution permitted within 15 minutes before or after tier-1 high-impact macroeconomic data releases combined with mandatory order-flow imbalance confirmation.",
+        "profit_harvest_threshold": "Initiate automated partial profit lock at +$10.00 and aggressive trailing stop engagement for remaining volume targeting the +$15.00 to +$30.00 asymmetry band."
+      },
+      "synthesis_directive": "Enforce absolute hard risk caps of $5.00 maximum stop-loss on all XAUUSD executions while prohibiting early micro-exits to lock in true $15-$30 asymmetric return profiles."
     }
   ]
 }
