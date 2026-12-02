@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-01T23:00:52.762349+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Unchecked execution during rapid intraday momentum shifts and volatility expansions, resulting in wide negative slippage up to -$11.18 on trailing stops.",
-        "risk_asymmetry_flaw": "Failure to hard-cap trailing exits during aggressive downward momentum spikes allowed small drawdowns to breach the strict $4-$6 target boundary.",
-        "market_regime_mismatch": "Executing micro-scalps during high-velocity directional impulses in XAUUSD without widening volatility bands or widening initial stops symmetrically."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Absolute ban on averaging down or adding volume into adverse price movements; pyramid only on confirmed continuation breaks with locked-in breakeven stops.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require minimum 14-period ATR volatility expansion confirmation and zero high-impact liquidity sweeps detected in the past 3 candles before order submission.",
-        "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in once open position profit crosses $10.00 to guarantee asymmetric $15-$30+ targets without giving back peak value."
-      },
-      "synthesis_directive": "Enforce a rigid $5.00 maximum dollar loss threshold per trade and immediately harvest green runs once open profit exceeds $10.00."
-    },
-    {
       "evolution_timestamp": "2026-12-01T23:02:35.614101+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Execution during volatile London/NY crossover session wicks led to premature stop-loss harvesting and slippage on XAUUSD, particularly tickets 1715071690 (-$11.18) and 1715650189 (-$6.49) exceeding target risk parameters.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Trigger trailing breakeven lock as soon as position reaches +$5.00, executing aggressive scalar harvest on any 3-tick momentum divergence."
       },
       "synthesis_directive": "Enforce a strict maximum loss ceiling of $5.00 on all XAUUSD positions and activate dynamic trailing profit harvest triggers to protect floating gains from evaporating."
+    },
+    {
+      "evolution_timestamp": "2026-12-02T00:22:00.430226+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Execution drift and trailing sentinel harvest misfires during high-volatility cascade legs, causing larger-than-expected negative slippage on tickets 1715071690 (-$11.18) and 1715650189 (-$6.49).",
+        "risk_asymmetry_flaw": "Stop-loss mechanisms failed to trigger within the hard $4-$6 dollar boundary during major liquidity sweeps, permitting drawdowns to stretch up to $11.18 before manual or sentinel exits registered.",
+        "market_regime_mismatch": "Entering trending continuation models during thin liquidity or volatile session openings (e.g., 01:30 and 13:13 UTC) resulting in whipsaw stop-hunting."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding positions into falling or rising momentum wicks; require at least 15 pips of profitable displacement and a confirmed structural higher-low/lower-high before scaling in.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Zero order execution permitted during the first 15 minutes of major session transitions; mandatory multi-timeframe ATR volatility compression filter check prior to trigger.",
+        "profit_harvest_threshold": "Aggressively lock in scaling partials once floating profit hits +$10.00 to prevent asymmetric give-backs like ticket 1715071690."
+      },
+      "synthesis_directive": "Enforce absolute hard stops capped at $5.00 maximum drawdown on XAUUSD and immediately initiate partial profit harvesting at +$10.00 to guarantee asymmetric risk-reward ratios."
     }
   ]
 }
