@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "STRICTLY PROHIBITED on losing trades; minimum +1.5R profit buffer required prior to any position scaling.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Orders strictly prohibited unless pre-trade hard stop-loss is capped at <= $5.00 per 0.01 lot alongside confirmed ATR alignment.",
-  "profit_harvest_threshold": "Lock SL to Breakeven at +$4.00 profit; activate aggressive 50% peak-floating trail once gains exceed +$10.00."
+  "pyramiding_rule": "Strictly prohibit adding volume to negative positions; secondary entries are authorized only when initial order achieves +1.5x ATR unrealized profit.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require 15-minute ATR volatility compression (< 30th percentile) and 50-pip distance from major news event wicks before order dispatch.",
+  "profit_harvest_threshold": "Lock in 50% profit at +$10.00 floating gain and tighten trailing stop to +$5.00 minimum locked equity."
 }
