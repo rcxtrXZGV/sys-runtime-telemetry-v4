@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding into falling knives; incremental adds are strictly prohibited until initial position achieves +$10.00 floating profit.",
+  "pyramiding_rule": "Strict zero-tolerance on adding to losing positions; scale-ins are permitted only if the primary trade is in profit by >= +$5.00 with stop moved to Breakeven+1.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory order block confirmation combined with a 5-pip ATR volatility contraction filter before order execution.",
-  "profit_harvest_threshold": "Instantly scale out 50% of volume at +$10.00 profit and lock breakeven on the remainder to ensure runner potential up to +$30.00."
+  "new_mandatory_entry_filter": "Require 15M HMA trend confirmation and reject entries within a 30-minute window of high-impact macro news events.",
+  "profit_harvest_threshold": "Secure 50% volume harvest at +$10.00 unrealized profit and trail remaining stop behind 5-period EMA."
 }
