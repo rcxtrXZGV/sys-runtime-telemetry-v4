@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; pyramiding is exclusively authorized only after an open position reaches +$10.00 floating profit with trailing stop locked at breakeven.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero execution allowed within 15 minutes of high-impact macroeconomic data releases, and mandatory ATR expansion check > 1.2 x baseline prior to order submission.",
-  "profit_harvest_threshold": "Scale out 50% of position at +$10.00, trail remaining position aggressively to capture asymmetric runs toward the +$15.00 to +$30.00 objective."
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Strictly prohibit adding to losing or flat positions; pyramiding is only authorized after existing positions have achieved a minimum trailing profit of +$10.00.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require a validated 3-factor confluence (Order Flow Imbalance, Volume Delta spike, and EMA slope alignment) before executing any market order.",
+  "profit_harvest_threshold": "Initiate automated partial scale-outs and tighten trailing stops aggressively once floating profits breach +$15.00 to prevent profit evaporation."
 }
