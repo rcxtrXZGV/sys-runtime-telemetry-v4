@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding into moves showing decelerating volume; block all scaling until a confirmed 15-minute structural breakout occurs.",
+  "pyramiding_rule": "Zero pyramiding allowed into declining or erratic high-volatility spikes; strictly prohibit averaging down on falling knives.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require order-flow imbalance confirmation and a sub-minute ATR exhaustion check prior to execution.",
-  "profit_harvest_threshold": "Instantly lock 50% of position value when unrealized gain crosses +$10.00 and trail remaining with a strict 1:1 price step."
+  "new_mandatory_entry_filter": "Mandatory ATR-based volatility contraction filter combined with a minimum 3:1 reward-to-risk ratio validation prior to order execution.",
+  "profit_harvest_threshold": "Aggressively secure trailing stops once profit hits +$10.00 to ensure winners run toward the $15-$30+ target envelope without giving back floating gains."
 }
