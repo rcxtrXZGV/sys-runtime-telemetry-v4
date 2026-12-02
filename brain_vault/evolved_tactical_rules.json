@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions until the initial order has moved at least +$10 in unhedged profit and locked in a breakeven stop.",
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; require a minimum of +$10.00 floating profit on the core position before scaling in with a maximum 0.5x volume step.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require confirmation from both order-book imbalance and short-term volatility contraction before order execution.",
-  "profit_harvest_threshold": "Initiate aggressive trailing or partial profit scaling as soon as open trade profit hits +$15.00 to guarantee asymmetric win capture."
+  "new_mandatory_entry_filter": "Block all entries unless ATR(14) on the 5-minute timeframe is below the 20-period moving average of ATR, avoiding high-impact expansion wicks.",
+  "profit_harvest_threshold": "Instantly lock break-even once trade reaches +$3.00, and execute partial scale-out harvests starting at +$15.00 up to +$30.00."
 }
