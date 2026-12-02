@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding to positions when open floating profit is negative or during high-impact session opening wicks.",
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; pyramiding is limited to profitable legs only when price action demonstrates a verified 2-ATR continuation without counter-trend liquidity wicks.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require multi-timeframe order book imbalance confirmation and an ATR expansion filter before any execution on XAUUSD.",
-  "profit_harvest_threshold": "Trigger trailing profit locks immediately upon crossing +$10.00 to guarantee net retention in the +$15.00 to +$30.00 target bracket."
+  "new_mandatory_entry_filter": "Mandatory multi-timeframe volume-weighted average price (VWAP) convergence and zero high-impact macroeconomic news release within +/- 15 minutes of execution.",
+  "profit_harvest_threshold": "Aggressively trigger Sentinel Peak Harvest locking at +$15.00 minimum to prevent profit erosion on asymmetric long-tail runs."
 }
