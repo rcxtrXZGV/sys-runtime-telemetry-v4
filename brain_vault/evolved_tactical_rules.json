@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; require a minimum of +$8.00 floating profit on the primary tranche before scaling in with a maximum 0.5x volume increment.",
+  "pyramiding_rule": "Strictly prohibit adding to losing XAUUSD positions; mandatory breakeven stop activation required prior to scaling into any winning node.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Multi-timeframe ATR expansion filter: deny entries if current 5-minute candle range exceeds 2.5x the 20-period ATR without order-book imbalance confirmation.",
-  "profit_harvest_threshold": "Instantly execute partial profit locks at +$5.00 and trail the remainder with a strict dynamic step of $1.50 to guarantee asymmetry."
+  "new_mandatory_entry_filter": "Multi-timeframe Order Flow Imbalance and ATR-normalized volatility bands must confirm directional momentum before order placement, locking out trades during choppy news-wick intervals.",
+  "profit_harvest_threshold": "Dynamic trailing stop activation at +$5.00 unrealized profit to force asymmetric upside distribution towards +$15.00 to +$30.00."
 }
