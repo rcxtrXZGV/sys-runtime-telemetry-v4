@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding into moves showing decelerating volume; mandatory breakeven stop-lock upon crossing +$1.50 unrealized profit.",
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Prohibit averaging down or adding size into unconfirmed retracement wicks; mandatory volume scale-in only after 1R profit lock.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a validated multi-timeframe order block rejection wick and a minimum 1.5 ATR spread expansion check prior to order execution.",
-  "profit_harvest_threshold": "Instantly harvest 70% of volume once open profit hits +$3.00, trailing the remaining 30% with a tight ATR chandelier stop."
+  "new_mandatory_entry_filter": "Zero-entry permitted within 5 minutes of high-impact macroeconomic data releases and without structural order block confirmation.",
+  "profit_harvest_threshold": "Trigger trailing lock-step liquidation the absolute instant floating profit reaches $15.00, with partial scaling starting at $8.00."
 }
