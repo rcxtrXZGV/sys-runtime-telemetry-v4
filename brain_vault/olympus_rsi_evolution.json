@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-02T10:15:11.673914+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Execution during erratic high-volatility wicks where stop-losses were bypassed by sudden market slippage, causing losses (-$11.18 and -$6.49) to drastically outscale average micro-wins (+[0.21-2.84]).",
-        "risk_asymmetry_flaw": "Inverted risk-reward profile where fixed risk exceeded the $4-$6 hard dollar ceiling due to delayed exit execution during peak acceleration intervals.",
-        "market_regime_mismatch": "Entering XAUUSD momentum nodes without filtering out pre-news compression spreads, leading to premature stop hunting."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against adding position volume during explosive high-velocity wicks; only scale in post-retest stabilization.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Mandate 14-period ATR volatility normalization check and zero high-impact macroeconomic news release windows 15 minutes before execution.",
-        "profit_harvest_threshold": "Aggressively lock in gains the moment floating profit hits +$12.00 to eliminate evaporation and force asymmetric $15-$30+ outcomes."
-      },
-      "synthesis_directive": "Enforce a strict $5 maximum stop-loss cap on all XAUUSD positions and require immediate trailing profit harvesting once open gains exceed +$12."
-    },
-    {
       "evolution_timestamp": "2026-12-02T10:16:42.780227+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Stops were placed too wide during high-volatility XAUUSD liquidity sweeps, letting minor pullbacks convert into heavy -$11.18 and -$6.49 losses while winning trades were cut prematurely for cents.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Instantly initiate aggressive partial or full profit locking when open trade equity hits +$15.00 to force asymmetric reward-to-risk ratios."
       },
       "synthesis_directive": "Hardcap all individual gold losses strictly between $4.00 and $6.00 while systematically forcing winning trades to run unimpeded toward the $15.00-$30.00 profit band."
+    },
+    {
+      "evolution_timestamp": "2026-12-02T11:54:35.578015+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Stops were placed too wide relative to high-velocity localized volatility wicks in XAUUSD, allowing drawdown to exceed the strict $4-$6 containment band before triggering closure.",
+        "risk_asymmetry_flaw": "Losses (-$11.18 and -$6.49) significantly breached the target ceiling of -$4 to -$6, while multiple winning trades were prematurely harvested for trivial fractional gains ($0.21, $0.54) instead of running toward the $15-$30 asymmetric targets.",
+        "market_regime_mismatch": "The trading engine entered mid-trend consolidation breakouts without filtering for localized momentum exhaustion, resulting in immediate mean-reversion spikes hitting the structural stop-loss levels."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition on adding to losing positions; pyramiding is exclusively authorized only when an open position has achieved a minimum unrealized profit of +$10.00 and price breaks structural volatility bands.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "No order execution permitted unless the current ATR(14) expansion ratio exceeds 1.2 and order flow imbalance confirms directional persistence over the last 3 candles.",
+        "profit_harvest_threshold": "Initiate trailing stop-loss locking once profit hits +$8.00 to guarantee minimum secure gains, allowing the remaining tranche to run toward the $15-$30 target window."
+      },
+      "synthesis_directive": "Enforce a hard maximum risk ceiling of $5.00 per trade on XAUUSD while widening profit targets to let winning positions expand past $15.00."
     }
   ]
 }
