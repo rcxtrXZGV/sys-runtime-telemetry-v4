@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-01T23:36:04.586183+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Execution during volatile London/NY crossover session wicks and aggressive trend acceleration phases, causing stop-outs up to -$11.18 and -$6.49 due to overly rigid initial stop placement and premature trend-fighting entry logic.",
-        "risk_asymmetry_flaw": "Several wins exited prematurely for tiny amounts (e.g., +$0.30, +$1.51) while macro retracements punched through stops, violating the $15-$30 asymmetric return objective.",
-        "market_regime_mismatch": "Attempting tight scalping/reversal setups during impulsive directional moves in XAUUSD without volatility expansion filters."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition on adding to losing positions; pyramiding is only authorized after a position is in a verified +$10.00 profit state and trailing stops lock in breakeven.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Zero order entry permitted within 15 minutes of high-impact macroeconomic data releases; ATR-based volatility contraction check required prior to breakout entry.",
-        "profit_harvest_threshold": "Scale out 50% of position at +$10.00 and let remainder run to the +$15-$30 asymmetric target with a trailing lock."
-      },
-      "synthesis_directive": "Enforce a hard structural cap limiting all initial Gold losses to exactly $5.00 while aggressively trailing winners to capture $15.00+ returns."
-    },
-    {
       "evolution_timestamp": "2026-12-01T23:37:40.868908+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Execution during volatile London/NY transitional wicks and aggressive momentum exhaustion phases caused stops to be breached prematurely (-$11.18 and -$6.49), while tight scalp stops were hunted by high-frequency spread widenings.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing stop compression once floating profit crosses +$10.00 to protect the $15-$30 asymmetric win target."
       },
       "synthesis_directive": "Enforce a hard maximum stop-loss cap of $5.00 on all XAUUSD positions while dynamically trailing profits once asymmetric targets above +$10.00 are unlocked."
+    },
+    {
+      "evolution_timestamp": "2026-12-02T00:58:32.049066+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Execution during high-volatility trend acceleration without proper multi-timeframe confirmation, leading to severe slippage and oversized stop-out impacts reaching up to -$11.18.",
+        "risk_asymmetry_flaw": "Losses on tickets 1715071690 (-$11.18) and 1715650189 (-$6.49) breached the strict $4-$6 risk ceiling due to lagging Sentinel Peak Harvest triggers during rapid momentum shifts.",
+        "market_regime_mismatch": "Entering XAUUSD counter-trend swings during aggressive New York session liquidations where spread expansion and structural wicks triggered tight stop-losses prematurely."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition on adding to positions during active drawdown wicks; pyramiding is only authorized after price confirms a 3R expansion and secures a trailing breakeven lock.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Zero order execution allowed within 15 minutes of high-impact macro data releases; mandatory volatility band filter via ATR(14) to block entries when candle body-to-wick ratio drops below 0.35.",
+        "profit_harvest_threshold": "Initiate automated scaling and aggressive profit locks once floating profit hits +$10.00 to guarantee net retention above the $15-$30+ target zone."
+      },
+      "synthesis_directive": "Enforce a rigid $5.00 maximum stop-loss dollar cap on all XAUUSD orders and upgrade Sentinel Peak Harvest sensitivity to lock profits instantly when running green."
     }
   ]
 }
