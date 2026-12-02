@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; pyramiding is limited to scaled-in entries only when floating profit exceeds +$5.00 on the parent order.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strict prohibition of adding to positions during high-impact volatility expansions or falling/rising momentum wicks.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero order execution during 5-minute ATR expansions exceeding 3x the 20-period baseline unless accompanied by a confirmed liquidity sweep.",
-  "profit_harvest_threshold": "Aggressively trigger trailing locks when open profit hits +$10.00 to prevent evaporation down to minor gains."
+  "new_mandatory_entry_filter": "Require a confirmed multi-timeframe volume-weighted average price (VWAP) cross and 14-period ATR volatility expansion gate prior to order authorization.",
+  "profit_harvest_threshold": "Aggressively secure trailing profits via partial scaling once unrealized gains cross the +$12.00 threshold."
 }
