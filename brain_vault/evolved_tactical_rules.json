@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding volume into a declining or steeply rising momentum vector; all scale-ins require a minimum confirmed 15-minute moving average retracement closure.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero order initiation permitted within 15 minutes before or after high-impact macroeconomic tier-1 news releases combined with a mandatory multi-timeframe ATR spread filter.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit lock-steps once floating profit reaches $10, guaranteeing a minimum $6 capture while letting runners stretch to $30+."
+  "pyramiding_rule": "Strict prohibition of averaging down into counter-trend price expansions; only pyramid on verified momentum continuation with locked breakeven stops.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require Order Flow Imbalance and ATR expansion validation on M5 timeframe prior to executing any directional entry.",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit lock once unrealized gains cross +$15.00 to guarantee asymmetric outcomes."
 }
