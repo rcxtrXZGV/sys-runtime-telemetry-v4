@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit scale-in additions unless existing position achieves +$10 unrealized profit and 14-period ATR contracts by 15%.",
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; only scale into winning XAUUSD positions when unrealized profit exceeds +$3.00 with confirmed order-book imbalance.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require Volume Delta confirmation and 5-minute EMA slope alignment prior to order dispatch.",
-  "profit_harvest_threshold": "Trigger trailing lock at +$12.00 profit to secure minimum $15-$30 target asymmetric payoff."
+  "new_mandatory_entry_filter": "Require volumetric delta confirmation and Bollinger Band expansion agreement on the 5M chart before executing any market entry.",
+  "profit_harvest_threshold": "Aggressively trigger trailing stop-lock or partial harvest when open profit reaches +$5.00 to prevent evaporation into negative territory."
 }
