@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-02T10:54:54.223964+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "XAUUSD high-volatility whipsaws during overlapping sessions triggered large absolute drawdowns (-$11.18 and -$6.49) before algorithmic safety stops engaged, completely eclipsing the micro-scalp wins (+$.21 to +$2.84).",
-        "risk_asymmetry_flaw": "Inverted risk-reward profile: average loss magnitude (-$8.84) was severely disproportionate to average winning trade magnitude (+$0.74), violating the fundamental asymmetry constraint of risking $4-$6 to make $15-$30+.",
-        "market_regime_mismatch": "Entering high-noise XAUUSD nodes without filtering for micro-structural liquidity voids, leading to immediate slippage against wide stop distances during impulsive trend reversals."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition on averaging down or adding volume to declining positions; scale-in only permitted on verified momentum continuation after a +$10 unrealized threshold is secured.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require order-flow imbalance confirmation and a minimum 14-period ATR volatility compression check prior to execution on XAUUSD.",
-        "profit_harvest_threshold": "Initiate trailing profit locks at +$10.00 and execute full harmonic extraction if momentum stalls before reaching the +$25-$30 asymmetric target."
-      },
-      "synthesis_directive": "Hard-cap maximum absolute stop-loss per asset strictly at $5.00 while expanding profit targets dynamically to enforce a minimum 3:1 reward-to-risk ratio on every execution."
-    },
-    {
       "evolution_timestamp": "2026-12-02T10:56:29.066763+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Excessive absolute dollar drawdowns on XAUUSD (-$11.18 and -$6.49) violating the strict $4-$6 loss limit, caused by holding through high-volatility liquidity sweeps without an early micro-trail.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Instantly lock trailing stops to breakeven at +$3.00 profit and trigger scale-out protocols at +$10.00."
       },
       "synthesis_directive": "Hard-cap maximum single-trade loss at $5.00 via strict volatility-adjusted stops and enforce asymmetric profit harvesting for all future gold executions."
+    },
+    {
+      "evolution_timestamp": "2026-12-02T12:30:15.702639+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Stops were placed too wide relative to localized liquidity pockets during high-volatility XAUUSD swings, resulting in severe -$11.18 and -$6.49 drawdowns while wins were choked off prematurely.",
+        "risk_asymmetry_flaw": "Losses exceeded maximum allowed capital limits (-$17.67 total loss across 2 deals against micro-wins averaging +$1.45), indicating that exit discipline failed to truncate losers early.",
+        "market_regime_mismatch": "The trading engine attempted to hold counter-trend positions during aggressive intraday trend acceleration, ignoring rapid price displacement."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against adding to any position experiencing adverse excursion; pyramiding is limited exclusively to positions showing an un-realized profit of at least +$10.00.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Zero order execution permitted within 15 minutes of high-impact macroeconomic data releases and without confirmed order-book imbalance alignment.",
+        "profit_harvest_threshold": "Instantly secure partial or full profit when open equity reaches the +$15.00 to +$30.00 band, forbidding any trade from lapsing back into a negative return once +$5.00 floating profit is achieved."
+      },
+      "synthesis_directive": "Enforce strict $5.00 max hard stops and immediately harvest winners upon hitting asymmetric +$15.00 targets without exception."
     }
   ]
 }

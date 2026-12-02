@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding positions into an accelerating intraday drawdown; enforce a 3-bar consolidation confirmation prior to scaling.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require 15-minute ATR contraction and volume profile point-of-control alignment before executing any breakout or mean-reversion order.",
-  "profit_harvest_threshold": "Instantly lock trailing stops to breakeven at +$3.00 profit and trigger scale-out protocols at +$10.00."
+  "pyramiding_rule": "Strict prohibition against adding to any position experiencing adverse excursion; pyramiding is limited exclusively to positions showing an un-realized profit of at least +$10.00.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Zero order execution permitted within 15 minutes of high-impact macroeconomic data releases and without confirmed order-book imbalance alignment.",
+  "profit_harvest_threshold": "Instantly secure partial or full profit when open equity reaches the +$15.00 to +$30.00 band, forbidding any trade from lapsing back into a negative return once +$5.00 floating profit is achieved."
 }
