@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; pyramiding is limited to profitable legs only when price action demonstrates a verified 2-ATR continuation without counter-trend liquidity wicks.",
+  "pyramiding_rule": "Absolute ban on pyramiding into falling knives; subsequent positions only authorized on verified structural pullback completion and positive delta in order book volume.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory multi-timeframe volume-weighted average price (VWAP) convergence and zero high-impact macroeconomic news release within +/- 15 minutes of execution.",
-  "profit_harvest_threshold": "Aggressively trigger Sentinel Peak Harvest locking at +$15.00 minimum to prevent profit erosion on asymmetric long-tail runs."
+  "new_mandatory_entry_filter": "Zero order execution within +/- 10 minutes of high-impact macroeconomic tier-1 data releases, verified via real-time ATR volatility expansion filters.",
+  "profit_harvest_threshold": "Instant execution lock-in whenever floating profit touches +$15.00, with a mandatory trailing stop of $3.00 once profit exceeds +$10.00."
 }
