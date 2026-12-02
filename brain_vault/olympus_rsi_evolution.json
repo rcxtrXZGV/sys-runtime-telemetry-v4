@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-01T23:45:23.972754+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Execution during volatile London/NY crossover phases triggered severe slippage and wide drawdown spikes past hard dollar thresholds, notably on tickets 1715071690 (-$11.18) and 1715650189 (-$6.49), bypassing intended stop limits.",
-        "risk_asymmetry_flaw": "Stop-loss mechanisms failed to strictly clamp risk to the $4-$6 envelope during high-velocity directional sweeps, while floating profits were allowed to reverse before trailing stops could lock them in.",
-        "market_regime_mismatch": "Momentum exhaustion breakouts during high-impact XAUUSD spread-widening windows resulted in premature stop-outs followed by aggressive counter-trend drift."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Zero pyramiding authorized into active intraday trend corrections or falling knives; additional volume is strictly prohibited until a verified higher-low or lower-high structural base prints on the 5-minute timeframe.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Mandatory structural rejection confirmation via an order-block retest combined with an ATR volatility expansion filter below 1.5x standard deviation before any entry order is authorized.",
-        "profit_harvest_threshold": "Instantly initiate trailing breakeven once floating profit hits +$5.00, and aggressively harvest 50% of the position upon reaching +$15.00."
-      },
-      "synthesis_directive": "Enforce a rigid $5.00 absolute risk cap per XAUUSD transaction and require multi-timeframe structural confluence to prevent high-impact wick violations."
-    },
-    {
       "evolution_timestamp": "2026-12-01T23:46:57.452025+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Execution of orders during high volatility and structural liquidation cascades in XAUUSD caused wide stop-outs up to -$11.18, violating risk caps.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing profit lock once unrealized gains cross +$15.00 to guarantee asymmetric outcomes."
       },
       "synthesis_directive": "Enforce a hard maximum risk ceiling of $5.00 per trade across all instruments while permitting winners to run past $15.00 via dynamic trailing stops."
+    },
+    {
+      "evolution_timestamp": "2026-12-02T01:08:23.618784+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Execution during high-volatility liquidity sweeps caused oversized drawdowns (-$11.18 and -$6.49) via Sentinel Peak Harvest misfires, while early tightness triggered premature stop-outs.",
+        "risk_asymmetry_flaw": "Losses on outlier volatility events exceeded the optimal $4-$6 target boundary due to delayed trailing activation during aggressive directional momentum shifts.",
+        "market_regime_mismatch": "Intraday XAUUSD micro-structure noise triggered structural stop-losses during low-liquidity session opens, while failing to capture full trend expansion phases."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against adding to positions when floating unrealized losses exceed $3.00 or during high-impact session opening wicks.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require order flow imbalance confirmation and multi-timeframe ATR expansion before executing any XAUUSD entry.",
+        "profit_harvest_threshold": "Trigger trailing lock-in mechanisms immediately upon reaching +$8.00 floating profit to ensure secure convergence into the $15-$30 target envelope."
+      },
+      "synthesis_directive": "Enforce strict $5.00 maximum stop-loss containment on all XAUUSD orders and immediately harden peak harvest trailing triggers to eliminate tail-risk drawdowns."
     }
   ]
 }
