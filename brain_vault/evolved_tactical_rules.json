@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition on adding to open positions when price action exhibits high-frequency reversion or during active institutional liquidity sweeps.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require multi-timeframe volume delta confirmation and order-book imbalance metrics before order dispatch.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stop activation the exact millisecond floating PnL crosses +$5.00 to prevent erosion."
+  "pyramiding_rule": "Strict prohibition of pyramiding into falling knives; incremental positions only authorized upon verified breakout confirmation with a trailing break-even lock.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Mandatory ATR-based volatility expansion filter and volume-profile delta alignment required before any order execution.",
+  "profit_harvest_threshold": "Scale out partials at +$8.00, trailing the remaining balance to lock in asymmetric targets between +$15.00 and +$30.00."
 }
