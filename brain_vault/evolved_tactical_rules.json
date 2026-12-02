@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; only scale into positions showing immediate positive expectancy and structural momentum confirmation.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require multi-timeframe ATR confirmation and zero high-impact macroeconomic news releases within a +/- 15-minute window prior to execution.",
-  "profit_harvest_threshold": "Secure partial profits aggressively upon reaching +$15.00 and lock remaining exposure with a strict trailing stop to ensure asymmetric $15-$30+ payouts."
+  "pyramiding_rule": "Strict prohibition against adding volume into negative drift; pyramiding is authorized only after the initial position has achieved a +$6.00 unrealized profit state with a locked breakeven stop.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require institutional volume-weighted delta alignment across 3 consecutive M5 candles alongside zero high-impact news event windows within 15 minutes of execution.",
+  "profit_harvest_threshold": "Disable micro-exits under $5.00; allow runners to compound dynamically toward the $15.00-$30.00 target matrix via ATR-trailing bands."
 }
