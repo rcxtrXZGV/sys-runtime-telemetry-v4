@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of averaging down or adding volume to losing XAUUSD positions; scale-ins are exclusively authorized on confirmed structural breakouts with positive open profit.",
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; require a minimum +$8 floating profit on primary tranche before scaling in with a secondary tranche.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory order-flow imbalance confirmation via short-term volume delta before execution, blocking entries within 15 minutes of high-impact macroeconomic data releases.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stop-lock or partial scale-out once unrealized profit reaches +$10.00 to prevent green runs from evaporating."
+  "new_mandatory_entry_filter": "Zero-entry permitted within 15 minutes of high-impact macroeconomic news releases and without confirmed order-book imbalance filtration.",
+  "profit_harvest_threshold": "Scale out 50% of position at +$10 profit and deploy an aggressive breakeven trailing stop on the remaining volume to lock in wins targeting +$15 to +$30."
 }

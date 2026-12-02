@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-02T10:18:15.650198+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "XAUUSD high-volatility wicks breached fixed stops before structural trend confirmation materialized, resulting in losses up to -$11.18 exceeding the $4-$6 maximum risk cap.",
-        "risk_asymmetry_flaw": "Several wins closed prematurely for micro-profits ($0.30 - $0.54) while losses were allowed to run to -$11.18 and -$6.49, inverting the required $15-$30 win to $4-$6 loss reward-to-risk matrix.",
-        "market_regime_mismatch": "Execution during erratic peak harvest windows without localized volatility-adjusted trailing stops caused premature profit evaporation and stop-loss hunting."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition on adding to losing positions; pyramiding is authorized only on existing open positions that are in a confirmed profit greater than 1.5x the dollar risk limit.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a localized order book liquidity imbalance and volume delta confirmation on M1/M5 before initiating trades, filtering out random news wicks.",
-        "profit_harvest_threshold": "Aggressively trigger trailing profit locks once floating profits hit +$15.00, letting winners run to the $30 target while safeguarding against drawdown."
-      },
-      "synthesis_directive": "Enforce a strict $5 maximum dollar stop-loss on Gold and refuse to exit winning trades below +$15 unless a high-sensitivity structural reversal sentinel fires."
-    },
-    {
       "evolution_timestamp": "2026-12-02T10:19:39.620651+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "XAUUSD high-volatility wicks breached structural stop-losses, compounded by premature micro-harvests on winners leaving losses heavier than average wins (-$8.83 vs +$0.97 avg win).",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing stop-lock or partial scale-out once unrealized profit reaches +$10.00 to prevent green runs from evaporating."
       },
       "synthesis_directive": "Hard-cap maximum loss per XAUUSD transaction at exactly $5.00 using trailing micro-stops and enforce aggressive profit harvesting at +$10.00+ to re-establish required risk asymmetry."
+    },
+    {
+      "evolution_timestamp": "2026-12-02T11:57:59.241252+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Stops were placed too wide relative to high-volatility XAUUSD micro-swings, causing larger-than-expected drawdowns (-$11.18 and -$6.49) before the hard stop or peak harvest triggered.",
+        "risk_asymmetry_flaw": "Losses exceeded maximum allowed loss guardrails ($4-$6 cap), while multiple winning deals closed prematurely for minimal profits (+0.21, +0.54) due to weak trailing mechanics.",
+        "market_regime_mismatch": "High-impact liquidity sweeps during New York session overlaps caught the engine during widening spreads and aggressive trend reversals."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding to losing positions; require a minimum +$8 floating profit on primary tranche before scaling in with a secondary tranche.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Zero-entry permitted within 15 minutes of high-impact macroeconomic news releases and without confirmed order-book imbalance filtration.",
+        "profit_harvest_threshold": "Scale out 50% of position at +$10 profit and deploy an aggressive breakeven trailing stop on the remaining volume to lock in wins targeting +$15 to +$30."
+      },
+      "synthesis_directive": "Enforce a strict $5.00 maximum stop-loss cap on all XAUUSD orders while instantly locking breakeven and scaling out at +$10 to eliminate negative risk asymmetry."
     }
   ]
 }
