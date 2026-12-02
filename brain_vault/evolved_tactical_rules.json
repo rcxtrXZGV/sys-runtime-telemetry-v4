@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding positions into falling or rising momentum knives; pyramiding is locked unless confirmation occurs on a 3-bar higher timeframe structural low/high.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero order entry allowed unless the 14-period ATR is below its 50-period moving average and current price respects the primary 5-minute VWAP band.",
-  "profit_harvest_threshold": "Instantly secure partial or full profit when floating gains cross +$15.00 to prevent evaporation during retracements."
+  "pyramiding_rule": "Strictly prohibit adding positions into falling or rising knives; require confirmed structural consolidation and momentum alignment before any scaling.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require multi-timeframe ATR volatility check and order-flow imbalance filter before executing any XAUUSD order.",
+  "profit_harvest_threshold": "Instantly lock in trailing stops once floating profit hits +$8.00 to guarantee risk-free outcomes and protect against profit evaporation."
 }
