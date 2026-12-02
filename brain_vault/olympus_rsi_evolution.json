@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-02T00:48:01.181551+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Unchecked trend acceleration during late-session impulses led to catastrophic slippage on sentinel peak harvests (ticket 1715071690 at -$11.18 and 1715650189 at -$6.49), exceeding the intended risk ceiling.",
-        "risk_asymmetry_flaw": "Several small-scale noise stops were captured, but unmonitored trailing exits allowed volatile XAUUSD wicks to transform manageable retracements into $11+ drawdowns while wins were frequently clipped prematurely at $1.51 and $2.83.",
-        "market_regime_mismatch": "Executing micro-scalp limit/stop configurations during high-velocity Asian/London session transitions without dynamic volatility-adjusted buffers."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding to positions within 15 minutes of a known volatility expansion or when floating drawdown on the core position exceeds 0.5R.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Multi-timeframe ATR confirmation filter must align; no entry authorized if current candle body is <30% of total range (indicating choppy wick-driven zones).",
-        "profit_harvest_threshold": "Trigger partial harvest at +$5.00 and enforce hard trailing stops locking in at least +$2.00 once +$10.00 is breached."
-      },
-      "synthesis_directive": "Enforce a hard absolute loss ceiling of $5.00 per trade on XAUUSD and mandate aggressive profit protection once trades cross into double-digit green territory."
-    },
-    {
       "evolution_timestamp": "2026-12-02T00:49:57.585971+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Execution during high-volatility liquidity sweeps caused early stop hunts (-$3.03, -$3.23) and runaway trend acceleration triggered oversized tail-risk losses (-$11.18, -$6.49) before the harvesting mechanism engaged.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Instantly harvest partial or full profits when asymmetric targets hit +$15.00 to prevent evaporation into negative territory."
       },
       "synthesis_directive": "Enforce a hard maximum risk ceiling of $5.00 on all XAUUSD trades while forcing prompt profit harvests at +$15.00+ to guarantee structural positive asymmetry."
+    },
+    {
+      "evolution_timestamp": "2026-12-02T02:10:17.400428+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Unchecked execution during high-volatility cascade phases where trailing triggers ('SENTINEL_PEAK_HARVEST') prematurely dumped positions or failed to exit before deep negative slippage occurred.",
+        "risk_asymmetry_flaw": "Maximum losses (-$11.18 and -$6.49) severely breached the strict $4-$6 risk parameters because hard stop-loss mechanisms were overridden or bypassed by trailing structural routines.",
+        "market_regime_mismatch": "Entering XAUUSD counter-trend micro-scalps during heavy liquidity wicks, causing rapid stop-loss hits and wide volatility whipsaws."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition on adding to losing positions; pyramiding is only authorized after existing positions have hit a minimum +$10 unrealized profit and traversed 1 ATR in the trend direction.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Zero entry authorized during the 15 minutes before and after high-impact macroeconomic news releases; volume must exceed 20-period VWMA.",
+        "profit_harvest_threshold": "Scale out 50% of position at +$12, trail remaining with a strict 2-ATR tight band to secure runs up to +$30."
+      },
+      "synthesis_directive": "Enforce absolute hard stop-loss boundaries at $5.00 maximum risk per trade and lock in partial profits immediately upon reaching the +$12 threshold."
     }
   ]
 }
