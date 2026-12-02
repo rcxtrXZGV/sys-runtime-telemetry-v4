@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions unless existing trades have locked in trailing stops above breakeven plus commission.",
+  "pyramiding_rule": "Prohibit adding positions into accelerating momentum unless confirmation occurs via a closed 5-minute candle structure breakout.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Block all entries if spread exceeds 35 pips or within 3 minutes of Tier-1 macroeconomic data releases.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit sweeps once position crosses +$10.00 to prevent evaporation of floating gains."
+  "new_mandatory_entry_filter": "Require dynamic ATR expansion threshold confirmation and zero high-impact calendar news releases within a +/- 15-minute window prior to order entry.",
+  "profit_harvest_threshold": "Instantly secure partial scaling when floating profits hit $12.00, trailing the remainder to capture the $15-$30 asymmetric expansion target."
 }
