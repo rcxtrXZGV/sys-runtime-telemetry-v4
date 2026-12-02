@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Absolute prohibition against averaging down into losing positions or adding volume during high-velocity retracement wicks.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a confirmed multi-timeframe volume delta divergence and structural break before order execution.",
-  "profit_harvest_threshold": "Instantly initiate trailing stop-locks as soon as floating profit hits +$10.00 to force asymmetric $15-$30 payouts."
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; only scale into positions showing immediate positive expectancy and structural momentum confirmation.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require multi-timeframe ATR confirmation and zero high-impact macroeconomic news releases within a +/- 15-minute window prior to execution.",
+  "profit_harvest_threshold": "Secure partial profits aggressively upon reaching +$15.00 and lock remaining exposure with a strict trailing stop to ensure asymmetric $15-$30+ payouts."
 }
