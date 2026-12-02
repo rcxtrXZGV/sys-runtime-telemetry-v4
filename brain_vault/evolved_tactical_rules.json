@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; only scale into positions when unrealized profit exceeds +$10.00 and momentum confirmation is active.",
+  "pyramiding_rule": "Strict prohibition on adding to positions during high-impact expansion wicks; scale-ins restricted to confirmed pullbacks exceeding 38.2% Fibonacci retracement.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a localized order-block volume spike and 15-minute ATR breakout confirmation before order submission on XAUUSD.",
-  "profit_harvest_threshold": "Lock in breakeven at +$5.00 and deploy trailing step-locks to ensure winning trades expand cleanly toward the +$15.00 to +$30.00 tier."
+  "new_mandatory_entry_filter": "Require minimum 1.5 ATR liquidity void check and volume profile confirmation prior to order execution.",
+  "profit_harvest_threshold": "Initiate trailing stops once unrealized profit hits $10.00 to guarantee asymmetrical $15-$30+ runners."
 }
