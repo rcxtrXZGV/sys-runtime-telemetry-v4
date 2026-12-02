@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of adding to positions during high-velocity momentum expansions without a verified volume exhaustion footprint.",
+  "pyramiding_rule": "Absolute ban on averaging down or pyramiding into high-velocity wicks; only scale into positions when momentum confirmation aligns on the 15-minute timeframe.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory ATR-based volatility envelope check coupled with Order Flow Imbalance confirmation prior to order execution.",
-  "profit_harvest_threshold": "Instant partial scaling once floating PnL hits +$10.00 with a trailing lock at +$5.00 to guarantee asymmetric win distribution ($15-$30+)."
+  "new_mandatory_entry_filter": "Require institutional volume-weighted average price (VWAP) cross validation and an ATR-based buffer before executing any XAUUSD order.",
+  "profit_harvest_threshold": "Instantly lock in profit via trailing activation once unrealized gains cross the $10.00 threshold to protect against rapid mean-reversion pullbacks."
 }
