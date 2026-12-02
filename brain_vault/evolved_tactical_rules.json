@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Disable all pyramiding during high-velocity price discovery phases; add positions only when trend-following ATR expansion confirms continuation.",
+  "pyramiding_rule": "Strictly prohibit adding to open positions when floating unrealized profit is below +$3.00 to eliminate falling-knife vulnerability.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require volume delta and order book imbalance confirmation alongside RSI mean-reversion filters prior to order execution.",
-  "profit_harvest_threshold": "Trigger hard breakeven trailing locks at +$3.00 and execute tiered profit scaling at +$15.00 increments."
+  "new_mandatory_entry_filter": "Require a validated 3-tick micro-pullback confirmation and zero high-impact macroeconomic news releases within a +/- 15-minute window prior to execution.",
+  "profit_harvest_threshold": "Aggressively secure 50% of the position once floating profit reaches +$4.00, trailing the remainder tightly."
 }
