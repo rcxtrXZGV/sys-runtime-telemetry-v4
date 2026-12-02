@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions unless the initial entry has achieved a minimum realized profit of +$3.00, capping total cluster risk at $5.00.",
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; pyramiding is limited to maximum 2 scales only when unrealized profit exceeds +$10 per existing lot.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a 14-period ATR volatility normalization check and an order-flow imbalance confirmation before opening any XAUUSD volume.",
-  "profit_harvest_threshold": "Aggressively secure fractional profits using trailing steps as soon as floating gains cross +$2.50 to guarantee positive skew toward the $15-$30+ target zone."
+  "new_mandatory_entry_filter": "Require mandatory multi-timeframe volume-weighted MACD cross alignment and zero-spread confirmation prior to order execution.",
+  "profit_harvest_threshold": "Initiate trailing profit lock at +$12.00, executing aggressive scalar harvest if momentum stalls below 14-period RSI midline."
 }
