@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of averaging down or adding to positions against the immediate 15-minute momentum vector.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero order execution permitted unless the multi-timeframe directional agreement matches the order type and ATR volatility bands are compressed.",
-  "profit_harvest_threshold": "Aggressively lock in scaling targets between $15 and $30 using trailing breakeven stops once floating profit surpasses +$4.00."
+  "pyramiding_rule": "Strictly forbid adding to positions when floating profit in the parent trade is below +$5.00 or when price action demonstrates high-impact expansion wicks.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require multi-timeframe structural volume confirmation and an ATR-based volatility filter before opening or scaling any XAUUSD order.",
+  "profit_harvest_threshold": "Instantly secure 50% of the position when floating profit hits +$10.00 and lock breakeven on the remainder."
 }
