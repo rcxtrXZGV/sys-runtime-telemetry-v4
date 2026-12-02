@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit adding to positions unless unrealized profit on the base tranche exceeds +$10.00 and volatility contraction is verified.",
+  "pyramiding_rule": "Strictly prohibit adding volume to floating negative positions; only pyramid when unrealized profit on base position exceeds +$3.00.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a validated 3-bar consolidation breakout with a volume profile delta > 1.5 standard deviations above the 20-period mean prior to execution.",
-  "profit_harvest_threshold": "Initiate trailing stop activation at +$8.00 floating profit to lock in green runs while scaling out incrementally up to +$25.00."
+  "new_mandatory_entry_filter": "Require volumetric delta confirmation and 5-period ATR contraction before opening any new XAUUSD micro-lot order.",
+  "profit_harvest_threshold": "Instantly scale out 50% of position when floating profit hits +$10.00 and trail remaining volume with a 2-dollar locked floor."
 }
