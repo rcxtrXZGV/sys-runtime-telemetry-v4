@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; scale-in allowed only when initial position achieves >= +$8.00 unrealized gain with stop locked to BE+5.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require 5-minute ATR compression filter (< 1.5x 20-period median) and minimum 30-pip clearance from high-impact news windows before order placement.",
-  "profit_harvest_threshold": "Lock 50% of peak floating equity immediately upon reaching +$10.00 per 0.01 lot, trailing by 1.5x 1-minute ATR."
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; secondary position entry is authorized only when initial position is at +$5.00 floating profit with stop locked in profit.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Mandate 15M trend structural alignment and ATR threshold filter; reject execution if current spread exceeds 30 pips or high-impact news is within 30 minutes.",
+  "profit_harvest_threshold": "Move SL to +$1.50 once floating profit hits +$5.00; trigger 50% partial close at +$10.00 and dynamically trail remaining volume."
 }
