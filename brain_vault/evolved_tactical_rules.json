@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibited unless the initial position is floating at minimum +$10.00 profit with stop-loss locked at breakeven.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require 15-minute ATR compression confirmation and hard-check that mandatory SL distance does not exceed $5.00 per 0.01 lot before order issuance.",
-  "profit_harvest_threshold": "Lock +$3.00 profit minimum once floating gain hits +$6.00; enable parabolic trailing stop to secure $15.00+ runs."
+  "pyramiding_rule": "Strictly prohibit adding to losing or flat positions; pyramiding is only authorized after a minimum of +$10.00 floating profit is locked with a trailing break-even stop.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require multi-timeframe ATR expansion confirmation and zero high-impact macroeconomic news releases within a +/- 15-minute window prior to order execution.",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit lock at +$10.00 to guarantee asymmetric retention toward the $15-$30+ target zone."
 }
