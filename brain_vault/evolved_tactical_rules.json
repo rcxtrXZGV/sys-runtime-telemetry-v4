@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding to positions when floating profit drops below +$2.00 or during high-volatility liquidity sweeps.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require confirmed volume exhaustion and dual-timeframe momentum alignment before order execution.",
-  "profit_harvest_threshold": "Instantly harvest partial profits when floating gain crosses +$15.00, trailing stops tightly to guarantee a net positive outcome."
+  "pyramiding_rule": "Strict prohibition against adding position volume during explosive high-velocity wicks; only scale in post-retest stabilization.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Mandate 14-period ATR volatility normalization check and zero high-impact macroeconomic news release windows 15 minutes before execution.",
+  "profit_harvest_threshold": "Aggressively lock in gains the moment floating profit hits +$12.00 to eliminate evaporation and force asymmetric $15-$30+ outcomes."
 }
