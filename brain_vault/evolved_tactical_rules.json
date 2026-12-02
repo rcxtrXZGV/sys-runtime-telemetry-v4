@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly forbid adding to positions when floating profit in the parent trade is below +$5.00 or when price action demonstrates high-impact expansion wicks.",
+  "pyramiding_rule": "Strict prohibition of adding to positions when open trades are underwater or floating profit is declining; pyramid only on confirmed momentum continuation with breakeven stops locked.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require multi-timeframe structural volume confirmation and an ATR-based volatility filter before opening or scaling any XAUUSD order.",
-  "profit_harvest_threshold": "Instantly secure 50% of the position when floating profit hits +$10.00 and lock breakeven on the remainder."
+  "new_mandatory_entry_filter": "Mandatory multi-timeframe ATR volatility check and order flow imbalance confirmation prior to execution to avoid news wicks.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stop and partial profit harvesting once unrealized gains exceed +$10.00 to guarantee the $15-$30+ win profile."
 }
