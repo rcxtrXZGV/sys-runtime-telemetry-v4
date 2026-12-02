@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of averaging down or pyramiding into trades with an active drawdown; additions are only permitted after price moves +$10 in favor and breaks previous market microstructure highs/lows.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero order execution allowed within 15 minutes of major high-impact news wicks; requires a confirmed multi-timeframe 5-EMA cross and order-flow imbalance validation before trigger.",
-  "profit_harvest_threshold": "Initiate dynamic partial profit locking at +$10, trail remaining position with an ATR-based volatility step-stop, and mandate hard profit-taking once asymmetric targets of +$25 to +$30 are breached."
+  "pyramiding_rule": "Strict prohibition of adding units to positions showing adverse momentum; pyramiding is exclusively authorized only after a confirmed 2R local structural break with a moved-to-breakeven floor.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Zero-order authorization during 5-minute volume spikes exceeding 3x ATR unless price action establishes a confirmed micro-fair value gap retest.",
+  "profit_harvest_threshold": "Immediate partial scale-out at +$10 with trailing stop locking minimum +$3 on remaining volume to eliminate floating profit evaporation."
 }
