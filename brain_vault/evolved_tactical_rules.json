@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding allowed when floating drawdown exceeds 1.5R; scale-ins restricted exclusively to confirmed 15-minute structural breaks.",
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; subsequent entries on XAUUSD require a minimum +$3.00 unrealized profit buffer on the primary tranche.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory multi-timeframe ATR volatility check: block all entries when 1-minute ATR exceeds 3x the 20-period moving average.",
-  "profit_harvest_threshold": "Instantly harvest 75% of open volume once profit crosses +$10.00 and lock remaining with a strict break-even plus commission trailing stop."
+  "new_mandatory_entry_filter": "Mandatory order-flow imbalance confirmation and zero-spread confirmation on the 1-minute chart prior to market execution.",
+  "profit_harvest_threshold": "Trigger partial capital lock-in at +$8.00 and full trailing liquidation if momentum retracts 38.2% from the high-water mark."
 }
