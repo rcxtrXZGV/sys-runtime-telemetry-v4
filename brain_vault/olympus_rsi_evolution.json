@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-02T13:24:35.280954+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Ticket 1715650189 suffered a -$6.49 loss on XAUUSD because the stop-loss structural offset exceeded the bounded $4-$6 risk perimeter, failing to hard-cut before liquidity sweeps breached the invalidation level.",
-        "risk_asymmetry_flaw": "Loss magnitude (-$6.49) overshot average win magnitude (~$1.46 across recent samples), violating the asymmetric reward-to-risk ratio mandate.",
-        "market_regime_mismatch": "The position was entered during a high-volatility regime phase without accounting for rapid mean-reversion spikes, causing floating profits to evaporate and stops to trigger."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against pyramiding into moving price vectors unless unrealized baseline profit equals or exceeds 2x current drawdown risk.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require synchronized order book delta confirmation and localized volume-weighted average price (VWAP) cross prior to order execution.",
-        "profit_harvest_threshold": "Initiate trailing profit locks the exact microsecond open profit breaches +$15.00 to guarantee asymmetric win capture."
-      },
-      "synthesis_directive": "Enforce a hard stop-loss ceiling of $5.00 on all XAUUSD positions and force immediate trailing harvest triggers once wins exceed $15.00."
-    },
-    {
       "evolution_timestamp": "2026-12-02T13:26:20.397329+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Ticket 1715650189 suffered a -$6.49 loss on XAUUSD due to a trailing stop executing slightly past the strict $4-$6 absolute loss parameter during high volatility liquidity sweeps, while multiple wins were clipped prematurely for small nominal gains (+0.21 to +2.84).",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate trailing profit locks at +$10.00 and aggressively harvest trailing chunks to protect capital from retracement wicks."
       },
       "synthesis_directive": "Enforce strict hard stop limits at $4.50 max on XAUUSD and cut floating profits aggressively before momentum reversal wicks erase gains."
+    },
+    {
+      "evolution_timestamp": "2026-12-02T16:40:16.964341+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Execution drift during high-velocity volatility bursts caused ticket 1715650189 to slip significantly, widening the realized loss beyond the $6.00 threshold (-$6.49). Additionally, over-trading near tight psychological resistance levels on XAUUSD generated micro-scalps that were eroded by commission drag.",
+        "risk_asymmetry_flaw": "The largest single loss (-$6.49) exceeded the maximum targeted risk profile of $4.00-$6.00 due to inadequate dynamic stop-loss adjustments during wide market wicks.",
+        "market_regime_mismatch": "High-impact news wicks and rapid mean-reversion spikes during London/New York session overlaps triggered premature stop-outs and forced micro-harvests before asymmetric expansions could materialize."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding to positions within 30 minutes of a prior loss ticket and forbid averaging down into falling or rising momentum wicks.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require an absolute minimum ATR(14) expansion threshold and a verified multi-timeframe structural liquidity sweep before any order execution is authorized.",
+        "profit_harvest_threshold": "Instantly initiate trailing stop activation once floating profit hits +$10.00 to guarantee asymmetric run-ups to +$15.00-$30.00."
+      },
+      "synthesis_directive": "Enforce a hard maximum risk ceiling of $5.00 per trade on XAUUSD and mandate immediate trailing activation for any green trajectory aiming for $15-$30+ payouts."
     }
   ]
 }
