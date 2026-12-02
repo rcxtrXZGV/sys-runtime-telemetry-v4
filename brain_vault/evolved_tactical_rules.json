@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; only scale into winning positions when unrealized profit exceeds +$10.00 with confirmed momentum indicators.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require multi-timeframe ATR confirmation and a 5-pip liquidity sweep buffer before order authorization.",
-  "profit_harvest_threshold": "Secure 50% of position size at +$15.00 profit and trail remaining position with a structural breakeven stop to target +$30.00."
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; only scale into winning positions when unrealized profit exceeds 2.5x current ATR.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require a confirmed multi-timeframe volume-weighted momentum divergence and an out-of-band Bollinger expansion check before executing any entry.",
+  "profit_harvest_threshold": "Instantly scale out 50% of position size upon reaching +$10.00 floating profit and trail the remainder using a tight 1.5 ATR trailing stop."
 }
