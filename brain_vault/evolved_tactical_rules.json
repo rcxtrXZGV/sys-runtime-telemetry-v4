@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict zero-tolerance on adding to losing positions; scale-ins are permitted only if the primary trade is in profit by >= +$5.00 with stop moved to Breakeven+1.",
+  "pyramiding_rule": "Strictly prohibit adding to positions against momentum; secondary entries authorized only after initial trade hits +$10 unrealized profit and trailing stop locks break-even.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require 15M HMA trend confirmation and reject entries within a 30-minute window of high-impact macro news events.",
-  "profit_harvest_threshold": "Secure 50% volume harvest at +$10.00 unrealized profit and trail remaining stop behind 5-period EMA."
+  "new_mandatory_entry_filter": "Require a 3-period volume delta confirmation combined with order-book imbalance above 68% prior to executing any XAUUSD breakout order.",
+  "profit_harvest_threshold": "Initiate dynamic trailing lock-in when floating profit reaches +$12.00, forcing winners to run toward the $15.00-$30.00 target window."
 }
