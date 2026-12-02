@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions unless the initial position has achieved at least a +$10.00 unrealized profit buffer and trailing stop is at breakeven.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require Volume Delta confirmation and 5-period EMA slope alignment before order execution to avoid false breakout wicks.",
-  "profit_harvest_threshold": "Instantly lock in trailing profits via partial scale-out when open profit hits +$15.00, letting the remaining runner push for +$30.00."
+  "pyramiding_rule": "Zero pyramiding authorized unless the initial position has already secured +$10.00 in floating profit and locked in a trailing break-even stop.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Block all new XAUUSD entries if the 5-minute Average True Range (ATR) exceeds 2.5x the 20-period moving average.",
+  "profit_harvest_threshold": "Aggressively harvest 50% of the position once profit hits +$15.00 and initiate a tight trailing stop on the remainder."
 }
