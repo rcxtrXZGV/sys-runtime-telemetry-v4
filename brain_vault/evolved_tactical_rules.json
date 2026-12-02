@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of adding to positions during high-velocity directional wicks; scaling allowed only after a confirmed 15-pip micro-consolidation structure forms.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory order-flow imbalance filter and ATR-based volatility cap; execution is blocked if the 5-minute ATR exceeds 3.5x the 20-period baseline.",
-  "profit_harvest_threshold": "Initiate automated partial trailing profit locks once a trade reaches +$10.00, ensuring maximum win targets of $15-$30+ are fully realized without premature truncation."
+  "pyramiding_rule": "Zero pyramiding into unconfirmed impulses; strictly prohibit scaling into trades experiencing adverse velocity spikes.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Mandate a 3-bar order book imbalance confirmation and an ATR-normalized volatility contraction check prior to order execution.",
+  "profit_harvest_threshold": "Aggressively trigger trailing profit locks at +$15.00 to ensure winners run to the $15-$30+ structural target zone."
 }
