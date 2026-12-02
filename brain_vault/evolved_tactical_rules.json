@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of averaging down; add units only on validated momentum continuation blocks with positive open equity on primary tranches.",
+  "pyramiding_rule": "Strict prohibition against adding to positions when open floating profit is negative or volatility exceeds 2.5 ATR.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require volumetric and spread contraction confirmation prior to execution to filter out high-impact liquidity wicks.",
-  "profit_harvest_threshold": "Trigger trailing profit locks immediately upon reaching +$15.00 to prevent unrealized gains from evaporating."
+  "new_mandatory_entry_filter": "Zero entry authorized during the first 15 minutes of major hourly session changes and high-impact news windows.",
+  "profit_harvest_threshold": "Trigger trailing micro-locks immediately upon hitting +$5.00 unrealized gain to protect asymmetric $15-$30 targets."
 }
