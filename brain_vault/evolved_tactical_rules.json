@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding volume to negative floating positions; pyramiding allowed only when original position floating gain is > +2.0 ATR.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require multi-timeframe ATR volatility compression check and cap hard catastrophic SL at maximum $4.50 per 0.01 lot.",
-  "profit_harvest_threshold": "Lock in +50% of floating profit once equity gain hits $8.00; shift hard SL to break-even + $1.00 immediately."
+  "pyramiding_rule": "Strictly prohibit adding to positions during active volatility contractions and enforce a hard ban on averaging down into falling knives.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require confirmed volume expansion and micro-structure liquidity sweep prior to execution.",
+  "profit_harvest_threshold": "Instantly lock in profits via hard trailing stops once floating P&L reaches +$8.00 to prevent erosion into negative territory."
 }
