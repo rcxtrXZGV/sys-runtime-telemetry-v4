@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition on adding to losing positions; pyramiding is exclusively authorized only when an open position has achieved a minimum unrealized profit of +$10.00 and price breaks structural volatility bands.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "No order execution permitted unless the current ATR(14) expansion ratio exceeds 1.2 and order flow imbalance confirms directional persistence over the last 3 candles.",
-  "profit_harvest_threshold": "Initiate trailing stop-loss locking once profit hits +$8.00 to guarantee minimum secure gains, allowing the remaining tranche to run toward the $15-$30 target window."
+  "pyramiding_rule": "Strict prohibition of averaging down or adding volume to losing XAUUSD positions; scale-ins are exclusively authorized on confirmed structural breakouts with positive open profit.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Mandatory order-flow imbalance confirmation via short-term volume delta before execution, blocking entries within 15 minutes of high-impact macroeconomic data releases.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stop-lock or partial scale-out once unrealized profit reaches +$10.00 to prevent green runs from evaporating."
 }
