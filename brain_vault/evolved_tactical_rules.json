@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions within a 15-minute window following a volatility spike; only scale into confirmed continuation structures with a locked-in breakeven stop on prior tranches.",
+  "pyramiding_rule": "Strictly prohibit adding to positions unless existing trades have locked in trailing stops above breakeven plus commission.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a 3-bar structural rejection wick and volume delta confirmation on the 1-minute timeframe before authorizing any XAUUSD execution.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit lock at +$10.00 with a mandatory runner kept open to target the $15-$30 asymmetric expansion zone."
+  "new_mandatory_entry_filter": "Block all entries if spread exceeds 35 pips or within 3 minutes of Tier-1 macroeconomic data releases.",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit sweeps once position crosses +$10.00 to prevent evaporation of floating gains."
 }
