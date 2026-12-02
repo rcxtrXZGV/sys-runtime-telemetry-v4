@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; pyramiding is only authorized after a trade moves +$10.00 in profit with trailing lock at breakeven.",
+  "pyramiding_rule": "Prohibit all secondary order additions until the primary trade reaches +$10.00 floating profit and break-even stop is secured.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require minimum ATR expansion ratio > 1.5 and zero high-impact news window overlap before order dispatch.",
-  "profit_harvest_threshold": "Initiate aggressive partial/full harvesting immediately when floating profit hits +$12.00 to prevent evaporation."
+  "new_mandatory_entry_filter": "Require 3-period EMA alignment with institutional order block volume confirmation before market execution.",
+  "profit_harvest_threshold": "Initiate scaling out or tightening trailing stops once a minimum of +$12.00 profit is secured to capture $15-$30+ runs."
 }
