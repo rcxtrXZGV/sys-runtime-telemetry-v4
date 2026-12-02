@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition on adding to losing positions; pyramiding is authorized only after price moves +$10.00 in favor and a trailing stop locks in break-even.",
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; only scale into winning positions when current open trade is in profit by at least 1.5x the risk unit.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Multi-timeframe RSI divergence and order-book imbalance confirmation required prior to order execution.",
-  "profit_harvest_threshold": "Initiate aggressive trailing harvest protocols once unrealized profit hits +$12.00 to prevent evaporation into negative closures."
+  "new_mandatory_entry_filter": "Require confirmed order-flow momentum and volatility expansion index above the 20-period moving average before execution.",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit locks as soon as floating profit hits +$10.00 to guarantee a minimum +$5.00 capture."
 }
