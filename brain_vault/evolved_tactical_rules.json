@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of adding to positions when open floating PnL on existing legs is negative; pyramiding is limited to 1 scaled entry only after initial position achieves +$10.00 in locked profit.",
+  "pyramiding_rule": "Strict prohibition against adding to losing or flat positions; scale-ins are permitted only after existing floating positions achieve a minimum +$10.00 unrealized gain and break-even stop activation.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory structural liquidity sweep confirmation paired with 5-minute RSI mean-reversion exhaustion before executing any order.",
-  "profit_harvest_threshold": "Initiate dynamic partial profit harvesting immediately when open position profit reaches +$12.00 to prevent evaporation of floating gains."
+  "new_mandatory_entry_filter": "Zero entry authorization unless order book imbalance exceeds 65% and multi-timeframe ATR expansion confirms directional persistence.",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in via partial scale-outs or tighten structural stops the exact millisecond floating PnL crosses +$10.00."
 }

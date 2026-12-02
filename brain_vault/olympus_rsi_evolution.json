@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-02T00:53:33.064745+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Execution during volatile London/New York transition wicks with overly tight stops that induced premature whipsaws, combined with late-stage holding that allowed max drawdown to breach $11 on runaway downward momentum.",
-        "risk_asymmetry_flaw": "Losses like tickets 1715071690 (-$11.18) and 1715650189 (-$6.49) vastly exceeded typical micro-wins because trailing stop logic failed to lock in floating peaks during aggressive trend acceleration.",
-        "market_regime_mismatch": "System entered counter-trend or chased breakout wicks on XAUUSD without filtering for localized order book imbalances or institutional liquidity sweeps."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition on adding to positions during high-velocity directional impulses; scaling in is only permitted after a verified structural pullback and consolidation.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Mandatory ATR-based volatility envelope check: reject all entries when 5-period ATR exceeds 3x the 50-period average unless confirming a major liquidity sweep level.",
-        "profit_harvest_threshold": "Instantly initiate trailing lock-step execution once floating profit surpasses +$8.00 to guarantee final returns fall strictly within the $15-$30+ target window while clipping drawdowns."
-      },
-      "synthesis_directive": "Enforce a hard dollar risk ceiling of $5.00 per trade on XAUUSD and mandate immediate structural profit harvesting once positions reach +$8.00 to eliminate unmanaged tail-end drawdown."
-    },
-    {
       "evolution_timestamp": "2026-12-02T00:55:26.432612+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Execution during high-volatility liquidity sweeps caused premature stop-loss harvesting up to -$11.18, exceeding the desired $4-$6 risk cap.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate dynamic partial profit harvesting immediately when open position profit reaches +$12.00 to prevent evaporation of floating gains."
       },
       "synthesis_directive": "Enforce a hard absolute dollar cap of $5.00 on all individual stop-losses while locking in partial gains once positions cross +$12.00 to guarantee net positive skew."
+    },
+    {
+      "evolution_timestamp": "2026-12-02T02:15:22.581351+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Uncapped drawdown on volatile XAUUSD retracements where 'SENTINEL_PEAK_HARVEST' failed to trigger before a severe directional reversal.",
+        "risk_asymmetry_flaw": "Losses of -$11.18 and -$6.49 vastly exceeded the majority of nominal winning profits (+\u00a31.51, +$2.83, +$0.30), violating the positive expectancy ratio.",
+        "market_regime_mismatch": "Entering during high momentum liquidity sweeps without accounting for sharp structural pullbacks that pierce trailing volatility bands."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against adding to losing or flat positions; scale-ins are permitted only after existing floating positions achieve a minimum +$10.00 unrealized gain and break-even stop activation.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Zero entry authorization unless order book imbalance exceeds 65% and multi-timeframe ATR expansion confirms directional persistence.",
+        "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in via partial scale-outs or tighten structural stops the exact millisecond floating PnL crosses +$10.00."
+      },
+      "synthesis_directive": "Enforce a hard maximum stop-loss cap of $5.00 on all XAUUSD positions and force immediate partial harvesting once floating profits hit +$10.00 to eliminate unhedged givebacks."
     }
   ]
 }
