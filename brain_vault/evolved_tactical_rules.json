@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding to positions during active momentum expansion wicks; require a confirmed 15-minute consolidation base before scaling.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require volumetric delta confirmation and Bollinger Band squeeze breakout alignment before authorizing any new XAUUSD ticket.",
-  "profit_harvest_threshold": "Scale out 50% of position at +$5.00 profit and lock remaining float with an aggressive trailing stop to guarantee asymmetric payoffs."
+  "pyramiding_rule": "Strict prohibition of adding to positions unless the initial trade has moved at least +$10 in unhedged profit and a break-even stop is locked.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "No XAUUSD order execution within 15 minutes of high-impact tier-1 macro releases; momentum confirmation via 5-period EMA slope alignment is strictly required.",
+  "profit_harvest_threshold": "Initiate partial profit scaling at +$15 and enforce a trailing lock-step stop once floating gain exceeds +$20 to guarantee asymmetric $15-$30+ outcomes."
 }
