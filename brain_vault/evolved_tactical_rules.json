@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding positions to trades in negative float; scaling in is authorized only when the initial position is protected at breakeven +10 pips.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandate hard $5.00 hard stop-loss registered on broker server upon order submission and enforce a minimum ATR volatility threshold filter.",
-  "profit_harvest_threshold": "Lock trailing stop to lock in 50% of peak float once profit exceeds $5.00, escalating trailing lock to 80% past $15.00 float."
+  "pyramiding_rule": "Strictly prohibited on unconfirmed trend legs; secondary position scaling is authorized only when position 1 achieves >= +$5.00 floating unrealized gain.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Mandatory 15-minute ATR contraction filter and hard structural break confirmation required before order authorization; hard broker-side SL strictly set at maximum $5.00 risk ($50 pips on 0.01 lot XAUUSD) at execution time.",
+  "profit_harvest_threshold": "Auto-lock breakeven (SL at entry + $0.50) when floating profit reaches +$3.00; initiate aggressive trailing peak lock (75% gain retention) once profit exceeds +$10.00."
 }
