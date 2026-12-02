@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; require a minimum of +$10.00 floating profit on the core position before scaling in with a maximum 0.5x volume step.",
+  "pyramiding_rule": "Strict prohibition of pyramiding into positions where the primary trade has not achieved at least 1.5R floating profit.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Block all entries unless ATR(14) on the 5-minute timeframe is below the 20-period moving average of ATR, avoiding high-impact expansion wicks.",
-  "profit_harvest_threshold": "Instantly lock break-even once trade reaches +$3.00, and execute partial scale-out harvests starting at +$15.00 up to +$30.00."
+  "new_mandatory_entry_filter": "Mandatory ATR volatility band confirmation and liquidity sweep exhaustion trigger prior to executing limit or market orders.",
+  "profit_harvest_threshold": "Initiate trailing stops and partial scaling once floating profit reaches $15.00, targeting full expansion to $30.00."
 }
