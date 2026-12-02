@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Absolute prohibition of adding size until the primary position has cleared a +$10.00 floating profit threshold and moved stop-loss to breakeven.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Bypass entries if ATR over the past 5 candles is greater than 2.5x the 50-period average, and enforce a mandatory 15-minute news blackout window before and after Tier-1 USD releases.",
-  "profit_harvest_threshold": "Instantly lock in 50% partial profits upon reaching +$15.00, trailing the remaining position tightly with an algorithmic step of $2.00."
+  "pyramiding_rule": "Strictly prohibit adding volume to open positions during high-volatility expansion wicks.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require a confirmed volume-weighted average price (VWAP) retest and zero-spread micro-pullback before execution.",
+  "profit_harvest_threshold": "Secure partial profits automatically at +$10.00 and lock breakeven immediately."
 }
