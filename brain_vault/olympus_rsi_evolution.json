@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-02T01:47:38.154927+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Execution of 'SENTINEL_PEAK_HARVEST' during high-volatility impulse sweeps resulted in premature closures at deep negative net values (-$11.18 and -$6.49) instead of adhering to structural stop-losses.",
-        "risk_asymmetry_flaw": "Losses exceeded maximum risk parameters due to trailing harvest algorithms misinterpreting deep retracements as terminal trend reversals, violating the $4-$6 loss ceiling.",
-        "market_regime_mismatch": "Attempting macro structural harvesting on micro intraday noise wicks in XAUUSD during low liquidity transition windows."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Absolute prohibition against averaging down or pyramiding into high-velocity impulse wicks; scale-ins are strictly permitted only on confirmed liquidity sweep retests.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Zero entry authorized unless the 14-period ATR volatility expansion is below the rolling 50-period median and order execution aligns with the primary 1-hour EMA slope.",
-        "profit_harvest_threshold": "Aggressively secure green runs instantly once floating profit reaches +$15.00, prohibiting trailing algorithms from giving back more than 20% of peak gains."
-      },
-      "synthesis_directive": "Enforce a strict hard cap of $5.00 on all individual stop-losses and lock in trailing profit triggers at +$15.00 to eliminate catastrophic tail-end givebacks."
-    },
-    {
       "evolution_timestamp": "2026-12-02T01:49:15.358805+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Uncapped stop-losses during volatile trend reversals and delayed execution on SENTINEL_PEAK_HARVEST triggers allowing floating drawdowns to spike up to -$11.18.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Instantly initiate trailing lock-steps once floating profit crosses +$5.00 to guarantee minimum asymmetric +$15.00 upside potential."
       },
       "synthesis_directive": "Enforce a strict hard cap of $5.00 on all XAUUSD stop-losses and mandate immediate trailing profit extraction once trades enter green territory to maintain positive statistical expectancy."
+    },
+    {
+      "evolution_timestamp": "2026-12-02T03:17:56.010295+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Unchecked runaway drawdowns under 'SENTINEL_PEAK_HARVEST' where trailing volatility caused catastrophic -$11.18 and -$6.49 exits because profit harvesting failed to lock in local peaks before structural trend reversals.",
+        "risk_asymmetry_flaw": "Losses (-$17.78 total across 3 trades) significantly outweighed average win size due to delayed exits on volatile XAUUSD downward wicks, violating the strict $4-$6 loss ceiling.",
+        "market_regime_mismatch": "Entering counter-trend liquidity sweeps on XAUUSD without volatility compression filters, resulting in premature stop-outs and wide slippage on high-impact liquidity runs."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of averaging down into losing positions; mandatory volume scaling only upon verified breakout confirmation with positive momentum slope.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require minimum 14-period ATR volatility contraction alongside an order flow imbalance confirmation before executing entries on XAUUSD.",
+        "profit_harvest_threshold": "Trigger immediate partial profit-locking at +$10.00 and execute full trailing close upon a 38.2% retracement of the move from the extreme high."
+      },
+      "synthesis_directive": "Enforce a hard maximum stop-loss cap of $5.00 on all XAUUSD positions and activate aggressive trailing profit locks to prevent winning runs from bleeding into losses."
     }
   ]
 }
