@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Forbidden to add positions into drawdown; pyramiding only authorized when primary deal achieves +1.5x ATR unrealized profit with stop locked at break-even.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require 15M trend alignment and a maximum structural stop distance of 50 pips ($5.00/0.01 lot) prior to order execution.",
-  "profit_harvest_threshold": "Secure 50% position volume at +$10.00 profit and trail remaining volume with dynamic 1.0x ATR trail to target $15-$30+ runs."
+  "pyramiding_rule": "Zero pyramiding into unconfirmed volatility wicks; strictly forbid adding volume until price confirms a structural breakout with a verified volume delta.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Mandatory ATR-based volatility filter: Block all entries if 14-period ATR exceeds 3x the session mean, ensuring no trades occur inside chaotic liquidity wicks.",
+  "profit_harvest_threshold": "Instantly lock in partials or activate break-even stops the moment floating profit hits +$5.00 to prevent green runs from evaporating into negative closes."
 }
