@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of averaging down or scaling into falling/rising knives; subsequent entries only authorized on validated structural pullbacks with confirmed volume divergence.",
+  "pyramiding_rule": "Strict prohibition of pyramiding into falling knives; subsequent entries are locked out unless the prior position is at least +$8.00 in floating profit and trailing stop is secured at breakeven.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandatory multi-timeframe ATR volatility filter and order-book imbalance confirmation before any XAUUSD market execution.",
-  "profit_harvest_threshold": "Trigger trailing lock-in whenever unrealized profit crosses +$5.00, guaranteeing a minimum floor of +$1.50 and preventing peak evaporation."
+  "new_mandatory_entry_filter": "Zero execution allowed during structural high-impact spread widening zones; entry requires multi-timeframe order book imbalance confirmation and ATR volatility normalization.",
+  "profit_harvest_threshold": "Aggressively harvest via trailing stops once profit hits +$12.00 to lock in wins targeting the $15-$30+ asymmetry window."
 }
