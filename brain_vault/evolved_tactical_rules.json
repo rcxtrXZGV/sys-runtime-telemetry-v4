@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding positions into high-velocity down-wicks; require confirmation of localized volume exhaustion before secondary scaling.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandate an institutional spread and order-book imbalance filter, bypassing execution if real-time tick velocity exceeds 3 standard deviations above the 20-period mean.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit locks (breakeven + step-locking) the moment floating profits cross +$10.00 to guarantee wins reach the +$15-$30+ asymmetry target."
+  "pyramiding_rule": "Strict prohibition against scaling into high-velocity momentum wicks without a verified 15-minute structural pullback confirmation.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Zero order execution permitted unless the multi-timeframe ATR expansion ratio is below 1.5, filtering out high-noise liquidity sweeps.",
+  "profit_harvest_threshold": "Initiate dynamic partial profit locks when floating gains hit +$10.00 to guarantee net positive asymmetry before trailing stops engage."
 }
