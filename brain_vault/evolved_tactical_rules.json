@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions (pyramiding) when floating profit on the base unit is under $10.00 or when volatility exceeds 3 standard deviations.",
+  "pyramiding_rule": "Prohibit adding to positions unless the initial trade has secured at least +$8.00 in floating profit and volatility contraction is verified on the 1-minute ATR.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a confirmed volume delta spike and structural break of the 15-minute high/low before authorization of any order.",
-  "profit_harvest_threshold": "Aggressively secure trailing stops once open profit hits $8.00 to prevent evaporation, allowing the remaining tail to run to $15-$30+."
+  "new_mandatory_entry_filter": "Require a volume delta confirmation and a 3-bar structural rejection wick before authorizing any breakout order on XAUUSD.",
+  "profit_harvest_threshold": "Instantly initiate a tight trailing stop lock once profit crosses +$10.00, ensuring maximum capture toward the $15-$30+ asymmetry target."
 }
