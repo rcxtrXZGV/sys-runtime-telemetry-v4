@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding into active momentum exhaustion wicks; scale-ins strictly forbidden unless volume confirmation exceeds 2.5x the 20-period moving average.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory Order Flow Imbalance (OFI) confirmation and a 5-pip buffer beyond the localized liquidity sweep level prior to execution.",
-  "profit_harvest_threshold": "Instant trailing activation locking in +$15.00 minimum once floating profit touches +$18.00 to prevent evaporation."
+  "pyramiding_rule": "Strict prohibition of adding to positions when floating drawdown exceeds 1.5x ATR; only pyramid on confirmed momentum continuation with locked-in trailing stops.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require simultaneous volume delta confirmation and order-book imbalance metrics on lower timeframes before executing any XAUUSD order.",
+  "profit_harvest_threshold": "Trigger partial capital recovery at +$8.00 and lock remaining exposure with a tight parabolic SAR trail targeting +$20.00+"
 }
