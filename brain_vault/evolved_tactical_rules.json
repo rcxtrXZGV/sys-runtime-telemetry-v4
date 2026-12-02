@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly forbid adding volume to losing positions; permit pyramiding only when initial order achieves +2.0 ATR floating profit with stop moved to lock in gains.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require 15-minute ATR contraction filter and minimum 1:3 R:R projection before trade authorization; prohibit market execution within 15 minutes of tier-1 macroeconomic releases.",
-  "profit_harvest_threshold": "Secure 50% volume at +$5.00 unrealized gain and aggressively move trailing sentinel stop to guarantee a minimum +$2.00 net harvest."
+  "pyramiding_rule": "Strictly prohibited unless position is in floating profit >= +2.0x ATR and total combined basket risk remains capped at $5.00 maximum.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Mandatory 5-minute ATR volatility expansion check (>1.5x baseline) combined with hard pre-execution Stop-Loss set precisely at <= $5.00 risk threshold per 0.01 lot.",
+  "profit_harvest_threshold": "Lock in +50% position value at +$6.00 floating profit and enable aggressive trailing sentinel lock once position hits +$12.00 to capture $15-$30 runs."
 }
