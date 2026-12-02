@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of adding to positions when open trades are underwater or floating profit is declining; pyramid only on confirmed momentum continuation with breakeven stops locked.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory multi-timeframe ATR volatility check and order flow imbalance confirmation prior to execution to avoid news wicks.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stop and partial profit harvesting once unrealized gains exceed +$10.00 to guarantee the $15-$30+ win profile."
+  "pyramiding_rule": "Absolute prohibition against averaging down or pyramiding into high-velocity impulse wicks; scale-ins are strictly permitted only on confirmed liquidity sweep retests.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Zero entry authorized unless the 14-period ATR volatility expansion is below the rolling 50-period median and order execution aligns with the primary 1-hour EMA slope.",
+  "profit_harvest_threshold": "Aggressively secure green runs instantly once floating profit reaches +$15.00, prohibiting trailing algorithms from giving back more than 20% of peak gains."
 }
