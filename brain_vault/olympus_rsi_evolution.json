@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-02T03:31:13.285906+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Over-reliance on SENTINEL_PEAK_HARVEST dynamic exits during extreme volatility wicks, causing delayed stop execution on ticket 1715071690 resulting in an uncapped -$11.18 loss (111.8 pips on 0.01 lot).",
-        "risk_asymmetry_flaw": "Prematurely taking micro-profits (+$0.30, +$1.51, +$2.83) while allowing floating drawdown on losing positions to breach the standard $4.00-$6.00 cap due to missing hard stop-loss orders on order placement.",
-        "market_regime_mismatch": "Entering long/short positions during high-velocity momentum shifts across XAUUSD price levels 3664.46 down to 3616.27 without multi-timeframe ATR volatility expansion filters."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of adding positions to any trade in drawdown; pyramiding permitted only when position profit exceeds +1.5x ATR and existing stops are locked in positive profit.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require 15M ATR(14) contraction and minimum 1:2.5 Risk-to-Reward clearance before order authorization; mandate hard broker-side SL strictly <= $5.00 ($50 pips on 0.01 lot).",
-        "profit_harvest_threshold": "Lock trailing stop to +$3.00 immediately once floating profit reaches +$6.00, enabling dynamic trailing towards $15.00-$30.00 profit targets."
-      },
-      "synthesis_directive": "Enforce mandatory hard broker-side Stop-Loss of max $5.00 at order transmission to eliminate dynamic exit latency and protect profit asymmetry."
-    },
-    {
       "evolution_timestamp": "2026-12-02T03:35:23.512818+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Uncapped drawdown tolerance on XAUUSD 0.01 lot positions allowed a single trade (ticket 1715071690) to bleed -$11.18 (1,118 pips) before SENTINEL_PEAK_HARVEST triggered, demonstrating slow adverse exit latency.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Instant scale-out trigger when unrealized profit hits +$5.00, trailing the remainder to capture structural runs to +$15.00+."
       },
       "synthesis_directive": "Hard-cap maximum dollar loss per trade at exactly $5.00 while aggressively trailing profit harvests to force wins past the $15.00 threshold."
+    },
+    {
+      "evolution_timestamp": "2026-12-02T08:48:40.240448+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Widened stop-losses during high-volatility XAUUSD intraday liquidations allowed drawdowns to reach -$11.18 and -$6.49, vastly eclipsing the micro-wins (+0.21 to +2.84).",
+        "risk_asymmetry_flaw": "Inverted risk-reward profile where premature micro-scalp closures truncated winners while trailing or fixed stops permitted oversized losses.",
+        "market_regime_mismatch": "Execution engine entered during volatile trend exhaustion wicks without incorporating immediate structural volatility dampeners."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding to losing positions; zero pyramiding permitted until an open position has locked in at least +$10.00 profit via trailing stop.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require minimum 14-period ATR volatility expansion confirmation and zero tier-1 macroeconomic impact windows within +/- 30 minutes of execution.",
+        "profit_harvest_threshold": "Aggressively scale out 50% of volume at +$10.00 and trail remaining position to lock in asymmetry targeting +$15.00 to +$30.00."
+      },
+      "synthesis_directive": "Hard cap all XAUUSD risk strictly between $4.00 and $6.00 while enforcing automated partial profit harvesting to ensure winning payoffs outstrip risk by a factor of 4x."
     }
   ]
 }
