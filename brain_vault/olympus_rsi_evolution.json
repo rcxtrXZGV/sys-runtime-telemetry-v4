@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-02T10:56:29.066763+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Excessive absolute dollar drawdowns on XAUUSD (-$11.18 and -$6.49) violating the strict $4-$6 loss limit, caused by holding through high-volatility liquidity sweeps without an early micro-trail.",
-        "risk_asymmetry_flaw": "Losses (-$17.67 total across 2 trades) heavily outweighed the average wins (+ $0.21 to +$2.84), indicating floating profits were allowed to reverse before harvesting, turning potential asymmetric winners into toxic drawdowns.",
-        "market_regime_mismatch": "Entries during NY and early European session overlaps faced high-frequency algorithmic wicks that triggered unhedged positions because stops were set past structural volatility boundaries rather than tighter time-decay thresholds."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition on adding to floating negative positions; pyramiding is exclusively permitted only after the initial position has locked in a trailing profit of at least +$4.00.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Zero entry authorized within 15 minutes of high-impact macroeconomic news releases and without confirmed order-book imbalance via multi-timeframe volume-weighted delta.",
-        "profit_harvest_threshold": "Instantly initiate aggressive partial or full harvest whenever floating profit crosses +$15.00, and engage immediate breakeven locks once +$6.00 is reached to eliminate giveback."
-      },
-      "synthesis_directive": "Enforce a strict hard cap of $5.00 maximum risk per trade and force immediate structural profit harvesting between $15.00 and $30.00 to guarantee permanent positive mathematical asymmetry."
-    },
-    {
       "evolution_timestamp": "2026-12-02T10:58:06.627596+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Uncapped stop-losses and erratic volatility whips during peak New York/London crossover sessions causing deep drawdowns (-$11.18 and -$6.49) that vastly outweighed micro-scalp wins.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Instantly secure partial or full profit when open equity reaches the +$15.00 to +$30.00 band, forbidding any trade from lapsing back into a negative return once +$5.00 floating profit is achieved."
       },
       "synthesis_directive": "Enforce strict $5.00 max hard stops and immediately harvest winners upon hitting asymmetric +$15.00 targets without exception."
+    },
+    {
+      "evolution_timestamp": "2026-12-02T12:31:49.705027+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Both XAUUSD losses (tickets 1715071690 and 1715650189) exceeded the hard $6.00 loss limit, reaching -$11.18 and -$6.49 due to wide stop-losses failing to react to high-volatility momentum wicks during liquidity shifts.",
+        "risk_asymmetry_flaw": "Losses ($17.67 total across 2 trades) heavily outweighed average wins, violating the required $15-$30 win-to-loss asymmetry profile because micro-profits (+0.21 to +2.84) were harvested prematurely while losing trades ran past safe thresholds.",
+        "market_regime_mismatch": "The trading engine attempted counter-trend or late-stage breakout scaling during high-velocity directional impulses, leading to stops being hunted and triggered before mean-reversion could occur."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against adding to losing or flat positions; scale-in is only permitted when the initial position has achieved at least +$10.00 floating profit and moved past breakeven.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Zero execution allowed during high-impact structural liquidity sweeps unless confirmed by a 3-bar volume weighted moving average (VWMA) cross on the 1-minute chart.",
+        "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in once a position reaches +$12.00 to force the target payout into the $15-$30 asymmetric win bracket."
+      },
+      "synthesis_directive": "Enforce a strict maximum $5.00 dollar stop-loss on all Gold orders while clamping down on premature micro-harvests to force winning trades into the $15-$30 asymmetric return bracket."
     }
   ]
 }
