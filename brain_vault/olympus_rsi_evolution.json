@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-02T08:08:59.066474+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Excessive holding duration during high-volatility XAUUSD intraday reversals, allowing adverse price excursions to breach -$6.00 and -$11.18 thresholds before structural liquidation.",
-        "risk_asymmetry_flaw": "Losses (-$17.67 total across 2 trades) heavily outweighed average wins (+~$0.97 per win across 7 trades), resulting in inverted risk-reward ratios due to premature profit-taking on micro-scalps while letting losing positions decay.",
-        "market_regime_mismatch": "Executing fixed-stop strategies into expanding XAUUSD liquidity wicks without trailing stops, leading to sudden slippage and deep drawdowns on peak harvests."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Absolute prohibition against averaging down or scaling into losing XAUUSD positions during elevated ATR regimes.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require micro-structure momentum confirmation (3 consecutive 1-minute closes in order direction) and spread normalization below 35 points before execution.",
-        "profit_harvest_threshold": "Initiate aggressive trailing stops once floating profit reaches +$3.00 to prevent positive expectancy decay."
-      },
-      "synthesis_directive": "Enforce hard structural stop-losses capped strictly at $5.00 while aggressively locking in green profits via trailing mechanics to correct negative payout asymmetry."
-    },
-    {
       "evolution_timestamp": "2026-12-02T08:10:35.816904+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Stops were placed too wide relative to localized liquidity pockets, allowing high-impact noise wicks to drain up to -$11.18 per execution.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate trailing profit protection as soon as open equity reaches +$6.00, forcing the trade to run toward +$15.00-$30.00 targets without breaking risk parameters."
       },
       "synthesis_directive": "Strictly enforce maximum $5.00 loss caps while forcing winning trades to run past $15.00 through dynamic trailing stop adjustments."
+    },
+    {
+      "evolution_timestamp": "2026-12-02T09:36:32.308886+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Stops were placed too wide during high-volatility XAUUSD momentum extensions, causing -$11.18 and -$6.49 losses that wiped out micro-gains.",
+        "risk_asymmetry_flaw": "Losses exceeded the $4-$6 maximum risk ceiling while early profit harvests clipped winners at sub-dollar amounts.",
+        "market_regime_mismatch": "High-impact session opens triggered aggressive wicks against the fixed position boundaries before structural trend continuation."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Zero pyramiding into falling knives; incremental scaling is restricted to positions with secured breakeven status only.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require volumetric delta confirmation and a 5-pip pullback filter prior to order execution to avoid high-impact wicks.",
+        "profit_harvest_threshold": "Aggressively trigger trailing profit lock when floating gains cross +$15.00 to prevent evaporation."
+      },
+      "synthesis_directive": "Strictly cap all XAUUSD risk at $5.00 maximum while forcing asymmetric winners to run toward the $15.00-$30.00 target bracket."
     }
   ]
 }
