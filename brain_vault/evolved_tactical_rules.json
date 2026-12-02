@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to open positions when floating unrealized profit is below +$3.00 to eliminate falling-knife vulnerability.",
+  "pyramiding_rule": "Zero pyramiding into moves showing decelerating volume; mandatory breakeven stop-lock upon crossing +$1.50 unrealized profit.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a validated 3-tick micro-pullback confirmation and zero high-impact macroeconomic news releases within a +/- 15-minute window prior to execution.",
-  "profit_harvest_threshold": "Aggressively secure 50% of the position once floating profit reaches +$4.00, trailing the remainder tightly."
+  "new_mandatory_entry_filter": "Require a validated multi-timeframe order block rejection wick and a minimum 1.5 ATR spread expansion check prior to order execution.",
+  "profit_harvest_threshold": "Instantly harvest 70% of volume once open profit hits +$3.00, trailing the remaining 30% with a tight ATR chandelier stop."
 }
