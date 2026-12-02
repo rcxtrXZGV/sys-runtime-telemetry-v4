@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding positions into high-velocity wicks; only pyramid after a confirmed 15-minute consolidation breakout.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require multi-timeframe volume-weighted momentum alignment and an ATR buffer exceeding 1.5x before executing entry orders.",
-  "profit_harvest_threshold": "Aggressively trigger partial trail-stops once floating profit crosses +$8.00 to lock in gains and prevent evaporation."
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; pyramiding is exclusively authorized only after an open position reaches +$10.00 floating profit with trailing stop locked at breakeven.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Zero execution allowed within 15 minutes of high-impact macroeconomic data releases, and mandatory ATR expansion check > 1.2 x baseline prior to order submission.",
+  "profit_harvest_threshold": "Scale out 50% of position at +$10.00, trail remaining position aggressively to capture asymmetric runs toward the +$15.00 to +$30.00 objective."
 }
