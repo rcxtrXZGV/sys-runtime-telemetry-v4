@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition on adding to losing positions; pyramiding is only authorized after a minimum of +$10.00 floating profit has been locked via trailing stop.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Multi-timeframe structural volatility expansion filter using ATR bands to block entries during low-liquidity or high-noise consolidation wicks.",
-  "profit_harvest_threshold": "Initiate dynamic partial profit harvesting and activate aggressive trailing stops once open trades hit +$12.00 to guarantee progression toward the $15-$30 target."
+  "pyramiding_rule": "Strict prohibition of averaging down; add units only on validated momentum continuation blocks with positive open equity on primary tranches.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require volumetric and spread contraction confirmation prior to execution to filter out high-impact liquidity wicks.",
+  "profit_harvest_threshold": "Trigger trailing profit locks immediately upon reaching +$15.00 to prevent unrealized gains from evaporating."
 }
