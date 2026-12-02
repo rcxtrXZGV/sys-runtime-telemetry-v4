@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-02T02:43:11.844531+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "SENTINEL_PEAK_HARVEST logic allowed catastrophic trailing delay during sudden market reversals, resulting in unacceptably deep drawdown exits (-$11.18 and -$6.49) due to missing hard initial stop-loss caps.",
-        "risk_asymmetry_flaw": "Single loss of -$11.18 wiped out the gains of three average winning trades combined (+$1.51, +$2.83, +$0.30), destroying positive mathematical expectation.",
-        "market_regime_mismatch": "High-velocity volatility spikes in XAUUSD across the 3616-3692 range outpaced soft exit algorithms that relied on peak harvest rather than hard broker-side SL protection."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly forbid adding volume to unconfirmed or negative floating positions; secondary pyramid entries are authorized only when base position has secured minimum +$5.00 in floating locked profits.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Mandatory hard stop-loss ($5.00 max risk per 0.01 lot) embedded on order dispatch, combined with a 5-minute ATR volatility filter to prevent entry during erratic high-impact news wicks.",
-        "profit_harvest_threshold": "Automatically activate trailing break-even lock at +$5.00 floating gain, scale out 50% lot size at +$15.00, and aggressively let remaining volume run up to +$30.00+."
-      },
-      "synthesis_directive": "Enforce a mandatory hard $5.00 broker-side stop-loss cap on all 0.01 lot orders at inception to immediately eliminate peak harvest exit lag."
-    },
-    {
       "evolution_timestamp": "2026-12-02T02:45:58.577009+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Execution during volatile London/NY crossover hours triggered wide SENTINEL_PEAK_HARVEST stopouts, with losses of -$11.18 and -$6.49 vastly exceeding typical micro-wins.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing harvest scaling once trade profit crosses +$15.00, ensuring minimum terminal capture of +$10.00."
       },
       "synthesis_directive": "Enforce a strict hard cap of $5.00 on all initial stop-losses while prohibiting premature trade exits to guarantee the asymmetrical $5 risk to $25+ reward distribution."
+    },
+    {
+      "evolution_timestamp": "2026-12-02T08:12:07.976029+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Uncapped drawdown exposure during high-volatility XAUUSD retracements where initial stops were set too wide relative to immediate micro-structure reversals (-$11.18 and -$6.49 losses).",
+        "risk_asymmetry_flaw": "Losses heavily outscaled micro-wins because early breakout wins were prematurely clipped (e.g., +$0.30, +$0.21, +$0.54) while losing trades were allowed to run past the $5.00 strict risk ceiling.",
+        "market_regime_mismatch": "Entering trending sessions without verifying order-book liquidity exhaustion, leading to immediate whipsaw hits on the sentinel peak harvest triggers."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Prohibit all scaling into losing positions; only permit scaling into winning momentum when floating profit exceeds 2x the current ATR.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require Volume Delta confirmation and a 5-pip pullback from structural liquidity nodes before ticket execution.",
+        "profit_harvest_threshold": "Instantly initiate trailing stops once floating profit hits +$10.00 to prevent the +$15.00-$30.00 asymmetric target from evaporating back to micro-gains."
+      },
+      "synthesis_directive": "Enforce a strict $5.00 maximum stop-loss cap on all XAUUSD orders while letting winning tails expand to the $15.00-$30.00 asymmetric bracket without premature micro-harvesting."
     }
   ]
 }
