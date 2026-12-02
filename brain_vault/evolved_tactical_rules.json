@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding to losing or flat positions; scale-ins are permitted only after existing floating positions achieve a minimum +$10.00 unrealized gain and break-even stop activation.",
+  "pyramiding_rule": "Strict prohibition on adding to losing positions; pyramiding is authorized only after price moves +$10.00 in favor and a trailing stop locks in break-even.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero entry authorization unless order book imbalance exceeds 65% and multi-timeframe ATR expansion confirms directional persistence.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in via partial scale-outs or tighten structural stops the exact millisecond floating PnL crosses +$10.00."
+  "new_mandatory_entry_filter": "Multi-timeframe RSI divergence and order-book imbalance confirmation required prior to order execution.",
+  "profit_harvest_threshold": "Initiate aggressive trailing harvest protocols once unrealized profit hits +$12.00 to prevent evaporation into negative closures."
 }
