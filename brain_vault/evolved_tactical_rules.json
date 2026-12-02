@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against pyramiding or holding losing positions past a hard dollar drawdown of $5.00; scale-ins are permitted only when the primary trade has achieved +$10.00 in floating profit and moved to breakeven.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Multi-timeframe momentum convergence confirmation via RSI/EMA slope alignment before entry, with absolute blackout during high-impact news candle wicks.",
-  "profit_harvest_threshold": "Instant partial harvest at +$10.00 with trailing stop activation to lock in remaining runner potential up to +$30.00."
+  "pyramiding_rule": "Strict prohibition of adding to positions when open floating PnL on existing legs is negative; pyramiding is limited to 1 scaled entry only after initial position achieves +$10.00 in locked profit.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Mandatory structural liquidity sweep confirmation paired with 5-minute RSI mean-reversion exhaustion before executing any order.",
+  "profit_harvest_threshold": "Initiate dynamic partial profit harvesting immediately when open position profit reaches +$12.00 to prevent evaporation of floating gains."
 }
