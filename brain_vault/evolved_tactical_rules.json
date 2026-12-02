@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of averaging or pyramiding into trades showing any negative floating state; only add on confirmed momentum with locked-in trailing stops.",
+  "pyramiding_rule": "Strict prohibition on adding to losing positions; pyramiding authorized only in the direction of confirmed multi-timeframe trend momentum with a locked breakeven stop on preceding tranches.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a 3-bar volume profile confirmation and ATR expansion threshold above the 20-period median before order submission.",
-  "profit_harvest_threshold": "Immediately initiate trailing profit-lock via dynamic stepped increments once position reaches +$10.00 floating gain to ensure runs hit the $15-$30 target."
+  "new_mandatory_entry_filter": "Mandatory ATR-based volatility expansion filter and micro-structure liquidity sweep confirmation prior to order execution.",
+  "profit_harvest_threshold": "Aggressively lock in gains utilizing a multi-tier step-trailing mechanism once floating profit crosses +$10.00 to prevent evaporation."
 }
