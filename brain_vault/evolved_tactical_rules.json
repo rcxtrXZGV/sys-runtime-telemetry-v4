@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; pyramiding is authorized only after a trade is safely in profit and breakeven stop is locked.",
+  "pyramiding_rule": "Strictly prohibit adding to positions during high-velocity retracements; only pyramid when unrealized profit on the base trade exceeds +$10.00.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a validated multi-timeframe micro-structure confirmation and zero high-impact macro news window within 15 minutes before execution.",
-  "profit_harvest_threshold": "Trigger SENTINEL_PEAK_HARVEST immediately once unrealized gains cross $15 to prevent profit erosion."
+  "new_mandatory_entry_filter": "Multi-timeframe ATR volatility expansion check combined with order book imbalance confirmation prior to execution.",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in once open profit surpasses +$12.00, ensuring runners scale smoothly toward the $15-$30+ zone."
 }
