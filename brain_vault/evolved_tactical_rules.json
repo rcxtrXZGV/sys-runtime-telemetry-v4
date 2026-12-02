@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition on adding to losing positions; pyramiding only permitted after the initial 0.01 lot secures a minimum +$8.00 floating profit and breaks market structure.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandatory structural rejection confirmation via volume-weighted order flow imbalance and 5-minute ATR expansion validation before triggering limit or market entries.",
-  "profit_harvest_threshold": "Aggressively trail and secure profits via dynamic trailing stops once open positions cross +$12.00 to prevent evaporation into negative closures."
+  "pyramiding_rule": "Strict prohibition against adding to positions when floating unrealized losses exceed $2.00; scale-in allowed only after price moves 1.5 ATR in favor of the primary trend.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Multi-timeframe order block alignment combined with volume delta exhaustion confirmation prior to order execution.",
+  "profit_harvest_threshold": "Initiate dynamic trailing stop locks once profit reaches +$12.00 to guarantee the targeted $15-$30+ asymmetric payout window."
 }
