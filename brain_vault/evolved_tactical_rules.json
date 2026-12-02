@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of adding volume to any position displaying negative floating equity or operating within 30 seconds of high-impact economic releases.",
+  "pyramiding_rule": "Strictly prohibit adding to positions during high-impact expansion candles; pyramiding is limited to re-tests of confirmed micro-support/resistance blocks with locked break-even stops.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require confirmed volume exhaustion via order-flow delta and a 3-bar structural break before authorization of any XAUUSD entry.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stops and partial profit scaling as soon as open trades cross +$10.00 to prevent evaporation of floating gains."
+  "new_mandatory_entry_filter": "Require a confirmed 3-period volume delta divergence and close beyond the 20 EMA before placing orders on XAUUSD.",
+  "profit_harvest_threshold": "Aggressively secure fractional profits at +$10.00 and trail remaining volume to target $20.00-$30.00 asymmetries."
 }
