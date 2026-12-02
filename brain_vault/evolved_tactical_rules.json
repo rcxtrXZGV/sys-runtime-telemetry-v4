@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of adding to positions during high-velocity directional breakouts.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require confirmed order book imbalance and tick-volume delta exhaustion before executing XAUUSD market orders.",
-  "profit_harvest_threshold": "Initiate trailing profit locks at +$10.00 and execute full harvest at +$15.00-$30.00."
+  "pyramiding_rule": "Strictly prohibit adding to positions during high ATR expansion phases or falling knife momentum candles.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require a confirmed multi-timeframe micro-structure liquidity sweep and volume exhaustion signature before order placement.",
+  "profit_harvest_threshold": "Instantly lock in trailing profit locks at +$15 to prevent evaporation of floating gains."
 }
