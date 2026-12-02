@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Disable all counter-trend additions; only pyramid in the direction of primary H1/H4 momentum when floating profit on the base trade exceeds +$10.00.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require zero high-impact Tier-1 macro news releases within +/- 15 minutes and confirm order book imbalance delta exceeds 65% prior to execution.",
-  "profit_harvest_threshold": "Initiate aggressive trailing structural lock-in as soon as unrealized profit hits +$12.00 to force expansion toward the $15-$30 target zone."
+  "pyramiding_rule": "Strict prohibition on adding to positions during high ATR expansion phases or counter-trend wicks to prevent falling knife exposure.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require a confirmed multi-timeframe micro-structure retest and structural volume confirmation before executing any XAUUSD order.",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit harvest once floating profit crosses +$15.00 to prevent evaporation into negative territory."
 }
