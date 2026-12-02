@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit all secondary order additions until the primary trade reaches +$10.00 floating profit and break-even stop is secured.",
+  "pyramiding_rule": "Zero pyramiding into unconfirmed spikes; add positions strictly only after a validated 15-minute structural pullback with positive delta.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require 3-period EMA alignment with institutional order block volume confirmation before market execution.",
-  "profit_harvest_threshold": "Initiate scaling out or tightening trailing stops once a minimum of +$12.00 profit is secured to capture $15-$30+ runs."
+  "new_mandatory_entry_filter": "Mandatory order block confirmation combined with a minimum 2.5:1 reward-to-risk ratio prior to execution.",
+  "profit_harvest_threshold": "Lock in 50% of the position at +$10.00 and trail the remainder dynamically to target +$25.00+ runs."
 }
