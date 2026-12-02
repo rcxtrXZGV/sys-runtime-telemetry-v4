@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding positions during high-velocity retracement wicks; require 15-minute structural confirmation.",
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; pyramiding is limited to instances where open positions are at least +$10.00 in profit with trailing stops locked at breakeven.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero execution permitted within 15 minutes of tier-1 macroeconomic releases and without a verified ATR-based liquidity sweep.",
-  "profit_harvest_threshold": "Instantly initiate trailing lock when profit crosses +$3.00 to guarantee net wins hit the $15-$30 target profile."
+  "new_mandatory_entry_filter": "Require a validated multi-timeframe liquidity sweep confirmation combined with order-book imbalance metrics before any XAUUSD order is authorized.",
+  "profit_harvest_threshold": "Aggressively trigger partial profit locks when positions reach +$15.00, with final termination trailing at +$30.00."
 }
