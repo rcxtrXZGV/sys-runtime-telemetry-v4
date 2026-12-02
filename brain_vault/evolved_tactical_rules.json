@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibited unless position is in floating profit >= +2.0x ATR and total combined basket risk remains capped at $5.00 maximum.",
+  "pyramiding_rule": "Strictly prohibit adding volume (0.01 lot base max) to negative floating equity; scale in only when current positions are > +$5.00 in profit with trailing stops locked.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandatory 5-minute ATR volatility expansion check (>1.5x baseline) combined with hard pre-execution Stop-Loss set precisely at <= $5.00 risk threshold per 0.01 lot.",
-  "profit_harvest_threshold": "Lock in +50% position value at +$6.00 floating profit and enable aggressive trailing sentinel lock once position hits +$12.00 to capture $15-$30 runs."
+  "new_mandatory_entry_filter": "Require 15-minute ATR compression (< $3.50) and RSI alignment (outside 45-55 neutral zone) prior to order initiation; hard stop-loss capped at $5.00 distance.",
+  "profit_harvest_threshold": "Lock breakeven +$0.50 at +$3.00 profit; auto-harvest 50% lot at +$10.00 and trail remaining position with 1.5x ATR dynamic trailing stop."
 }
