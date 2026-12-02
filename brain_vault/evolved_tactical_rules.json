@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of pyramiding into falling knives; subsequent entries are locked out unless the prior position is at least +$8.00 in floating profit and trailing stop is secured at breakeven.",
+  "pyramiding_rule": "Strict prohibition against adding positions into high-velocity trend wicks; only pyramid on verified volume-weighted retracements with a mandatory hard stop capped at $4.50.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero execution allowed during structural high-impact spread widening zones; entry requires multi-timeframe order book imbalance confirmation and ATR volatility normalization.",
-  "profit_harvest_threshold": "Aggressively harvest via trailing stops once profit hits +$12.00 to lock in wins targeting the $15-$30+ asymmetry window."
+  "new_mandatory_entry_filter": "Require a 3-bar multi-timeframe volume confirmation and zero high-impact liquidity sweep signatures within the current 15-minute candle before order generation.",
+  "profit_harvest_threshold": "Aggressively secure 50% of floating profit at +$10.00 and lock remaining exposure to breakeven instantly to eliminate profit evaporation."
 }

@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-01T22:41:29.483256+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Execution during high-volatility liquidity sweeps caused wider slippage and premature stop-outs on XAUUSD, peaking at -$11.18 due to failure in recognizing exhaustion wicks.",
-        "risk_asymmetry_flaw": "Stop-losses were positioned too tightly relative to sudden market noise, resulting in frequent micro-losses and occasional large drawdowns during erratic peak harvests.",
-        "market_regime_mismatch": "High-impact Asian and European session volatility wicks triggered trailing stops before trends could fully develop into the $15-$30+ profit target zone."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding to losing positions or pyramiding into high-velocity momentum wicks without prior volume confirmation.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require a confirmed multi-timeframe structural breakout combined with an ATR volatility filter before order authorization.",
-        "profit_harvest_threshold": "Secure partial profits aggressively upon reaching +$10.00 while shifting the remaining trailing stop to breakeven to target $15-$30+ runners."
-      },
-      "synthesis_directive": "Enforce a maximum $5 hard stop-loss on all XAUUSD orders while locking in partial gains at +$10 to guarantee asymmetric $15-$30 upside potential."
-    },
-    {
       "evolution_timestamp": "2026-12-01T22:43:02.896169+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Execution during high-volatility cascade phases where trailing stops and SENTINEL_PEAK_HARVEST triggers engaged prematurely on minor retracements, culminating in oversized outlier losses (-$11.18 and -$6.49) due to slippery liquidation fills.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Aggressively harvest via trailing stops once profit hits +$12.00 to lock in wins targeting the $15-$30+ asymmetry window."
       },
       "synthesis_directive": "Enforce a rigid hard stop-loss ceiling of $5.00 on all XAUUSD orders and mandate automated micro-profit locking to completely eliminate unmanaged drawdowns exceeding $6.00."
+    },
+    {
+      "evolution_timestamp": "2026-12-02T00:02:02.492241+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Execution during high-volatility XAUUSD trend expansions where stops were either placed inside noise wicks or trailing harvest logic failed to lock down major moves, resulting in catastrophic -$11.18 and -$6.49 drawdowns.",
+        "risk_asymmetry_flaw": "Losses exceeded desired boundaries ($11.18 vs max $5 target) because trailing mechanisms failed to adapt to sudden momentum spikes, turning floating profits into deep negative closes.",
+        "market_regime_mismatch": "Attempting tight scalping stops during aggressive trend extensions, causing unnecessary whipsaw hits followed by runaway losses when structural breakouts materialized."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against adding positions into high-velocity trend wicks; only pyramid on verified volume-weighted retracements with a mandatory hard stop capped at $4.50.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require a 3-bar multi-timeframe volume confirmation and zero high-impact liquidity sweep signatures within the current 15-minute candle before order generation.",
+        "profit_harvest_threshold": "Aggressively secure 50% of floating profit at +$10.00 and lock remaining exposure to breakeven instantly to eliminate profit evaporation."
+      },
+      "synthesis_directive": "Enforce a hard maximum risk ceiling of $5.00 per trade on XAUUSD and execute immediate partial profit harvest once a +$10.00 threshold is breached."
     }
   ]
 }
