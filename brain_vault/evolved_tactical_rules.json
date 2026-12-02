@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding into falling knives or breaking market structures; scale-ins are strictly prohibited unless the initial position shows +$10.00 unrealized profit and trailing stop is locked at breakeven.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a 3-bar multi-timeframe volume-weighted momentum confirmation and ATR-based volatility filter before opening any new XAUUSD order.",
-  "profit_harvest_threshold": "Aggressively secure green runs starting at +$15.00 via trailing micro-steps, preventing floating profits from evaporating below +$5.00."
+  "pyramiding_rule": "Prohibit all averaging down or adding to positions during active drawdown expansions; pyramid only on verified breakout momentum with strict trailing stops.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Mandatory ATR volatility expansion filter and volume confirmation check prior to order execution to avoid false wick entries.",
+  "profit_harvest_threshold": "Aggressively trigger trailing profit locking when open gains reach +$10.00 to guarantee asymmetric $15-$30 payouts while capping risk at -$5.00 max."
 }
