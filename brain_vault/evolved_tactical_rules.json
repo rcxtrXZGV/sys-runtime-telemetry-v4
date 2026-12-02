@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibited unless initial position is locked at Breakeven +0.50 USD and cumulative open risk remains under $5.00.",
+  "pyramiding_rule": "Strictly prohibit adding volume to losing positions; secondary entries authorized only when existing position floating profit exceeds +$5.00.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require dynamic ATR contraction filter and reject entries within 15 minutes of major high-impact economic news wicks.",
-  "profit_harvest_threshold": "Lock 50% profit at +$8.00 float; activate aggressive trailing stop locking 80% peak gains once float crosses +$15.00."
+  "new_mandatory_entry_filter": "Mandate 15-minute ATR contraction validation and max spread restriction of <25 pips prior to execution.",
+  "profit_harvest_threshold": "Lock in 50% partial profit at +$6.00 floating gain and tighten dynamic trailing stop to BE+$1.50."
 }
