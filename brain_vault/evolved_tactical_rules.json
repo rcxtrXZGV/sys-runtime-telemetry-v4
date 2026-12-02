@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding into unconfirmed impulses; strictly prohibit scaling into trades experiencing adverse velocity spikes.",
+  "pyramiding_rule": "Strictly prohibit adding to positions unless floating profit on the base trade exceeds +$10.00 and price action confirms immediate continuation.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandate a 3-bar order book imbalance confirmation and an ATR-normalized volatility contraction check prior to order execution.",
-  "profit_harvest_threshold": "Aggressively trigger trailing profit locks at +$15.00 to ensure winners run to the $15-$30+ structural target zone."
+  "new_mandatory_entry_filter": "Require a 3-bar volume spike confirmation and structural break of the 15-minute high/low before order execution.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stop activation once profit touches +$12.00 to guarantee asymmetric $15-$30+ payouts."
 }
