@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to floating losing positions; allow scaling only when the initial position is at a minimum +1.5R profit.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a confirmed multi-timeframe volume delta divergence and 14-period ATR volatility normalization before order placement.",
-  "profit_harvest_threshold": "Initiate trailing profit capture dynamically when unrealized profit hits +12.00 USD, locking in minimum +6.00 USD."
+  "pyramiding_rule": "Strict prohibition against adding to positions during active momentum expansion wicks; require a confirmed 15-minute consolidation base before scaling.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require volumetric delta confirmation and Bollinger Band squeeze breakout alignment before authorizing any new XAUUSD ticket.",
+  "profit_harvest_threshold": "Scale out 50% of position at +$5.00 profit and lock remaining float with an aggressive trailing stop to guarantee asymmetric payoffs."
 }
