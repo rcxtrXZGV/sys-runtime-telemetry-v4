@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of averaging down or adding size during active high-impact liquidity sweeps; only pyramid on confirmed breakout continuation with a trailing structural stop.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a 3-bar multi-timeframe volume-weighted momentum alignment AND zero high-impact Tier-1 macroeconomic releases within +/- 15 minutes of execution.",
-  "profit_harvest_threshold": "Instantly initiate aggressive partial or full profit locking via trailing stops the moment open trade profit hits +$15.00 to prevent decay below +$10.00."
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; require a minimum of +$8.00 floating profit on the primary tranche before scaling in with a maximum 0.5x volume increment.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Multi-timeframe ATR expansion filter: deny entries if current 5-minute candle range exceeds 2.5x the 20-period ATR without order-book imbalance confirmation.",
+  "profit_harvest_threshold": "Instantly execute partial profit locks at +$5.00 and trail the remainder with a strict dynamic step of $1.50 to guarantee asymmetry."
 }
