@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-02T12:26:57.284303+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Stops were struck by high-volatility micro-reversals during peak New York/London overlap sessions on XAUUSD, where spreads widened and sweep wicks hit static threshold levels (-$11.18 and -$6.49).",
-        "risk_asymmetry_flaw": "Losses exceeded individual wins because premature profit-taking prematurely closed micro-winners (++$0.54, +$2.21), while losing orders held too long against structural momentum.",
-        "market_regime_mismatch": "The 'SENTINEL_PEAK_HARVEST' algorithm misidentified mean-reversion points during aggressive directional trend continuations on Gold, resulting in entries against strong institutional order flow."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.5,
-        "pyramiding_rule": "Zero pyramiding authorized unless the primary position has achieved a minimum floating profit of +$12.00 and trailing stop is locked at break-even.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require volumetric delta confirmation and 5-period EMA slope alignment before executing any breakout or reversal entry on XAUUSD.",
-        "profit_harvest_threshold": "Scale out 50% of position at +$10.00 profit and trail remaining half with a 2-dollar volatility step to capture $15-$30+ tail runs."
-      },
-      "synthesis_directive": "Enforce strict $4.50 hard stop-losses on Gold and prohibit micro-harvesting so that winning trades expand to the $15-$30 asymmetric return target."
-    },
-    {
       "evolution_timestamp": "2026-12-02T12:28:39.820445+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "High-impact session opens (13:13 and 16:40) triggered wide stop-losses on volatile XAUUSD wicks, causing deep negative prints (-$11.18 and -$6.49) that heavily outweighed standard micro-wins.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Aggressively trigger trailing stop-lock or partial harvest when open profit reaches +$5.00 to prevent evaporation into negative territory."
       },
       "synthesis_directive": "Enforce a hard maximum stop-loss of $5.00 on XAUUSD and lock in profits aggressively once positions reach the +$5.00 harvest threshold."
+    },
+    {
+      "evolution_timestamp": "2026-12-02T13:50:14.905258+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Ticket 1715650189 suffered a -$6.49 loss because the dynamic stop-loss structure permitted maximum allowable drawdown to exceed the $4-$6 target boundary during an aggressive XAUUSD liquidity sweep.",
+        "risk_asymmetry_flaw": "The largest loss (-$6.49) breached the target asymmetry parameter since it outweighed the modal winning profile (+$0.21 to +$2.84), failing to secure floating gains before a reversal wick hit.",
+        "market_regime_mismatch": "High-volatility intraday mean-reversion impulses in XAUUSD triggered premature 'SENTINEL_PEAK_HARVEST' exits on winners while allowing the larger loss to run too deep."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 4.5,
+        "pyramiding_rule": "Prohibit adding to positions unless the initial trade has locked in at least +$3.00 of floating profit and volatility contraction is verified.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require 3-period ATR volatility expansion confirmation and zero tier-1 macroeconomic news events within a 15-minute window prior to execution.",
+        "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in once open profit hits +$10.00, ensuring payouts scale up to the $15-$30 target band."
+      },
+      "synthesis_directive": "Strictly cap maximum downside risk at $4.50 per Gold trade while forcing a trailing profit lock-in mechanism to capture $15-$30 asymmetric wins."
     }
   ]
 }
