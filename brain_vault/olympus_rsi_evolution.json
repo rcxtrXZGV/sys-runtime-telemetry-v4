@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-02T00:39:31.900219+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Stops were placed too tight during high-volatility liquidity sweeps (e.g., ticket 1715071690 and 1715650189 suffering $11.18 and $6.49 losses past the intended strict dollar risk envelope), while earlier micro-losses showed premature entries during erratic spreads.",
-        "risk_asymmetry_flaw": "Several losing trades exceeded the strict $4-$6 target boundary due to slippage during SENTINEL_PEAK_HARVEST triggers failing to exit cleanly at the exact calculated threshold.",
-        "market_regime_mismatch": "Executing micro-scalping strategies on XAUUSD during erratic session transitions where wide spreads and rapid wicks breached tight stop-loss boundaries before momentum could establish."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding to losing positions or pyramiding into falling knives; scale-in only permitted on verified structural breakouts with floating profit > +$5.00.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a minimum Average True Range (ATR) expansion threshold and zero-spread-spike confirmation via multi-tick volume profile before order dispatch.",
-        "profit_harvest_threshold": "Aggressively secure trailing profit blocks once the position hits +$12.00 to lock in asymmetric $15-$30+ runners without surrendering gains."
-      },
-      "synthesis_directive": "Enforce absolute $4-$6 hard stop caps on all XAUUSD executions while strictly blocking entries during low-liquidity spread expansion phases."
-    },
-    {
       "evolution_timestamp": "2026-12-02T00:41:09.562254+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Stops were placed too close to market micro-noise during early Asian session wicks and allowed to stretch beyond target risk boundaries during heavy New York volatility spikes.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing lock at +$10.00 profit to prevent runaway give-backs and ensure secure capture inside the +$15 to +$30 range."
       },
       "synthesis_directive": "Enforce a hard absolute loss cap of $5.00 per trade across all asset classes and immediately tighten trailing profit locks at +$10.00 to eliminate unconstrained downside tail risk."
+    },
+    {
+      "evolution_timestamp": "2026-12-02T02:02:16.340019+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Uncapped stop-losses and premature execution during high-volatility XAUUSD momentum exhaustion phases led to severe drawdown spikes of -$11.18 and -$6.49.",
+        "risk_asymmetry_flaw": "The loss-to-win ratio was inverted on bad trades because the sentinel harvest logic permitted large adverse excursions before closing, failing to enforce a hard maximum dollar loss cap.",
+        "market_regime_mismatch": "Static exit boundaries failed to adapt to rapid intraday liquidity vacuums in Gold, allowing floating profits to evaporate and transforming winning profiles into deep negative slippages."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against adding volume to a position when unrealized loss exceeds $2.00 or during high-impact expansion wicks.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require minimum 14-period ATR volatility confirmation and zero Tier-1 macroeconomic news events within a 15-minute window prior to execution.",
+        "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in when unrealized gains cross +$10.00 to guarantee asymmetric outcomes."
+      },
+      "synthesis_directive": "Enforce a strict maximum loss ceiling of $5.00 per trade and trigger trailing profit locks immediately upon reaching +$10.00."
     }
   ]
 }
