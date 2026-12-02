@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strict prohibition against adding to positions unless the initial trade is in profit by at least 2.5x the dollar risk amount.",
+  "pyramiding_rule": "Strict prohibition on adding to positions when localized spread expands by over 150 percent or within 5 minutes of high-impact news.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a 1-minute volume exhaustion spike and confirmation of order book imbalance away from the liquidity sweep zone before execution.",
-  "profit_harvest_threshold": "Scale out 50% of volume at +$10.00 and trail the remaining half using a tight volatility envelope to capture $15-$30+ runs."
+  "new_mandatory_entry_filter": "Volume-weighted order book imbalance confirmation combined with a minimum 3-tick volatility compression state prior to breakout execution.",
+  "profit_harvest_threshold": "Scale out 50 percent of volume at +$10.00 unrealized, trailing remaining exposure with a strict 2-tick ATR envelope."
 }
