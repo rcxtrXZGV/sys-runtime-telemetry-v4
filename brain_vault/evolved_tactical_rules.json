@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of adding to positions during high-velocity momentum wicks; scaling only permitted after a confirmed 15-minute consolidation and structural retest.",
+  "pyramiding_rule": "Strict prohibition of averaging down or adding volume into an active high-volatility directional drawdown; pyramid only on confirmed structural higher lows with locked-in trailing profit.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require volumetric delta confirmation and 5-period ATR expansion check prior to order execution to eliminate low-probability noise entries.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit lock once unrealized gains cross +$12.00, securing minimum $8.00 to force an asymmetric 2:1 reward-to-risk distribution."
+  "new_mandatory_entry_filter": "Require 1-minute order flow imbalance confirmation and zero-spread entry filter during high-impact session opens to avoid wick entrapment.",
+  "profit_harvest_threshold": "Scale out 50% of position at +$10.00 and trail remaining strictly to ensure asymmetrical run potential up to +$30.00."
 }
