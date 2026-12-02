@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions during active directional impulses; require a proven consolidation base and an absolute minimum of 2.0R floating profit on the primary tranche before any scale-in.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero new market orders authorized within +/- 15 minutes of tier-1 macroeconomic releases, and entry requires explicit volume-weighted order flow confirmation on the M1/M5 charts.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stop activation at +$10.00 floating profit, securing a guaranteed floor while allowing runners to expand into the $15-$30+ zone."
+  "pyramiding_rule": "Zero pyramiding into unconfirmed impulses; subsequent scale-ins are strictly prohibited unless the initial position has locked a minimum of +$5.00 trailing profit.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Volume and spread anomaly filter: block all entries if current 1-minute ATR exceeds 3.5x the 20-period moving average to avoid news wicks.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stop activation at +$4.00 floating profit, securing a guaranteed minimum +$2.00 floor on all XAUUSD executions."
 }
