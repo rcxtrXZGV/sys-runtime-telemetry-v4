@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-02T02:36:17.900580+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Execution during volatile London/NY crossover whipsaws caused premature stop-outs and erratic 'SENTINEL_PEAK_HARVEST' exits capturing negative drawdowns.",
-        "risk_asymmetry_flaw": "Losses reached -$11.18 and -$6.49 while standard wins remained constrained between +$1.51 and +$2.83, violating the $4-$6 loss / $15-$30 win asymmetry mandate.",
-        "market_regime_mismatch": "Trend-following breakout entries in XAUUSD were repeatedly chopped by mean-reverting liquidity sweeps, expanding risk beyond the hard $5 dollar cap."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of averaging or pyramiding into trades showing any negative floating state; only add on confirmed momentum with locked-in trailing stops.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require a 3-bar volume profile confirmation and ATR expansion threshold above the 20-period median before order submission.",
-        "profit_harvest_threshold": "Immediately initiate trailing profit-lock via dynamic stepped increments once position reaches +$10.00 floating gain to ensure runs hit the $15-$30 target."
-      },
-      "synthesis_directive": "Enforce strict $5 maximum dollar stop-losses on all XAUUSD positions and require multi-timeframe volume confirmation to protect asymmetric reward-to-risk ratios."
-    },
-    {
       "evolution_timestamp": "2026-12-02T02:37:56.394651+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Execution drift during high-volatility XAUUSD momentum shifts where trailing and manual harvests closed trades into sharp pullbacks, resulting in -$11.18 and -$6.49 drawdowns exceeding optimal risk limits.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Aggressively harvest partials or lock trailing stops at +$15 to ensure asymmetric $15-$30+ targets while capping absolute risk at -$5."
       },
       "synthesis_directive": "Enforce strict $5 maximum stop-loss boundaries on XAUUSD while compelling winners to scale aggressively toward $15-$30 targets using high-sensitivity volatility filters."
+    },
+    {
+      "evolution_timestamp": "2026-12-02T08:05:46.152986+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Stops were placed too wide relative to high-frequency micro-volatility on XAUUSD, causing heavy drawdowns (-$11.18 and -$6.49) before triggering stops, while winners were clipped too early (+ $0.21 to +$2.84).",
+        "risk_asymmetry_flaw": "Inverted risk-reward ratio where maximum losses (-$17.67 total across 2 trades) vastly exceeded the average win size, violating the $4-$6 loss ceiling and failing to let winners reach the $15-$30 target band.",
+        "market_regime_mismatch": "Entering during high-noise momentum wicks without verifying liquidity exhaustion, leading to immediate whipsaw hits on fixed-distance stops."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against adding to positions when floating drawdowns exceed $2.00; scale-ins only permitted on confirmed momentum continuation with locked breakeven stops.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require a multi-timeframe structural liquidity sweep confirmation and an order flow imbalance trigger prior to execution.",
+        "profit_harvest_threshold": "Initiate aggressive trailing profit harvest once a position reaches +$10.00, ensuring trades run to the $15-$30+ target envelope without premature clipping."
+      },
+      "synthesis_directive": "Enforce a hard maximum stop-loss cap of $5.00 on all XAUUSD trades and mandate trailing profit locks to guarantee asymmetry where winners run to $15-$30+."
     }
   ]
 }
