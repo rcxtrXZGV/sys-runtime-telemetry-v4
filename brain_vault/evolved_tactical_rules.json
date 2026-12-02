@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding into falling knives; mandatory trend alignment via 15m structural break confirmation before scaling.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero order execution allowed within 15 minutes of high-impact macroeconomic data releases; volume must exceed 20-period moving average of tick velocity.",
-  "profit_harvest_threshold": "Aggressive trailing lock-in when floating profit breaches +$15.00, enforcing hard exit before any retracement exceeds 30% of peak gains."
+  "pyramiding_rule": "Zero pyramiding into moves showing decelerating volume; block all scaling until a confirmed 15-minute structural breakout occurs.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require order-flow imbalance confirmation and a sub-minute ATR exhaustion check prior to execution.",
+  "profit_harvest_threshold": "Instantly lock 50% of position value when unrealized gain crosses +$10.00 and trail remaining with a strict 1:1 price step."
 }
