@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions during high ATR expansion phases or falling knife momentum candles.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a confirmed multi-timeframe micro-structure liquidity sweep and volume exhaustion signature before order placement.",
-  "profit_harvest_threshold": "Instantly lock in trailing profit locks at +$15 to prevent evaporation of floating gains."
+  "pyramiding_rule": "Strict prohibition of pyramiding into positions unless the initial trade has secured at least +$6.00 in floating profit and the stop-loss is moved to break-even.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require a confirmed 3-period ATR compression and order-book imbalance confirmation prior to executing any XAUUSD breakout order.",
+  "profit_harvest_threshold": "Trigger aggressive partial profit-taking and trailing stops immediately upon reaching +$15.00, ensuring maximum run potential up to +$30.00 while capping drawdowns."
 }
