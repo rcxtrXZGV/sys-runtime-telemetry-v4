@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding volume to negative positions; secondary entries are authorized only when initial order achieves +1.5x ATR unrealized profit.",
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; only scale into positions when unrealized profit reaches +$5.00 and trailing stop protects breakeven.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require 15-minute ATR volatility compression (< 30th percentile) and 50-pip distance from major news event wicks before order dispatch.",
-  "profit_harvest_threshold": "Lock in 50% profit at +$10.00 floating gain and tighten trailing stop to +$5.00 minimum locked equity."
+  "new_mandatory_entry_filter": "Require a 3-period multi-timeframe volume-weighted momentum confirmation and ATR-based volatility envelope check prior to order execution.",
+  "profit_harvest_threshold": "Aggressively scale out or lock in 50% of the position when floating profit hits +$10.00 to prevent evaporation of gains."
 }
