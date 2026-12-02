@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions unless floating profit on the base tranche exceeds 2.5x the initial risk threshold.",
+  "pyramiding_rule": "Prohibit adding to positions unless the initial trade is in-the-money by at least +$8.00 and trailing stops cover break-even.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require volumetric delta confirmation and 5-period ATR expansion before order execution.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit triggers once unrealized gains surpass $15.00 to protect against evaporation."
+  "new_mandatory_entry_filter": "Require a confirmed volume-weighted average price (VWAP) cross and 14-period ATR volatility expansion filter before order execution.",
+  "profit_harvest_threshold": "Scale out 50% of position at +$10.00 and trail the remaining half aggressively to capture asymmetric runs up to +$30.00."
 }
