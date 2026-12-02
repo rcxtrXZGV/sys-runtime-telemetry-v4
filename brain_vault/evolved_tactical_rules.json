@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding into unconfirmed volatility wicks; strictly forbid adding volume until price confirms a structural breakout with a verified volume delta.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandatory ATR-based volatility filter: Block all entries if 14-period ATR exceeds 3x the session mean, ensuring no trades occur inside chaotic liquidity wicks.",
-  "profit_harvest_threshold": "Instantly lock in partials or activate break-even stops the moment floating profit hits +$5.00 to prevent green runs from evaporating into negative closes."
+  "pyramiding_rule": "Strictly prohibited unless initial position is locked at Breakeven +0.50 USD and cumulative open risk remains under $5.00.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require dynamic ATR contraction filter and reject entries within 15 minutes of major high-impact economic news wicks.",
+  "profit_harvest_threshold": "Lock 50% profit at +$8.00 float; activate aggressive trailing stop locking 80% peak gains once float crosses +$15.00."
 }
