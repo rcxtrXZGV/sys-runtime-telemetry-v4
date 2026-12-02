@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding volume into negative drift; pyramiding is authorized only after the initial position has achieved a +$6.00 unrealized profit state with a locked breakeven stop.",
+  "pyramiding_rule": "Strict prohibition on adding to losing positions; new lots are authorized only after existing open positions achieve a +$10 floating profit threshold and trailing stops lock in break-even.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require institutional volume-weighted delta alignment across 3 consecutive M5 candles alongside zero high-impact news event windows within 15 minutes of execution.",
-  "profit_harvest_threshold": "Disable micro-exits under $5.00; allow runners to compound dynamically toward the $15.00-$30.00 target matrix via ATR-trailing bands."
+  "new_mandatory_entry_filter": "Require volumetric delta confirmation alongside a 5-pip pullback filter prior to order dispatch to eliminate chasing high-impact wicks.",
+  "profit_harvest_threshold": "Aggressively secure partial scaling at +$10 and trail remaining exposure to capture asymmetric runners up to +$30."
 }
