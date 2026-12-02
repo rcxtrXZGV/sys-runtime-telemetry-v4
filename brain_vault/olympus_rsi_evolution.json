@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-02T02:41:36.687885+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Uncapped drawdown absorption on high-volatility XAUUSD swings where 'SENTINEL_PEAK_HARVEST' triggered after allowing floating losses to breach the -$6.00 threshold (-$11.18 and -$6.49).",
-        "risk_asymmetry_flaw": "The average loss per losing trade (-$5.93) severely compromised the positive expectation built by smaller winning trades, violating the asymmetric risk-reward requirement of $4-$6 max loss against $15-$30 wins.",
-        "market_regime_mismatch": "Entering during chaotic micro-trend reversals on XAUUSD without volatility contraction filters, causing stop-outs and erratic harvesting during momentum wicks."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition on averaging down or scaling into trades experiencing negative drift; pyramiding is exclusively permitted only in the direction of confirmed momentum after an initial trade achieves +$10.00 in floating profit.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "No XAUUSD order is authorized unless 5-minute ATR contraction is below the 20-period median and order book imbalance exceeds 65% in the direction of the trade.",
-        "profit_harvest_threshold": "Instantly initiate trailing lock-in when floating profit hits +$12.00, and execute hard full liquidation if price retraces 35% from the peak of any move exceeding +$15.00."
-      },
-      "synthesis_directive": "Enforce a hard stop-loss ceiling of $5.00 on every trade with zero tolerance for floating drawdown extensions, ensuring absolute asymmetry favoring $15-$30+ runners."
-    },
-    {
       "evolution_timestamp": "2026-12-02T02:43:11.844531+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "SENTINEL_PEAK_HARVEST logic allowed catastrophic trailing delay during sudden market reversals, resulting in unacceptably deep drawdown exits (-$11.18 and -$6.49) due to missing hard initial stop-loss caps.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing stops once floating profit reaches +$3.00 to prevent positive expectancy decay."
       },
       "synthesis_directive": "Enforce hard structural stop-losses capped strictly at $5.00 while aggressively locking in green profits via trailing mechanics to correct negative payout asymmetry."
+    },
+    {
+      "evolution_timestamp": "2026-12-02T08:10:35.816904+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Stops were placed too wide relative to localized liquidity pockets, allowing high-impact noise wicks to drain up to -$11.18 per execution.",
+        "risk_asymmetry_flaw": "Losses (-$11.18 and -$6.49) severely violated the asymmetric risk-reward profile, while several winning trades were prematurely clipped below +$1.00.",
+        "market_regime_mismatch": "Executed during elevated intraday XAUUSD volatility expansions without adequate dynamic tick-volatility filters, resulting in premature stop-outs followed by price mean reversion."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of pyramiding or averaging down; only add to winning positions when floating profit exceeds +$15.00 and trailing stop locks in +$5.00 net.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Zero execution permitted within 15 minutes of Tier-1 macroeconomic data releases, requiring confirmed order-flow imbalance via volume profile clusters.",
+        "profit_harvest_threshold": "Initiate aggressive trailing harvest scaling once trade profit crosses +$15.00, ensuring minimum terminal capture of +$10.00."
+      },
+      "synthesis_directive": "Enforce a strict hard cap of $5.00 on all initial stop-losses while prohibiting premature trade exits to guarantee the asymmetrical $5 risk to $25+ reward distribution."
     }
   ]
 }
