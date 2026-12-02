@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding positions into falling or rising knives; require confirmed structural consolidation and a minimum 3R floating profit cushion on the primary tranche before any scaling.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require an order flow imbalance metric (Delta Volume + Order Book Depth ratio > 1.8) and rejection wick confirmation on the 5-minute timeframe prior to execution.",
-  "profit_harvest_threshold": "Scale out 50% of position at +$10.00, trail remainder aggressively via ATR-envelope to target +$15 to +$30+ asymmetric runs."
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; pyramiding is authorized only on confirmed momentum continuations after a minimum of +$10 unrealized profit on the base tranche.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require a validated multi-timeframe order block rejection wick combined with an RSI mean-reversion confirmation prior to executing any XAUUSD order.",
+  "profit_harvest_threshold": "Instantly initiate trailing fractional profit harvesting when position profit crosses +$10.00 to prevent evaporation into negative territory."
 }
