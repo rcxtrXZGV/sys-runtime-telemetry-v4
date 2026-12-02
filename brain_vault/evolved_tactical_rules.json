@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; zero pyramiding permitted until an open position has locked in at least +$10.00 profit via trailing stop.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require minimum 14-period ATR volatility expansion confirmation and zero tier-1 macroeconomic impact windows within +/- 30 minutes of execution.",
-  "profit_harvest_threshold": "Aggressively scale out 50% of volume at +$10.00 and trail remaining position to lock in asymmetry targeting +$15.00 to +$30.00."
+  "pyramiding_rule": "Zero pyramiding into falling knives; incremental adds are strictly prohibited until initial position achieves +$10.00 floating profit.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Mandatory order block confirmation combined with a 5-pip ATR volatility contraction filter before order execution.",
+  "profit_harvest_threshold": "Instantly scale out 50% of volume at +$10.00 profit and lock breakeven on the remainder to ensure runner potential up to +$30.00."
 }
