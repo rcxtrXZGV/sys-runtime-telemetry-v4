@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; only scale into positions where the primary trade is already protected by a locked breakeven plus trailing profit.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require volumetric delta confirmation and a 5-pip moving average divergence check before order execution to avoid momentum traps.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit lock-ins the instant floating profit crosses +$3.00 to prevent evaporation into negative territory."
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; new lots authorized only when existing open position achieves +$3.00 unrealized profit and trailing stop moves to break-even.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Zero new market orders permitted within 15 minutes before and after high-impact USD macro data releases, combined with an mandatory ATR-based volume confirmation filter.",
+  "profit_harvest_threshold": "Instantly initiate partial profit-taking or aggressive break-even trailing when open profit touches +$2.50 to eliminate floating profit evaporation."
 }
