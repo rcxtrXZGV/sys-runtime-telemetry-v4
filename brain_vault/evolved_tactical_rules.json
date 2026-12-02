@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition on adding to losing positions; pyramiding is limited to strictly profitable tranches with trailing stops locked at breakeven plus commission.",
+  "pyramiding_rule": "Strictly prohibit adding to positions unless the initial position has achieved at least a +$10.00 unrealized profit buffer and trailing stop is at breakeven.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory order block confirmation combined with volume delta exhaustion check prior to firing execution commands on XAUUSD.",
-  "profit_harvest_threshold": "Initiate aggressive trailing harvest scaling whenever floating profit hits +$3.50 to guarantee minimum +$1.50 net wins."
+  "new_mandatory_entry_filter": "Require Volume Delta confirmation and 5-period EMA slope alignment before order execution to avoid false breakout wicks.",
+  "profit_harvest_threshold": "Instantly lock in trailing profits via partial scale-out when open profit hits +$15.00, letting the remaining runner push for +$30.00."
 }
