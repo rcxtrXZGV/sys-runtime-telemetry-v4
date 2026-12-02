@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; only scale into winning positions when unrealized profit exceeds 2.5x current ATR.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a confirmed multi-timeframe volume-weighted momentum divergence and an out-of-band Bollinger expansion check before executing any entry.",
-  "profit_harvest_threshold": "Instantly scale out 50% of position size upon reaching +$10.00 floating profit and trail the remainder using a tight 1.5 ATR trailing stop."
+  "pyramiding_rule": "Strictly forbid adding to losing positions; scale-ins only permitted after initial position achieves +$10 floating profit.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require confirmed volume exhaustion print and 15-minute order block alignment before authorizing any new XAUUSD order.",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit harvest once open position hits +$15.00 to guarantee asymmetric $15-$30+ payouts."
 }
