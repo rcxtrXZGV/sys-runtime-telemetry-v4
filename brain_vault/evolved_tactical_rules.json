@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions or pyramiding into falling knives; scale-in only permitted on verified structural breakouts with floating profit > +$5.00.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a minimum Average True Range (ATR) expansion threshold and zero-spread-spike confirmation via multi-tick volume profile before order dispatch.",
-  "profit_harvest_threshold": "Aggressively secure trailing profit blocks once the position hits +$12.00 to lock in asymmetric $15-$30+ runners without surrendering gains."
+  "pyramiding_rule": "Strict prohibition of adding to positions during high-velocity momentum expansions without a verified volume exhaustion footprint.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Mandatory ATR-based volatility envelope check coupled with Order Flow Imbalance confirmation prior to order execution.",
+  "profit_harvest_threshold": "Instant partial scaling once floating PnL hits +$10.00 with a trailing lock at +$5.00 to guarantee asymmetric win distribution ($15-$30+)."
 }
