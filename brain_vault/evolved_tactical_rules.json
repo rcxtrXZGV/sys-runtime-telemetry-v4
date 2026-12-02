@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to non-profitable trades; scale-in authorized only when existing positions hold >= +$5.00 unrealized gain with trailing SL in profit.",
+  "pyramiding_rule": "Strict prohibition on averaging down or scaling into trades experiencing negative drift; pyramiding is exclusively permitted only in the direction of confirmed momentum after an initial trade achieves +$10.00 in floating profit.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require 15-minute ATR compression check and zero high-impact economic news events within 30 minutes of order placement.",
-  "profit_harvest_threshold": "Lock in 50% position profit at +$10.00 gain and activate hyper-sensitive trailing stop of 150 Gold points ($1.50)."
+  "new_mandatory_entry_filter": "No XAUUSD order is authorized unless 5-minute ATR contraction is below the 20-period median and order book imbalance exceeds 65% in the direction of the trade.",
+  "profit_harvest_threshold": "Instantly initiate trailing lock-in when floating profit hits +$12.00, and execute hard full liquidation if price retraces 35% from the peak of any move exceeding +$15.00."
 }
