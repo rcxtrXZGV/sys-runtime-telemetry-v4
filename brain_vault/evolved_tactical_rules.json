@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition on adding to positions during high-velocity directional impulses; scaling in is only permitted after a verified structural pullback and consolidation.",
+  "pyramiding_rule": "Strict prohibition against adding to positions when volatility exceeds 2.5 ATR or during macro-driven directional cascades.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory ATR-based volatility envelope check: reject all entries when 5-period ATR exceeds 3x the 50-period average unless confirming a major liquidity sweep level.",
-  "profit_harvest_threshold": "Instantly initiate trailing lock-step execution once floating profit surpasses +$8.00 to guarantee final returns fall strictly within the $15-$30+ target window while clipping drawdowns."
+  "new_mandatory_entry_filter": "Require minimum 3-period EMA alignment and a confirmed volume delta spike before opening any XAUUSD order.",
+  "profit_harvest_threshold": "Instantly lock trailing stop at breakeven +$0.50 once unrealized profit reaches +$3.00, escalating to aggressive stepped locking for runs toward +$15.00-$30.00."
 }

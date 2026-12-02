@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-01T23:33:03.607429+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Execution during volatile macro wicks with stop-losses positioned inside normal market noise bands, causing premature stops (-$11.18 and -$6.49) on corrective retracements before major trend continuations.",
-        "risk_asymmetry_flaw": "Several losing trades exceeded the hard risk ceiling of $4-$6 due to erratic slippage and failed sentinel harvesting triggers during fast market expansions.",
-        "market_regime_mismatch": "Attempting tight scalping bands during aggressive XAUUSD institutional liquidity sweeps, resulting in whipsaws where stops were clipped prior to target fulfillment."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against adding to losing or flat positions; pyramiding is exclusively permitted after a trade has moved +$10 in unrealized profit and formed a validated micro-consolidation structure.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require a multi-timeframe liquidity sweep confirmation combined with order-flow imbalance before executing any XAUUSD order.",
-        "profit_harvest_threshold": "Secure 50% of position size automatically upon hitting +$12 profit and trail remaining stops to breakeven + commission."
-      },
-      "synthesis_directive": "Enforce a strict maximum loss ceiling of $5.00 on all gold instruments while mandating automated partial profit locking at $12.00 to guarantee asymmetric return profiles."
-    },
-    {
       "evolution_timestamp": "2026-12-01T23:34:29.216980+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Execution during high-volatility XAUUSD liquidity sweeps where structural stops were positioned too tight relative to micro-noise, compounded by failure to exit fading momentum before Sentinel Peak Harvest forced deep negative liquidations up to -$11.18.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Instantly initiate trailing lock-step execution once floating profit surpasses +$8.00 to guarantee final returns fall strictly within the $15-$30+ target window while clipping drawdowns."
       },
       "synthesis_directive": "Enforce a hard dollar risk ceiling of $5.00 per trade on XAUUSD and mandate immediate structural profit harvesting once positions reach +$8.00 to eliminate unmanaged tail-end drawdown."
+    },
+    {
+      "evolution_timestamp": "2026-12-02T00:55:26.432612+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Execution during high-volatility liquidity sweeps caused premature stop-loss harvesting up to -$11.18, exceeding the desired $4-$6 risk cap.",
+        "risk_asymmetry_flaw": "Failure to dynamically choke trailing stops during aggressive trend extensions caused floating profits to evaporate into larger-than-normal adverse closures.",
+        "market_regime_mismatch": "Entering XAUUSD counter-trend micro-wicks during early Asian and high-impact New York overlaps without sufficient volume confirmation."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against adding to positions when volatility exceeds 2.5 ATR or during macro-driven directional cascades.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require minimum 3-period EMA alignment and a confirmed volume delta spike before opening any XAUUSD order.",
+        "profit_harvest_threshold": "Instantly lock trailing stop at breakeven +$0.50 once unrealized profit reaches +$3.00, escalating to aggressive stepped locking for runs toward +$15.00-$30.00."
+      },
+      "synthesis_directive": "Enforce a hard maximum risk boundary of $5.00 per trade on XAUUSD and execute aggressive trailing harvest triggers to prevent profitable runs from decaying into outsized losses."
     }
   ]
 }
