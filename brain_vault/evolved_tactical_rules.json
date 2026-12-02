@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition on adding to losing positions; new lots authorized only when existing position is break-even plus trailing ATR.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require multi-timeframe order book imbalance confirmation and ATR expansion validation before firing any XAUUSD order.",
-  "profit_harvest_threshold": "Initiate aggressive scale-out locking once floating profit hits +$15.00, ensuring complete capture of runs up to +$30.00."
+  "pyramiding_rule": "Strictly prohibit adding to positions unless the initial entry has achieved a minimum realized profit of +$3.00, capping total cluster risk at $5.00.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require a 14-period ATR volatility normalization check and an order-flow imbalance confirmation before opening any XAUUSD volume.",
+  "profit_harvest_threshold": "Aggressively secure fractional profits using trailing steps as soon as floating gains cross +$2.50 to guarantee positive skew toward the $15-$30+ target zone."
 }
