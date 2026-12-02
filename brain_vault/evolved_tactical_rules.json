@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition on averaging down or scaling into trades experiencing negative drift; pyramiding is exclusively permitted only in the direction of confirmed momentum after an initial trade achieves +$10.00 in floating profit.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "No XAUUSD order is authorized unless 5-minute ATR contraction is below the 20-period median and order book imbalance exceeds 65% in the direction of the trade.",
-  "profit_harvest_threshold": "Instantly initiate trailing lock-in when floating profit hits +$12.00, and execute hard full liquidation if price retraces 35% from the peak of any move exceeding +$15.00."
+  "pyramiding_rule": "Strictly forbid adding volume to unconfirmed or negative floating positions; secondary pyramid entries are authorized only when base position has secured minimum +$5.00 in floating locked profits.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Mandatory hard stop-loss ($5.00 max risk per 0.01 lot) embedded on order dispatch, combined with a 5-minute ATR volatility filter to prevent entry during erratic high-impact news wicks.",
+  "profit_harvest_threshold": "Automatically activate trailing break-even lock at +$5.00 floating gain, scale out 50% lot size at +$15.00, and aggressively let remaining volume run up to +$30.00+."
 }
