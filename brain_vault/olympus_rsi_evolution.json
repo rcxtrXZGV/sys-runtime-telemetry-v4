@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-02T02:50:57.343693+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Over-reliance on dynamic SENTINEL_PEAK_HARVEST to terminate losing trades post-facto rather than executing pre-defined broker-side hard stops, allowing single-trade losses to balloon to -$11.18.",
-        "risk_asymmetry_flaw": "Micro-profit harvesting on winners ($0.30, $1.51) combined with delayed dynamic exits on losers created an inverse R:R ratio, allowing one -$11.18 loss to wipe out multiple winning trades.",
-        "market_regime_mismatch": "Severe intraday volatility expansion across XAUUSD (760-pip range between 3616 and 3692) causing severe slippage and rapid reversal execution during momentum exhaustion."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibited unless position is in floating profit >= +2.0x ATR and total combined basket risk remains capped at $5.00 maximum.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Mandatory 5-minute ATR volatility expansion check (>1.5x baseline) combined with hard pre-execution Stop-Loss set precisely at <= $5.00 risk threshold per 0.01 lot.",
-        "profit_harvest_threshold": "Lock in +50% position value at +$6.00 floating profit and enable aggressive trailing sentinel lock once position hits +$12.00 to capture $15-$30 runs."
-      },
-      "synthesis_directive": "Enforce mandatory broker-side hard stop-losses <= $5.00 per 0.01 lot on all XAUUSD orders prior to transmission and immediately disable dynamic exits for drawdown management."
-    },
-    {
       "evolution_timestamp": "2026-12-02T02:52:50.283380+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Delayed exit execution by SENTINEL_PEAK_HARVEST allowing floating drawdowns to expand to -$11.18 (ticket 1715071690) far beyond hard risk limits.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate trailing profit capture or scale-out triggers the moment open trade equity reaches +$12.00 to prevent floating gains from eroding back to micro-cents."
       },
       "synthesis_directive": "Enforce strict $5.00 maximum stop-loss boundaries on all XAUUSD positions and require asymmetric profit targets of +$15.00 minimum before full harvest."
+    },
+    {
+      "evolution_timestamp": "2026-12-02T08:20:19.213947+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Stop-losses were positioned outside optimal short-term volatility bands during high-frequency XAUUSD structural pivots, resulting in severe -$11.18 and -$6.49 drawdowns while green trades were clipped prematurely for fractional gains (+0.30 to +2.84).",
+        "risk_asymmetry_flaw": "Inverted risk-to-reward profile where outsized losses (-$17.67 total loss sum across 2 trades) completely swallowed the micro-gains of multiple winning trades (+ $23.92 total win sum across 7 trades).",
+        "market_regime_mismatch": "Entering high-velocity momentum extensions in Gold without filtering out toxic micro-wicks and early-session liquidity sweeps."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against adding to positions when open floating profit is negative; scale-ins only permitted after initial position locks 1.5R in floating profit.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Multi-timeframe structural volume-weighted order block confirmation combined with zero-spread spread-spike filters.",
+        "profit_harvest_threshold": "Aggressive trailing activation once profit hits $15.00, securing asymmetric payouts up to $30.00 while hard-capping maximum single-trade losses at $5.00."
+      },
+      "synthesis_directive": "Enforce strict risk asymmetry by capping every trade stop-loss at exactly $5.00 maximum while forcing all profitable runs to target $15.00-$30.00."
     }
   ]
 }
