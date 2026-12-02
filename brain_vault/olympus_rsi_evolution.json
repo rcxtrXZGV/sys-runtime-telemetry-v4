@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-02T09:28:38.446410+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Stops were placed too wide during high-volatility XAUUSD liquidity sweeps, resulting in unhedged drawdowns exceeding -$11.",
-        "risk_asymmetry_flaw": "Losses (-$11.18 and -$6.49) severely violated the risk-reward mandate by vastly outstripping average wins (+0.30 to +2.84), caused by premature micro-harvesting on winners and lagging exits on losers.",
-        "market_regime_mismatch": "System entered during high-impact expansion wicks without verifying local order book imbalances, trapping positions against institutional liquidity grabs."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against adding volume into unconfirmed momentum reversals; scale-ins are forbidden unless base position is at +$10 floating profit.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Mandatory order-flow delta confirmation and 5-minute ATR volatility capping before any XAUUSD order execution.",
-        "profit_harvest_threshold": "Aggressively secure partial/full profits once position reaches +$15.00 to prevent evaporation of floating gains."
-      },
-      "synthesis_directive": "Enforce strict $5.00 hard stop-losses on all Gold trades and require asymmetric +$15+ profit harvesting to lock in structural alpha."
-    },
-    {
       "evolution_timestamp": "2026-12-02T09:30:11.506584+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Stops were placed too wide during high-volatility XAUUSD momentum extensions, allowing minor counter-trend wicks to inflict disproportionate drawdowns (-$11.18 and -$6.49) exceeding the optimal $4-$6 loss boundary.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate trailing profit locks at +$10.00 and execute full harmonic extraction if momentum stalls before reaching the +$25-$30 asymmetric target."
       },
       "synthesis_directive": "Hard-cap maximum absolute stop-loss per asset strictly at $5.00 while expanding profit targets dynamically to enforce a minimum 3:1 reward-to-risk ratio on every execution."
+    },
+    {
+      "evolution_timestamp": "2026-12-02T10:56:29.066763+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Excessive absolute dollar drawdowns on XAUUSD (-$11.18 and -$6.49) violating the strict $4-$6 loss limit, caused by holding through high-volatility liquidity sweeps without an early micro-trail.",
+        "risk_asymmetry_flaw": "Losses (-$17.67 total across 2 trades) heavily outweighed the average wins (+ $0.21 to +$2.84), indicating floating profits were allowed to reverse before harvesting, turning potential asymmetric winners into toxic drawdowns.",
+        "market_regime_mismatch": "Entries during NY and early European session overlaps faced high-frequency algorithmic wicks that triggered unhedged positions because stops were set past structural volatility boundaries rather than tighter time-decay thresholds."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition on adding to floating negative positions; pyramiding is exclusively permitted only after the initial position has locked in a trailing profit of at least +$4.00.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Zero entry authorized within 15 minutes of high-impact macroeconomic news releases and without confirmed order-book imbalance via multi-timeframe volume-weighted delta.",
+        "profit_harvest_threshold": "Instantly initiate aggressive partial or full harvest whenever floating profit crosses +$15.00, and engage immediate breakeven locks once +$6.00 is reached to eliminate giveback."
+      },
+      "synthesis_directive": "Enforce a strict hard cap of $5.00 maximum risk per trade and force immediate structural profit harvesting between $15.00 and $30.00 to guarantee permanent positive mathematical asymmetry."
     }
   ]
 }

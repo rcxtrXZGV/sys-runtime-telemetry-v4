@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition on averaging down or adding volume to declining positions; scale-in only permitted on verified momentum continuation after a +$10 unrealized threshold is secured.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require order-flow imbalance confirmation and a minimum 14-period ATR volatility compression check prior to execution on XAUUSD.",
-  "profit_harvest_threshold": "Initiate trailing profit locks at +$10.00 and execute full harmonic extraction if momentum stalls before reaching the +$25-$30 asymmetric target."
+  "pyramiding_rule": "Strict prohibition on adding to floating negative positions; pyramiding is exclusively permitted only after the initial position has locked in a trailing profit of at least +$4.00.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Zero entry authorized within 15 minutes of high-impact macroeconomic news releases and without confirmed order-book imbalance via multi-timeframe volume-weighted delta.",
+  "profit_harvest_threshold": "Instantly initiate aggressive partial or full harvest whenever floating profit crosses +$15.00, and engage immediate breakeven locks once +$6.00 is reached to eliminate giveback."
 }
