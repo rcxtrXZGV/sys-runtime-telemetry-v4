@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; only scale into winning positions after price clears a 2x ATR boundary with locked-in break-even stops.",
+  "pyramiding_rule": "Strict prohibition of averaging down or adding size into unconfirmed counter-trend impulses; scale-ins only permitted on verified structural breakouts with locked-in break-even underlying positions.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require multi-timeframe volume-weighted momentum confirmation and absolute spread checks before order routing.",
-  "profit_harvest_threshold": "Aggressively trigger trailing profit lock when unrealized gains cross $15.00 to eliminate evaporation of floating profit."
+  "new_mandatory_entry_filter": "Mandatory ATR-based volatility expansion confirmation and zero high-impact macroeconomic news release within +/- 15 minutes of execution.",
+  "profit_harvest_threshold": "Initiate dynamic partial profit scaling once floating profit surpasses +$10.00, allowing remaining exposure to run toward the +$15.00 to +$30.00 target window."
 }
