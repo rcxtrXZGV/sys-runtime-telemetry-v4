@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing XAUUSD positions; mandatory breakeven stop activation required prior to scaling into any winning node.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Multi-timeframe Order Flow Imbalance and ATR-normalized volatility bands must confirm directional momentum before order placement, locking out trades during choppy news-wick intervals.",
-  "profit_harvest_threshold": "Dynamic trailing stop activation at +$5.00 unrealized profit to force asymmetric upside distribution towards +$15.00 to +$30.00."
+  "pyramiding_rule": "Strictly prohibit adding to positions unless floating profit on the base tranche exceeds +$10.00 and price action confirms a 15-minute structural breakout.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require Order Flow Imbalance (OFI) > 0.65 and Zero-Lag MACD histogram confirmation on the 5-minute timeframe prior to trade execution.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stop-lock once floating profit reaches +$12.00 to guarantee a minimum +$5.00 capture."
 }
