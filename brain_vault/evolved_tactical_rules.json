@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding into unconfirmed spikes; add positions strictly only after a validated 15-minute structural pullback with positive delta.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory order block confirmation combined with a minimum 2.5:1 reward-to-risk ratio prior to execution.",
-  "profit_harvest_threshold": "Lock in 50% of the position at +$10.00 and trail the remainder dynamically to target +$25.00+ runs."
+  "pyramiding_rule": "Prohibit adding to positions unless the primary trade has achieved a minimum +$8.00 floating profit and structural volatility has compressed by at least 30%.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require a 3-bar volume-weighted average price (VWAP) confirmation and zero high-impact macroeconomic news releases within +/- 15 minutes of execution.",
+  "profit_harvest_threshold": "Instantly initiate trailing lock-in whenever open profit crosses +$10.00 to guarantee structural asymmetry towards the +$15-$30+ win target."
 }
