@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; pyramiding is limited to maximum 2 scales only when unrealized profit exceeds +$10 per existing lot.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require mandatory multi-timeframe volume-weighted MACD cross alignment and zero-spread confirmation prior to order execution.",
-  "profit_harvest_threshold": "Initiate trailing profit lock at +$12.00, executing aggressive scalar harvest if momentum stalls below 14-period RSI midline."
+  "pyramiding_rule": "Disable all pyramiding during high-velocity price discovery phases; add positions only when trend-following ATR expansion confirms continuation.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require volume delta and order book imbalance confirmation alongside RSI mean-reversion filters prior to order execution.",
+  "profit_harvest_threshold": "Trigger hard breakeven trailing locks at +$3.00 and execute tiered profit scaling at +$15.00 increments."
 }
