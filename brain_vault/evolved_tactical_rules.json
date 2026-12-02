@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; only scale into winning trades when unrealized profit exceeds +$5.00 and momentum velocity confirms continuation.",
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; new lots are authorized only after existing positions reach +$10.00 floating profit and stop is moved to breakeven.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require volumetric delta confirmation and 5-period EMA slope alignment before executing any breakout trade on XAUUSD.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stops once open profit crosses +$10.00 to prevent erosion into negative territory."
+  "new_mandatory_entry_filter": "Mandatory 5-EMA and 13-EMA alignment on the 1M chart combined with zero active high-impact red-folder news windows within +/- 15 minutes.",
+  "profit_harvest_threshold": "Instantly scale out or trigger trailing lock-in when floating profit hits +$15.00 to prevent erosion into negative territory."
 }
