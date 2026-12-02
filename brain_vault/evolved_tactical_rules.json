@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; pyramiding is limited to instances where open positions are at least +$10.00 in profit with trailing stops locked at breakeven.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a validated multi-timeframe liquidity sweep confirmation combined with order-book imbalance metrics before any XAUUSD order is authorized.",
-  "profit_harvest_threshold": "Aggressively trigger partial profit locks when positions reach +$15.00, with final termination trailing at +$30.00."
+  "pyramiding_rule": "Strictly prohibit adding to positions unless floating profit on the base trade exceeds +$10.00 and momentum indicators confirm directional acceleration.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require a 3-bar volume-weighted average price (VWAP) confirmation and spread check below $0.30 before order execution.",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit locking once the trade crosses +$15.00, allowing winners to extend up to +$30.00 while guaranteeing a minimum +$5.00 floor."
 }
