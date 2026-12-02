@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; require a minimum +$8.00 floating profit on the core position before scaling in with a tight 1:1 micro-trail.",
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; only scale into verified trend continuation with locked-in breakeven stops.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero order execution within +/- 15 minutes of Tier-1 macroeconomic data releases, and require structural order book imbalance confirmation.",
-  "profit_harvest_threshold": "Instantly initiate aggressive trailing lock when unrealized gains hit +$4.00 to guarantee net-positive capture and eliminate round-trip profit evaporation."
+  "new_mandatory_entry_filter": "Require a minimum 3-bar multi-timeframe volume confirmation and order-flow imbalance score before execution.",
+  "profit_harvest_threshold": "Aggressively scale out or tighten trailing stops at $15.00 floating profit to protect against evaporation."
 }
