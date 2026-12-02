@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-02T00:02:02.492241+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Execution during high-volatility XAUUSD trend expansions where stops were either placed inside noise wicks or trailing harvest logic failed to lock down major moves, resulting in catastrophic -$11.18 and -$6.49 drawdowns.",
-        "risk_asymmetry_flaw": "Losses exceeded desired boundaries ($11.18 vs max $5 target) because trailing mechanisms failed to adapt to sudden momentum spikes, turning floating profits into deep negative closes.",
-        "market_regime_mismatch": "Attempting tight scalping stops during aggressive trend extensions, causing unnecessary whipsaw hits followed by runaway losses when structural breakouts materialized."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against adding positions into high-velocity trend wicks; only pyramid on verified volume-weighted retracements with a mandatory hard stop capped at $4.50.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a 3-bar multi-timeframe volume confirmation and zero high-impact liquidity sweep signatures within the current 15-minute candle before order generation.",
-        "profit_harvest_threshold": "Aggressively secure 50% of floating profit at +$10.00 and lock remaining exposure to breakeven instantly to eliminate profit evaporation."
-      },
-      "synthesis_directive": "Enforce a hard maximum risk ceiling of $5.00 per trade on XAUUSD and execute immediate partial profit harvest once a +$10.00 threshold is breached."
-    },
-    {
       "evolution_timestamp": "2026-12-02T00:03:32.688413+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Execution during volatile London/NY crossover hours without accounting for high-frequency microstructure liquidity sweeps, causing stop-losses at $11.18 and $6.49 to breach strict $4-$6 limits.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Aggressively secure green runs by scaling out 50% of volume at +$10.00 and trailing the remaining position dynamically to capture +$15.00 to +$30.00."
       },
       "synthesis_directive": "Enforce a hard maximum risk ceiling of $5.00 per trade on XAUUSD and mandate algorithmic profit harvesting between $15.00 and $30.00 to eliminate oversized tail-risk losses."
+    },
+    {
+      "evolution_timestamp": "2026-12-02T01:24:52.191312+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Execution during volatile London/New York transition wicks where tight stop-losses were hunted within seconds of entry.",
+        "risk_asymmetry_flaw": "Losses on tickets 1715071690 (-$11.18) and 1715650189 (-$6.49) breached the strict $4-$6 dollar containment boundary due to lagging exit triggers on runaway momentum extensions.",
+        "market_regime_mismatch": "System attempted counter-trend scalps during high-velocity directional breakouts in XAUUSD without filtering out high-impact volatility clusters."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against adding positions into falling or rising momentum knives; pyramiding is locked unless confirmation occurs on a 3-bar higher timeframe structural low/high.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Zero order entry allowed unless the 14-period ATR is below its 50-period moving average and current price respects the primary 5-minute VWAP band.",
+        "profit_harvest_threshold": "Instantly secure partial or full profit when floating gains cross +$15.00 to prevent evaporation during retracements."
+      },
+      "synthesis_directive": "Enforce absolute hard stops at <=$5.00 loss and immediately harvest green runs between $15.00 and $30.00 without exception."
     }
   ]
 }
