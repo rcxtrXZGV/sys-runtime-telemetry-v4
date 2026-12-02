@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of adding positions into accelerating momentum unless floating profit on the primary tranche exceeds 2x the maximum allowed stop-loss.",
+  "pyramiding_rule": "Zero pyramiding into active momentum exhaustion wicks; scale-ins strictly forbidden unless volume confirmation exceeds 2.5x the 20-period moving average.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory order-flow imbalance confirmation and micro-structure volume delta alignment prior to execution; absolute ban on entries during raw high-impact news wicks.",
-  "profit_harvest_threshold": "Trigger hard trailing profit-lock limits immediately when unrealized PnL reaches +$10 to prevent the evaporation of floating gains into negative closes."
+  "new_mandatory_entry_filter": "Mandatory Order Flow Imbalance (OFI) confirmation and a 5-pip buffer beyond the localized liquidity sweep level prior to execution.",
+  "profit_harvest_threshold": "Instant trailing activation locking in +$15.00 minimum once floating profit touches +$18.00 to prevent evaporation."
 }
