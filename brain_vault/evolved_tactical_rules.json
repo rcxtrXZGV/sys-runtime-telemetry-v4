@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of adding volume to any position currently carrying negative floating equity; pyramiding authorized only after securing +1.5 ATR trailing profit buffer.",
+  "pyramiding_rule": "Strict prohibition of pyramiding into falling knives or momentum surges; scale-in only permitted upon confirmed multi-timeframe structural pullback completion.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require 15M ATR momentum alignment and institutional order block confirmation prior to order execution on XAUUSD.",
-  "profit_harvest_threshold": "Lock 50% position at +$10.00 profit, set hard breakeven, and let remaining volume run with a dynamic trailing distance of $3.00."
+  "new_mandatory_entry_filter": "Require Order Book Delta and ATR-normalized volatility bands to be stable for 3 consecutive 1-minute bars before entry to bypass liquidity wicks.",
+  "profit_harvest_threshold": "Initiate aggressive trailing lock at +$10.00 profit to ensure gains scale toward the $15-$30+ asymmetry target."
 }
