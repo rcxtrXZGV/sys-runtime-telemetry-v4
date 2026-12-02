@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-02T00:46:22.892969+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Execution during volatile London/NY crossover hours without accounting for rapid liquidity sweeps, resulting in wide slippage on 'SENTINEL_PEAK_HARVEST' triggers and tight stop-loss hits (-$11.18 and -$6.49).",
-        "risk_asymmetry_flaw": "Stop-losses and trailing exits on high-volatility XAUUSD swings occasionally bypassed intended $4-$6 risk caps due to execution latency during heavy price displacement.",
-        "market_regime_mismatch": "Entering mean-reversion and trend-following grids during high-impact momentum wicks where spread widening triggered premature structural exits."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of pyramiding into falling knives or momentum surges; scale-in only permitted upon confirmed multi-timeframe structural pullback completion.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require Order Book Delta and ATR-normalized volatility bands to be stable for 3 consecutive 1-minute bars before entry to bypass liquidity wicks.",
-        "profit_harvest_threshold": "Initiate aggressive trailing lock at +$10.00 profit to ensure gains scale toward the $15-$30+ asymmetry target."
-      },
-      "synthesis_directive": "Enforce strict absolute dollar risk caps of $5.00 max on XAUUSD while dynamically tightening trailing profit triggers to secure asymmetric upside runs between $15 and $30."
-    },
-    {
       "evolution_timestamp": "2026-12-02T00:48:01.181551+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Unchecked trend acceleration during late-session impulses led to catastrophic slippage on sentinel peak harvests (ticket 1715071690 at -$11.18 and 1715650189 at -$6.49), exceeding the intended risk ceiling.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Aggressively lock in scaling partials once floating profit hits +$5.00, trailing the remaining stake to guarantee a net positive outcome."
       },
       "synthesis_directive": "Enforce strict hard-capped stops at $5.00 maximum and decouple exit sensitivity from noise-induced Wicks to guarantee asymmetry where losses are strictly capped and winners run to $15-$30+."
+    },
+    {
+      "evolution_timestamp": "2026-12-02T02:08:48.255820+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Unchecked volatility expansion during aggressive peak harvesting triggered large negative drawdowns (-$11.18 and -$6.49) when positions were left open past optimal execution windows.",
+        "risk_asymmetry_flaw": "Stop-loss parameters failed to dynamically constrain tail-risk events on XAUUSD, letting individual losses outpace the target risk envelope of $4-$6.",
+        "market_regime_mismatch": "Entering during high-frequency micro-reversals without factoring in immediate spread and commission drag on 0.01 lot sizes, coupled with delayed exit triggers."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition on adding to losing positions; pyramiding only authorized when open positions demonstrate a minimum unrealized profit of +$5.00 with trailing stop locked at breakeven.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Zero entry execution permitted during high-impact session opens or without confirmation of multi-timeframe volume-weighted momentum alignment.",
+        "profit_harvest_threshold": "Instantly harvest partial or full profits when asymmetric targets hit +$15.00 to prevent evaporation into negative territory."
+      },
+      "synthesis_directive": "Enforce a hard maximum risk ceiling of $5.00 on all XAUUSD trades while forcing prompt profit harvests at +$15.00+ to guarantee structural positive asymmetry."
     }
   ]
 }
