@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "PROHIBITED_ON_DRAWDOWN: Never add to losing positions. Pyramiding is authorized only when core position holds +$8.00 or greater in unrealized profit.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Block orders if 14-period ATR exceeds 1.5x baseline or if high-impact news event is scheduled within 30 minutes.",
-  "profit_harvest_threshold": "Lock break-even plus $1.00 at +$5.00 floating gain; trigger aggressive 40% trailing exit once unrealized profit crosses +$12.00."
+  "pyramiding_rule": "Strictly prohibit adding to positions until the initial order has moved at least +$10 in unhedged profit and locked in a breakeven stop.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require confirmation from both order-book imbalance and short-term volatility contraction before order execution.",
+  "profit_harvest_threshold": "Initiate aggressive trailing or partial profit scaling as soon as open trade profit hits +$15.00 to guarantee asymmetric win capture."
 }
