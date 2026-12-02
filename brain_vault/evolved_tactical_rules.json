@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly prohibit adding to positions unless existing trade is at least +$10.00 in open profit with a trailing breakeven stop locked.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strict prohibition on adding to losing or flat positions; pyramiding only permitted after a trade has realized a minimum +$10 confirmed profit cushion.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require confirmed multi-timeframe ATR expansion and order-flow imbalance alignment prior to order execution to filter out choppy wick zones.",
-  "profit_harvest_threshold": "Scale out 50% at +$12.00, trail remainder dynamically to force runners to target the +$15 to +$30 zone."
+  "new_mandatory_entry_filter": "Zero entry authorized during periods where Average True Range (ATR 14) exceeds 3x the baseline moving average without confirmation of institutional volume exhaustion.",
+  "profit_harvest_threshold": "Initiate aggressive trailing harvest scaling the moment open profit hits +$15.00 to guarantee asymmetric $15-$30+ wins."
 }
