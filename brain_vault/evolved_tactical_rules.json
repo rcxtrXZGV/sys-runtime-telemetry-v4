@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; only permit scaling into winning momentum when floating profit exceeds +$10.00 with trailing activation.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero execution allowed within 15 minutes before and after Tier-1 high-impact macroeconomic data releases, requiring confirmed volume expansion candle closure.",
-  "profit_harvest_threshold": "Aggressively lock in scaling profits starting at +$15.00 with trailing stop preservation for runners targeting +$30.00."
+  "pyramiding_rule": "Strictly prohibit adding volume into negative floating positions or counter-trend wicks; scale-in only permitted on confirmed breakout velocity.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require multi-timeframe ATR volatility contraction confirmation and volume delta alignment prior to order dispatch.",
+  "profit_harvest_threshold": "Initiate automated trailing stops once unrealized profit crosses +$10.00 to guarantee asymmetric win capture between $15 and $30+."
 }
