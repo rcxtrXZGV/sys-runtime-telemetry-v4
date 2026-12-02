@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding volume to floating negative positions; only pyramid when unrealized profit on base position exceeds +$3.00.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require volumetric delta confirmation and 5-period ATR contraction before opening any new XAUUSD micro-lot order.",
-  "profit_harvest_threshold": "Instantly scale out 50% of position when floating profit hits +$10.00 and trail remaining volume with a 2-dollar locked floor."
+  "pyramiding_rule": "Strict prohibition of averaging down; subsequent orders only permitted on confirmed trend re-tests with positive unrealized equity cushion.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Multi-timeframe ATR volatility check and order-book liquidity vacuum avoidance prior to execution.",
+  "profit_harvest_threshold": "Lock in partials or full scale-out immediately upon reaching the +$15.00 threshold to prevent floating gains from evaporating."
 }
