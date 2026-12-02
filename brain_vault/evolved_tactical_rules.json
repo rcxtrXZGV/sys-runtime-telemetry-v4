@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding into unconfirmed breakouts; add positions only after a validated 15-minute structural retest.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require minimum 1.5 ATR buffer from session liquidity clusters and institutional high-volume nodes before market execution.",
-  "profit_harvest_threshold": "Instantly initiate trailing stop-locks the moment trade equity touches +$10.00 to guarantee asymmetric win-to-loss ratios."
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Zero pyramiding authorized unless the primary position has achieved a minimum floating profit of +$12.00 and trailing stop is locked at break-even.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require volumetric delta confirmation and 5-period EMA slope alignment before executing any breakout or reversal entry on XAUUSD.",
+  "profit_harvest_threshold": "Scale out 50% of position at +$10.00 profit and trail remaining half with a 2-dollar volatility step to capture $15-$30+ tail runs."
 }
