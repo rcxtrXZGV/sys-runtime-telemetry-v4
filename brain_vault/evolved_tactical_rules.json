@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding positions into falling or rising momentum wicks; require a confirmed 5-period VWAP reclaim before any scale-in.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero-order authorization during 1-minute ATR spikes exceeding 2.5x the 20-period moving average.",
-  "profit_harvest_threshold": "Trigger trailing stop lock-in immediately upon reaching +$8.00 floating profit to guarantee retention of the $15-$30 target band."
+  "pyramiding_rule": "Strictly prohibit adding to positions during active momentum expansion phases; pyramiding is limited to re-tests of verified volume profile nodes with hard stops at breakeven.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Zero execution allowed during top-tier macro news windows; order entry requires confluence of order book imbalance and a 3-bar structural rejection wick on the M5 timeframe.",
+  "profit_harvest_threshold": "Initiate trailing profit locks at +$10.00 and execute mandatory scale-out if velocity drops by 50% approaching the +$15.00-$30.00 objective."
 }
