@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition on adding to positions during high-velocity momentum expansions; only scale in after a confirmed micro-pullback.",
+  "pyramiding_rule": "Prohibit scale-in additions unless existing position achieves +$10 unrealized profit and 14-period ATR contracts by 15%.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Block all entries if the 14-period ATR exceeds 1.5x the hourly mean, ensuring no trades are taken during chaotic news wicks.",
-  "profit_harvest_threshold": "Trigger partial profit harvest at +$10.00 and enforce hard trailing stop-loss locking once profit exceeds +$15.00."
+  "new_mandatory_entry_filter": "Require Volume Delta confirmation and 5-minute EMA slope alignment prior to order dispatch.",
+  "profit_harvest_threshold": "Trigger trailing lock at +$12.00 profit to secure minimum $15-$30 target asymmetric payoff."
 }
