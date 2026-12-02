@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of averaging down or pyramiding into high-velocity XAUUSD momentum wicks; only scale in after a verified 15-minute structural retest.",
+  "pyramiding_rule": "Strict prohibition against pyramiding into declining XAUUSD impulses; additions are restricted exclusively to confirmed momentum breakouts with a trailing breakeven lock.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandatory structural rejection confirmation on lower timeframe order blocks combined with an active low-volatility ATR filter before order execution.",
-  "profit_harvest_threshold": "Aggressively secure partial profits at +$3.00 and lock trailing stops to breakeven instantly to prevent floating profits from evaporating."
+  "new_mandatory_entry_filter": "Mandatory structural volume and order-book imbalance confirmation prior to order execution to filter out fakeout wicks.",
+  "profit_harvest_threshold": "Aggressively scale out and secure profits when trades cross +$10.00 to prevent floating gains from eroding."
 }
