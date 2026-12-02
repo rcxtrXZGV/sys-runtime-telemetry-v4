@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Absolute prohibition against pyramiding into moving averages during high ATR regimes; scale-in entries are strictly banned when volatility exceeds 1.5x the 20-period median.",
+  "pyramiding_rule": "Strictly prohibit adding positions into falling or rising momentum wicks; require a confirmed 5-period VWAP reclaim before any scale-in.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a 3-bar structural volume confirmation and an order-flow imbalance score > 0.65 before ticket authorization.",
-  "profit_harvest_threshold": "Initiate trailing stop activation at +$6.00 unrealized profit, locking in minimum +$3.00, while allowing asymmetric runners to expand toward the $15-$30+ target zone."
+  "new_mandatory_entry_filter": "Zero-order authorization during 1-minute ATR spikes exceeding 2.5x the 20-period moving average.",
+  "profit_harvest_threshold": "Trigger trailing stop lock-in immediately upon reaching +$8.00 floating profit to guarantee retention of the $15-$30 target band."
 }
