@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions during high-velocity retracements; only pyramid when unrealized profit on the base trade exceeds +$10.00.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Multi-timeframe ATR volatility expansion check combined with order book imbalance confirmation prior to execution.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in once open profit surpasses +$12.00, ensuring runners scale smoothly toward the $15-$30+ zone."
+  "pyramiding_rule": "Strict prohibition against adding positions during high-velocity retracement wicks; require 15-minute structural confirmation.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Zero execution permitted within 15 minutes of tier-1 macroeconomic releases and without a verified ATR-based liquidity sweep.",
+  "profit_harvest_threshold": "Instantly initiate trailing lock when profit crosses +$3.00 to guarantee net wins hit the $15-$30 target profile."
 }
