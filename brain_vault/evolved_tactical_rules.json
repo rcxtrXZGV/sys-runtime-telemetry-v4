@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding volume into expanding directional momentum unless existing positions are at least +$15.00 in unrealized profit and trailing stops are locked at breakeven.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Volume-weighted order flow confirmation combined with 1-minute ATR volatility expansion caps to prevent entering directly into high-impact liquidity sweeps.",
-  "profit_harvest_threshold": "Scale out 50% of volume at +$15.00 and trail the remaining position to secure a guaranteed asymmetric payout between $15.00 and $30.00."
+  "pyramiding_rule": "Strict prohibition of averaging down or adding to positions during active directional wicks; scaling allowed only after a confirmed 15-pip structural breakout.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Mandatory multi-timeframe ATR volatility check combined with order-book imbalance confirmation prior to execution to filter out high-impact news wicks.",
+  "profit_harvest_threshold": "Dynamic trailing stop activation at +$5.00 profit to lock in baseline gains, letting asymmetric runners scale up to the +$15-$30 target range."
 }
