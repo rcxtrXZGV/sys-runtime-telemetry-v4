@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-02T01:55:39.976865+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Premature harvest termination triggering negative closures (-$11.18 and -$6.49) on volatile XAUUSD retracements while micro-stops failed to protect against high-impact momentum wicks.",
-        "risk_asymmetry_flaw": "Loss magnitude (-$11.18) heavily breached the $4-$6 target ceiling due to trailing stop lag during sharp structural reversals, while average winners failed to maximize tail potential.",
-        "market_regime_mismatch": "Entering high-velocity breakout zones without accounting for intraday liquidity vacuum wicks, causing premature stop-outs and erratic slippage on XAUUSD."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of adding units to positions showing adverse momentum; pyramiding is exclusively authorized only after a confirmed 2R local structural break with a moved-to-breakeven floor.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Zero-order authorization during 5-minute volume spikes exceeding 3x ATR unless price action establishes a confirmed micro-fair value gap retest.",
-        "profit_harvest_threshold": "Immediate partial scale-out at +$10 with trailing stop locking minimum +$3 on remaining volume to eliminate floating profit evaporation."
-      },
-      "synthesis_directive": "Enforce a strict maximum loss cap of $5.00 per trade on XAUUSD and mandate immediate partial profit locks whenever open gains exceed $10.00 to eliminate unhedged drawdown drift."
-    },
-    {
       "evolution_timestamp": "2026-12-02T01:57:35.386860+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Execution during volatile London/NY crossover windows triggered premature stops (-$11.18 and -$6.49) due to insufficient wick-buffer padding, while tight micro-scalps capped potential expansion.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Scale out 50% of position at +$10.00 and trail the remaining half aggressively to capture asymmetric runs up to +$30.00."
       },
       "synthesis_directive": "Strictly enforce a maximum hard stop-loss of $5.00 on all XAUUSD orders while letting winning trades run past +$15.00 via dynamic trailing stops."
+    },
+    {
+      "evolution_timestamp": "2026-12-02T03:31:13.285906+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Over-reliance on SENTINEL_PEAK_HARVEST dynamic exits during extreme volatility wicks, causing delayed stop execution on ticket 1715071690 resulting in an uncapped -$11.18 loss (111.8 pips on 0.01 lot).",
+        "risk_asymmetry_flaw": "Prematurely taking micro-profits (+$0.30, +$1.51, +$2.83) while allowing floating drawdown on losing positions to breach the standard $4.00-$6.00 cap due to missing hard stop-loss orders on order placement.",
+        "market_regime_mismatch": "Entering long/short positions during high-velocity momentum shifts across XAUUSD price levels 3664.46 down to 3616.27 without multi-timeframe ATR volatility expansion filters."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of adding positions to any trade in drawdown; pyramiding permitted only when position profit exceeds +1.5x ATR and existing stops are locked in positive profit.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require 15M ATR(14) contraction and minimum 1:2.5 Risk-to-Reward clearance before order authorization; mandate hard broker-side SL strictly <= $5.00 ($50 pips on 0.01 lot).",
+        "profit_harvest_threshold": "Lock trailing stop to +$3.00 immediately once floating profit reaches +$6.00, enabling dynamic trailing towards $15.00-$30.00 profit targets."
+      },
+      "synthesis_directive": "Enforce mandatory hard broker-side Stop-Loss of max $5.00 at order transmission to eliminate dynamic exit latency and protect profit asymmetry."
     }
   ]
 }

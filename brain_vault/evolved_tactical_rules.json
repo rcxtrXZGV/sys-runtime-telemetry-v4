@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit adding to positions unless the initial trade is in-the-money by at least +$8.00 and trailing stops cover break-even.",
+  "pyramiding_rule": "Strict prohibition of adding positions to any trade in drawdown; pyramiding permitted only when position profit exceeds +1.5x ATR and existing stops are locked in positive profit.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a confirmed volume-weighted average price (VWAP) cross and 14-period ATR volatility expansion filter before order execution.",
-  "profit_harvest_threshold": "Scale out 50% of position at +$10.00 and trail the remaining half aggressively to capture asymmetric runs up to +$30.00."
+  "new_mandatory_entry_filter": "Require 15M ATR(14) contraction and minimum 1:2.5 Risk-to-Reward clearance before order authorization; mandate hard broker-side SL strictly <= $5.00 ($50 pips on 0.01 lot).",
+  "profit_harvest_threshold": "Lock trailing stop to +$3.00 immediately once floating profit reaches +$6.00, enabling dynamic trailing towards $15.00-$30.00 profit targets."
 }
