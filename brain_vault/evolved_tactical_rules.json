@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions during active volatility expansion wicks; allow scaling only after structural retest confirmation.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require Volume-Weighted Average Price (VWAP) band alignment and zero high-impact macroeconomic calendar release windows within +/- 15 minutes.",
-  "profit_harvest_threshold": "Trigger trailing profit locks immediately upon reaching +$8.00 floating profit to ensure gains run toward the $15-$30+ asymmetry target."
+  "pyramiding_rule": "Strict prohibition of averaging down or adding volume into an active drawdown; pyraimiding only permitted after the first position achieves +$10 in floating profit.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Zero execution allowed during high-impact news wicks or within 15 minutes of Tier-1 macro data releases, verified via ATR expansion filters.",
+  "profit_harvest_threshold": "Scale out 50% of volume at +$10.00 and trail remaining position aggressively to capture +$15 to +$30 runs."
 }
