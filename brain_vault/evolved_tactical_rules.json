@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit adding to positions unless the primary trade has achieved a minimum unrealized profit of +$10.00 and stop-loss is locked at breakeven.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require volumetric delta confirmation and 5-period EMA slope alignment prior to order execution to avoid counter-trend entry wicks.",
-  "profit_harvest_threshold": "Initiate aggressive scale-out profit harvesting at +$15.00 with trailing stop activation to capture run extensions up to +$30.00."
+  "pyramiding_rule": "Prohibit adding to positions unless unrealized profit on the base tranche exceeds +$10.00 and volatility contraction is verified.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require a validated 3-bar consolidation breakout with a volume profile delta > 1.5 standard deviations above the 20-period mean prior to execution.",
+  "profit_harvest_threshold": "Initiate trailing stop activation at +$8.00 floating profit to lock in green runs while scaling out incrementally up to +$25.00."
 }
