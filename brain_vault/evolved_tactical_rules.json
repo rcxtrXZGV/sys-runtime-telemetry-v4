@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition on adding positions within 500ms of a previous fill or during sub-minute volatility compression wicks.",
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Strictly prohibit adding positions within 500ms of a previous fill; require a confirmed 1.5 ATR breakout on the 1-second timeframe before scaling.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a minimum 3-candle momentum confirmation and volume delta confirmation on the 1-minute chart prior to order dispatch.",
-  "profit_harvest_threshold": "Initiate trailing profit capture dynamically at +$12.00 to ensure distribution tail hits the $15-$30+ bracket."
+  "new_mandatory_entry_filter": "Volume-weighted order book imbalance must exceed 65% in the direction of the trade with zero high-impact macroeconomic news releases in a +/- 5 minute window.",
+  "profit_harvest_threshold": "Instantly initiate trailing lock-steps once floating profit crosses +$2.50 to guarantee asymmetry."
 }
