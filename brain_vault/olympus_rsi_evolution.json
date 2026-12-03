@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-02T14:40:49.292207+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Ticket 1715650189 suffered a -$6.49 loss because the trailing stop-loss mechanism was configured too wide relative to localized volatility, allowing an aggressive retracement to breach the $5.00 strict risk ceiling before the SENTINEL_PEAK_HARVEST could lock in floating gains.",
-        "risk_asymmetry_flaw": "The largest loss (-$6.49) exceeded the optimal win parameters (+$2.84), failing the target risk-to-reward ratio profile due to delayed execution on profit triggers during fast-moving XAUUSD impulses.",
-        "market_regime_mismatch": "High-velocity momentum bursts in XAUUSD triggered premature entries during liquidity sweeps, causing the system to absorb pullbacks that exceeded normal tight protective boundaries."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition on adding to losing positions; pyramiding is limited to strictly profitable tranches with trailing stops locked at breakeven plus commission.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Mandatory order block confirmation combined with volume delta exhaustion check prior to firing execution commands on XAUUSD.",
-        "profit_harvest_threshold": "Initiate aggressive trailing harvest scaling whenever floating profit hits +$3.50 to guarantee minimum +$1.50 net wins."
-      },
-      "synthesis_directive": "Enforce a hard max-loss cap of $5.00 on all XAUUSD trades and accelerate profit harvesting triggers to ensure win values consistently outweigh loss sizes."
-    },
-    {
       "evolution_timestamp": "2026-12-02T14:42:27.296211+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Stops on XAUUSD were triggered during high-volatility liquidity sweeps because the trailing stop mechanism lagged behind rapid retracements, turning floating wins into realized losses of -$6.49 and -$2.47.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Disable rigid micro-take-profits under $5; enforce a trailing profit lock mechanism that activates only after hitting a minimum +$15 gain, letting winners run to the $15-$30 target matrix."
       },
       "synthesis_directive": "Enforce strict asymmetry by locking out early micro-exits, capping maximum stop-loss risk at $5.00, and requiring a minimum +$15.00 trailing profit activation threshold before harvesting XAUUSD trades."
+    },
+    {
+      "evolution_timestamp": "2026-12-03T16:46:26.686745+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Premature peak-harvest triggers combined with fixed tight stop-losses clipping micro-reversals during high-volatility XAUUSD momentum pushes.",
+        "risk_asymmetry_flaw": "Several losses (-$3.77, -$2.47) exceeded typical wins (+$0.60 to +$1.63) due to chasing scalps into dense noise zones without adequate volatility-adjusted spacing.",
+        "market_regime_mismatch": "Entering during aggressive US session gold breakouts without accounting for liquidity sweep wicks that trigger structural stop-outs before trend resumption."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Prohibit adding to positions within 1.5 ATR of a recent high-impact volatility wick; scale-in only on confirmed structural pullbacks.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require institutional order-flow imbalance confirmation (bid/ask volume delta > 2.5x) and 1-minute RSI mean-reversion filter before order execution.",
+        "profit_harvest_threshold": "Initiate trailing profit locks at +$3.50 floating gain, forcing minimum capture of +$2.50 to guarantee asymmetric reward-to-risk ratios."
+      },
+      "synthesis_directive": "Strictly cap maximum risk per trade at $5.00 while expanding profit targets to lock out small noise wicks and mandate volume-delta confirmation on all XAUUSD entries."
     }
   ]
 }
