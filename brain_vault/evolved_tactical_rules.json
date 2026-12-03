@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding positions within 500ms of a previous entry; require a minimum 3-pip verified trend displacement before scaling in.",
+  "pyramiding_rule": "Strict prohibition against adding correlated sub-tickets within a 5-second window; scale-ins require a confirmed 15-pip trend continuation structure.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandatory order-flow imbalance confirmation and spread filter (< 25 points on XAUUSD) prior to execution authorization.",
-  "profit_harvest_threshold": "Scale out 50% of position at +$5.00 unrealized profit and trail remaining half with a tight volatility band to capture +$15.00+ expansion runs."
+  "new_mandatory_entry_filter": "Mandatory structural volatility filter requiring ATR(14) > threshold and no active high-impact spread widening before order placement.",
+  "profit_harvest_threshold": "Aggressively lock in gains as soon as a trade reaches +$15.00 to +$30.00 while employing trailing stops to eliminate premature sub-$2 exits."
 }
