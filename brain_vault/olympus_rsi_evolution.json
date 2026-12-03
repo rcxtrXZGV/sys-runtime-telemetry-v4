@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-02T13:56:52.971917+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Uncapped stop-loss width on high-volatility XAUUSD surges breaching -$6.49 before automated reversal containment kicked in.",
-        "risk_asymmetry_flaw": "Loss magnitude (-$6.49) severely violated the asymmetric risk-reward profile, overpowering multiple micro-wins (+[0.21, 0.54, 2.24]).",
-        "market_regime_mismatch": "Entering into mid-session momentum expansion wicks without verifying localized structural exhaustion parameters."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of averaging down; subsequent orders only permitted on confirmed trend re-tests with positive unrealized equity cushion.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Multi-timeframe ATR volatility check and order-book liquidity vacuum avoidance prior to execution.",
-        "profit_harvest_threshold": "Lock in partials or full scale-out immediately upon reaching the +$15.00 threshold to prevent floating gains from evaporating."
-      },
-      "synthesis_directive": "Hard-cap individual stop-losses strictly at $5.00 and force aggressive profit harvesting at $15.00+ to guarantee structural risk-reward asymmetry."
-    },
-    {
       "evolution_timestamp": "2026-12-02T14:00:13.909203+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Execution entry timed directly into macro liquidity sweeps and aggressive high-impact wick extensions on XAUUSD, causing premature stop-out (-$6.49 and -$2.47).",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Disable rigid micro-take-profits; implement a trailing volatility envelope that forces winners to run until structural exhaustion, targeting a minimum $15-$30 payout."
       },
       "synthesis_directive": "Enforce absolute structural distance filters away from round numbers and ban early peak harvesting to force winners to stretch to the $15-$30 asymmetric return threshold."
+    },
+    {
+      "evolution_timestamp": "2026-12-03T16:16:22.283833+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Premature exit of winners via fixed tight take-profits while letting losers bleed through erratic trailing stop sweeps and false momentum breakouts during US trading hours.",
+        "risk_asymmetry_flaw": "Losses like -$3.77 and -$2.47 vastly exceeded individual win averages (~+$1.20) because trailing profit-harvest mechanisms triggered on retracements rather than letting high-conviction gold trends extend to the target $15-$30+ zone.",
+        "market_regime_mismatch": "The system attempted mean-reversion and scalping around active New York session high-impact liquidity sweeps, getting caught in wide volatility wicks that bypassed tight technical stops."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Prohibit adding to positions within 15 minutes of session open or during high-frequency volatility expansions; require verified structural pullback support before scaling in.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require multi-timeframe ATR-based volatility confirmation and zero high-impact macroeconomic news releases within a +/- 30 minute window prior to execution.",
+        "profit_harvest_threshold": "Lock in partials at +$5.00 and initiate an asymmetric trailing stop targeting extended runs up to +$25.00 instead of closing flat at micro-targets."
+      },
+      "synthesis_directive": "Strictly cap individual losses under $5.00 while widening profit horizons via dynamic scaling to eliminate sub-optimal micro-exits and enforce absolute risk asymmetry."
     }
   ]
 }

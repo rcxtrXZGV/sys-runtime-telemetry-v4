@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition on adding to positions unless the primary trade has locked in at least 2.5R of floating profit and volatility contraction is confirmed on the 1-minute ATR.",
+  "pyramiding_rule": "Prohibit adding to positions within 15 minutes of session open or during high-frequency volatility expansions; require verified structural pullback support before scaling in.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero order execution allowed within 1.5 dollars of any major psychological round number (e.g., XXX5.00 or XXX0.00) unless order flow imbalance confirms a structural breakout via delta volume.",
-  "profit_harvest_threshold": "Disable rigid micro-take-profits; implement a trailing volatility envelope that forces winners to run until structural exhaustion, targeting a minimum $15-$30 payout."
+  "new_mandatory_entry_filter": "Require multi-timeframe ATR-based volatility confirmation and zero high-impact macroeconomic news releases within a +/- 30 minute window prior to execution.",
+  "profit_harvest_threshold": "Lock in partials at +$5.00 and initiate an asymmetric trailing stop targeting extended runs up to +$25.00 instead of closing flat at micro-targets."
 }
