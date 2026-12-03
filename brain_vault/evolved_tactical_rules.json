@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding positions within 100 milliseconds of a prior fill or during high-velocity price expansion wicks.",
+  "pyramiding_rule": "Strict prohibition on opening multiple micro-lots in the same direction within a 10-second window to prevent cascading slippage and cluster failures.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a validated multi-timeframe volume delta confirmation and a minimum 3-pip spread cushion before order dispatch.",
-  "profit_harvest_threshold": "Instantly execute trailing partial harvests when floating profits exceed +$3.50 to guarantee asymmetry."
+  "new_mandatory_entry_filter": "Require a minimum multi-timeframe ATR confirmation and a 5-pips distance buffer from existing open positions before any new order execution is authorized.",
+  "profit_harvest_threshold": "Instantly lock in trailing profits as soon as a trade reaches +$3.00 to ensure positive expected value before micro-reversals occur."
 }
