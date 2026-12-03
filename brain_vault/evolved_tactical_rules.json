@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against scaling into consecutive ticks within 1-second windows; minimum 15-second structural confirmation required between tranches.",
+  "pyramiding_rule": "Strict prohibition of simultaneous micro-ticket stacking within identical 1-second price bands; minimum 3.5 pip structural distance required between consecutive scale-ins.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero order execution unless order-book imbalance exceeds 65% and spread is under 2.5 pips on XAUUSD.",
-  "profit_harvest_threshold": "Dynamic trailing locks trigger immediately at +$5.00 floating profit, allowing runners to stretch to the $15.00-$30.00 objective range."
+  "new_mandatory_entry_filter": "Zero order dispatch allowed if ATR(14) on M1 expands by >250% over the 20-period moving average without confirmed order book imbalance.",
+  "profit_harvest_threshold": "Instant partial scale-out once floating profit hits +$3.00, with remaining trailing stop locked to breakeven + spread to force asymmetric $15-$30 target horizons."
 }
