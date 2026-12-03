@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-03T17:03:56.213976+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Premature peak harvesting ('SENTINEL_PEAK_HARVEST') exiting trades before asymmetry targets are met, combined with tight stop-losses clipping micro-pullbacks during high-velocity XAUUSD liquidity sweeps.",
-        "risk_asymmetry_flaw": "Losses reaching up to -$3.77 while concurrent wins capped out prematurely near +$1.63, inverting the required $15-$30+ risk-reward profile.",
-        "market_regime_mismatch": "Aggressive counter-trend entries and trailing stops reacting to erratic volatility wicks between 15:23 and 18:20 UTC without filtering for structural trend continuation."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against adding size to losing legs; scaling in is restricted exclusively to validated breakout momentum with a minimum 2R unconstrained profit cushion.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Multi-timeframe volume-weighted momentum alignment coupled with an absolute ban on taking entries within 15 minutes of high-impact macroeconomic data release wicks.",
-        "profit_harvest_threshold": "Disable early tactical exits below $15.00 unless the volatility regime shifts; enforce trailing stop-locks that allow winning legs to scale toward $30.00."
-      },
-      "synthesis_directive": "Enforce strict asymmetry by locking stop losses under $5.00 and letting winning trades run unhindered past $15.00 before executing any profit harvest."
-    },
-    {
       "evolution_timestamp": "2026-12-03T17:07:48.320743+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Premature peak harvesting ('SENTINEL_PEAK_HARVEST') triggered exit algorithms on micro-fluctuations before structural moves completed, while fixed stop-losses on volatile XAUUSD wicks caught tighter limits than intended during US market open volatility.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Disable rigid peak-harvest exits under $10 profit; implement a trailing activation trigger at +$12.00 to let winning positions run freely toward the $15-$30 asymmetric payout target."
       },
       "synthesis_directive": "Enforce strict risk symmetry by locking maximum stop losses at $4.50 while banning premature profit harvests below $12.00 to force every winning XAUUSD trade into a true $15-$30 asymmetric runner."
+    },
+    {
+      "evolution_timestamp": "2026-12-03T19:22:04.131904+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Premature peak harvest triggers on minor retracements and tight stop-loss clipping during high-volatility XAUUSD momentum extensions.",
+        "risk_asymmetry_flaw": "Several losses (-$3.77, -$2.47) approached or exceeded the average win scale due to aggressive counter-trend execution without sufficient ATR buffer.",
+        "market_regime_mismatch": "Entering during aggressive US session liquidity shifts where tick-level whipsaws triggered stops before macro directional expansion could manifest."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Prohibit averaging down or pyramiding into high-impact news wicks; only add volume on confirmed structural retests with a minimum 1.5 ATR buffer.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require multi-timeframe order book imbalance confirmation and 14-period RSI divergence clearance prior to trade authorization.",
+        "profit_harvest_threshold": "Secure 50% of position value upon reaching +$10.00 floating profit, trailing the remaining allocation with a strict dynamic ATR step-lock."
+      },
+      "synthesis_directive": "Enforce strict volatility-adjusted stop-loss minimums on XAUUSD and lock in partial gains aggressively once threshold targets are cleared to prevent profit evaporation."
     }
   ]
 }

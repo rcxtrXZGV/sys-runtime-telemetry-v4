@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding position volume into localized counter-trend wicks; pyramiding is exclusively authorized only upon a confirmed 15-minute structural breakout with volatility expansion filters active.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero entry authorization unless the 5-period ATR expansion ratio exceeds 1.2 and the order direction aligns with the dominant 1-hour EMA slope, completely filtering out choppy chop-zone executions.",
-  "profit_harvest_threshold": "Disable rigid peak-harvest exits under $10 profit; implement a trailing activation trigger at +$12.00 to let winning positions run freely toward the $15-$30 asymmetric payout target."
+  "pyramiding_rule": "Prohibit averaging down or pyramiding into high-impact news wicks; only add volume on confirmed structural retests with a minimum 1.5 ATR buffer.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require multi-timeframe order book imbalance confirmation and 14-period RSI divergence clearance prior to trade authorization.",
+  "profit_harvest_threshold": "Secure 50% of position value upon reaching +$10.00 floating profit, trailing the remaining allocation with a strict dynamic ATR step-lock."
 }
