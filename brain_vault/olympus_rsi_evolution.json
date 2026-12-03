@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-03T17:54:47.693289+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Multiple premature entries and exits during high-volatility XAUUSD momentum shifts, compounded by aggressive 'SENTINEL_PEAK_HARVEST' triggers closing positions too early while letting negative slippage and tight stop-outs extend losses.",
-        "risk_asymmetry_flaw": "The average loss magnitude (~$1.89) approached uncomfortably close to the average win magnitude due to slippage on tight stops and premature profit capture clipping the right tail of the return distribution.",
-        "market_regime_mismatch": "Operating a mean-reversion or tight-scalping mechanism inside aggressive trending gold liquidity spikes, resulting in whipsaw stop losses and fractional profit harvesting."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against adding volume into expanding volatility wicks or failing momentum nodes; scale-ins only permitted after a confirmed 15-minute structural breakout retest.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require Volume-Weighted Average Price (VWAP) alignment and an ATR-based expansion filter before order execution to avoid trading inside low-liquidity noise bands.",
-        "profit_harvest_threshold": "Shift from fixed micro-targets to trailing ATR profit locks, forcing winners to run past $15-$30 targets by moving breakeven stops dynamically."
-      },
-      "synthesis_directive": "Enforce strict macro-filter gates on XAUUSD to cap absolute risk strictly under $5.00 while expanding profit targets via trailing dynamic stops to capture asymmetric $15-$30 runs."
-    },
-    {
       "evolution_timestamp": "2026-12-03T17:56:42.065699+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Premature peak harvesting and tight stop-loss placement during high-volatility XAUUSD momentum bursts caused trades to cut out right before reaching maximum asymmetry targets.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Scale out 50% of position at +$10.00, trailing the remainder via a dynamic ATR stop until reaching the +$15-$30+ target zone."
       },
       "synthesis_directive": "Enforce strict volatility-adjusted widening of stops combined with tiered profit scaling to guarantee asymmetric $15-$30+ wins while capping losses at $5."
+    },
+    {
+      "evolution_timestamp": "2026-12-03T20:08:58.585084+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Premature peak harvesting ('SENTINEL_PEAK_HARVEST') triggered during volatile intraday expansions on XAUUSD, cutting off winners prematurely while allowing noise-based retracements to clip stop-losses.",
+        "risk_asymmetry_flaw": "Losses reached up to -$3.77 while typical wins hovered around +$1.43 to +$4.62, violating the required asymmetric target of $15-$30+ per winning trajectory.",
+        "market_regime_mismatch": "High-velocity momentum wicks during London/New York session overlaps caused the algorithm to chase micro-breakouts, resulting in tight stop-loss hunts at round-number psychological barriers (e.g., 3645.00, 3655.00)."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Prohibit all secondary additions to positions during high-impact expansion wicks; scale-in only permitted after structural retest confirmation on the 15-minute timeframe.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require a minimum 3-bar consolidation breakout confirmation with an ATR expansion factor > 1.4 before placing orders, avoiding round-number liquidity pools.",
+        "profit_harvest_threshold": "Disable aggressive trailing lockouts below +$15.00; allow runners to achieve the $15-$30+ asymmetric profit bracket using a wide parabolic SAR trail."
+      },
+      "synthesis_directive": "Enforce a rigid $5.00 hard stop-loss ceiling and forbid peak harvesting triggers until floating profit crosses the mandatory +$15.00 threshold."
     }
   ]
 }

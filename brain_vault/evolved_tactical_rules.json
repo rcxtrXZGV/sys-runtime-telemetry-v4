@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions within 0.10% of prior swing highs/lows to eliminate scaling into exhaustion wicks.",
+  "pyramiding_rule": "Prohibit all secondary additions to positions during high-impact expansion wicks; scale-in only permitted after structural retest confirmation on the 15-minute timeframe.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a 3-bar structural volume confirmation and an ATR expansion filter before any execution is authorized.",
-  "profit_harvest_threshold": "Scale out 50% of position at +$10.00, trailing the remainder via a dynamic ATR stop until reaching the +$15-$30+ target zone."
+  "new_mandatory_entry_filter": "Require a minimum 3-bar consolidation breakout confirmation with an ATR expansion factor > 1.4 before placing orders, avoiding round-number liquidity pools.",
+  "profit_harvest_threshold": "Disable aggressive trailing lockouts below +$15.00; allow runners to achieve the $15-$30+ asymmetric profit bracket using a wide parabolic SAR trail."
 }
