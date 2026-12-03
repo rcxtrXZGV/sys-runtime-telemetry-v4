@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Zero pyramiding into negative floating PnL; secondary unit scaling authorized only when primary position floating profit exceeds +1.5x ATR ($5.00+).",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strictly prohibit scaling into consecutive losing positions or falling momentum wicks; only pyramid when unrealized profit on the primary tranche exceeds +$6.00 with confirmed order-book imbalance.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require minimum 1:2.5 Risk-to-Reward ratio projection and M5/M15 ATR trend confirmation before authorizing any XAUUSD order.",
-  "profit_harvest_threshold": "Automatically transition stop-loss to Break-Even + $0.50 at +$3.00 floating gain, and activate dynamic trailing harvest at +$6.00."
+  "new_mandatory_entry_filter": "Mandatory multi-timeframe volume-weighted average price (VWAP) convergence check and zero-spread high-impact news window block (15 minutes before and after Tier-1 macro releases).",
+  "profit_harvest_threshold": "Dynamic scaling trigger: initiate partial profit clipping at +$10.00, trailing the remaining allocation to capture extended runway up to +$30.00."
 }
