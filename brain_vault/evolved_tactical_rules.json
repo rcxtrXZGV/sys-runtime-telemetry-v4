@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strict ban on adding entries into negative floating positions; pyramiding only permitted when active leg holds +$3.00 floating gain with SL moved to breakeven.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strictly prohibit adding to positions within 1.5 ATR of a prior entry or inside a 5-pip band of major psychological handles.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require 15-minute ATR compression filter and multi-timeframe EMA alignment before authorizing orders near psychological levels.",
-  "profit_harvest_threshold": "Activate peak dynamic harvest only when unrealized profit exceeds +$3.50, locking in a minimum of 70% of maximum peak floating equity."
+  "new_mandatory_entry_filter": "Require a validated multi-timeframe volume-weighted momentum confirmation and a minimum 3-tick spread stability check prior to order execution.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stop activation once floating profit hits +$12.00, targeting a hard exit floor at +$15.00 to +$30.00+"
 }
