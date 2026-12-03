@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strict prohibition of consecutive scaling entries within a 5-second window unless confirmed by an immediate order-flow imbalance shift.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strict prohibition on opening secondary positions within $2.00 of an active open order; mandatory minimum 30-second temporal separation between fills.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a validated ATR volatility contraction filter and zero high-impact news wick deviation before opening any new 0.01 micro-lot.",
-  "profit_harvest_threshold": "Instant trailing structural lock-in triggered at +$3.00 floating profit to prevent evaporation into negative territory."
+  "new_mandatory_entry_filter": "Order execution is strictly blocked unless the localized tick-volume delta confirms directional exhaustion via a 3-standard-deviation Bollinger Band breakout failure.",
+  "profit_harvest_threshold": "Instant partial harvest mandated once unrealized PnL reaches +$3.00 on any individual 0.01 lot to structurally lock in positive asymmetry."
 }
