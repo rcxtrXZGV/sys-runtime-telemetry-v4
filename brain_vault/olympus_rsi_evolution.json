@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-02T15:05:37.830374+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Stops were placed too wide relative to high-volatility XAUUSD micro-swings, causing -$6.49 and -$2.47 drawdowns while optimal profit harvests were capped prematurely below $3.00.",
-        "risk_asymmetry_flaw": "Loss magnitude (-$6.49) exceeded peak wins (+$2.84), inverting the required asymmetric risk-reward ratio due to trailing stop lag during fast reversals.",
-        "market_regime_mismatch": "Entries coincided with aggressive mid-session momentum exhaustion wicks where trailing stops failed to lock in floating profits before sharp mean-reversion counter-moves."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Disable all pyramiding during high-velocity price discovery phases; add positions only when trend-following ATR expansion confirms continuation.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require volume delta and order book imbalance confirmation alongside RSI mean-reversion filters prior to order execution.",
-        "profit_harvest_threshold": "Trigger hard breakeven trailing locks at +$3.00 and execute tiered profit scaling at +$15.00 increments."
-      },
-      "synthesis_directive": "Hard-cap individual risk exposure at $5.00 maximum while enforcing aggressive profit-locking mechanisms to ensure asymmetric win-to-loss distribution."
-    },
-    {
       "evolution_timestamp": "2026-12-02T15:08:34.583501+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Ticket 1715650189 suffered a -$6.49 loss due to a wide structural stop-loss failing to exit during a sudden liquidity sweep on XAUUSD, exceeding our $4-$6 absolute risk ceiling.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Disable rigid micro-take-profits under $2.00; implement trailing profit locks that engage only after a minimum $15.00 unrealized gain is secured."
       },
       "synthesis_directive": "Enforce a strict minimum $15-$30 profit target window while capping maximum stop-losses precisely at $5.00, ignoring micro-fluctuations during high-impact session wicks."
+    },
+    {
+      "evolution_timestamp": "2026-12-03T17:02:02.858662+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Premature peak harvesting ('SENTINEL_PEAK_HARVEST') exiting trades before full expansion and stop losses clipping volatility wicks during aggressive London/New York cross-over momentum spikes.",
+        "risk_asymmetry_flaw": "Several losses (-$3.77, -$2.47) exceeded standard small win increments (+$, +$) because dynamic trailing stop mechanics choked winners while letting adverse sweeps breach fixed dollar barriers.",
+        "market_regime_mismatch": "High-frequency mean-reversion triggers were deployed during directional trend expansions in XAUUSD, causing premature entries into continuation wicks."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding to losing positions; pyramiding is limited exclusively to positions showing an unrealized profit greater than +$8.00 with a confirmed structural break.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require an Order Flow Imbalance (OFI) delta greater than 2.5 standard deviations alongside an authenticated 1-minute VWAP cross before any execution on XAUUSD.",
+        "profit_harvest_threshold": "Disable rigid micro-take-profits under $2.00; allow runners to compound dynamically using a 3-ATR trailing stop until minimum $15.00 threshold or structural exhaustion is reached."
+      },
+      "synthesis_directive": "Enforce absolute capital preservation by capping maximum risk per trade at $5.00 while expanding trailing profit capture limits to force winners past the $15.00 objective."
     }
   ]
 }

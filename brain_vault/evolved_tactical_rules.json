@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit scaling into losing positions or adding volume within 5 minutes of a prior peak harvest; scaling is only permitted on a validated pullback holding above the 8-period EMA.",
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; pyramiding is limited exclusively to positions showing an unrealized profit greater than +$8.00 with a confirmed structural break.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "No trade execution unless the 14-period ATR confirms volatility expansion combined with a volume delta exceeding the 20-period moving average.",
-  "profit_harvest_threshold": "Disable rigid micro-take-profits under $2.00; implement trailing profit locks that engage only after a minimum $15.00 unrealized gain is secured."
+  "new_mandatory_entry_filter": "Require an Order Flow Imbalance (OFI) delta greater than 2.5 standard deviations alongside an authenticated 1-minute VWAP cross before any execution on XAUUSD.",
+  "profit_harvest_threshold": "Disable rigid micro-take-profits under $2.00; allow runners to compound dynamically using a 3-ATR trailing stop until minimum $15.00 threshold or structural exhaustion is reached."
 }
