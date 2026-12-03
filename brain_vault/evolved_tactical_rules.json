@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions unless the initial tranche has achieved a minimum floating profit of +$4.00 and price has cleanly broken the local 15-minute swing high/low.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "No order execution allowed unless the 14-period ATR expansion ratio exceeds 1.2 and volume profile confirms institutional order-book imbalance in the direction of the trade.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stop-lock once floating profit crosses +$8.00, securing a guaranteed minimum baseline of +$4.00 to force asymmetric $15-$30+ payouts."
+  "pyramiding_rule": "Strictly prohibit adding to positions within a 15-pip window of prior entries to prevent compounding exposure into local retracement wicks.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require a confirmed 3-period volume delta expansion and an ATR-adjusted buffer before initiating any breakout execution on XAUUSD.",
+  "profit_harvest_threshold": "Disable aggressive trailing locks until unrealized profit exceeds $8.00; thereafter scale out dynamically to capture target runs between $15.00 and $30.00."
 }
