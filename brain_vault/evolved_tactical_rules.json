@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions during active price retracements; only permit scaling in when existing open positions have crossed +$5.00 in floating profit and volatility contraction is confirmed.",
+  "pyramiding_rule": "Strictly prohibit adding to positions within 0.10% of prior swing highs/lows to eliminate scaling into exhaustion wicks.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a multi-timeframe volume-weighted momentum confirmation and ATR expansion filter before any XAUUSD order is authorized to prevent entry into chop zones.",
-  "profit_harvest_threshold": "Disable aggressive micro-harvesting; enforce a minimum floating profit threshold of +$15.00 before activating dynamic trailing stops to let winners run."
+  "new_mandatory_entry_filter": "Require a 3-bar structural volume confirmation and an ATR expansion filter before any execution is authorized.",
+  "profit_harvest_threshold": "Scale out 50% of position at +$10.00, trailing the remainder via a dynamic ATR stop until reaching the +$15-$30+ target zone."
 }
