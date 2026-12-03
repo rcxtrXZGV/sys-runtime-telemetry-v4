@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-02T15:17:54.688577+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Entry during high-volatility micro-pullbacks on XAUUSD resulted in wide stop exposure (-$6.49) before trend continuation, breaching maximum loss limits.",
-        "risk_asymmetry_flaw": "Losses (-$6.49 and -$2.47) were permitted to outstrip average win profiles due to premature harvesting on minor ticks and delayed cut-offs on adverse excursions.",
-        "market_regime_mismatch": "Executed during aggressive London/New York overlap momentum expansions where standard trailing stops failed to lock in floating profits above $3.00."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.5,
-        "pyramiding_rule": "Prohibit averaging down or adding size into unconfirmed retracement wicks; mandatory volume scale-in only after 1R profit lock.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Zero-entry permitted within 5 minutes of high-impact macroeconomic data releases and without structural order block confirmation.",
-        "profit_harvest_threshold": "Trigger trailing lock-step liquidation the absolute instant floating profit reaches $15.00, with partial scaling starting at $8.00."
-      },
-      "synthesis_directive": "Hard-cap maximum risk exposure on XAUUSD strictly between $4.00 and $5.00 while enforcing aggressive profit harvesting past $15.00."
-    },
-    {
       "evolution_timestamp": "2026-12-02T15:30:15.100126+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Widened stop-loss placement during high-volatility XAUUSD momentum extensions caused the largest single loss (-$6.49), while quick profit-taking truncated winning potential.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Disable micro-target scalping clips; implement a trailing step-lock that only activates once floating profit exceeds $10.00, allowing runners to push toward $15.00-$30.00."
       },
       "synthesis_directive": "Enforce a hard minimum profit lock of $10.00 before any trailing stop activation to guarantee asymmetric R:R execution."
+    },
+    {
+      "evolution_timestamp": "2026-12-03T17:11:15.799471+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Premature exit of winners (small ticks like +$0.60 to +$1.63) contrasted with unchecked drawdown extension under 'SENTINEL_PEAK_HARVEST' hooks up to -$3.77.",
+        "risk_asymmetry_flaw": "Stop-losses and trailing exits on volatile XAUUSD wicks failed to lock in open profits, allowing floating gains to reverse past breakeven into hard negative closures.",
+        "market_regime_mismatch": "High-frequency micro-scalping during active afternoon US session overlaps caused excessive slippage and whipsaws against static psychological round-number barriers (e.g., 3655.00)."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of scaling into positions within 1.5 ATR of a key psychological round number or micro-double top.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Volume-weighted average price (VWAP) convergence and order book imbalance confirmation required before ticket execution.",
+        "profit_harvest_threshold": "Instant partial trailing lock-in at +$2.50 to guarantee base return, letting the residual runner target +$15.00 to +$30.00."
+      },
+      "synthesis_directive": "Enforce absolute asymmetry by capping maximum risk strictly at $4.00-$5.00 while expanding profit targets to capture +$15.00+ outlier runs without truncation."
     }
   ]
 }
