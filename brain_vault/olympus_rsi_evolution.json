@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-03T16:55:50.793881+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Premature peak harvesting ('SENTINEL_PEAK_HARVEST') triggered by trailing stops during high-volatility XAUUSD micro-pullbacks before targets reached $15-$30+, combined with tight fixed-pip stop-losses getting clipped by high-frequency liquidity sweeps.",
-        "risk_asymmetry_flaw": "Losses (-$3.77, -$2.47) outpaced multiple micro-wins because trailing mechanisms reacted to minor noise instead of letting primary directional momentum expand.",
-        "market_regime_mismatch": "High-impact U.S. macro open periods (13:00-18:00 UTC) featured aggressive two-way wicks that triggered stops placed within local noise bands."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding to positions within 15 minutes of a prior fill; require confirmed structural breakout above/below local 15m high/low before scaling in.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Multi-timeframe liquidity sweep confirmation using 5m ATR bands and order book imbalance > 65% prior to execution.",
-        "profit_harvest_threshold": "Disable micro-trailing stops under $10 profit; enforce scaling partials at +$15, +$22, and let the runner target +$30."
-      },
-      "synthesis_directive": "Enforce strict asymmetric holding times where no position under $15 profit is closed by trailing noise, capping absolute risk strictly between $4 and $6."
-    },
-    {
       "evolution_timestamp": "2026-12-03T16:59:49.159552+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Premature peak harvesting and tight stop-loss placement during high-volatility XAUUSD momentum expansions, leading to erratic stop-outs before directional continuation.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing locking only after floating profit exceeds $10.00, allowing base runners to target $15.00-$30.00."
       },
       "synthesis_directive": "Enforce a rigid risk-reward asymmetry floor where no trade structure is deployed unless the minimum target distance is at least 3x the defined stop loss."
+    },
+    {
+      "evolution_timestamp": "2026-12-03T19:16:20.008275+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Premature trailing stop execution on high-velocity XAUUSD pullbacks during 'SENTINEL_PEAK_HARVEST' triggers and overly tight structural stop-losses.",
+        "risk_asymmetry_flaw": "Floating profits evaporated due to lagging peak-harvest release thresholds while fixed stop losses absorbed full volatility wicks.",
+        "market_regime_mismatch": "High-impact session transitions in Gold (13:00-18:00 UTC) created false breakout wicks that triggered tight stop-losses before trend continuation."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of scaling into positions during high-volatility expansion wicks; mandatory minimum 50% profit buffer required on base position before adding risk.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Zero entry authorization during the 5-minute window surrounding high-impact macro data releases; confirmation via 3-period EMA slope alignment.",
+        "profit_harvest_threshold": "Initiate dynamic trailing lock at +$8.00 floating profit, scaling out partials to guarantee minimum $4.00 net gain while letting remainder run to $15-$30 targets."
+      },
+      "synthesis_directive": "Enforce strict volatility-adjusted stop widths capped at $5.00 while widening profit harvest triggers to force asymmetric $15-$30+ winning distributions."
     }
   ]
 }
