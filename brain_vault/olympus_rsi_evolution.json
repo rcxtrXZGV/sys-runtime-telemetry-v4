@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-03T20:14:24.519524+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Premature peak harvesting ('SENTINEL_PEAK_HARVEST') exiting trades before full asymmetric expansion and tight stops getting clipped by standard high-volatility XAUUSD noise wicks during active US session hours.",
-        "risk_asymmetry_flaw": "Losses reaching up to -$3.77 while average wins clustered around +$1.50 to +$3.14, failing to strictly achieve the required $15-$30+ win distribution.",
-        "market_regime_mismatch": "Entering during high-frequency micro-reversals without accounting for intraday spread widening and localized liquidity sweeps around key round-number psychological levels (e.g., 3650.00, 3655.00)."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Prohibit adding to positions unless the initial trade has moved at least +$6.00 in profit and volatility expansion is confirmed via volume delta.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a 3-bar structural liquidity sweep confirmation and an institutional volume imbalance trigger before opening any XAUUSD order.",
-        "profit_harvest_threshold": "Disable early micro-harvesting; enforce a trailing profit lock that activates only after reaching +$15.00 with a strict target window of +$15 to +$30+."
-      },
-      "synthesis_directive": "Enforce a hard stop-loss ceiling of $5.00 while widening profit targets to a mandatory $15-$30+ band by disabling premature peak harvesting triggers."
-    },
-    {
       "evolution_timestamp": "2026-12-03T20:16:18.519952+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Premature peak harvesting ('SENTINEL_PEAK_HARVEST') during explosive XAUUSD moves cut short potential $15-$30+ runs, while tight stop-losses near round numbers ($3645.00, $3655.00) were clipped by standard market micro-noise.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Aggressively secure profits as soon as individual ticket gains hit +$3.00 to +$5.00, prohibiting floating profits from sliding back into negative outcomes."
       },
       "synthesis_directive": "Enforce strict execution spacing and hard micro-profit harvesting caps to ensure absolute loss containment under $5.00 while expanding winners toward the $15.00-$30.00 target matrix."
+    },
+    {
+      "evolution_timestamp": "2026-12-03T22:19:28.017536+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Rapid micro-scalp execution clustering during high-frequency volatility wicks led to simultaneous stop breaches on XAUUSD, where consecutive tight executions lacked spread cushion.",
+        "risk_asymmetry_flaw": "Loss magnitude (-$1.80 max) exceeded average win magnitude (~+$1.34) due to premature profit harvesting on winning tranches while losing tranches experienced slippage before hitting structural stops.",
+        "market_regime_mismatch": "Executing high-frequency counter-trend or rapid multi-ticket scaling during compressed, high-noise liquidity pulses on Gold."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 4.5,
+        "pyramiding_rule": "Prohibit rapid-fire multi-ticket order clustering within tight 1-second intervals; enforce a mandatory 5-second structural cooldown between successive entries on the same symbol.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require Order Book Imbalance (OBI) delta > +0.65 or -0.65 combined with a realized volatility percentile < 85th before allowing execution.",
+        "profit_harvest_threshold": "Aggressively trigger trailing profit lock at $15.00+ on winning runners while hard-capping maximum individual trade loss strictly at $4.00."
+      },
+      "synthesis_directive": "Enforce strict inter-trade cooldowns to eliminate clustered slippage losses and lock in asymmetric winners past the $15.00 threshold."
     }
   ]
 }
