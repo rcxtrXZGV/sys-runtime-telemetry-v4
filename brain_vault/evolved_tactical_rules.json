@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly prohibit adding to positions within 5 seconds of a prior fill; require confirmed order-book imbalance before scaling.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strictly prohibit sequential multi-ticket micro-entries within a 5-second window; subsequent layers require a minimum structural price displacement of 1.5 ATR.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Bypass execution if absolute spread plus 1-second price velocity exceeds 30 percent of the average true range.",
-  "profit_harvest_threshold": "Instantly secure partial profit at +$2.00 and execute trailing stops on remaining volume to force a $15-$30 asymmetric win profile."
+  "new_mandatory_entry_filter": "Mandatory order block confirmation and volume delta alignment on the 1-minute chart prior to any trade execution.",
+  "profit_harvest_threshold": "Instantly initiate trailing profit lock when floating profit reaches +$15.00, terminating execution before retracement erodes gains."
 }

@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-03T19:07:00.003960+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Premature peak harvest activations and tight structural stops triggered during high-volatility XAUUSD micro-pullbacks (e.g., ticket 1721097640 at -$3.77 and ticket 1720540334 at -$2.47).",
-        "risk_asymmetry_flaw": "Floating gains were repeatedly clipped by aggressive trailing algorithms before reaching the target $15-$30 asymmetrical threshold, while stop-outs uncomfortably approached the $4-$5 risk boundary.",
-        "market_regime_mismatch": "The dynamic trend engine misread intraday liquidity sweeps as reversal signals, resulting in premature exit triggers ('SENTINEL_PEAK_HARVEST') during sustained directional expansion phases."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against adding volume into retracements; scale-ins are permitted only upon structural confirmation of momentum expansion exceeding 2 standard deviations.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Zero-entry during Tier-1 high-impact news wicks; mandatory multi-timeframe volume-weighted average price (VWAP) alignment and order book imbalance check prior to firing.",
-        "profit_harvest_threshold": "Disable premature micro-harvests; lock trailing stop strictly behind 3-period ATR structural lows, letting winners run unabated toward the $15-$30 payoff zone."
-      },
-      "synthesis_directive": "Enforce strict execution bounds that forbid trailing stops from clipping trades under $10, and ban all entries during structural liquidity voids."
-    },
-    {
       "evolution_timestamp": "2026-12-03T19:08:47.670511+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Premature peak harvesting ('SENTINEL_PEAK_HARVEST') triggered during volatile expansion wicks, combined with excessively wide stops on counter-trend entries reaching up to -$3.77.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Instantly secure partial profit at +$2.00 and execute trailing stops on remaining volume to force a $15-$30 asymmetric win profile."
       },
       "synthesis_directive": "Enforce a strict anti-clustering inter-trade delay and hard-cap downside risk at $4.50 while demanding asymmetric profit trailing up to $30."
+    },
+    {
+      "evolution_timestamp": "2026-12-03T20:49:44.461338+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "High-frequency micro-scalping cluster entries under 'SENTINEL_PEAK_HARVEST' executed rapidly within seconds, resulting in over-clustering and negative slippage during high-volatility tick velocity on XAUUSD.",
+        "risk_asymmetry_flaw": "Losses (-$18.32 total across 13 deals) exceeded wins (+$8.89 across 7 deals) because entries were fired during tightly consolidated liquidity nodes without sufficient structural distance, causing stop-outs to hit before asymmetric expansion could materialize.",
+        "market_regime_mismatch": "The strategy attempted to scale multi-ticket executions inside tight intra-second tick fluctuations, getting caught on the wrong side of rapid micro-reversals."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit sequential multi-ticket micro-entries within a 5-second window; subsequent layers require a minimum structural price displacement of 1.5 ATR.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Mandatory order block confirmation and volume delta alignment on the 1-minute chart prior to any trade execution.",
+        "profit_harvest_threshold": "Instantly initiate trailing profit lock when floating profit reaches +$15.00, terminating execution before retracement erodes gains."
+      },
+      "synthesis_directive": "Enforce strict inter-ticket timing dispersion and cap max dollar risk strictly within the $4-$6 envelope while scaling successful runners to $15-$30+."
     }
   ]
 }
