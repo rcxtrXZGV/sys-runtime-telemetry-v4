@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of adding volume into descending or ascending micro-wicks; require confirmation of 3 consecutive 1-minute closes in direction of trend.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero entry authorized within 15 minutes of high-impact macroeconomic data windows unless momentum divergence is confirmed via 14-period RSI and volume delta.",
-  "profit_harvest_threshold": "Disable static sub-$2 micro-harvesting; enforce trailing volatility stop (ATR 3.5x) to let winning XAUUSD runs stretch to the $15-$30+ target zone."
+  "pyramiding_rule": "Strictly prohibit adding to positions within 3 dollars of a structural swing high or low; allow scaling only after a validated 15-pip trend continuation.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require Volume Delta confirmation and multi-timeframe structural alignment via order-flow imbalance before order authorization.",
+  "profit_harvest_threshold": "Disable micro-harvesting below $15.00; enforce trailing volatility stop activation only after floating profit exceeds $12.00 to force execution of the $15-$30+ win target."
 }
