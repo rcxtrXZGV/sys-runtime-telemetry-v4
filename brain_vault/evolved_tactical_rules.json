@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding to positions within 1.0 ATR of a macro liquidity pool or during active high-impact news wicks.",
+  "pyramiding_rule": "Strict prohibition against averaging down or scaling into falling momentum candles; execute adds only after confirmed structural break and minimum +$10 unrealized cushion on the primary tranche.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a minimum 3-bar structural volume confirmation and a 5-pip buffer beyond the localized micro-consolidation boundary prior to order execution.",
-  "profit_harvest_threshold": "Disable micro-peak triggers under $15.00 profit; enforce trailing ATR profit locks to force winning trades to expand toward the $15.00-$30.00 target bracket."
+  "new_mandatory_entry_filter": "Zero entry authorized unless the 14-period ATR volatility expansion filter is confirmed and the order avoids high-impact macroeconomic news release windows by at least 15 minutes.",
+  "profit_harvest_threshold": "Disable rigid micro-take-profits under $5; enforce a trailing profit lock mechanism that activates only after hitting a minimum +$15 gain, letting winners run to the $15-$30 target matrix."
 }
