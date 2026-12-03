@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-02T19:48:50.647437+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Premature peak harvesting ('SENTINEL_PEAK_HARVEST') triggered exits on minor pullbacks before targets were reached, while unmanaged trailing stops allowed larger drawdowns up to -$3.77 during high volatility volatility spikes.",
-        "risk_asymmetry_flaw": "The system allowed adverse drift to expand losses to -$3.77 while cutting wins short around +$0.60 to +$1.63, inverted against the asymmetric target of keeping losses strictly bounded ($4-$6) while allowing winners to run ($15-$30+).",
-        "market_regime_mismatch": "Entries and trailing mechanisms failed to adapt to rapid intra-minute XAUUSD mean-reversion wicks around round-number handles (3650.00, 3655.00), resulting in whipsaws where stops were hit instantly after entry."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition on adding to positions within 15 pips of a major round number or during localized momentum deceleration.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require order-flow imbalance confirmation (>65% directional delta on the 1-minute chart) and a 3-pip buffer away from major psychological round numbers prior to execution.",
-        "profit_harvest_threshold": "Disable premature peak harvesting under +$10; enforce a strict trailing activation trigger only after unrealized profit crosses +$15.00."
-      },
-      "synthesis_directive": "Enforce strict asymmetry by locking stop-losses at a maximum of $5.00 and prohibiting any profit harvest execution below $15.00 to guarantee a 3:1 reward-to-risk trajectory."
-    },
-    {
       "evolution_timestamp": "2026-12-03T15:39:19.434603+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Premature peak harvesting ('SENTINEL_PEAK_HARVEST') mixed with tight manual stop-losses triggered during high-volatility XAUUSD micro-pullbacks before macro-expansion.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Dynamic partial scaling at +$10.00 with trailing stop activation to lock in minimum +$4.00 net gains."
       },
       "synthesis_directive": "Enforce a strict hard cap of $5.00 on all individual stop-losses while widening profit targets to unlock $15.00-$30.00 asymmetric payoff horizons."
+    },
+    {
+      "evolution_timestamp": "2026-12-03T17:42:23.193859+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Over-harvesting with tight algorithmic stops during high volatility wicks, combined with premature profit taking that clipped wins to $0.60-$1.63 while letting losses stretch up to -$3.77.",
+        "risk_asymmetry_flaw": "Inverted risk profile: average losses exceeded average wins due to premature profit capping via 'SENTINEL_PEAK_HARVEST' firing prematurely during micro-pullbacks rather than riding trends to $15-$30.",
+        "market_regime_mismatch": "Entering XAUUSD momentum bursts without accounting for aggressive mean-reversion wicks at round psychological handles (e.g., 3655.00), resulting in immediate stop-loss hunting."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding positions within 0.5 ATR of a prior entry or round psychological handle to eliminate falling-knife clustering.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require a minimum 15-second price stabilization confirmation beyond breakout levels and a confirmed multi-timeframe volatility band expansion before executing orders.",
+        "profit_harvest_threshold": "Disable micro-harvesting below $5.00; enforce trailing structural stops to compel winners to run toward the $15-$30 asymmetric target band."
+      },
+      "synthesis_directive": "Enforce strict risk asymmetry by locking stop losses under $5.00, prohibiting micro-harvesting below $5.00, and forcing winners to run to the $15-$30 target envelope."
     }
   ]
 }
