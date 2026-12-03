@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions within 50 ticks of a prior failure node or during high-impact expansion wicks.",
+  "pyramiding_rule": "Strict prohibition against adding volume into expanding volatility wicks or failing momentum nodes; scale-ins only permitted after a confirmed 15-minute structural breakout retest.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a minimum 3-bar order-flow imbalance confirmation and a volatility-adjusted ATR buffer before initializing any XAUUSD order.",
-  "profit_harvest_threshold": "Disable premature micro-harvesting; enforce trailing take-profit mechanics that allow winning runs to target a minimum of $15.00 before final closure."
+  "new_mandatory_entry_filter": "Require Volume-Weighted Average Price (VWAP) alignment and an ATR-based expansion filter before order execution to avoid trading inside low-liquidity noise bands.",
+  "profit_harvest_threshold": "Shift from fixed micro-targets to trailing ATR profit locks, forcing winners to run past $15-$30 targets by moving breakeven stops dynamically."
 }
