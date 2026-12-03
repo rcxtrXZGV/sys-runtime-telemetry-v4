@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding positions within 1.5 ATR of a recent liquidity sweep or high-impact news candle.",
+  "pyramiding_rule": "Strict prohibition of adding to positions within 2 dollars of major round-number liquidity pools.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a confirmed multi-timeframe structural break and volume expansion before order execution; no counter-trend scalping during active macroeconomic news releases.",
-  "profit_harvest_threshold": "Disable static micro-TPs under $5; implement a trailing activation at +$10 with an aggressive step-lock to force winners into the $15-$30 target band."
+  "new_mandatory_entry_filter": "Require a confirmed volume delta expansion and 15-second price stabilization outside the opening range before execution.",
+  "profit_harvest_threshold": "Scale out partials at $8.00 and let runners target $20.00-$30.00 asymmetric tails instead of flat micro-exits."
 }
