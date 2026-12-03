@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-03T20:12:20.953110+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Premature exit of high-value winners combined with trailing stop-losses triggering inside high-volatility micro-reversals around 15:00-18:00 UTC.",
-        "risk_asymmetry_flaw": "The SENTINEL_PEAK_HARVEST mechanism allowed floating profits up to -$3.77 losses on bad exits, while average wins capped prematurely around +$1.43 to +$4.62, violating the required $15-$30 target profile.",
-        "market_regime_mismatch": "Executing micro-scalps during heavy institutional liquidity overlap (US session open/close) without expanding ATR structural boundaries, leading to whip-saw stop sweeps."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of adding to positions within 30 minutes of a prior stop-loss event; scaling in only permitted after a verified 15-pip structural breakout.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require multi-timeframe MACD zero-line alignment and volume-weighted order book imbalance confirmation before order authorization.",
-        "profit_harvest_threshold": "Disable aggressive micro-harvesting; lock in trailing stops only after hitting a minimum +$15.00 unrealized profit threshold to let winners expand to the $15-$30+ zone."
-      },
-      "synthesis_directive": "Enforce strict asymmetry by locking in trailing profit triggers only past +$15.00 while hard-capping max stop-losses at exactly $5.00 across all XAUUSD executions."
-    },
-    {
       "evolution_timestamp": "2026-12-03T20:14:24.519524+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Premature peak harvesting ('SENTINEL_PEAK_HARVEST') exiting trades before full asymmetric expansion and tight stops getting clipped by standard high-volatility XAUUSD noise wicks during active US session hours.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Scale out 50% of position at +$10.00, trail remaining balance aggressively to capture +$20.00 to +$30.00 targets."
       },
       "synthesis_directive": "Enforce strict per-ticket risk containment under $5.00 while expanding profit targets via dynamic trailing structures to ensure asymmetric capture."
+    },
+    {
+      "evolution_timestamp": "2026-12-03T22:17:38.615845+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Rapid micro-scalping sequence execution during high-frequency noise wicks on XAUUSD, causing clustered exits where stop-losses and trailing exits overshot raw profit bounds.",
+        "risk_asymmetry_flaw": "Loss sums (-$18.32 across 13 trades) heavily outweighed win sums (+$8.89 across 7 trades) due to wide slippage on rapid sequence closures and inadequate initial stop bounds relative to realized volatility.",
+        "market_regime_mismatch": "Executed consecutive short-interval entries into erratic post-peak retracement wicks without confirming directional momentum persistence, resulting in premature stop-out cascades."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of grid or burst pyramiding within 1-second intervals; subsequent entries require at least 15 pips of verified structural progression in price.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require an absolute volume-weighted average price (VWAP) cross and an active 5-period exponential moving average slope alignment before order dispatch.",
+        "profit_harvest_threshold": "Aggressively secure profits as soon as individual ticket gains hit +$3.00 to +$5.00, prohibiting floating profits from sliding back into negative outcomes."
+      },
+      "synthesis_directive": "Enforce strict execution spacing and hard micro-profit harvesting caps to ensure absolute loss containment under $5.00 while expanding winners toward the $15.00-$30.00 target matrix."
     }
   ]
 }
