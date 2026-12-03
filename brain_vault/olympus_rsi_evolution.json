@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-03T18:29:56.279555+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Premature peak-harvest execution and fixed tight stops clipped by high-volatility XAUUSD micro-wicks during US session opens.",
-        "risk_asymmetry_flaw": "Losses reached up to -$3.77 while multiple profitable micro-scalps closed under +$1.50, inverting the targeted $4-$6 loss to $15-$30 win asymmetry.",
-        "market_regime_mismatch": "Executing mean-reversion and peak-harvest strategies during aggressive liquidity sweeps and institutional news-driven momentum expansions."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against adding positions during high-velocity directional breakouts; scale-ins restricted to verified low-volatility consolidation ranges.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require a minimum 3-ATR volatility expansion confirmation and a 5-minute order book imbalance threshold before triggering any market order.",
-        "profit_harvest_threshold": "Disable premature micro-harvesting; enforce a trailing profit lock mechanism that engages strictly after floating profit exceeds $12.00 to capture the full $15-$30+ distribution."
-      },
-      "synthesis_directive": "Enforce strict risk asymmetry by locking down stop-losses to a hard cap of $5.00 while expanding profit targets via dynamic trailing stops to capture $15.00+ runs."
-    },
-    {
       "evolution_timestamp": "2026-12-03T18:31:45.584205+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Premature peak harvesting ('SENTINEL_PEAK_HARVEST') exiting trades before reaching the $15-$30 asymmetric return objective, coupled with tight technical stop-outs during high-frequency micro-pullbacks in XAUUSD.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Secure 50% of floating profit immediately upon reaching +$3.00 per 0.01 lot, trailing the remaining position dynamically with a strict time-decay exit."
       },
       "synthesis_directive": "Enforce a mandatory 1000ms inter-trade cooldown per instrument and hard-cap maximum drawdown exposure to $5.00 per individual basket sequence."
+    },
+    {
+      "evolution_timestamp": "2026-12-03T20:31:39.002613+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Rapid micro-scalp execution clustering (SENTINEL_PEAK_HARVEST) during high-velocity XAUUSD liquidity sweeps, resulting in successive slippage-driven negative closes averaging -$1.46 per losing ticket while wins capped out prematurely at +$1.09 average.",
+        "risk_asymmetry_flaw": "Inverted risk-reward profile where clustered entries accumulated total losses (-$8.35 for the analyzed block) that outpaced parallel win accumulation due to premature profit exits and lagging stopouts.",
+        "market_regime_mismatch": "Executing high-frequency mean-reversion grid logic directly into a high-volatility XAUUSD momentum expansion window, causing sequential stop-triggering on micro-pullbacks."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against opening additional scale-in orders within 500 milliseconds of a prior ticket when current spread and tick velocity exceed standard deviation bounds.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require institutional order-flow imbalance confirmation (Delta > 65%) and minimum 3-pip ATR clearance from recent wick extremes before authorizing execution.",
+        "profit_harvest_threshold": "Initiate aggressive trailing profit lock at $12.00 unrealized, forcing execution exits before profit evaporation occurs."
+      },
+      "synthesis_directive": "Enforce a hard stop on micro-clustering entries in XAUUSD and mandate strict $4-$6 loss limits while widening asymmetric win targets to $15-$30+."
     }
   ]
 }
