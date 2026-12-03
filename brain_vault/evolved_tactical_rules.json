@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit adding to positions within 1.5 ATR of a recent high-impact volatility wick; scale-in only on confirmed structural pullbacks.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require institutional order-flow imbalance confirmation (bid/ask volume delta > 2.5x) and 1-minute RSI mean-reversion filter before order execution.",
-  "profit_harvest_threshold": "Initiate trailing profit locks at +$3.50 floating gain, forcing minimum capture of +$2.50 to guarantee asymmetric reward-to-risk ratios."
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Zero pyramiding into negative floating PnL; secondary unit scaling authorized only when primary position floating profit exceeds +1.5x ATR ($5.00+).",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require minimum 1:2.5 Risk-to-Reward ratio projection and M5/M15 ATR trend confirmation before authorizing any XAUUSD order.",
+  "profit_harvest_threshold": "Automatically transition stop-loss to Break-Even + $0.50 at +$3.00 floating gain, and activate dynamic trailing harvest at +$6.00."
 }
