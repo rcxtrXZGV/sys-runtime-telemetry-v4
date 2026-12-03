@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding size to losing legs; scaling in is restricted exclusively to validated breakout momentum with a minimum 2R unconstrained profit cushion.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Multi-timeframe volume-weighted momentum alignment coupled with an absolute ban on taking entries within 15 minutes of high-impact macroeconomic data release wicks.",
-  "profit_harvest_threshold": "Disable early tactical exits below $15.00 unless the volatility regime shifts; enforce trailing stop-locks that allow winning legs to scale toward $30.00."
+  "pyramiding_rule": "Strictly prohibit adding to positions within 15 minutes of a prior loss or during high-volume expansion wicks; require a confirmed 15-minute structural market break before scaling volume.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "No XAUUSD order is authorized unless volatility (ATR 14) is below the 50-period moving average and price rejects an institutional liquidity pool by at least 150 pips with volume divergence.",
+  "profit_harvest_threshold": "Disable micro-target scalping clips; implement a trailing step-lock that only activates once floating profit exceeds $10.00, allowing runners to push toward $15.00-$30.00."
 }
