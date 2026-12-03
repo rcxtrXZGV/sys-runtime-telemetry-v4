@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition on sequential multi-ticket compounding within a 3-second window; mandatory 15-second cooling period and confirmation of volume delta before adding exposure.",
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Strict prohibition of consecutive scaling entries within a 5-second window unless confirmed by an immediate order-flow imbalance shift.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require micro-structural order book imbalance (bid/ask volume delta > 1.8) and elimination of entries during 5-tick rolling spread expansion phases.",
-  "profit_harvest_threshold": "Instantaneous trailing lock at +$3.50 with a strict time-decay exit if open position fails to reach +$10.00 within 120 seconds."
+  "new_mandatory_entry_filter": "Require a validated ATR volatility contraction filter and zero high-impact news wick deviation before opening any new 0.01 micro-lot.",
+  "profit_harvest_threshold": "Instant trailing structural lock-in triggered at +$3.00 floating profit to prevent evaporation into negative territory."
 }
