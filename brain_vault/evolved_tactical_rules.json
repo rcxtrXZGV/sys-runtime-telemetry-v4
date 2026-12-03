@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding positions within 0.50 of a prior liquidity zone or during expanding volatility candles.",
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Strictly prohibit adding to positions within 30 seconds of an existing entry; mandate minimum +$5.00 unrealized cushion before scaling in.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Order execution is blocked unless order flow imbalance matches 3-tier confirmation across 1m, 5m, and 15m timeframes.",
-  "profit_harvest_threshold": "Dynamic trailing activation once unrealized profit hits +$5.00, forcing winners to run toward the $15-$30 asymmetric profile."
+  "new_mandatory_entry_filter": "Volume and order-flow imbalance confirmation via multi-timeframe ATR expansion before order placement",
+  "profit_harvest_threshold": "Scale out 50% at $10.00 profit, trail remaining with a dynamic 1.5 ATR trailing stop to capture $15.00-$30.00 runs."
 }
