@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of consecutive order stacking within a 500ms window; subsequent positions require minimum price displacement of $1.50 and confirmed order-book imbalance.",
+  "pyramiding_rule": "Strictly prohibit sequential scaling into high-velocity wicks; enforce a mandatory 500ms cool-down period and positive trade validation before any secondary tier addition.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a minimum tick-volume delta threshold and 3-period exponential moving average slope agreement prior to execution authorization.",
-  "profit_harvest_threshold": "Aggressively trigger trailing profit locks at +$15.00 minimum while scaling out 50% of volume at the first structural resistance test."
+  "new_mandatory_entry_filter": "Require dynamic Order Flow Imbalance (OFI) confirmation and a minimum 1.5 ATR spread threshold before trade authorization to filter out low-conviction noise wicks.",
+  "profit_harvest_threshold": "Initiate tiered trailing stops at +$5.00 profit to lock in baseline gains and ensure the asymmetric runner target of +$15.00 to +$30.00 is achieved."
 }
