@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-03T16:46:26.686745+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Premature peak-harvest triggers combined with fixed tight stop-losses clipping micro-reversals during high-volatility XAUUSD momentum pushes.",
-        "risk_asymmetry_flaw": "Several losses (-$3.77, -$2.47) exceeded typical wins (+$0.60 to +$1.63) due to chasing scalps into dense noise zones without adequate volatility-adjusted spacing.",
-        "market_regime_mismatch": "Entering during aggressive US session gold breakouts without accounting for liquidity sweep wicks that trigger structural stop-outs before trend resumption."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Prohibit adding to positions within 1.5 ATR of a recent high-impact volatility wick; scale-in only on confirmed structural pullbacks.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require institutional order-flow imbalance confirmation (bid/ask volume delta > 2.5x) and 1-minute RSI mean-reversion filter before order execution.",
-        "profit_harvest_threshold": "Initiate trailing profit locks at +$3.50 floating gain, forcing minimum capture of +$2.50 to guarantee asymmetric reward-to-risk ratios."
-      },
-      "synthesis_directive": "Strictly cap maximum risk per trade at $5.00 while expanding profit targets to lock out small noise wicks and mandate volume-delta confirmation on all XAUUSD entries."
-    },
-    {
       "evolution_timestamp": "2026-12-03T16:48:34.409203+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "SENTINEL_PEAK_HARVEST misfiring during negative equity drawdowns (e.g., ticket 1721097640 lost -$3.77) combined with fixed micro-scalp take-profits ($0.60-$1.63) capping upside potential.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Disable micro-harvesting below $15.00; enforce trailing volatility stop activation only after floating profit exceeds $12.00 to force execution of the $15-$30+ win target."
       },
       "synthesis_directive": "Enforce absolute suppression of early profit harvests under $15 and widen dynamic structural stops to prevent wick-outs while capping max risk strictly below $5."
+    },
+    {
+      "evolution_timestamp": "2026-12-03T19:07:00.003960+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Premature peak harvest activations and tight structural stops triggered during high-volatility XAUUSD micro-pullbacks (e.g., ticket 1721097640 at -$3.77 and ticket 1720540334 at -$2.47).",
+        "risk_asymmetry_flaw": "Floating gains were repeatedly clipped by aggressive trailing algorithms before reaching the target $15-$30 asymmetrical threshold, while stop-outs uncomfortably approached the $4-$5 risk boundary.",
+        "market_regime_mismatch": "The dynamic trend engine misread intraday liquidity sweeps as reversal signals, resulting in premature exit triggers ('SENTINEL_PEAK_HARVEST') during sustained directional expansion phases."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against adding volume into retracements; scale-ins are permitted only upon structural confirmation of momentum expansion exceeding 2 standard deviations.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Zero-entry during Tier-1 high-impact news wicks; mandatory multi-timeframe volume-weighted average price (VWAP) alignment and order book imbalance check prior to firing.",
+        "profit_harvest_threshold": "Disable premature micro-harvests; lock trailing stop strictly behind 3-period ATR structural lows, letting winners run unabated toward the $15-$30 payoff zone."
+      },
+      "synthesis_directive": "Enforce strict execution bounds that forbid trailing stops from clipping trades under $10, and ban all entries during structural liquidity voids."
     }
   ]
 }
