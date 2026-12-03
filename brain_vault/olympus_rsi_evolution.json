@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-03T19:46:49.896133+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Premature peak harvesting and tight stop-loss placement during high-volatility liquidity sweeps on XAUUSD caused trades to cut out prematurely or take max stops (-$3.77) while wins were truncated early.",
-        "risk_asymmetry_flaw": "Losses such as ticket 1721097640 (-$3.77) and 1720540334 (-$2.47) approached or exceeded the risk threshold, whereas top wins only reached +$4.62, violating the required $15-$30 asymmetric win target.",
-        "market_regime_mismatch": "The trading engine attempted counter-trend or tight scalp harvesting during aggressive institutional expansion wicks, resulting in stop-losses being triggered right before price reversals."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition on adding to positions within 15 minutes of a macroeconomic expansion wick or when current floating drawdown exceeds 1.5 units.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a volume-weighted average price (VWAP) confirmation alongside an order book imbalance filter before any XAUUSD market execution.",
-        "profit_harvest_threshold": "Lock in trailing stop-loss protection once floating profits reach +$6.00, allowing runs to scale up to the $15-$30 target without premature closure."
-      },
-      "synthesis_directive": "Enforce a strict risk-reward profile capping absolute losses at $5.00 while widening trailing profit targets to capture $15.00-$30.00 asymmetric multi-tick moves."
-    },
-    {
       "evolution_timestamp": "2026-12-03T19:48:50.107157+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Premature peak harvesting ('SENTINEL_PEAK_HARVEST') triggered during volatile expansion wicks, cutting winners short while fixed stop-losses absorbed full adverse retracements up to -$3.77.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Instantly initiate trailing locks once open profit hits +$15.00, with a hard exit trigger if retracement exceeds 25% of peak unrealized gain."
       },
       "synthesis_directive": "Enforce strict temporal and spatial separation between consecutive entries to eliminate clustering risk and mandate asymmetric profit scaling to keep losses strictly under $5 while letting winners run to $20+."
+    },
+    {
+      "evolution_timestamp": "2026-12-03T21:52:30.736690+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Rapid micro-scalp clustering on XAUUSD during high-frequency volatility wicks caused consecutive executions with negative slippage.",
+        "risk_asymmetry_flaw": "Losses (-$1.80 max) outpaced average wins (~+$1.34) due to premature profit-taking on winners and letting losing latency orders stretch against the spread.",
+        "market_regime_mismatch": "The 'SENTINEL_PEAK_HARVEST' algorithm fired rapid-fire entries within milliseconds of each other, functioning effectively as unregulated pyramiding into local micro-noise."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 4.5,
+        "pyramiding_rule": "Strict prohibition of opening secondary positions within 500 milliseconds and 1.5 ATR of an existing open ticket on the same asset.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Volume delta and order-flow imbalance must exceed a 1.25 standard deviation threshold before order authorization to prevent trading into liquidity voids.",
+        "profit_harvest_threshold": "Scale out 50% of position at +$3.00, trail remaining position tightly to guarantee final delivery between $15.00 and $30.00."
+      },
+      "synthesis_directive": "Enforce strict anti-clustering execution delays and expand winning profit targets while capping absolute stop-loss drawdowns below $5.00."
     }
   ]
 }
