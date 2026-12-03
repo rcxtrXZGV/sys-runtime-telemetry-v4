@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly prohibit adding to positions within a 1-second rolling window; mandatory minimum price displacement of 1.25 ATR required before deploying any scale-in order.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "ABSOLUTE BAN on multi-ticket execution within the same 5-second interval; enforce a minimum 10-second temporal separation between sequential scaling orders on XAUUSD.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero-execution window active during top-tier high-impact news wicks; mandatory microstructural order-book imbalance check confirming directional persistence before open authorization.",
-  "profit_harvest_threshold": "Aggressively lock in green positions via trailing activation once unrealized profit crosses +$15.00, allowing runners to expand up to +$30.00 using dynamic volatility bands."
+  "new_mandatory_entry_filter": "Require a validated ATR expansion and order-book imbalance confirmation before any SENTINEL_PEAK_HARVEST execution is authorized.",
+  "profit_harvest_threshold": "Instantly secure floating green runs upon reaching +$3.00 per micro-lot to eliminate profit evaporation."
 }

@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-03T18:35:01.992462+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Premature peak harvesting ('SENTINEL_PEAK_HARVEST') exiting trades before full asymmetric expansion, while trailing stop-losses on wider retracements failed to lock in existing floating profits, leading to negative slippage and net losses up to -$3.77.",
-        "risk_asymmetry_flaw": "Losses (-$3.77, -$2.47) occasionally exceeded small wins (+$0.60, +$1.43), violating the $15-$30 target ratio due to micro-scalping exits cutting winners short while letting volatility breach tight protective stops.",
-        "market_regime_mismatch": "High-velocity momentum wicks during mid-afternoon XAUUSD sessions triggered premature stop-losses at psychological round numbers (e.g., 3645.00, 3655.00) prior to the asset reaching structural macro targets."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.5,
-        "pyramiding_rule": "Strict prohibition against adding volume to a position during high-volatility retracement wicks; scaling-in is exclusively authorized only after a confirmed 15-minute structural breakout with zero floating drawdown on prior tranches.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Zero entry allowed within 15 minutes of high-impact macroeconomic data releases; volume entry requires order book imbalance exceeding 65% directionality on the 1-minute tick stream.",
-        "profit_harvest_threshold": "Disable rigid micro-take-profits under $5.00; implement a volatility-adjusted trailing step that lets winning positions run until momentum oscillators register a 2-standard-deviation exhaustion signal."
-      },
-      "synthesis_directive": "Enforce strict asymmetry by widening profit-harvest boundaries to $15-$30 targets while hard-capping maximum single-trade drawdowns to strictly under $5.00."
-    },
-    {
       "evolution_timestamp": "2026-12-03T18:36:41.441142+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Premature peak harvesting and tight stop-loss trapping during high-volatility mean-reversion swings in XAUUSD.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Aggressively lock in green positions via trailing activation once unrealized profit crosses +$15.00, allowing runners to expand up to +$30.00 using dynamic volatility bands."
       },
       "synthesis_directive": "Enforce strict spatial dispersion and asynchronous entry spacing on XAUUSD to eliminate clustered stop cascades, capping maximum losses at $4.50 while demanding a minimum profit target of $15.00."
+    },
+    {
+      "evolution_timestamp": "2026-12-03T20:34:49.609712+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Rapid micro-scalp execution clustering (multiple tickets in the exact same second) under the 'SENTINEL_PEAK_HARVEST' comment, resulting in simultaneous adverse slippage and over-leveraged entry exposure during high-velocity XAUUSD sweeps.",
+        "risk_asymmetry_flaw": "Losses (-$1.80 max) heavily outweighed the micro-wins (+$0.91 to +$1.71) due to execution lag on tightly clustered orders entering right at local price exhaustion points.",
+        "market_regime_mismatch": "Executing rapid-fire scalar entries in a compressed time window (20:25:26 to 20:25:29) without enforcing a temporal dispersion buffer between orders, triggering multiple cascading stop/reversal conditions."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "ABSOLUTE BAN on multi-ticket execution within the same 5-second interval; enforce a minimum 10-second temporal separation between sequential scaling orders on XAUUSD.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require a validated ATR expansion and order-book imbalance confirmation before any SENTINEL_PEAK_HARVEST execution is authorized.",
+        "profit_harvest_threshold": "Instantly secure floating green runs upon reaching +$3.00 per micro-lot to eliminate profit evaporation."
+      },
+      "synthesis_directive": "Enforce strict temporal spacing of at least 10 seconds between sequential fills and cap max realized losses strictly between $4.00 and $6.00 while expanding profit targets toward $15-$30."
     }
   ]
 }
