@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition on adding positions within 500 milliseconds or 0.5 points of an existing open ticket to eliminate correlated failure clusters.",
+  "pyramiding_rule": "Strict prohibition against opening sequential same-direction tickets within a 3-second window unless the preceding ticket has achieved at least 1.5R floating profit.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a minimum 3-tick directional confirmation candle and zero high-impact spread expansion anomalies before firing orders.",
-  "profit_harvest_threshold": "Instantly initiate trailing lock-steps once floating profit crosses +$2.50 to secure asymmetrical $15-$30+ targets."
+  "new_mandatory_entry_filter": "Require a minimum tick-volume delta confirmation and an ATR-based volatility envelope check before dispatching any market order on XAUUSD.",
+  "profit_harvest_threshold": "Implement a trailing profit lock that secures 60% of open gains once floating profit crosses the $3.00 mark per ticket to prevent evaporation."
 }
