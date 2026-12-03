@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; multi-ticket scaling is authorized only when the initial tranche has achieved a minimum +$3.00 floating profit and moved to breakeven.",
+  "pyramiding_rule": "Strictly prohibit sequential trade clustering within 500ms intervals; mandatory 3-second cooldown between consecutive fills to eliminate cascading micro-drawdowns.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require an Order Flow Imbalance (OFI) delta > 1.8 and a 5-period ATR expansion confirmation before dispatching any 0.01 lot tranche.",
-  "profit_harvest_threshold": "Instantly initiate trailing scale-outs when unrealized profit reaches +$4.50 to guarantee positive asymmetry toward the $15-$30+ target zone."
+  "new_mandatory_entry_filter": "Require a validated 3-bar structural liquidity sweep confirmation and micro-structure break on the 1-second timeframe before authorizing any XAUUSD order.",
+  "profit_harvest_threshold": "Instantly initiate trailing stop-locks when floating profit hits $4.00 to prevent evaporation, enforcing a strict $15-$30 target run profile."
 }
