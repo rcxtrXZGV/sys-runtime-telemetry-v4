@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly prohibit adding to positions within 30 seconds of an existing entry; mandate minimum +$5.00 unrealized cushion before scaling in.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Volume and order-flow imbalance confirmation via multi-timeframe ATR expansion before order placement",
-  "profit_harvest_threshold": "Scale out 50% at $10.00 profit, trail remaining with a dynamic 1.5 ATR trailing stop to capture $15.00-$30.00 runs."
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; pyramiding is authorized only after a minimum of +$10.00 floating profit is secured on the base tranche with a trailing break-even stop.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "No order execution permitted within 15 minutes of high-impact macroeconomic data releases and without confirmed multi-timeframe order block alignment.",
+  "profit_harvest_threshold": "Disable premature micro-harvesting; enforce a minimum target lock of $15.00 while scaling out only via dynamic trailing ATR steps."
 }
