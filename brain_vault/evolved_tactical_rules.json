@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition on adding to positions within 30 seconds of prior entry or during high-volatility expansion wicks to prevent averaging into falling/rising momentum knives.",
+  "pyramiding_rule": "Strictly prohibit adding to positions within 15 minutes of a prior stop-out or during high-volatility structural breakouts.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a validated 3-period Volume-Weighted Moving Average (VWMA) cross and absolute Order Flow Imbalance > 65% prior to order execution.",
-  "profit_harvest_threshold": "Disable static micro-TP caps under $2.00; deploy trailing ATR profit locks that only trigger harvest when momentum drops below 0.15 standard deviations, allowing wins to stretch to the $15-$30+ asymmetry target."
+  "new_mandatory_entry_filter": "Require volume profile delta confirmation and a minimum 3-ATR swing clearance before market order execution.",
+  "profit_harvest_threshold": "Disable micro-target exits and lock in trailing profit locks only after floating PnL crosses the $12.00 threshold."
 }
