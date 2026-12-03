@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-03T17:44:04.433243+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Premature exit of winners via rigid micro-TP targets (e.g., +$0.60 to +$1.63) while letting losses under 'SENTINEL_PEAK_HARVEST' and tight manual stops scale up to -$3.77.",
-        "risk_asymmetry_flaw": "Inverted risk-reward profile where average losses (-$1.89) approached or exceeded average wins (+$1.22), violating the $15-$30 target ratio.",
-        "market_regime_mismatch": "High-frequency mean-reversion traps during aggressive XAUUSD momentum breakouts, leading to whipsaw stop-outs on micro-pullbacks."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit scaling into positions during high-volatility expansion wicks; require a confirmed 15-minute structural retest before adding volume.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Mandatory multi-timeframe ATR expansion confirmation and zero-spread high-impact news blackout window 15 minutes before/after major prints.",
-        "profit_harvest_threshold": "Dynamic trailing stop activation once floating profit hits +$5.00, scaling out tranches at +$10.00, +$20.00, and letting the runner extend to +$30.00."
-      },
-      "synthesis_directive": "Enforce strict risk asymmetry by capping individual losses at $5.00 while widening profit take-triggers to allow winning XAUUSD trends to run unhindered to $15-$30+."
-    },
-    {
       "evolution_timestamp": "2026-12-03T17:45:43.073357+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Premature exit of winners (e.g., micro profits of $0.60-$1.63) combined with trailing stops getting clipped by high-frequency volatility wicks during high-impact US session overlaps.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Scale out 50% of position size upon hitting +$10.00 floating profit, locking trailing stop to breakeven + commission, letting the remaining tranche run to the $15-$30+ target."
       },
       "synthesis_directive": "Enforce strict volatility-filtered entry parameters and mandate partial profit scaling at +$10 to ensure winners consistently outpace the $4-$6 risk threshold."
+    },
+    {
+      "evolution_timestamp": "2026-12-03T19:57:50.614591+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Premature peak harvesting ('SENTINEL_PEAK_HARVEST') triggered during high-volatility expansions in XAUUSD caused trades to close before reaching optimal $15-$30 expansion, while stop-loss clips of -$3.77 resulted from entering directly into high-impact liquidity wicks without confirmation.",
+        "risk_asymmetry_flaw": "Stop-losses and premature profit triggers constrained upside potential, leading to wins averaging +$2.55 while maximum losses scaled up to -$3.77, violating the required $4-$6 loss ceiling relative to $15-$30 win targets.",
+        "market_regime_mismatch": "The trading engine attempted counter-trend or tight bracket scalping during aggressive XAUUSD structural breakouts, causing entries right at resistance levels where stop-losses were immediately hunted."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding to positions within 5 dollars of a major psychological or structural liquidity level; pyramid only on confirmed continuation breaks after a 15-pip retracement.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Mandate an institutional volume imbalance confirmation and a 5-minute structural close past the opening range before any XAUUSD market order execution.",
+        "profit_harvest_threshold": "Disable premature peak harvests under +$10; mandate trailing stop activation only after floating profit crosses +$15 to allow runs to reach the $30 target."
+      },
+      "synthesis_directive": "Enforce strict volatility-adjusted widening of trailing thresholds to allow XAUUSD winners to run to $30 while locking hard stop-losses at a strict maximum of $5."
     }
   ]
 }
