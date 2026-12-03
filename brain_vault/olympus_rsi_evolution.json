@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-03T17:17:07.059589+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Premature mean-reversion entries during strong momentum breakouts (e.g., ticket 1721097640 at -$3.77) combined with fixed micro-scalp take-profits that clipped winners too early.",
-        "risk_asymmetry_flaw": "Losses (-$3.77, -$2.47) severely outpaced individual win profiles (+$0.60 to +$1.63) due to delayed trailing stop activation and erratic volatility wicks during high-impact session overlaps.",
-        "market_regime_mismatch": "The engine deployed rigid counter-trend limits inside accelerating directional impulse moves on XAUUSD, mistaking legitimate trending volatility expansions for exhaustion zones."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of scaling into positions when running unrealized losses; pyramiding is exclusively authorized only after an existing position has secured a minimum +$8.00 trailing profit buffer.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Mandatory 5-minute ATR expansion filter combined with order-flow imbalance confirmation to prevent catching falling knives or fading violent trend extensions.",
-        "profit_harvest_threshold": "Initiate aggressive trailing profit harvest once floating profits reach +$15.00, allowing core runners to scale up to +$30.00 while hard-locking structural floors."
-      },
-      "synthesis_directive": "Enforce strict volatility-filtered directional alignment and widen win targets to $15-$30 while capping max risk strictly between $4 and $6."
-    },
-    {
       "evolution_timestamp": "2026-12-03T17:19:02.568708+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Premature peak harvesting ('SENTINEL_PEAK_HARVEST') exiting trades before reaching expansion targets, coupled with trailing stop-losses getting clipped during high-volatility liquidity sweeps around major psychological round numbers (3650, 3655).",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Scale out 50% at $10.00 profit, deploy hard trailing stop for remainder to capture $15.00-$30.00 asymmetric runs."
       },
       "synthesis_directive": "Enforce strict risk bounding under $5.00 per trade while locking in partial gains to let winners run past the $15.00 threshold."
+    },
+    {
+      "evolution_timestamp": "2026-12-03T19:32:58.895262+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Premature peak harvesting and tight trailing stop placement triggered by localized XAUUSD high-frequency liquidity wicks during high-impact US session overlaps.",
+        "risk_asymmetry_flaw": "Losses like -$3.77 and -$2.47 compressed the asymmetry ratio because floating profits under SENTINEL_PEAK_HARVEST were closed prematurely before reaching the $15-$30 target band.",
+        "market_regime_mismatch": "System attempted counter-trend scalping during aggressive directional momentum breakouts, resulting in stops being clipped right before continuation."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding to positions within 10 ticks of a localized structural high or low; only pyramid on confirmed order-flow momentum continuation.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require Volume Profile delta confirmation and 5-period EMA slope alignment before market order execution on XAUUSD.",
+        "profit_harvest_threshold": "Disable aggressive peak harvesting below $12.00 unrealized profit to allow runners to expand into the $15-$30+ target envelope."
+      },
+      "synthesis_directive": "Enforce a strict minimum profit target threshold of $15.00 before allowing the sentinel harvest routine to close winning XAUUSD trades, capping absolute risk precisely at $5.00."
     }
   ]
 }
