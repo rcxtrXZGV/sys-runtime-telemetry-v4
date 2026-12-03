@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-03T17:38:35.155836+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Multiple losses under the SENTINEL_PEAK_HARVEST routine show premature exits and chasing high-volatility wicks on XAUUSD, where trailing or harvest triggers flipped floating profits into realized losses due to rapid mean-reversion counter-wicks.",
-        "risk_asymmetry_flaw": "Several individual losses (e.g., -$3.77, -$2.47) approached or exceeded the average win scale because stops were placed too close to aggressive scalp liquidity pools, resulting in premature stop-outs during normal market noise while winners were clipped too early.",
-        "market_regime_mismatch": "High-frequency micro-scalping during active US session overlap (13:00-18:00 UTC) suffered from severe bid-ask slippage and high-impact liquidity sweeps that invalidated tight discretionary and programmatic stop levels."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against adding positions within 50 ticks of an active liquidity cluster or during high-velocity directional expansions.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a minimum 3-bar structural confirmation and volume delta alignment away from known psychological handle levels before order execution.",
-        "profit_harvest_threshold": "Initiate aggressive trailing stops only after floating profit crosses +$8.00, securing minimum +$4.00 to lock in favorable asymmetry."
-      },
-      "synthesis_directive": "Enforce strict risk boundaries by widening structural stops beyond micro-noise bands while cutting short premature harvest triggers to ensure asymmetric win-to-loss ratios of $15-$30+ versus max $5 risk."
-    },
-    {
       "evolution_timestamp": "2026-12-03T17:40:39.266179+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Premature exits on micro-scalps combined with aggressive stop-loss triggers during volatility expansion phases, leading to an unfavorable asymmetric payoff where losses (-$3.77 max) outstripped typical win profiles.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Lock in trailing stop-loss protection once floating profits reach +$6.00, allowing runs to scale up to the $15-$30 target without premature closure."
       },
       "synthesis_directive": "Enforce a strict risk-reward profile capping absolute losses at $5.00 while widening trailing profit targets to capture $15.00-$30.00 asymmetric multi-tick moves."
+    },
+    {
+      "evolution_timestamp": "2026-12-03T19:48:50.107157+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Premature peak harvesting ('SENTINEL_PEAK_HARVEST') triggered during volatile expansion wicks, cutting winners short while fixed stop-losses absorbed full adverse retracements up to -$3.77.",
+        "risk_asymmetry_flaw": "Losses (-$3.77, -$2.47) outsized the average winning trades due to lagging dynamic adjustments and fixed structural stop-losses sitting inside institutional liquidity sweeps.",
+        "market_regime_mismatch": "Aggressive trend continuations in XAUUSD experienced high-impact liquidity wicks that triggered trailing stops prematurely and hit tight manual stop thresholds before major expansions."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 4.5,
+        "pyramiding_rule": "Strict prohibition of averaging or pyramiding into high-volatility spikes; scale-ins are permitted only after a confirmed 15-minute structural retest of the VWAP.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Mandatory multi-timeframe confirmation (1M/5M momentum alignment) and an explicit volatility filter blocking entries when the Average True Range exceeds the 20-period median by 2.5x.",
+        "profit_harvest_threshold": "Disable naive peak harvesting under +$3.00; lock in trailing profit strictly via ATR-based trailing bands to allow winning runs to scale toward the $15-$30+ target zone."
+      },
+      "synthesis_directive": "Enforce strict risk asymmetry by capping stop-losses at $4.00-$5.00 while expanding profit targets via dynamic ATR trailing bands to guarantee wins scale to $15-$30+."
     }
   ]
 }
