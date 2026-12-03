@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly prohibit adding volume into moving average counter-trends or falling knives; only pyramid when initial position is in +$5.00 open profit with a break-even stop locked.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero order entry permitted within 15 minutes before or after high-impact USD macro news events, confirmed by order-flow imbalance metrics.",
-  "profit_harvest_threshold": "Initiate trailing stop-lock steps at +$8.00 floating profit to systematically guarantee runs reach the $15-$30 target zone."
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strict prohibition of adding volume into descending or ascending micro-wicks; require confirmation of 3 consecutive 1-minute closes in direction of trend.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Zero entry authorized within 15 minutes of high-impact macroeconomic data windows unless momentum divergence is confirmed via 14-period RSI and volume delta.",
+  "profit_harvest_threshold": "Disable static sub-$2 micro-harvesting; enforce trailing volatility stop (ATR 3.5x) to let winning XAUUSD runs stretch to the $15-$30+ target zone."
 }
