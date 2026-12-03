@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-03T19:05:12.529770+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Premature peak harvesting ('SENTINEL_PEAK_HARVEST') and tight stop-loss placement during high-volatility XAUUSD micro-pullbacks triggered cascading exits before asymmetric reward expansion could occur.",
-        "risk_asymmetry_flaw": "Floating gains were clipped prematurely under small thresholds ($0.60 to $3.14), while losses expanded up to -$3.77, inverting the required $4-$6 loss to $15-$30+ win structural mandate.",
-        "market_regime_mismatch": "Executing fixed-pip/price stops inside violent structural wicks around 3630-3660 XAUUSD handles, causing unnecessary stop-hunting before trend continuation."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding to positions within 3 dollars of a structural swing high or low; allow scaling only after a validated 15-pip trend continuation.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require Volume Delta confirmation and multi-timeframe structural alignment via order-flow imbalance before order authorization.",
-        "profit_harvest_threshold": "Disable micro-harvesting below $15.00; enforce trailing volatility stop activation only after floating profit exceeds $12.00 to force execution of the $15-$30+ win target."
-      },
-      "synthesis_directive": "Enforce absolute suppression of early profit harvests under $15 and widen dynamic structural stops to prevent wick-outs while capping max risk strictly below $5."
-    },
-    {
       "evolution_timestamp": "2026-12-03T19:07:00.003960+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Premature peak harvest activations and tight structural stops triggered during high-volatility XAUUSD micro-pullbacks (e.g., ticket 1721097640 at -$3.77 and ticket 1720540334 at -$2.47).",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing profit harvest once floating profit touches +$12.00 to lock in asymmetric $15-$30 targets."
       },
       "synthesis_directive": "Enforce mandatory spatial spacing between consecutive entries and cap maximum allowable loss per trade strictly below $5.00 while expanding winning profit caps."
+    },
+    {
+      "evolution_timestamp": "2026-12-03T20:48:07.422598+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Rapid micro-lot clustering and pyramiding into high-volatility XAUUSD wicks without verifying local liquidity exhaustion.",
+        "risk_asymmetry_flaw": "Losses (-$1.80 max) exceeded average wins (+$1.34 max) due to delayed execution cuts during choppy intra-second reversals.",
+        "market_regime_mismatch": "Entered successive short-interval orders during intense high-frequency momentum spikes, resulting in immediate slippage and stop-loss clustering."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 4.5,
+        "pyramiding_rule": "Strictly prohibit adding to positions within 5 seconds of a prior fill; require confirmed order-book imbalance before scaling.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Bypass execution if absolute spread plus 1-second price velocity exceeds 30 percent of the average true range.",
+        "profit_harvest_threshold": "Instantly secure partial profit at +$2.00 and execute trailing stops on remaining volume to force a $15-$30 asymmetric win profile."
+      },
+      "synthesis_directive": "Enforce a strict anti-clustering inter-trade delay and hard-cap downside risk at $4.50 while demanding asymmetric profit trailing up to $30."
     }
   ]
 }
