@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit all secondary additions to positions during high-impact expansion wicks; scale-in only permitted after structural retest confirmation on the 15-minute timeframe.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a minimum 3-bar consolidation breakout confirmation with an ATR expansion factor > 1.4 before placing orders, avoiding round-number liquidity pools.",
-  "profit_harvest_threshold": "Disable aggressive trailing lockouts below +$15.00; allow runners to achieve the $15-$30+ asymmetric profit bracket using a wide parabolic SAR trail."
+  "pyramiding_rule": "Strict prohibition against adding to positions within 3 dollars of a prior entry or inside high-frequency volatility clusters; pyramiding is limited to confirmed structural retests with positive delta confirmation.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Mandatory multi-timeframe volume profile and order-book imbalance filter verifying institutional liquidity absorption before order dispatch.",
+  "profit_harvest_threshold": "Disable premature peak harvesting on initial impulse moves; permit trailing stops to lock in breakeven only after open profit exceeds +$8.00, allowing runners to clear the $15.00-$30.00 objective."
 }
