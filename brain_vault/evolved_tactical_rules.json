@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of scaling into positions when underlying volatility exceeds the 20-period ATR threshold; require a verified structural pullback before order continuation.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero counter-trend entries permitted within 15 minutes of major high-impact macro data releases or when the 5-minute order book imbalance exceeds 75% directional dominance.",
-  "profit_harvest_threshold": "Deploy trailing structural stops once floating profits exceed +$5.00 to prevent erosion and force wins to capture the mandatory $15.00-$30.00 profile."
+  "pyramiding_rule": "Strict prohibition of scaling into positions when running unrealized losses; pyramiding is exclusively authorized only after an existing position has secured a minimum +$8.00 trailing profit buffer.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Mandatory 5-minute ATR expansion filter combined with order-flow imbalance confirmation to prevent catching falling knives or fading violent trend extensions.",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit harvest once floating profits reach +$15.00, allowing core runners to scale up to +$30.00 while hard-locking structural floors."
 }
