@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; multi-ticket scaling is capped at 2 concurrent entries only when the primary trade is at least +$3.00 in profit.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero order dispatch permitted within 60 seconds of high-impact volatility spikes or when 1-minute ATR exceeds 3.5 standard deviations.",
-  "profit_harvest_threshold": "Trigger partial profit harvest at +$8.00 and lock remaining exposure with a trailing stop to capture +$15.00 to +$30.00 runs."
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Strictly prohibit adding positions within 500ms of a prior fill; require confirmed 3-tick structural divergence before scaling into any existing trend or counter-trend basket.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Zero entry authorized unless Order Book Imbalance (OBI) exceeds 65% and ATR(14) is below the 80th percentile to avoid high-impact spread widening wicks.",
+  "profit_harvest_threshold": "Instantly initiate trailing stop-locks when floating profit hits +$3.00 on XAUUSD, locking in minimum +$1.50 and forcing wins toward the +$15.00 to +$30.00 asymmetry target."
 }
