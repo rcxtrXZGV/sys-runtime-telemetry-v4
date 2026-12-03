@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly prohibit adding positions within 500ms of a previous fill; require a confirmed 1.5 ATR breakout on the 1-second timeframe before scaling.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strictly prohibit sequential entries within a 5-second window on the same symbol; subsequent additions require a minimum price displacement of 1.5 ATR and confirmed momentum confirmation.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Volume-weighted order book imbalance must exceed 65% in the direction of the trade with zero high-impact macroeconomic news releases in a +/- 5 minute window.",
-  "profit_harvest_threshold": "Instantly initiate trailing lock-steps once floating profit crosses +$2.50 to guarantee asymmetry."
+  "new_mandatory_entry_filter": "Mandate a multi-timeframe volatility and spread filter check; no order is authorized if the current 1-second tick velocity exceeds 3x the 20-period moving average of tick ranges.",
+  "profit_harvest_threshold": "Initiate trailing profit locks dynamically once open positions achieve +$3.00, escalating harvest aggressiveness to ensure winning runs extend to the $15-$30 target band."
 }
