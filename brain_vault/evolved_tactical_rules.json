@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; multi-ticket scaling is only permitted when existing open positions show a minimum of +$3.00 floating profit.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; multi-ticket scaling is capped at 2 concurrent entries only when the primary trade is at least +$3.00 in profit.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a validated 3-tick volume imbalance confirmation and zero high-impact spread widening before firing any execution order.",
-  "profit_harvest_threshold": "Trigger hard trailing stops immediately once open profit hits +$5.00 to guarantee a minimum $4-$6 payout while allowing upside extension to $15-$30."
+  "new_mandatory_entry_filter": "Zero order dispatch permitted within 60 seconds of high-impact volatility spikes or when 1-minute ATR exceeds 3.5 standard deviations.",
+  "profit_harvest_threshold": "Trigger partial profit harvest at +$8.00 and lock remaining exposure with a trailing stop to capture +$15.00 to +$30.00 runs."
 }
