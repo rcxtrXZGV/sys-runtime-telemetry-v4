@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; multi-ticket entries are only authorized if the initial order is in positive profit by at least +$2.00.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a confirmed 3-tick structural momentum alignment and an ATR filter exceeding 1.2 before opening any 0.01 lot position.",
-  "profit_harvest_threshold": "Instantly lock in trailing profits via hard automation when trades achieve a +$4.00 threshold to prevent decay into negative territory."
+  "pyramiding_rule": "Disable multi-tier scaling or pyramiding within 500 milliseconds of prior entry; maintain strictly uncorrelated orthogonal entries.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require local order book imbalance confirmation and absolute spread threshold limits before issuing XAUUSD market execution tickets.",
+  "profit_harvest_threshold": "Halt early micro-harvests; enforce trailing structural profit locks targeting $15-$30 asymmetric win capture."
 }
