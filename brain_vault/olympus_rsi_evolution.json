@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-03T17:07:48.320743+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Premature peak harvesting ('SENTINEL_PEAK_HARVEST') triggered exit algorithms on micro-fluctuations before structural moves completed, while fixed stop-losses on volatile XAUUSD wicks caught tighter limits than intended during US market open volatility.",
-        "risk_asymmetry_flaw": "The average losing trade magnitude (-$1.89) was too close to average winning trades (+$2.31), failing to enforce the required $15-$30 asymmetric win horizon due to early profit-taking clips.",
-        "market_regime_mismatch": "High-frequency mean-reversion rules activated during directional high-impact news windows around 13:27 - 16:51 UTC, causing entries directly into aggressive stop-hunting sweeps."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding to positions within 15 minutes of a prior loss or during high-volume expansion wicks; require a confirmed 15-minute structural market break before scaling volume.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "No XAUUSD order is authorized unless volatility (ATR 14) is below the 50-period moving average and price rejects an institutional liquidity pool by at least 150 pips with volume divergence.",
-        "profit_harvest_threshold": "Disable micro-target scalping clips; implement a trailing step-lock that only activates once floating profit exceeds $10.00, allowing runners to push toward $15.00-$30.00."
-      },
-      "synthesis_directive": "Enforce a hard minimum profit lock of $10.00 before any trailing stop activation to guarantee asymmetric R:R execution."
-    },
-    {
       "evolution_timestamp": "2026-12-03T17:11:15.799471+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Premature exit of winners (small ticks like +$0.60 to +$1.63) contrasted with unchecked drawdown extension under 'SENTINEL_PEAK_HARVEST' hooks up to -$3.77.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Secure 50% of position value upon reaching +$10.00 floating profit, trailing the remaining allocation with a strict dynamic ATR step-lock."
       },
       "synthesis_directive": "Enforce strict volatility-adjusted stop-loss minimums on XAUUSD and lock in partial gains aggressively once threshold targets are cleared to prevent profit evaporation."
+    },
+    {
+      "evolution_timestamp": "2026-12-03T19:25:26.279239+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Premature exit of high-value macro moves coupled with lagging stop-loss adjustments during high-volatility XAUUSD expansions, resulting in the 'SENTINEL_PEAK_HARVEST' cutting off trades before achieving asymmetric $15-$30 targets.",
+        "risk_asymmetry_flaw": "Stop-loss placement allowed losses to scale up to $3.77 while profitable wins were truncated early at $1.43-$4.62, violating the required $4-$6 loss cap against $15-$30 reward profile.",
+        "market_regime_mismatch": "The engine attempted mean-reversion harvesting ('SENTINEL_PEAK_HARVEST') during strong directional XAUUSD breakouts, leading to adverse execution near institutional liquidity wicks."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition on adding to losing positions; pyramiding only authorized on confirmed trend acceleration when existing position is at least +$10 in floating profit with a trailing breakeven stop.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Multi-timeframe Order Flow Imbalance and Volume Profile POC alignment required before execution; zero counter-trend entries during high-impact news windows.",
+        "profit_harvest_threshold": "Disable aggressive micro-harvesting; enforce trailing volatility stop-loss (ATR x 2.5) to let winners run uninterrupted toward the $15-$30 objective."
+      },
+      "synthesis_directive": "Enforce strict asymmetry by widening profit horizons via trailing ATR stops while locking hard risk caps at $5.00 max on all XAUUSD executions."
     }
   ]
 }
