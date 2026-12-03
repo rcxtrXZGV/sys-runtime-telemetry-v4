@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strict prohibition against adding consecutive lots within a 2-second sliding window; require confirmed order book depth asymmetry before scaling.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Volume-weighted average price (VWAP) deviation filter must exceed 1.2 standard deviations on the 1-second timeframe before executing any secondary grid entry.",
-  "profit_harvest_threshold": "Instant trailing lock activation at +$15.00 with hard scale-outs at +$25.00 to achieve target asymmetry."
+  "pyramiding_rule": "Strict prohibition on adding new volume within 500ms of a previous fill; minimum positive floating profit of $2.00 required on existing tranche before pyramiding.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Volume-weighted tick acceleration must show directional exhaustion (Delta divergence < -0.65) on the 1-second timeframe prior to trade execution.",
+  "profit_harvest_threshold": "Scale out 50% of position at $15.00 open profit, trail remainder with a tight 3-tick volatility band targeting $30.00+."
 }
