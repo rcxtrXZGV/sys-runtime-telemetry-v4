@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strict prohibition of averaging or pyramiding into high-volatility spikes; scale-ins are permitted only after a confirmed 15-minute structural retest of the VWAP.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strict prohibition against adding positions within 15 minutes of a prior scale-in to eliminate falling knife pyramiding.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory multi-timeframe confirmation (1M/5M momentum alignment) and an explicit volatility filter blocking entries when the Average True Range exceeds the 20-period median by 2.5x.",
-  "profit_harvest_threshold": "Disable naive peak harvesting under +$3.00; lock in trailing profit strictly via ATR-based trailing bands to allow winning runs to scale toward the $15-$30+ target zone."
+  "new_mandatory_entry_filter": "Volume delta must confirm breakout direction by exceeding a 2.5x moving average threshold prior to order execution.",
+  "profit_harvest_threshold": "Secure 50% partial at +$10.00 and trail remaining volume with an ATR-multiple to allow runs up to +$30.00."
 }
