@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-03T16:59:49.159552+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Premature peak harvesting and tight stop-loss placement during high-volatility XAUUSD momentum expansions, leading to erratic stop-outs before directional continuation.",
-        "risk_asymmetry_flaw": "Losses ($3.77 max) outpaced average wins ($1.08 to $1.63) due to aggressive trailing stop triggers that choked profitable runs prematurely while allowing adverse wicks to hit hard stops.",
-        "market_regime_mismatch": "Executing fixed-pip or micro-level mental trailing stops during high-impact US macroeconomic session crossovers (13:00 - 18:00 UTC) where noise wicks span $2.00-$4.00 within seconds."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Prohibit scaling into losing positions or adding volume within 5 minutes of a prior peak harvest; scaling is only permitted on a validated pullback holding above the 8-period EMA.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "No trade execution unless the 14-period ATR confirms volatility expansion combined with a volume delta exceeding the 20-period moving average.",
-        "profit_harvest_threshold": "Disable rigid micro-take-profits under $2.00; implement trailing profit locks that engage only after a minimum $15.00 unrealized gain is secured."
-      },
-      "synthesis_directive": "Enforce a strict minimum $15-$30 profit target window while capping maximum stop-losses precisely at $5.00, ignoring micro-fluctuations during high-impact session wicks."
-    },
-    {
       "evolution_timestamp": "2026-12-03T17:02:02.858662+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Premature peak harvesting ('SENTINEL_PEAK_HARVEST') exiting trades before full expansion and stop losses clipping volatility wicks during aggressive London/New York cross-over momentum spikes.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate dynamic trailing lock at +$8.00 floating profit, scaling out partials to guarantee minimum $4.00 net gain while letting remainder run to $15-$30 targets."
       },
       "synthesis_directive": "Enforce strict volatility-adjusted stop widths capped at $5.00 while widening profit harvest triggers to force asymmetric $15-$30+ winning distributions."
+    },
+    {
+      "evolution_timestamp": "2026-12-03T19:18:04.162035+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Premature peak harvesting ('SENTINEL_PEAK_HARVEST') clipping floating gains coupled with wide stop-outs during volatile intraday reversals in XAUUSD.",
+        "risk_asymmetry_flaw": "Losses reaching up to -$3.77 while winning deals are tightly capped around +$1.43 to +$4.62, violating the required $15-$30+ asymmetry target.",
+        "market_regime_mismatch": "Entering high-momentum breakout nodes without accounting for immediate mean-reversion wicks, resulting in tight stop-loss hunting between 3633 and 3662."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of pyramiding into positions showing less than 3x current risk-unit unrealized profit or during high-volatility news candles.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Multi-timeframe liquidity sweep confirmation combined with an order-flow imbalance index exceeding 1.6 standard deviations prior to execution.",
+        "profit_harvest_threshold": "Dynamic trailing stop activation at +$6.00 profit with strict instructions to let runners extend past $15.00 instead of executing premature peak closure."
+      },
+      "synthesis_directive": "Halt premature peak harvesting to allow winning XAUUSD positions to expand to $15-$30 while strictly enforcing a hard dollar stop-loss ceiling of $5.00."
     }
   ]
 }

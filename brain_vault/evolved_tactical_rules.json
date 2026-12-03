@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of scaling into positions during high-volatility expansion wicks; mandatory minimum 50% profit buffer required on base position before adding risk.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero entry authorization during the 5-minute window surrounding high-impact macro data releases; confirmation via 3-period EMA slope alignment.",
-  "profit_harvest_threshold": "Initiate dynamic trailing lock at +$8.00 floating profit, scaling out partials to guarantee minimum $4.00 net gain while letting remainder run to $15-$30 targets."
+  "pyramiding_rule": "Strict prohibition of pyramiding into positions showing less than 3x current risk-unit unrealized profit or during high-volatility news candles.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Multi-timeframe liquidity sweep confirmation combined with an order-flow imbalance index exceeding 1.6 standard deviations prior to execution.",
+  "profit_harvest_threshold": "Dynamic trailing stop activation at +$6.00 profit with strict instructions to let runners extend past $15.00 instead of executing premature peak closure."
 }
