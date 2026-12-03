@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strict prohibition of averaging down into retracements; scale-ins only permitted after a confirmed 15-pip continuation breakout with positive open trade equity.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require micro-structural order-flow imbalance confirmation alongside RSI mean-reversion filters before signal validation.",
-  "profit_harvest_threshold": "Initiate dynamic trailing locks the exact moment floating profit reaches +$8.00 to guarantee a minimum +$5.00 capture."
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strict prohibition against adding positions within 50 ticks of an active liquidity cluster or during high-velocity directional expansions.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require a minimum 3-bar structural confirmation and volume delta alignment away from known psychological handle levels before order execution.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stops only after floating profit crosses +$8.00, securing minimum +$4.00 to lock in favorable asymmetry."
 }
