@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit consecutive order clustering within 1-second intervals; require a confirmed directional momentum break before adding size.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Enforce a minimum Average True Range (ATR) threshold and order flow imbalance score before triggering any XAUUSD execution.",
-  "profit_harvest_threshold": "Secure profits immediately once an open position crosses +$3.00 to prevent evaporation during mean-reverting wicks."
+  "pyramiding_rule": "Strictly prohibit consecutive layering in the exact same second during high-velocity liquidity wicks; require a 1500ms cool-down and confirmed momentum continuation before scaling.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Zero entry authorization within 300ms of a high-impact volume spike unless order flow delta confirms institutional absorption > 75%.",
+  "profit_harvest_threshold": "Scale out 50% of position at +$3.00, trail remainder with a strict dynamic volatility band to ensure winners achieve the +$15-$30 asymmetric target profile."
 }
