@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-02T16:40:16.964341+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Execution drift during high-velocity volatility bursts caused ticket 1715650189 to slip significantly, widening the realized loss beyond the $6.00 threshold (-$6.49). Additionally, over-trading near tight psychological resistance levels on XAUUSD generated micro-scalps that were eroded by commission drag.",
-        "risk_asymmetry_flaw": "The largest single loss (-$6.49) exceeded the maximum targeted risk profile of $4.00-$6.00 due to inadequate dynamic stop-loss adjustments during wide market wicks.",
-        "market_regime_mismatch": "High-impact news wicks and rapid mean-reversion spikes during London/New York session overlaps triggered premature stop-outs and forced micro-harvests before asymmetric expansions could materialize."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding to positions within 30 minutes of a prior loss ticket and forbid averaging down into falling or rising momentum wicks.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require an absolute minimum ATR(14) expansion threshold and a verified multi-timeframe structural liquidity sweep before any order execution is authorized.",
-        "profit_harvest_threshold": "Instantly initiate trailing stop activation once floating profit hits +$10.00 to guarantee asymmetric run-ups to +$15.00-$30.00."
-      },
-      "synthesis_directive": "Enforce a hard maximum risk ceiling of $5.00 per trade on XAUUSD and mandate immediate trailing activation for any green trajectory aiming for $15-$30+ payouts."
-    },
-    {
       "evolution_timestamp": "2026-12-02T17:31:53.215044+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Premature exit of winning scalps combined with delayed trailing stop activation during high-velocity XAUUSD liquidity sweeps, resulting in a negative risk-reward skew where larger drawdowns (-$3.77, -$2.47) eclipsed fractional gains (+[0.60 to 1.63]).",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Scale out 50% at +$10.00 floating profit, trailing the remaining position to secure a $15.00 to $30.00 asymmetric payout."
       },
       "synthesis_directive": "Enforce strict risk boundaries capping maximum single-trade drawdowns under $5 while expanding winning runners through volatility-adjusted trailing triggers."
+    },
+    {
+      "evolution_timestamp": "2026-12-03T17:36:25.616205+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Premature exit of winners (averaging $1.22) while allowing volatile XAUUSD pullbacks to trigger wide stop-outs or forced Sentinel Peak Harvests up to -$3.77.",
+        "risk_asymmetry_flaw": "Loss-to-win profile is inverted due to trailing stop-losses failing to lock in peak floating gains, causing high-value positions to reverse and close negative or near-zero.",
+        "market_regime_mismatch": "Entering high-velocity momentum wicks without verifying local liquidity gaps, leading to sudden slippage against tight tactical stop placements."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 4.5,
+        "pyramiding_rule": "Strict prohibition of averaging down into retracements; scale-ins only permitted after a confirmed 15-pip continuation breakout with positive open trade equity.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require micro-structural order-flow imbalance confirmation alongside RSI mean-reversion filters before signal validation.",
+        "profit_harvest_threshold": "Initiate dynamic trailing locks the exact moment floating profit reaches +$8.00 to guarantee a minimum +$5.00 capture."
+      },
+      "synthesis_directive": "Enforce a strict risk-reward floor where no trade can terminate below a +$15.00 target once floating gains cross +$8.00, capping maximum drawdowns rigidly at -$4.50."
     }
   ]
 }
