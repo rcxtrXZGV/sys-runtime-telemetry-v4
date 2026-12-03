@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-02T16:15:00.000000+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Entering into volatile post-news wicks with sub-optimal stops caused premature stop-outs during peak price expansion phases on XAUUSD.",
-        "risk_asymmetry_flaw": "The largest loss (-$6.49) exceeded the primary target threshold due to widening slippage during high-velocity momentum spikes.",
-        "market_regime_mismatch": "System executed counter-trend scalps against strong directional momentum around 16:40 and 13:27 liquidity injection zones."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.5,
-        "pyramiding_rule": "Strict prohibition of adding positions during high ATR expansion; require multi-timeframe structural pullback confirmation.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Volume delta and order book imbalance must align with the breakout vector before execution.",
-        "profit_harvest_threshold": "Initiate trailing profit locks at +$10.00 and aggressively harvest trailing chunks to protect capital from retracement wicks."
-      },
-      "synthesis_directive": "Enforce strict hard stop limits at $4.50 max on XAUUSD and cut floating profits aggressively before momentum reversal wicks erase gains."
-    },
-    {
       "evolution_timestamp": "2026-12-02T16:40:16.964341+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Execution drift during high-velocity volatility bursts caused ticket 1715650189 to slip significantly, widening the realized loss beyond the $6.00 threshold (-$6.49). Additionally, over-trading near tight psychological resistance levels on XAUUSD generated micro-scalps that were eroded by commission drag.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Scale out 50% of the position at $10.00 profit, and trail the remainder dynamically using a 3-period EMA envelope to capture $15-$30+ runs."
       },
       "synthesis_directive": "Enforce strict risk asymmetry by capping gold stop-losses at $4.50 while locking in trailing profit steps to force winning trades past the $15.00 threshold."
+    },
+    {
+      "evolution_timestamp": "2026-12-03T17:34:54.817776+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Premature peak harvesting ('SENTINEL_PEAK_HARVEST') exiting trades before full distribution expansion, coupled with micro-scalping near psychological handles leading to stop-loss hunts during high-frequency volatility wicks.",
+        "risk_asymmetry_flaw": "Losses such as ticket 1721097640 (-$3.77) and 1720540334 (-$2.47) scaled past the average winning trade footprint due to trailing stop lag and false breakout reversals.",
+        "market_regime_mismatch": "Executing counter-trend mean-reversion entries during directional momentum acceleration blocks in XAUUSD."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of scaling into positions unless the initial tranche has achieved a minimum 1.5R move with break-even stops locked.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require volumetric delta confirmation and a 5-period Exponential Moving Average slope alignment on the 1-minute chart prior to market order dispatch.",
+        "profit_harvest_threshold": "Scale out 50% at +$10.00 floating profit, trailing the remaining position to secure a $15.00 to $30.00 asymmetric payout."
+      },
+      "synthesis_directive": "Enforce strict risk boundaries capping maximum single-trade drawdowns under $5 while expanding winning runners through volatility-adjusted trailing triggers."
     }
   ]
 }
