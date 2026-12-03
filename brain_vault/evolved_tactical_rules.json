@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions unless unrealized profit on the base trade exceeds +$8.00 and momentum velocity is expanding.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require multi-timeframe ATR confirmation and a localized liquidity sweep before authorization of any order.",
-  "profit_harvest_threshold": "Disable early peak harvesting under +$12.00; let winning XAUUSD trades run to the structural target of $15-$30."
+  "pyramiding_rule": "Strictly prohibit adding to positions unless the primary basket is in a verified minimum profit threshold of +$3.00 with a locked break-even stop.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require a multi-timeframe volume and order-book imbalance confirmation before executing entry, avoiding execution inside high-impact spread-widening windows.",
+  "profit_harvest_threshold": "Disable aggressive peak harvesting below $15.00 unrealized profit to allow winning tails to expand to the $15-$30+ target envelope."
 }
