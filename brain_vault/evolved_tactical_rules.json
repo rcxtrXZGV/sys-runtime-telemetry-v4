@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions within 5 dollars of a major psychological or structural liquidity level; pyramid only on confirmed continuation breaks after a 15-pip retracement.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandate an institutional volume imbalance confirmation and a 5-minute structural close past the opening range before any XAUUSD market order execution.",
-  "profit_harvest_threshold": "Disable premature peak harvests under +$10; mandate trailing stop activation only after floating profit crosses +$15 to allow runs to reach the $30 target."
+  "pyramiding_rule": "Strictly prohibit adding to positions within 30 seconds of prior entry; require a confirmed 15-pip structural breakout before scaling volume.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Zero order entry allowed within 5 minutes of high-impact macroeconomic data releases and without confirmed order-book imbalance confirmation.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stop activation once floating profit surpasses $5.00 to lock in gains prior to standard TP targets."
 }
