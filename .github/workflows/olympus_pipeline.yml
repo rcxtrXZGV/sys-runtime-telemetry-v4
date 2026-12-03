@@ -2,8 +2,8 @@ name: Olympus Sovereign Multi-Agent Cloud Pipeline (24/7 Perpetual Cloud Loop)
 
 on:
   schedule:
-    # Fail-safe backup watchdog (fires every 15 minutes if loop ever pauses)
-    - cron: '*/15 * * * *'
+    # Unbreakable 5-minute watchdog backup in case GitHub drops a dispatch
+    - cron: '*/5 * * * *'
   workflow_dispatch:
     inputs:
       iteration:
@@ -64,18 +64,21 @@ jobs:
           Copy-Item -Path "$appdataDir\*" -Destination $targetDir -Recurse -Force
 
       - name: Step 1 - Run 24/7 Dual-Agent Self-Improvement Engine (Agent 1 Forensic + Agent 2 Architect)
+        continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           python olympus_rsi_improver.py
 
       - name: Step 2 - Convene Sovereign AI Council (12-Desk Naked Chart Brain + Sentinel)
+        continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           python olympus_brain.py
 
       - name: Step 3 - Execute Sovereign AI Mandate on MT5
+        continue-on-error: true
         env:
           MT5_LOGIN: ${{ secrets.MT5_LOGIN }}
           MT5_PASSWORD: ${{ secrets.MT5_PASSWORD }}
@@ -84,6 +87,7 @@ jobs:
           python olympus_executor.py
 
       - name: Step 4 - Commit AI Memory & Live Telemetry
+        if: always()
         shell: bash
         run: |
           git config --global user.email "olympus-ai@quant.fund"
@@ -92,25 +96,30 @@ jobs:
           git add brain_vault/
           git diff --staged --quiet || (git commit -m "olympus: sovereign telemetry, memory & RSI rules sync [skip ci]" && git push origin main)
 
-      - name: Step 5 - Recursive Self-Dispatch (24/7 Perpetual Cloud Loop)
+      - name: Step 5 - Unbreakable Recursive Self-Dispatch (24/7 Perpetual Cloud Loop)
+        if: always()
         uses: actions/github-script@v7
         with:
           script: |
             const currentIteration = parseInt("${{ inputs.iteration || '1' }}");
             const nextIteration = currentIteration + 1;
-            console.log(`[OLYMPUS 24/7] Continuous market surveillance active. Spawning cycle: #${nextIteration}...`);
+            console.log(`[OLYMPUS 24/7] Spawning next cycle: #${nextIteration}...`);
             
-            try {
-              await github.rest.actions.createWorkflowDispatch({
-                owner: context.repo.owner,
-                repo: context.repo.repo,
-                workflow_id: 'olympus_pipeline.yml',
-                ref: 'main',
-                inputs: {
-                  iteration: nextIteration.toString()
-                }
-              });
-              console.log('[OLYMPUS 24/7] Next autonomous cycle successfully chained!');
-            } catch (err) {
-              console.log('[OLYMPUS 24/7] Cycle handoff completed:', err.message);
+            for (let attempt = 1; attempt <= 3; attempt++) {
+              try {
+                await github.rest.actions.createWorkflowDispatch({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  workflow_id: 'olympus_pipeline.yml',
+                  ref: 'main',
+                  inputs: {
+                    iteration: nextIteration.toString()
+                  }
+                });
+                console.log(`[OLYMPUS 24/7] Next autonomous cycle #${nextIteration} chained on attempt ${attempt}!`);
+                break;
+              } catch (err) {
+                console.log(`[OLYMPUS 24/7] Attempt ${attempt} failed: ${err.message}`);
+                if (attempt < 3) await new Promise(r => setTimeout(r, 5000));
+              }
             }
