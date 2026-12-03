@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly prohibit adding to positions within 3 dollars of a previous fill or during high-velocity momentum wicks; scale only on confirmed structural pullbacks.",
+  "pyramiding_rule": "Strict prohibition of adding to positions during high-frequency volatility wicks; require at least 15 pips of uncompromised directional displacement before scaling.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a minimum 3-bar multi-timeframe volume confirmation and structural liquidity sweep clearance before authorizing any order.",
-  "profit_harvest_threshold": "Disable aggressive peak harvesting below $12.00 profit; utilize a trailing ATR step-lock to allow winning trades to expand into the $15-$30+ target zone."
+  "new_mandatory_entry_filter": "Volume-weighted average price (VWAP) cross confirmation combined with zero high-impact news release windows within 15 minutes of execution.",
+  "profit_harvest_threshold": "Lock in trailing profit steps only after crossing $10.00 floating gain, forcing winners to run toward the $15-$30+ target zone."
 }
