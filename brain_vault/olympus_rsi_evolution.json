@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-03T18:10:44.761553+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Premature exit of winners (average wins under $2.00) while letting trailing stops or manual harvesting chop into larger negative drawdowns (up to -$3.77) during high-volatility XAUUSD momentum extensions.",
-        "risk_asymmetry_flaw": "The reward-to-risk ratio inverted due to aggressive 'SENTINEL_PEAK_HARVEST' triggers firing during noise wicks, cutting short the desired $15-$30+ profit asymmetrical expansion.",
-        "market_regime_mismatch": "Entering counter-trend or chasing mid-range momentum during high-frequency XAUUSD London/NY crossover volatility spikes, causing immediate stop-loss hits or slippage on tight bracket orders."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.5,
-        "pyramiding_rule": "Strict prohibition on adding units to a falling knife or within 30 seconds of an existing position fill; scale-ins require a confirmed 15-pip structural breakout and positive floating PnL.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require simultaneous Order Book Imbalance > 65% and 14-period ATR expansion confirmation before dispatching any market order on XAUUSD.",
-        "profit_harvest_threshold": "Disable micro-scalp limits under $5.00; enforce a trailing profit lock that activates only after hitting a minimum +$12.00 unrealized gain to force asymmetry."
-      },
-      "synthesis_directive": "Cease cutting winning trades below $5.00 and strictly enforce a minimum 3:1 reward-to-risk boundary by locking down volatility-triggered premature exits."
-    },
-    {
       "evolution_timestamp": "2026-12-03T18:12:59.657823+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Premature peak harvesting ('SENTINEL_PEAK_HARVEST') triggered exit on minor micro-pullbacks before positions could hit asymmetric $15-$30 targets, while manual/tight stop-losses ('[sl]') absorbed full volatility wicks in high-velocity XAUUSD zones.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Disable micro-trailing stops under $6.00 profit; allow positions to run unimpeded until a minimum threshold of $15.00 profit is achieved to secure correct risk-reward asymmetry."
       },
       "synthesis_directive": "Enforce a strict minimum $15.00 profit target before triggering trailing profit locks, and cap all gold stop-losses rigidly at $4.50 to eliminate uncompensated commission-heavy scratches."
+    },
+    {
+      "evolution_timestamp": "2026-12-03T22:00:00.000000+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Premature execution during high-volatility peak wicks combined with trailing stops that choked out the expansion phase of rapid trend acceleration.",
+        "risk_asymmetry_flaw": "Several 'SENTINEL_PEAK_HARVEST' and explicit stop-loss executions (-$3.77, -$2.47) eroded capital faster than the smaller micro-wins because profit trails closed out too early before structural targets were reached.",
+        "market_regime_mismatch": "Aggressive counter-trend trapping around key psychological XAUUSD handles (e.g., 3655.00) where micro-pullbacks triggered tight protective stops before the true directional move resumed."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 4.5,
+        "pyramiding_rule": "Prohibit adding to positions within 15 points of a prior high-impact wick; only pyramid when momentum confirmation exceeds 2 standard deviations on the 5-minute timeframe.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require a validated 3-bar structural rejection wick and order-flow imbalance score > 0.65 prior to trade authorization on XAUUSD.",
+        "profit_harvest_threshold": "Scale out 50% of position at +$10.00, trail remaining position with a dynamic ATR-based trailing stop to capture up to +$30.00."
+      },
+      "synthesis_directive": "Enforce strict price action confirmation filters to eliminate premature entries, capping absolute maximum loss risk at $4.50 while letting winning trades expand to the +$15.00 to +$30.00 band."
     }
   ]
 }
