@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding volume into positions undergoing high-frequency volatility wicks; sequence expansion only permitted upon confirmed multi-timeframe structural breakout validation.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero order execution within 5 pips of institutional round-number psychological barriers unless confirmed by volume-weighted momentum divergence across a dual-timeframe moving average envelope.",
-  "profit_harvest_threshold": "Lock in trailing stop-loss to break-even + commission once profit hits +$3.00, allowing remaining runs to expand cleanly to the +$15.00 to +$30.00 target bracket without manual micro-harvest clipping."
+  "pyramiding_rule": "Strictly prohibit adding to losing positions and only permit scaling into winning momentum when existing positions are safely breakeven plus locked spread buffer.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Mandate a multi-timeframe volatility expansion filter (ATR ratio > 1.2) combined with structural order-block confirmation before entry authorization.",
+  "profit_harvest_threshold": "Scale out partials at +$10 and let the remaining runner extend dynamically toward the $15-$30 target using an ATR-trailing stop."
 }
