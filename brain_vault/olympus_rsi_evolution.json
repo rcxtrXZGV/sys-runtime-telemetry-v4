@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-03T19:41:39.611221+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Premature volatility triggers under 'SENTINEL_PEAK_HARVEST' cutting positions during standard market noise wicks, combined with tight fixed stops being hunted near key psychological round numbers like 3655.00 and 3645.00.",
-        "risk_asymmetry_flaw": "Losses (-$3.77 and -$2.47) occasionally exceeded average individual win amounts (+~$1.50 to +~$4.62) because trailing harvest scripts exited prematurely on micro-pullbacks before full asymmetric expansion occurred.",
-        "market_regime_mismatch": "High-frequency mean-reversion rules activated during persistent institutional momentum phases in XAUUSD, causing premature short/long flips into active breakouts."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against adding volume into positions undergoing high-frequency volatility wicks; sequence expansion only permitted upon confirmed multi-timeframe structural breakout validation.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Zero order execution within 5 pips of institutional round-number psychological barriers unless confirmed by volume-weighted momentum divergence across a dual-timeframe moving average envelope.",
-        "profit_harvest_threshold": "Lock in trailing stop-loss to break-even + commission once profit hits +$3.00, allowing remaining runs to expand cleanly to the +$15.00 to +$30.00 target bracket without manual micro-harvest clipping."
-      },
-      "synthesis_directive": "Enforce strict price-buffer zones away from round psychological levels and prevent premature profit harvesting to maintain asymmetric risk-reward ratios."
-    },
-    {
       "evolution_timestamp": "2026-12-03T19:43:17.752869+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Premature peak harvesting during volatile momentum expansion phases and tight stop-loss clustering near high-frequency liquidity pools around psychological round numbers.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Scale out 50% of position at +$3.00, trail remainder with a strict dynamic volatility band to ensure winners achieve the +$15-$30 asymmetric target profile."
       },
       "synthesis_directive": "Enforce strict temporal spacing between trades, cap maximum loss per tick to $5.00, and lock in partial profits early while letting the remaining runner exploit asymmetric volatility expansion."
+    },
+    {
+      "evolution_timestamp": "2026-12-03T21:46:58.982011+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Rapid-fire execution bursts during microsecond volatility wicks, causing multiple stacked 0.01 lots to trigger negative closes under the SENTINEL_PEAK_HARVEST routine.",
+        "risk_asymmetry_flaw": "Loss magnitude (-$1.80 max) exceeded average win magnitude (~$1.34), creating an inverted risk-reward ratio during high-frequency cluster entries.",
+        "market_regime_mismatch": "Executing tight entries during high-frequency XAUUSD mean-reversion impulses where spread widening and rapid whipsaws violated the nominal stop boundaries."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 4.5,
+        "pyramiding_rule": "Strict prohibition against adding consecutive lots within a 2-second sliding window; require confirmed order book depth asymmetry before scaling.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Volume-weighted average price (VWAP) deviation filter must exceed 1.2 standard deviations on the 1-second timeframe before executing any secondary grid entry.",
+        "profit_harvest_threshold": "Instant trailing lock activation at +$15.00 with hard scale-outs at +$25.00 to achieve target asymmetry."
+      },
+      "synthesis_directive": "Enforce strict spatial-temporal spacing between sequential orders to eliminate clustered slippage losses and strictly cap individual downside at $4.50 while demanding $15.00+ upside capture."
     }
   ]
 }
