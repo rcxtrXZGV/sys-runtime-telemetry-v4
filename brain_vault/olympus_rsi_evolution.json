@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-03T20:31:39.002613+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Rapid micro-scalp execution clustering (SENTINEL_PEAK_HARVEST) during high-velocity XAUUSD liquidity sweeps, resulting in successive slippage-driven negative closes averaging -$1.46 per losing ticket while wins capped out prematurely at +$1.09 average.",
-        "risk_asymmetry_flaw": "Inverted risk-reward profile where clustered entries accumulated total losses (-$8.35 for the analyzed block) that outpaced parallel win accumulation due to premature profit exits and lagging stopouts.",
-        "market_regime_mismatch": "Executing high-frequency mean-reversion grid logic directly into a high-volatility XAUUSD momentum expansion window, causing sequential stop-triggering on micro-pullbacks."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against opening additional scale-in orders within 500 milliseconds of a prior ticket when current spread and tick velocity exceed standard deviation bounds.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require institutional order-flow imbalance confirmation (Delta > 65%) and minimum 3-pip ATR clearance from recent wick extremes before authorizing execution.",
-        "profit_harvest_threshold": "Initiate aggressive trailing profit lock at $12.00 unrealized, forcing execution exits before profit evaporation occurs."
-      },
-      "synthesis_directive": "Enforce a hard stop on micro-clustering entries in XAUUSD and mandate strict $4-$6 loss limits while widening asymmetric win targets to $15-$30+."
-    },
-    {
       "evolution_timestamp": "2026-12-03T20:33:16.533087+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Rapid micro-scalping sequence in XAUUSD triggered clustered cascading stop-outs during a high-volatility liquidity sweep, where entries were tightly packed without sufficient spatial dispersion.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Trigger aggressive partial profit-taking at $4.00 and lock remaining exposure with a trailing stop once floating profits reach $8.00 to prevent evaporation."
       },
       "synthesis_directive": "Enforce a mandatory 15-second temporal spacing between consecutive trade executions and lock maximum loss per ticket strictly within the $4.00-$6.00 envelope while targeting asymmetric $15.00+ runs."
+    },
+    {
+      "evolution_timestamp": "2026-12-03T22:36:32.535425+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Rapid-fire micro-scalp clustering on XAUUSD during high-frequency volatility wicks, resulting in concurrent stop-outs and negative slippage compounding commission drag.",
+        "risk_asymmetry_flaw": "Averaging down / rapid entry clustering without sufficient distance between concurrent tickets, transforming correlated positions into a concentrated loss exceeding individual win size.",
+        "market_regime_mismatch": "Executing high-frequency mean-reversion filters during a sustained directional momentum phase on Gold, causing sequential stops as price continuously pressed the trend boundary."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against adding positions within 5 ticks of an existing active order; scaling only allowed on confirmed structural breakouts with positive open trade equity.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require an order flow imbalance confirmation and a minimum 3-pip ATR expansion threshold before executing any secondary scaling ticket.",
+        "profit_harvest_threshold": "Scale out 50% of position size at +$3.00 floating profit, and trail remaining stops to breakeven + commission to eliminate round-trip decay."
+      },
+      "synthesis_directive": "Enforce strict spatial decorrelation between concurrent XAUUSD tickets and hardcap single-cluster risk exposure to prevent clustered drawdown wicks."
     }
   ]
 }
