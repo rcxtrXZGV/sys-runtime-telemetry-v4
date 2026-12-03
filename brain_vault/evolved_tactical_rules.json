@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit sequential multi-ticket micro-entries within a 5-second window; subsequent layers require a minimum structural price displacement of 1.5 ATR.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory order block confirmation and volume delta alignment on the 1-minute chart prior to any trade execution.",
-  "profit_harvest_threshold": "Instantly initiate trailing profit lock when floating profit reaches +$15.00, terminating execution before retracement erodes gains."
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Strictly prohibit sequential trade stacking within sub-5-second intervals; require a minimum 30-second structural pullback and volatility compression filter before adding any secondary exposure.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Volume and spread anomaly check: Block any new order generation if the current 1-second tick velocity exceeds 3x the 20-period moving average to prevent execution inside spread expansion wicks.",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in when floating profit reaches +$3.00 to guarantee net wins exceeding $15.00 scaled volume equivalents, preventing profit evaporation."
 }
