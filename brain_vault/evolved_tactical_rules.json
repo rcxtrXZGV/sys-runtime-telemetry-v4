@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strict prohibition against adding positions within 50 ticks of prior stop-loss clusters to prevent falling knife exposure.",
+  "pyramiding_rule": "Zero pyramiding into moves showing volume divergence; add positions only on confirmed breakout retests with a minimum 2:1 risk-reward profile.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Volume delta and order-book imbalance must align by >65% in the direction of the trade before execution is authorized.",
-  "profit_harvest_threshold": "Trail stops dynamically via ATR multiples only after floating profit exceeds $8.00 to allow runners to reach the $15.00-$30.00 target bracket."
+  "new_mandatory_entry_filter": "Require multi-timeframe order book imbalance confirmation and a minimum 14-period ATR volatility buffer before order authorization.",
+  "profit_harvest_threshold": "Scale out 50% of the position at $10.00 profit, and trail the remainder dynamically using a 3-period EMA envelope to capture $15-$30+ runs."
 }
