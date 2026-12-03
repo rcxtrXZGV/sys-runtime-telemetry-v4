@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition on opening secondary positions within $2.00 of an active open order; mandatory minimum 30-second temporal separation between fills.",
+  "pyramiding_rule": "Strict prohibition on adding positions within 1.0 second of an existing ticket; maximum 2 scaling entries allowed per directional wave only on confirmed volume expansion.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Order execution is strictly blocked unless the localized tick-volume delta confirms directional exhaustion via a 3-standard-deviation Bollinger Band breakout failure.",
-  "profit_harvest_threshold": "Instant partial harvest mandated once unrealized PnL reaches +$3.00 on any individual 0.01 lot to structurally lock in positive asymmetry."
+  "new_mandatory_entry_filter": "Require an order-flow imbalance ratio greater than 1.6:1 and a minimum 3-pip ATR expansion threshold before authorizing execution on XAUUSD.",
+  "profit_harvest_threshold": "Trigger trailing stop lock-in immediately upon reaching +$4.00 floating profit to ensure asymmetrical $15-$30 payouts."
 }
