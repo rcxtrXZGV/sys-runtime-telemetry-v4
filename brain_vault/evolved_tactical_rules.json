@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit averaging down or pyramiding into high-impact volatility wicks; only add to positions when momentum velocity exceeds 2.5 standard deviations with structural volume confirmation.",
+  "pyramiding_rule": "Strict prohibition against adding volume into positions undergoing high-frequency volatility wicks; sequence expansion only permitted upon confirmed multi-timeframe structural breakout validation.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a 5-period Exponential Moving Average alignment coupled with an Order Book Delta Imbalance exceeding 65% favoring the directional vector prior to execution.",
-  "profit_harvest_threshold": "Disable rigid micro-scalp stop-outs on primary runners; mandate trailing stops using a 3-period ATR envelope to permit wins to expand into the $15-$30+ structural objective zone."
+  "new_mandatory_entry_filter": "Zero order execution within 5 pips of institutional round-number psychological barriers unless confirmed by volume-weighted momentum divergence across a dual-timeframe moving average envelope.",
+  "profit_harvest_threshold": "Lock in trailing stop-loss to break-even + commission once profit hits +$3.00, allowing remaining runs to expand cleanly to the +$15.00 to +$30.00 target bracket without manual micro-harvest clipping."
 }
