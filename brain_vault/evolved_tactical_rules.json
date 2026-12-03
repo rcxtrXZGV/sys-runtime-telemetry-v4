@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition on adding to positions unless the primary trade is secured by a breakeven stop and showing at least +$10.00 floating profit.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero orders authorized unless 14-period ATR volatility expansion confirms clean breakout or rejection away from institutional liquidity pools, completely avoiding mid-range noise wicks.",
-  "profit_harvest_threshold": "Disable aggressive micro-harvesting; enforce a minimum reward-to-risk capture ratio of 3:1 targeting $15-$30+ per winning cycle while letting winners run past initial resistance."
+  "pyramiding_rule": "Strict prohibition against adding positions during high-velocity directional breakouts; scale-ins restricted to verified low-volatility consolidation ranges.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require a minimum 3-ATR volatility expansion confirmation and a 5-minute order book imbalance threshold before triggering any market order.",
+  "profit_harvest_threshold": "Disable premature micro-harvesting; enforce a trailing profit lock mechanism that engages strictly after floating profit exceeds $12.00 to capture the full $15-$30+ distribution."
 }
