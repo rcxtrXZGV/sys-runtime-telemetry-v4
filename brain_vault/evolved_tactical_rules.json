@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit sequential micro-lot stacking within tight 1-second intervals; require a minimum 3-pip price displacement and confirmed momentum divergence before adding exposure.",
+  "pyramiding_rule": "Strictly prohibit adding to losing clusters; mandatory 500ms cool-down timer between consecutive order executions on the same asset symbol.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero entry authorization during localized tick-velocity surges unless Order Book imbalance exceeds 75% in the direction of the trade.",
-  "profit_harvest_threshold": "Instant partial harvest at $3.00 floating profit, with trailing activation locking in minimum $1.50 on remaining tranches."
+  "new_mandatory_entry_filter": "Require local order-book imbalance confirmation and a minimum 1.5 ATR spread check prior to executing any 0.01 micro-lot tranche.",
+  "profit_harvest_threshold": "Lock in floating profits dynamically at +$3.00 with trailing activation to prevent evaporation into negative commissions."
 }
