@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly forbid stacking multiple 0.01 lots within the same 5-second window; enforce a 15-second cooling period between entries to prevent multi-ticket cascade failures.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strictly prohibit adding to losing or flat positions; scale-in only permitted on confirmed momentum continuation after a minimum $3.00 unrealized gain on the base tranche.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require order book delta confirmation and ATR volatility expansion check before executing any entry on XAUUSD.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stop activation at +$3.50 floating profit to lock in green runs before micro-reversals occur."
+  "new_mandatory_entry_filter": "Require a 3-period volume delta confirmation and an ATR-based micro-channel breakout before any order execution to avoid high-impact noise wicks.",
+  "profit_harvest_threshold": "Instantly initiate trailing stop activation or tranche scaling when floating profit hits $4.50 to protect gains from evaporating."
 }
