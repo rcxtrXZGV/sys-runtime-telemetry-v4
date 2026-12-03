@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against opening additional scale-in orders within 500 milliseconds of a prior ticket when current spread and tick velocity exceed standard deviation bounds.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require institutional order-flow imbalance confirmation (Delta > 65%) and minimum 3-pip ATR clearance from recent wick extremes before authorizing execution.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit lock at $12.00 unrealized, forcing execution exits before profit evaporation occurs."
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Strictly prohibit adding to positions within a 1-second rolling window; mandatory minimum price displacement of 1.25 ATR required before deploying any scale-in order.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Zero-execution window active during top-tier high-impact news wicks; mandatory microstructural order-book imbalance check confirming directional persistence before open authorization.",
+  "profit_harvest_threshold": "Aggressively lock in green positions via trailing activation once unrealized profit crosses +$15.00, allowing runners to expand up to +$30.00 using dynamic volatility bands."
 }
