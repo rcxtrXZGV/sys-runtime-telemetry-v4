@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-03T19:57:50.614591+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Premature peak harvesting ('SENTINEL_PEAK_HARVEST') triggered during high-volatility expansions in XAUUSD caused trades to close before reaching optimal $15-$30 expansion, while stop-loss clips of -$3.77 resulted from entering directly into high-impact liquidity wicks without confirmation.",
-        "risk_asymmetry_flaw": "Stop-losses and premature profit triggers constrained upside potential, leading to wins averaging +$2.55 while maximum losses scaled up to -$3.77, violating the required $4-$6 loss ceiling relative to $15-$30 win targets.",
-        "market_regime_mismatch": "The trading engine attempted counter-trend or tight bracket scalping during aggressive XAUUSD structural breakouts, causing entries right at resistance levels where stop-losses were immediately hunted."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding to positions within 5 dollars of a major psychological or structural liquidity level; pyramid only on confirmed continuation breaks after a 15-pip retracement.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Mandate an institutional volume imbalance confirmation and a 5-minute structural close past the opening range before any XAUUSD market order execution.",
-        "profit_harvest_threshold": "Disable premature peak harvests under +$10; mandate trailing stop activation only after floating profit crosses +$15 to allow runs to reach the $30 target."
-      },
-      "synthesis_directive": "Enforce strict volatility-adjusted widening of trailing thresholds to allow XAUUSD winners to run to $30 while locking hard stop-losses at a strict maximum of $5."
-    },
-    {
       "evolution_timestamp": "2026-12-03T19:59:30.489727+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "High volatility W-shaped wicks triggering premature stops at 3633.82, 3645.50, and 3662.23 during aggressive momentum phases, alongside floating profits eroding due to delayed Sentinel peak harvest execution.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Immediate partial scale-out at +$1.50 profit, with trailing structural stop locking in baseline gains to protect against evaporation."
       },
       "synthesis_directive": "Enforce a sub-second frequency lock-out on identical symbols to eliminate clustered micro-slippage losses while strictly capping downside at $4.50."
+    },
+    {
+      "evolution_timestamp": "2026-12-03T22:05:19.289730+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Rapid micro-scalp execution clustering during high-frequency volatility wicks caused slippage and simultaneous adverse stop-outs.",
+        "risk_asymmetry_flaw": "Sub-optimal risk-reward ratio where multi-ticket entries compounded losses while win sizes were prematurely truncated by tight harvesting constraints.",
+        "market_regime_mismatch": "Executing mean-reversion filters into high-momentum micro-breakouts on XAUUSD, resulting in sequential false breakouts."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of secondary entries within 500ms of a preceding trade; sequential scaling requires minimum 1.5 ATR price displacement.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require institutional order-flow imbalance confirmation (bid/ask volume delta > 65%) and zero high-impact calendar events within a 15-minute window before triggering execution.",
+        "profit_harvest_threshold": "Scale out 50% of position size at $10.00 profit, trailing remaining volume aggressively to target asymmetric $25.00+ payouts."
+      },
+      "synthesis_directive": "Enforce strict temporal separation between consecutive entries to prevent correlated cluster failures and mandate asymmetrical profit-to-stop structuring."
     }
   ]
 }
