@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Prohibit rapid-fire multi-ticket order clustering within tight 1-second intervals; enforce a mandatory 5-second structural cooldown between successive entries on the same symbol.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; multi-ticket entries are only authorized if the initial order is in positive profit by at least +$2.00.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require Order Book Imbalance (OBI) delta > +0.65 or -0.65 combined with a realized volatility percentile < 85th before allowing execution.",
-  "profit_harvest_threshold": "Aggressively trigger trailing profit lock at $15.00+ on winning runners while hard-capping maximum individual trade loss strictly at $4.00."
+  "new_mandatory_entry_filter": "Require a confirmed 3-tick structural momentum alignment and an ATR filter exceeding 1.2 before opening any 0.01 lot position.",
+  "profit_harvest_threshold": "Instantly lock in trailing profits via hard automation when trades achieve a +$4.00 threshold to prevent decay into negative territory."
 }
