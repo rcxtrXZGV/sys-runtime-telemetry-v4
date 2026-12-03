@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions unless the primary basket is in a verified minimum profit threshold of +$3.00 with a locked break-even stop.",
+  "pyramiding_rule": "Strict prohibition of adding to positions during high-velocity momentum expansions or unconfirmed breakout wicks.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a multi-timeframe volume and order-book imbalance confirmation before executing entry, avoiding execution inside high-impact spread-widening windows.",
-  "profit_harvest_threshold": "Disable aggressive peak harvesting below $15.00 unrealized profit to allow winning tails to expand to the $15-$30+ target envelope."
+  "new_mandatory_entry_filter": "Require a validated multi-timeframe volume-weighted average price (VWAP) cross and localized order-book imbalance confirmation before execution.",
+  "profit_harvest_threshold": "Disable rigid micro-take-profits; implement trailing ATR volatility bands to allow winners to stretch past $15 while securing a hard breakeven floor at +$4."
 }
