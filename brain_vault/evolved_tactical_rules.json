@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly forbid adding positions within 1.5 ATR of a recent liquidity wick or psychological handle to prevent falling knife exposure.",
+  "pyramiding_rule": "Strict prohibition of adding positions within 50 ticks of prior stop-out zones; pyramiding is limited to structural trend confirmation via volume-weighted moving average slope agreement.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a 3-bar multi-timeframe volume confirmation and zero high-impact macroeconomic news releases within +/- 15 minutes before order execution.",
-  "profit_harvest_threshold": "Initiate dynamic trailing locks once unrealized profit reaches +$10.00, ensuring maximum run targets of $15.00-$30.00 are unconstrained."
+  "new_mandatory_entry_filter": "Zero entry authorization during 3-sigma volatility expansion wicks unless confirmed by an order book delta imbalance exceeding 65% in the direction of the trade.",
+  "profit_harvest_threshold": "Scale out 50% at $15.00 floating profit, and lock remaining position with a tight structural trailing stop to ensure runs hit the $15-$30+ asymmetry target."
 }
