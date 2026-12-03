@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; subsequent entries on XAUUSD require a minimum 3-pip confirmation in profit and a cool-down timer of at least 1500ms.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require order book imbalance confirmation and 5-tick momentum persistence before authorizing any market execution.",
-  "profit_harvest_threshold": "Aggressively secure profits via trailing stops once a ticket reaches +$3.50 to ensure wins target the $15-$30 asymmetric payoff window."
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; enforce a 15-second mandatory cooldown between consecutive fills to eliminate clustered fills during toxic order flow.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require confirmed Order Flow Imbalance (OFI) and multi-timeframe volume delta alignment before authorizing any 0.01 lot XAUUSD execution.",
+  "profit_harvest_threshold": "Instantly lock in trailing profit stops once open trade equity crosses +$2.50 to guarantee asymmetry toward the $15-$30+ win target."
 }
