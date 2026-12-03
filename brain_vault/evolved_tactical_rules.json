@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly prohibit sequential entries within 1-second intervals; ensure minimum price displacement of 1.5 ATR and verified positive unrealized PnL on existing tranches before adding exposure.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strict prohibition against firing multiple orders within the same 5-second window; scaling in is only permitted after a verified 15-second consolidation structure and positive equity drift.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a confirmed multi-timeframe micro-structure pivot and zero high-impact spread dilation prior to executing any order.",
-  "profit_harvest_threshold": "Secure floating profits immediately when reaching +$15.00 to +$30.00 asymmetric expansion targets, eliminating premature micro-closure."
+  "new_mandatory_entry_filter": "Require order-book delta and multi-timeframe liquidity sweep confirmation before execution; block trades during sub-second spread expansion spikes.",
+  "profit_harvest_threshold": "Instantly lock in 50% of position size when floating profit hits +$15.00, and employ a strict trailing stop to force remaining volume to reach +$30.00."
 }
