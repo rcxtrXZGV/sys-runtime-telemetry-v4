@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strict prohibition of grid/martingale scaling into the same tick direction within a 3-second window; subsequent scale-in requires a validated structural pullback confirmation.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require an order-flow imbalance ratio greater than 1.6:1 and ATR confirmation on the 5-second timeframe before executing any entry or add-on order.",
-  "profit_harvest_threshold": "Dynamic trailing activation once floating profit reaches +$12.00, locking in minimum +$8.00 while allowing runners to stretch to +$25.00+."
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strict prohibition against opening consecutive sub-second tickets within a 1-second rolling window; maximum 1 entry per distinct structural liquidity sweep.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Mandatory order block confirmation combined with an ATR-based volatility filter exceeding current spread costs by a minimum factor of 3.0 before execution.",
+  "profit_harvest_threshold": "Trigger immediate partial scale-out when floating profit reaches +$3.00, with remaining trail locked tightly at breakeven plus transaction costs."
 }
