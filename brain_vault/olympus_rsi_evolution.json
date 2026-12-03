@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-03T17:19:02.568708+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Premature peak harvesting ('SENTINEL_PEAK_HARVEST') exiting trades before reaching expansion targets, coupled with trailing stop-losses getting clipped during high-volatility liquidity sweeps around major psychological round numbers (3650, 3655).",
-        "risk_asymmetry_flaw": "Losses (-$3.77, -$2.47) exceeded individual small win profiles due to over-tight stop placement reacting to standard micro-pullbacks, preventing asymmetric $15-$30 reward expansion.",
-        "market_regime_mismatch": "Entering breakout orders directly into dense, mean-reverting liquidity clusters without accounting for intraday chop and aggressive spread widening during news-adjacent minute wicks."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding to positions unless the initial trade has locked in a minimum of 2.0x ATR in floating profit and volatility contraction is verified.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require confirmation of a 5-minute close outside the structural session range backed by order-flow imbalance before executing breakout or trend-continuation entries.",
-        "profit_harvest_threshold": "Disable erratic peak harvesting; implement a strict trailing step function that locks in breakeven at +$5.00 profit and scales out only at designated multi-R targets."
-      },
-      "synthesis_directive": "Enforce strict risk boundaries by keeping max SL under $5 while banning premature peak harvests to allow winning positions to run to the $15-$30 target envelope."
-    },
-    {
       "evolution_timestamp": "2026-12-03T17:23:53.937981+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Over-aggressive peak harvesting ('SENTINEL_PEAK_HARVEST') during high-volatility XAUUSD momentum extensions, causing premature exits or reactive counter-trend entries into continuation wicks.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Disable aggressive peak harvesting below $12.00 unrealized profit to allow runners to expand into the $15-$30+ target envelope."
       },
       "synthesis_directive": "Enforce a strict minimum profit target threshold of $15.00 before allowing the sentinel harvest routine to close winning XAUUSD trades, capping absolute risk precisely at $5.00."
+    },
+    {
+      "evolution_timestamp": "2026-12-03T19:34:44.543821+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Premature exit of winners (e.g., micro-profits of $0.07 to $1.63) while allowing peak-harvest trailing mechanisms to get whipsawed during high-volatility XAUUSD momentum reversals, resulting in losses up to -$3.77.",
+        "risk_asymmetry_flaw": "The average win size (~$2.56) failed to adequately outpace the maximum loss size (~$3.77) due to overly aggressive peak-harvest triggers prematurely snapping shut or failing to lock in multi-dollar impulses.",
+        "market_regime_mismatch": "Entering late into fast directional XAUUSD expansion wicks where trailing stops were placed too tight relative to natural micro-volatility noise, triggering premature stop-outs followed by continuation."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding to positions unless the initial tranche has achieved a minimum floating profit of +$4.00 and price has cleanly broken the local 15-minute swing high/low.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "No order execution allowed unless the 14-period ATR expansion ratio exceeds 1.2 and volume profile confirms institutional order-book imbalance in the direction of the trade.",
+        "profit_harvest_threshold": "Initiate aggressive trailing stop-lock once floating profit crosses +$8.00, securing a guaranteed minimum baseline of +$4.00 to force asymmetric $15-$30+ payouts."
+      },
+      "synthesis_directive": "Enforce strict asymmetric risk by widening profit-harvest targets to $15-$30 while capping hard stop-losses at $5.00 and blocking micro-scalp noise entries."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions within 10 ticks of a localized structural high or low; only pyramid on confirmed order-flow momentum continuation.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require Volume Profile delta confirmation and 5-period EMA slope alignment before market order execution on XAUUSD.",
-  "profit_harvest_threshold": "Disable aggressive peak harvesting below $12.00 unrealized profit to allow runners to expand into the $15-$30+ target envelope."
+  "pyramiding_rule": "Strictly prohibit adding to positions unless the initial tranche has achieved a minimum floating profit of +$4.00 and price has cleanly broken the local 15-minute swing high/low.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "No order execution allowed unless the 14-period ATR expansion ratio exceeds 1.2 and volume profile confirms institutional order-book imbalance in the direction of the trade.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stop-lock once floating profit crosses +$8.00, securing a guaranteed minimum baseline of +$4.00 to force asymmetric $15-$30+ payouts."
 }
