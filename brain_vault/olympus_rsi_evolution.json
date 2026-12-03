@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-03T16:07:38.416532+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Premature exit harvesting via 'SENTINEL_PEAK_HARVEST' cutting winners short while allowing adverse volatility wicks to breach structural stops.",
-        "risk_asymmetry_flaw": "Wins are being clipped prematurely between +$0.60 to +$1.63, whereas losses extend up to -$3.77 due to late trailing stops and bad exits during high-frequency liquidity sweeps.",
-        "market_regime_mismatch": "High-velocity breakout entries executed directly into dense structural resistance/support levels without multi-timeframe confirmation, leading to immediate whip-saw stop-outs."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding to positions within 3 pips of major structural liquidity clusters; require at least a 1.5 ATR retracement before any scale-in.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a 3-bar order-flow volume imbalance confirmation and zero-spread confirmation on the 1M chart before execution.",
-        "profit_harvest_threshold": "Disable premature micro-harvesting; enforce a strict minimum profit target of $15.00 before trailing exit logic activates."
-      },
-      "synthesis_directive": "Cease premature micro-harvesting of wins and enforce a minimum reward-to-risk ratio of 3:1 on every executed ticket."
-    },
-    {
       "evolution_timestamp": "2026-12-03T16:09:31.121636+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Premature peak harvesting ('SENTINEL_PEAK_HARVEST') triggered by trailing stops collapsing too tightly during high-volatility XAUUSD momentum pushes, cutting off winners while fixed or ill-timed stop losses let larger drawdowns reach up to -$3.77.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Disable micro-target scalping; trail stop-losses dynamically via 5-period EMA to ensure wins run past $15.00 before final harvest."
       },
       "synthesis_directive": "Enforce a strict minimum risk-reward ratio of 3:1 by locking trailing stops behind structural swing points and eliminating early micro-harvests."
+    },
+    {
+      "evolution_timestamp": "2026-12-03T18:10:44.761553+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Premature exit of winners (average wins under $2.00) while letting trailing stops or manual harvesting chop into larger negative drawdowns (up to -$3.77) during high-volatility XAUUSD momentum extensions.",
+        "risk_asymmetry_flaw": "The reward-to-risk ratio inverted due to aggressive 'SENTINEL_PEAK_HARVEST' triggers firing during noise wicks, cutting short the desired $15-$30+ profit asymmetrical expansion.",
+        "market_regime_mismatch": "Entering counter-trend or chasing mid-range momentum during high-frequency XAUUSD London/NY crossover volatility spikes, causing immediate stop-loss hits or slippage on tight bracket orders."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 4.5,
+        "pyramiding_rule": "Strict prohibition on adding units to a falling knife or within 30 seconds of an existing position fill; scale-ins require a confirmed 15-pip structural breakout and positive floating PnL.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require simultaneous Order Book Imbalance > 65% and 14-period ATR expansion confirmation before dispatching any market order on XAUUSD.",
+        "profit_harvest_threshold": "Disable micro-scalp limits under $5.00; enforce a trailing profit lock that activates only after hitting a minimum +$12.00 unrealized gain to force asymmetry."
+      },
+      "synthesis_directive": "Cease cutting winning trades below $5.00 and strictly enforce a minimum 3:1 reward-to-risk boundary by locking down volatility-triggered premature exits."
     }
   ]
 }
