@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit adding to positions unless the primary trade is in profit by at least 1.5x the initial risk ATR, preventing exposure amplification during localized mean-reversion wicks.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require volume profile confirmation and a 3-bar directional close away from key institutional liquidity levels prior to order execution.",
-  "profit_harvest_threshold": "Allow winning runs to reach at least $15-$30 target space by implementing trailing ATR lock-steps instead of static micro-harvests."
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Strictly prohibit adding to positions within 500ms of a prior fill; require confirmed 3-tick continuation before scaling volume.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Volume-weighted average price (VWAP) divergence confirmation and zero high-impact spread expansion greater than 20 points.",
+  "profit_harvest_threshold": "Immediate trailing stop activation at +$2.00 floating profit, securing targets cleanly between $15.00 and $30.00."
 }

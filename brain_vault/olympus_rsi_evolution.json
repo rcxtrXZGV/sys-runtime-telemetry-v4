@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-03T18:26:26.166839+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Premature peak harvesting during high-volatility XAUUSD whipsaws and tight stop-loss trapping near psychological round numbers (e.g., 3655.00), resulting in negative slippage and commission drag outweighing small wins.",
-        "risk_asymmetry_flaw": "Several losses (up to -$3.77) exceeded typical small winning trades (+$0.60 to +$1.63), failing the $4-$6 loss to $15-$30+ win asymmetry target due to premature take-profits and unoptimized trailing stops.",
-        "market_regime_mismatch": "Entering counter-trend or chasing breakout momentum during high-impact US session overlaps (13:00-18:30 UTC), causing orders to get clipped by institutional liquidity wicks before directional follow-through."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding to positions within 1.5 ATR of a prior entry or inside a 5-pip band of major psychological handles.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a validated multi-timeframe volume-weighted momentum confirmation and a minimum 3-tick spread stability check prior to order execution.",
-        "profit_harvest_threshold": "Initiate aggressive trailing stop activation once floating profit hits +$12.00, targeting a hard exit floor at +$15.00 to +$30.00+"
-      },
-      "synthesis_directive": "Enforce a strict risk-reward floor where no trade closes below a $15.00 profit target and stop-losses are bound firmly beneath $5.00."
-    },
-    {
       "evolution_timestamp": "2026-12-03T18:30:00.000000+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Premature peak harvesting ('SENTINEL_PEAK_HARVEST') capturing micro-drawdowns and tight trailing stop-losses getting clipped during high-frequency volatility whipsaws on XAUUSD.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Allow winning runs to reach at least $15-$30 target space by implementing trailing ATR lock-steps instead of static micro-harvests."
       },
       "synthesis_directive": "Enforce strict minimum $15 profit stretch targets for winning XAUUSD trajectories while hard-capping individual stop losses between $4 and $5."
+    },
+    {
+      "evolution_timestamp": "2026-12-03T20:28:14.705217+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Rapid micro-scalping sequence during high-volatility XAUUSD whipsaws caused clustering of stop-outs, where floating profits evaporated before execution due to static exit lags.",
+        "risk_asymmetry_flaw": "Losses (-$1.80 max) outweighed individual wins (+$1.71 max) because trailing profit triggers failed to lock in exponential expansions while initial stops absorbed full micro-retracements.",
+        "market_regime_mismatch": "Executed during a high-frequency noise regime where rapid price oscillations around 3745.00 triggered premature reversals before directional momentum could establish."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 4.5,
+        "pyramiding_rule": "Strictly prohibit adding to positions within 500ms of a prior fill; require confirmed 3-tick continuation before scaling volume.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Volume-weighted average price (VWAP) divergence confirmation and zero high-impact spread expansion greater than 20 points.",
+        "profit_harvest_threshold": "Immediate trailing stop activation at +$2.00 floating profit, securing targets cleanly between $15.00 and $30.00."
+      },
+      "synthesis_directive": "Enforce strict asymmetry caps on all XAUUSD entries, locking in aggressive trailing triggers once floating profit hits +$2.00 to guarantee wins scale to $15-$30 while hard losses stay capped under $5."
     }
   ]
 }
