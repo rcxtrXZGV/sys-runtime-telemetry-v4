@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions unless the initial trade has locked in a minimum of 2.0x ATR in floating profit and volatility contraction is verified.",
+  "pyramiding_rule": "Strictly prohibit adding positions into falling or rising momentum wicks; only pyramid on confirmed multi-timeframe structural pullbacks with a minimum risk-reward expansion of 3:1.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require confirmation of a 5-minute close outside the structural session range backed by order-flow imbalance before executing breakout or trend-continuation entries.",
-  "profit_harvest_threshold": "Disable erratic peak harvesting; implement a strict trailing step function that locks in breakeven at +$5.00 profit and scales out only at designated multi-R targets."
+  "new_mandatory_entry_filter": "Zero order execution permitted without an explicit multi-timeframe volume-weighted volatility envelope confirmation and an absolute minimum structural stop-loss distance of $4.00 that cannot be breached by normal noise.",
+  "profit_harvest_threshold": "Disable micro-scalp exits below $5.00; mandate trailing profit locks that let winning runs expand toward $15.00-$30.00 targets via dynamic ATR trailing stops."
 }
