@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit adding to positions unless the initial entry has already locked in a trailing stop at breakeven plus commission cover.",
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Strict prohibition against adding positions within 50 ticks of prior stop-loss clusters to prevent falling knife exposure.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require volatility-adjusted ATR breakout confirmation and absence of high-impact macroeconomic calendar events within a 15-minute window prior to execution.",
-  "profit_harvest_threshold": "Disable fixed micro-take-profits under $5; enforce partial scaling only after floating profit exceeds $15 with a trailing ATR exit."
+  "new_mandatory_entry_filter": "Volume delta and order-book imbalance must align by >65% in the direction of the trade before execution is authorized.",
+  "profit_harvest_threshold": "Trail stops dynamically via ATR multiples only after floating profit exceeds $8.00 to allow runners to reach the $15.00-$30.00 target bracket."
 }
