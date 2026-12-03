@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-03T15:59:06.707034+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Premature peak harvesting ('SENTINEL_PEAK_HARVEST') mixed with fixed stop-loss triggers during high-volatility XAUUSD momentum extensions caused negative slippage and capped upside runs.",
-        "risk_asymmetry_flaw": "Losses such as ticket 1721097640 (-$3.77) exceeded standard win sizes (+0.6 to +1.6) because trailing exits failed to lock in floating profits before sharp mean-reversion wicks.",
-        "market_regime_mismatch": "Executing micro-scalps into aggressive XAUUSD liquidity sweeps between 13:00 and 18:30 caused frequent stop-out cascades when price tested psychological round numbers."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly forbid adding positions within 1.5 ATR of a recent liquidity wick or psychological handle to prevent falling knife exposure.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a 3-bar multi-timeframe volume confirmation and zero high-impact macroeconomic news releases within +/- 15 minutes before order execution.",
-        "profit_harvest_threshold": "Initiate dynamic trailing locks once unrealized profit reaches +$10.00, ensuring maximum run targets of $15.00-$30.00 are unconstrained."
-      },
-      "synthesis_directive": "Enforce strict risk-reward asymmetry by capping hard stop-losses at $5.00 while expanding profit targets to $15.00-$30.00 via volatility-adjusted trailing stops."
-    },
-    {
       "evolution_timestamp": "2026-12-03T16:01:24.124523+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Premature peak harvesting ('SENTINEL_PEAK_HARVEST') exiting trades before reaching full expansion, combined with tight manual stop-losses hitting inside high-volatility liquidity sweeps around round psychological price thresholds.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Disable fixed micro-TPs under $3.00; implement trailing profit locks that engage only when floating profit exceeds $10.00, targeting asymmetric expansion up to $25.00+."
       },
       "synthesis_directive": "Enforce strict volatility-adjusted widening of stops to prevent noise-hunting while capping maximum loss hard-stops at $5.00 and forcing winners to run past $15.00 via dynamic trailing thresholds."
+    },
+    {
+      "evolution_timestamp": "2026-12-03T18:02:13.067100+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Premature peak harvesting and tight stop-loss trapping around volatile XAUUSD micro-pivots, leading to uncaptured extensions and frequent clipping by market noise.",
+        "risk_asymmetry_flaw": "Winning trades were micro-clipped for trivial gains (+$0.60 to +$1.63) while losses expanded up to -$3.77, inverting the required $15-$30 asymmetric win profile.",
+        "market_regime_mismatch": "Entering during high-frequency intraday momentum churns without structural trend filters, causing the engine to get whipsawed on sudden liquidity wicks."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against adding to floating losses or pyramiding within 15 seconds of a previous order execution.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Multi-timeframe Order Flow Imbalance and ATR expansion validation prior to order placement to prevent entry on low-volatility noise wicks.",
+        "profit_harvest_threshold": "Dynamic trailing activation once floating profit surpasses $4.00, targeting asymmetric runner extensions up to $15.00-$30.00."
+      },
+      "synthesis_directive": "Enforce strict risk asymmetry by widening profit-harvest ceilings to capture $15-$30 runs while hard-capping stop losses at $4-$6 via dynamic ATR trailing filters."
     }
   ]
 }
