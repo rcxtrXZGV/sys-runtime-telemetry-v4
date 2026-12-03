@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing or flat positions; scale-in only permitted on confirmed momentum continuation after a minimum $3.00 unrealized gain on the base tranche.",
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Prohibit multi-ticket concurrent entries within a 2-second rolling window; enforce strict ATR-based spacing before adding exposure.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a 3-period volume delta confirmation and an ATR-based micro-channel breakout before any order execution to avoid high-impact noise wicks.",
-  "profit_harvest_threshold": "Instantly initiate trailing stop activation or tranche scaling when floating profit hits $4.50 to protect gains from evaporating."
+  "new_mandatory_entry_filter": "Require zero spread expansion beyond 1.5x rolling median and confirmation of localized order-book imbalance before order placement.",
+  "profit_harvest_threshold": "Instantly initiate trailing lock-steps once floating profit crosses +$2.50 to eliminate evaporative profit decay."
 }
