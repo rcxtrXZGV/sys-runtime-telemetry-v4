@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-03T17:13:24.957886+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Premature peak harvesting ('SENTINEL_PEAK_HARVEST') exiting trades before full distribution expansion, combined with tight manual stop-losses hit during localized high-frequency volatility wicks on XAUUSD.",
-        "risk_asymmetry_flaw": "The average win sum ($2.55/win) was dwarfed by individual drawdown spikes reaching -$3.77 because trailing logic and stop-losses were set too close to immediate price noise rather than structural volatility bands.",
-        "market_regime_mismatch": "High-impact session transitions (15:00-18:00 UTC) created mean-reverting false breakouts that triggered stop-losses at psychological round numbers (e.g., 3645.00, 3655.00)."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.5,
-        "pyramiding_rule": "Strict prohibition against adding positions within 1.0 ATR of a macro psychological level or during high-frequency volatility expansion wicks.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Multi-timeframe volume-weighted momentum confirmation plus a minimum 2:1 structural risk-to-reward boundary before execution authorization.",
-        "profit_harvest_threshold": "Scale out 50% at +$10.00 floating profit, trailing the remaining position dynamically via a 14-period ATR multiplier to allow runs to target $15-$30+."
-      },
-      "synthesis_directive": "Enforce strict volatility-adjusted stop-losses capped under $5.00 while unlocking profit harvest limits to let winning XAUUSD trades expand past $15.00."
-    },
-    {
       "evolution_timestamp": "2026-12-03T17:15:16.786527+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Premature exit of winners via rigid micro-TP targets (+0.60 to +1.63) while allowing volatility expansion on losers to hit -3.77, combined with aggressive counter-trend scalping during high-momentum NY session expansions.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Disable early peak harvesting; allow winning trades to run unimpeded until structural trailing stop triggers lock in a minimum of +$15.00."
       },
       "synthesis_directive": "Enforce strict asymmetry by locking stop losses at a maximum of $5.00 while expanding profit targets via dynamic trailing structures to ensure a minimum $15.00 win capture on every trending cycle."
+    },
+    {
+      "evolution_timestamp": "2026-12-03T19:29:05.804780+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Premature volatility exhaustion exits via 'SENTINEL_PEAK_HARVEST' on widening XAUUSD spreads and high-impact news wicks, combined with tight manual stop-losses being swept before mean reversion.",
+        "risk_asymmetry_flaw": "Losses such as ticket 1721097640 (-$3.77) and 1720540334 (-$2.47) approached or exceeded the lower boundary of desired wins due to trailing stop triggers activating prematurely during standard market noise.",
+        "market_regime_mismatch": "High-frequency intraday momentum thrusts in XAUUSD triggered false breakouts, trapping trend-continuation entries during low-liquidity macro data windows."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against adding positions within 15 minutes of a prior stop-out or during expanding ATR bands exceeding 2.5x the 20-period moving average.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require a minimum 3-bar structural volume confirmation and an order flow imbalance ratio > 1.4 before executing any breakout trade on XAUUSD.",
+        "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in only when unrealized gain crosses +$12.00, preventing premature clipping of runs destined for the +$15.00 to +$30.00 target zone."
+      },
+      "synthesis_directive": "Enforce strict volatility-adjusted stop-loss buffers and widen profit harvest triggers to ensure asymmetric capture of moves between $15 and $30 while capping max downside strictly at $5."
     }
   ]
 }
