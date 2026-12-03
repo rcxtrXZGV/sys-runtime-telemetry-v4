@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-03T16:03:02.074114+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Premature peak harvesting ('SENTINEL_PEAK_HARVEST') mixed with tight manual stop-losses clipping out positions right before continuation, and chasing falling volatility wicks on XAUUSD.",
-        "risk_asymmetry_flaw": "Floating profits were artificially truncated by micro take-profits (+0.60 to +1.63) while stops allowed losses to stretch up to -$3.77, inverting the required $4-$6 loss to $15-$30 win profile.",
-        "market_regime_mismatch": "High-frequency mean-reversion triggers firing inside strong intraday directional breakout windows around 15:00-18:00 UTC on XAUUSD, resulting in whipsaw stop-outs."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against adding positions within 1.5 ATR of a recent liquidity sweep or high-impact news candle.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a confirmed multi-timeframe structural break and volume expansion before order execution; no counter-trend scalping during active macroeconomic news releases.",
-        "profit_harvest_threshold": "Disable static micro-TPs under $5; implement a trailing activation at +$10 with an aggressive step-lock to force winners into the $15-$30 target band."
-      },
-      "synthesis_directive": "Enforce strict asymmetry by widening profit capture horizons to minimum $15 while hard-capping stop losses at $4.50, eliminating micro-scalp noise during high-volatility XAUUSD windows."
-    },
-    {
       "evolution_timestamp": "2026-12-03T16:05:48.889578+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Premature peak harvesting and tight stop-loss trapping near volatile institutional liquidity nodes around 3633-3662.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Disable rigid micro-scalp TP caps; implement a multi-tier trailing profit lock that activates only after floating profit crosses +$8.00, targeting a $15.00+ terminal exit."
       },
       "synthesis_directive": "Enforce strict risk asymmetry by capping downside stops strictly at $5.00 while expanding profit targets past $15.00 through dynamic trailing mechanisms, entirely banning premature peak harvesting."
+    },
+    {
+      "evolution_timestamp": "2026-12-03T18:07:10.995185+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Premature exit of winners (clamped by tight TP limits under $2.00) combined with unhedged retracements triggering wider stop-losses up to -$3.77.",
+        "risk_asymmetry_flaw": "Risk-to-reward ratio inverted due to micro profit targets ($0.60-$1.63) failing to outweigh tail-risk losses (-$3.77 and -$2.47).",
+        "market_regime_mismatch": "High-frequency micro-scalping entering directly into volatile XAUUSD structural pivot zones without confirming order flow imbalance."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of scaling into positions unless existing open orders have moved at least 2.5x ATR in profit and trailing stops are locked at breakeven.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require a 3-bar multi-timeframe volume and liquidity sweep confirmation before order placement to avoid high-impact wick traps.",
+        "profit_harvest_threshold": "Initiate aggressive trailing profit harvest when unrealized gain crosses $12.00 to force asymmetric $15-$30+ payouts."
+      },
+      "synthesis_directive": "Enforce a strict risk-reward floor of 3:1 by locking trailing stops at breakeven immediately after reaching $4.00 profit, eliminating micro-target clamps."
     }
   ]
 }
