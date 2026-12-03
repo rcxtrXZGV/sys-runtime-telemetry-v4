@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding positions within 0.5 ATR of a prior entry or round psychological handle to eliminate falling-knife clustering.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a minimum 15-second price stabilization confirmation beyond breakout levels and a confirmed multi-timeframe volatility band expansion before executing orders.",
-  "profit_harvest_threshold": "Disable micro-harvesting below $5.00; enforce trailing structural stops to compel winners to run toward the $15-$30 asymmetric target band."
+  "pyramiding_rule": "Strictly prohibit scaling into positions during high-volatility expansion wicks; require a confirmed 15-minute structural retest before adding volume.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Mandatory multi-timeframe ATR expansion confirmation and zero-spread high-impact news blackout window 15 minutes before/after major prints.",
+  "profit_harvest_threshold": "Dynamic trailing stop activation once floating profit hits +$5.00, scaling out tranches at +$10.00, +$20.00, and letting the runner extend to +$30.00."
 }
