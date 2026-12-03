@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; pyramiding is only authorized after existing positions have locked in +$5.00 trailing profit.",
+  "pyramiding_rule": "Strictly prohibit adding to positions within 3.0 points of major institutional round numbers or during high-impact expansion wicks.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero entry allowed within 5 minutes of high-impact macroeconomic data releases and without multi-timeframe ATR confirmation.",
-  "profit_harvest_threshold": "Disable aggressive micro-harvesting; enforce a minimum target lock of +$15.00 before closing runner contracts."
+  "new_mandatory_entry_filter": "Require a minimum 1.5 ATR breakout confirmation and volume expansion delta before authorizing entry on XAUUSD.",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit harvest only after floating profit exceeds $12.00, allowing winners to run toward the $15-$30+ asymmetry target."
 }
