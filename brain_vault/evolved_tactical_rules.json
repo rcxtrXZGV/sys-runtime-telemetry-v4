@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Prohibit multi-ticket concurrent entries within a 2-second rolling window; enforce strict ATR-based spacing before adding exposure.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Prohibit grid scaling or sequential entries within 1 second of prior fills; require a confirmed 3-tick structural break before adding volume.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require zero spread expansion beyond 1.5x rolling median and confirmation of localized order-book imbalance before order placement.",
-  "profit_harvest_threshold": "Instantly initiate trailing lock-steps once floating profit crosses +$2.50 to eliminate evaporative profit decay."
+  "new_mandatory_entry_filter": "Order execution strictly blocked unless Order Book imbalance ratio exceeds 1.65:1 and spread is under 2.2 pips.",
+  "profit_harvest_threshold": "Trigger trailing structural locks at +$10.00 to force execution toward the $15-$30 target band."
 }
