@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-03T18:12:59.657823+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Premature peak harvesting ('SENTINEL_PEAK_HARVEST') triggered exit on minor micro-pullbacks before positions could hit asymmetric $15-$30 targets, while manual/tight stop-losses ('[sl]') absorbed full volatility wicks in high-velocity XAUUSD zones.",
-        "risk_asymmetry_flaw": "Average win size is severely compressed (~$2.31 gross) compared to the required $15-$30 target profile, because trailing exit triggers and static TPs are clipping winners too early while letting losses run up to -$3.77.",
-        "market_regime_mismatch": "Executing micro-scalps during volatile high-volume New York crossover sessions (13:00 - 18:30 UTC) without dynamic volatility bands, leading to whipsaws against tight stop-losses placed right inside the noise floor."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition on adding to positions within 1.5 ATR of a prior entry; block pyramiding entirely during multi-directional wick expansions.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require a confirmed 3-bar structural break on the 5-minute chart backed by Order Flow Imbalance (Delta > 65%) before order execution.",
-        "profit_harvest_threshold": "Disable premature peak harvests; lock in trailing stops only after unrealized profit crosses +$12.00, letting runners expand freely to the $15-$30 asymmetric zone."
-      },
-      "synthesis_directive": "Enforce strict asymmetric risk by expanding profit targets to $15-$30 via trailing stops while hard-bounding all Gold stop losses to exactly $5.00."
-    },
-    {
       "evolution_timestamp": "2026-12-03T18:15:02.149762+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "SENTINEL_PEAK_HARVEST logic misfired by closing floating negative positions during volatility wicks instead of securing net positive peak profits.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Scale out 50% of position at +$10.00, trail remaining position with a dynamic ATR-based trailing stop to capture up to +$30.00."
       },
       "synthesis_directive": "Enforce strict price action confirmation filters to eliminate premature entries, capping absolute maximum loss risk at $4.50 while letting winning trades expand to the +$15.00 to +$30.00 band."
+    },
+    {
+      "evolution_timestamp": "2026-12-03T20:23:48.328151+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Premature exit of winning runs via 'SENTINEL_PEAK_HARVEST' coupled with tight trailing stops that triggered during normal high-volatility XAUUSD retracement wicks.",
+        "risk_asymmetry_flaw": "Floating profits evaporated because the profit harvest threshold was too reactive, while stop-losses lacked structural distance from micro-noise bands.",
+        "market_regime_mismatch": "High-impact session transitions (13:00-18:00 UTC) introduced liquidity sweeps that penetrated narrow stops before trend continuation could materialize."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of adding units into a retracement candle; scale-in permitted only on confirmed higher-low/lower-high structural breakouts with a minimum 2.5x volatility offset.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Multi-timeframe momentum convergence (M15 MACD histogram slope alignment + H1 ATR expansion) required before order execution.",
+        "profit_harvest_threshold": "Disable micro-harvest triggers below $15 profit; utilize trailing ATR channel locks rather than static price point closures to let asymmetric wins expand to $30+."
+      },
+      "synthesis_directive": "Enforce absolute structural separation between stop-losses and profit targets to ensure maximum loss per trade remains strictly under $5.00 while allowing winning tails to run unhindered past $20.00."
     }
   ]
 }
