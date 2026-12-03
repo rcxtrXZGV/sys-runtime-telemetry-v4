@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-02T14:50:48.686219+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Stop-loss placement allowed drawdowns to reach -$6.49 on ticket 1715650189, breaching the $4.00-$6.00 strict loss containment bound due to high volatility expansion during New York afternoon session crossover.",
-        "risk_asymmetry_flaw": "Loss magnitude (-$6.49) exceeded the optimal win profile because trailing profit harvest triggers failed to lock in floating gains before counter-trend impulse wicks reversed the position.",
-        "market_regime_mismatch": "The system attempted to hold long inventory into liquidity vacuum periods without tightening volatility stops, causing sharp mean-reversion wicks to trigger maximum stop-loss limits."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding to positions unless the initial entry has achieved a minimum realized profit of +$3.00, capping total cluster risk at $5.00.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a 14-period ATR volatility normalization check and an order-flow imbalance confirmation before opening any XAUUSD volume.",
-        "profit_harvest_threshold": "Aggressively secure fractional profits using trailing steps as soon as floating gains cross +$2.50 to guarantee positive skew toward the $15-$30+ target zone."
-      },
-      "synthesis_directive": "Enforce absolute hard stops at $5.00 max risk per trade while deploying rapid partial profit harvesting at +$2.50 to secure asymmetry."
-    },
-    {
       "evolution_timestamp": "2026-12-02T15:03:54.731367+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Uncapped stop-losses during high-volatility XAUUSD liquidity sweeps reaching -$6.49, exceeding the desired $4-$6 risk profile.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Disable rigid peak harvesting below $15.00 profit; utilize trailing ATR channel exits to let winning XAUUSD trades expand to the $15-$30+ structural objective."
       },
       "synthesis_directive": "Enforce strict asymmetry by letting winners run to the $15-$30 target via trailing ATR stops while strictly capping individual risk at $4-$6 and banning premature peak harvesting."
+    },
+    {
+      "evolution_timestamp": "2026-12-03T16:55:50.793881+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Premature peak harvesting ('SENTINEL_PEAK_HARVEST') triggered by trailing stops during high-volatility XAUUSD micro-pullbacks before targets reached $15-$30+, combined with tight fixed-pip stop-losses getting clipped by high-frequency liquidity sweeps.",
+        "risk_asymmetry_flaw": "Losses (-$3.77, -$2.47) outpaced multiple micro-wins because trailing mechanisms reacted to minor noise instead of letting primary directional momentum expand.",
+        "market_regime_mismatch": "High-impact U.S. macro open periods (13:00-18:00 UTC) featured aggressive two-way wicks that triggered stops placed within local noise bands."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding to positions within 15 minutes of a prior fill; require confirmed structural breakout above/below local 15m high/low before scaling in.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Multi-timeframe liquidity sweep confirmation using 5m ATR bands and order book imbalance > 65% prior to execution.",
+        "profit_harvest_threshold": "Disable micro-trailing stops under $10 profit; enforce scaling partials at +$15, +$22, and let the runner target +$30."
+      },
+      "synthesis_directive": "Enforce strict asymmetric holding times where no position under $15 profit is closed by trailing noise, capping absolute risk strictly between $4 and $6."
     }
   ]
 }
