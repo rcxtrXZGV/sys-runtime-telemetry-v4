@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-03T17:02:02.858662+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Premature peak harvesting ('SENTINEL_PEAK_HARVEST') exiting trades before full expansion and stop losses clipping volatility wicks during aggressive London/New York cross-over momentum spikes.",
-        "risk_asymmetry_flaw": "Several losses (-$3.77, -$2.47) exceeded standard small win increments (+$, +$) because dynamic trailing stop mechanics choked winners while letting adverse sweeps breach fixed dollar barriers.",
-        "market_regime_mismatch": "High-frequency mean-reversion triggers were deployed during directional trend expansions in XAUUSD, causing premature entries into continuation wicks."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding to losing positions; pyramiding is limited exclusively to positions showing an unrealized profit greater than +$8.00 with a confirmed structural break.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require an Order Flow Imbalance (OFI) delta greater than 2.5 standard deviations alongside an authenticated 1-minute VWAP cross before any execution on XAUUSD.",
-        "profit_harvest_threshold": "Disable rigid micro-take-profits under $2.00; allow runners to compound dynamically using a 3-ATR trailing stop until minimum $15.00 threshold or structural exhaustion is reached."
-      },
-      "synthesis_directive": "Enforce absolute capital preservation by capping maximum risk per trade at $5.00 while expanding trailing profit capture limits to force winners past the $15.00 objective."
-    },
-    {
       "evolution_timestamp": "2026-12-03T17:03:56.213976+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Premature peak harvesting ('SENTINEL_PEAK_HARVEST') exiting trades before asymmetry targets are met, combined with tight stop-losses clipping micro-pullbacks during high-velocity XAUUSD liquidity sweeps.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Dynamic trailing stop activation at +$6.00 profit with strict instructions to let runners extend past $15.00 instead of executing premature peak closure."
       },
       "synthesis_directive": "Halt premature peak harvesting to allow winning XAUUSD positions to expand to $15-$30 while strictly enforcing a hard dollar stop-loss ceiling of $5.00."
+    },
+    {
+      "evolution_timestamp": "2026-12-03T19:19:54.932673+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Premature peak harvesting ('SENTINEL_PEAK_HARVEST') triggered during volatile intraday expansions on XAUUSD, cutting potential $15-$30 runners short while fixed and trailing stop-losses absorbed full impact wicks of up to -$3.77.",
+        "risk_asymmetry_flaw": "Loss magnitude relative to win size failed the target ratio; average losses hovered near -$1.89 while winning deals were cut off early between +$1.43 and +$4.62, failing to stretch toward the $15-$30 asymmetric return objective.",
+        "market_regime_mismatch": "Executing micro-scalping logic during high-velocity directional breakouts in XAUUSD (prices moving from 3633 to 3757), causing stop-losses to be clipped by mean-reversion pullbacks before momentum could fully compound."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against adding position volume into localized counter-trend wicks; pyramiding is exclusively authorized only upon a confirmed 15-minute structural breakout with volatility expansion filters active.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Zero entry authorization unless the 5-period ATR expansion ratio exceeds 1.2 and the order direction aligns with the dominant 1-hour EMA slope, completely filtering out choppy chop-zone executions.",
+        "profit_harvest_threshold": "Disable rigid peak-harvest exits under $10 profit; implement a trailing activation trigger at +$12.00 to let winning positions run freely toward the $15-$30 asymmetric payout target."
+      },
+      "synthesis_directive": "Enforce strict risk symmetry by locking maximum stop losses at $4.50 while banning premature profit harvests below $12.00 to force every winning XAUUSD trade into a true $15-$30 asymmetric runner."
     }
   ]
 }
