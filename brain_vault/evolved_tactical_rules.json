@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly prohibit adding to positions within 500ms of a prior fill; require confirmed 3-tick continuation before scaling volume.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Volume-weighted average price (VWAP) divergence confirmation and zero high-impact spread expansion greater than 20 points.",
-  "profit_harvest_threshold": "Immediate trailing stop activation at +$2.00 floating profit, securing targets cleanly between $15.00 and $30.00."
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strictly prohibit sequential entries within a 500-millisecond window; require a minimum confirmed 0.30 ATR displacement and positive tick confirmation before adding consecutive volume to any basket.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Mandatory order-flow imbalance check and spread threshold filter (Spread must be < 0.25 pips on XAUUSD) to prevent firing directly into high-impact volatility wicks.",
+  "profit_harvest_threshold": "Secure 50% of floating profit immediately upon reaching +$3.00 per 0.01 lot, trailing the remaining position dynamically with a strict time-decay exit."
 }
