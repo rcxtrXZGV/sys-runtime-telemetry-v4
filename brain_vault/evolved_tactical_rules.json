@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit sequential entries within a 5-second window on the same symbol; subsequent additions require a minimum price displacement of 1.5 ATR and confirmed momentum confirmation.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandate a multi-timeframe volatility and spread filter check; no order is authorized if the current 1-second tick velocity exceeds 3x the 20-period moving average of tick ranges.",
-  "profit_harvest_threshold": "Initiate trailing profit locks dynamically once open positions achieve +$3.00, escalating harvest aggressiveness to ensure winning runs extend to the $15-$30 target band."
+  "pyramiding_rule": "Strictly prohibit adding to positions within 3 ticks of a previous entry; require a minimum 50% ATR breakout confirmation before scaling volume.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Zero entry authorization unless Order Flow Imbalance (OFI) exceeds 65% and tick velocity is declining by at least 2 consecutive periods.",
+  "profit_harvest_threshold": "Instantly initiate trailing micro-lock triggers when floating profit crosses +$2.50 to guarantee asymmetry toward the $15-$30 target."
 }
