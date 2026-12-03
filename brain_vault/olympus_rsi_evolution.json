@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-03T19:10:43.622321+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Premature exit of high-potential trends via rigid peak harvest rules, combined with tight stop-outs getting clipped by high-volatility XAUUSD whipsaws during New York session macro data releases.",
-        "risk_asymmetry_flaw": "Losses such as -$3.77 and -$2.47 approach or exceed the smaller winning trades (+$1.63, +$1.43), violating the asymmetrical target of $15-$30+ wins vs $4-$6 max losses due to micro-scalping exits.",
-        "market_regime_mismatch": "Executing counter-trend or tight trailing stops in a highly liquid, expanding structural gold range where price spikes test liquidity pools before continuation."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding to losing positions; only scale into winning XAUUSD positions when price clears structural consolidation by at least 1.5 ATR with confirmed momentum divergence.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "No XAUUSD order is authorized unless multi-timeframe structural alignment (M15 and H1) matches the entry vector, volatility is below the 95th percentile ATR band to avoid news wicks, and minimum risk-to-reward ratio is pre-calculated at 4:1.",
-        "profit_harvest_threshold": "Disable micro-harvesting below $10.00; allow runners to extend via a dynamic ATR trailing stop until the $15.00-$30.00 profit window is achieved."
-      },
-      "synthesis_directive": "Enforce strict macro-volatility filters and widen profit harvest targets to ensure maximum loss strictly stays capped under $5.00 while winners are forced to run to the $15-$30 tier."
-    },
-    {
       "evolution_timestamp": "2026-12-03T19:14:48.982350+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Premature peak harvesting ('SENTINEL_PEAK_HARVEST') exiting trades before full momentum realization while fixed stop losses allowed noise wicks to trigger hard losses up to -$3.77.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in when floating profit reaches +$3.00 to guarantee net wins exceeding $15.00 scaled volume equivalents, preventing profit evaporation."
       },
       "synthesis_directive": "Enforce a strict 30-second cooldown and velocity filter between sequential XAUUSD entries to eliminate micro-cluster execution bleed and ensure proper asymmetry."
+    },
+    {
+      "evolution_timestamp": "2026-12-03T20:52:59.415380+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Rapid micro-second high-frequency execution clustering during high-volatility XAUUSD wicks, causing premature entries and overlapping drawdown accumulation.",
+        "risk_asymmetry_flaw": "Losses exceeded winning trades because exits on losing tickets lagged behind the aggressive spread widening during high-frequency peak harvesting.",
+        "market_regime_mismatch": "Executing multi-ticket scalps during a localized liquidity vacuum and sudden directional reversal on Gold, causing floating profits to rapidly evaporate into negative territory."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding to losing positions; subsequent entries on XAUUSD require a minimum 3-pip confirmation in profit and a cool-down timer of at least 1500ms.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require order book imbalance confirmation and 5-tick momentum persistence before authorizing any market execution.",
+        "profit_harvest_threshold": "Aggressively secure profits via trailing stops once a ticket reaches +$3.50 to ensure wins target the $15-$30 asymmetric payoff window."
+      },
+      "synthesis_directive": "Enforce strict execution spacing and hard stop-loss limits to eliminate cluster drawdowns while expanding winning trade horizons."
     }
   ]
 }
