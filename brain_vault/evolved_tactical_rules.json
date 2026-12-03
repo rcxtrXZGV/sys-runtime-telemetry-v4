@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding positions during high-velocity directional breakouts; scale-ins restricted to verified low-volatility consolidation ranges.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a minimum 3-ATR volatility expansion confirmation and a 5-minute order book imbalance threshold before triggering any market order.",
-  "profit_harvest_threshold": "Disable premature micro-harvesting; enforce a trailing profit lock mechanism that engages strictly after floating profit exceeds $12.00 to capture the full $15-$30+ distribution."
+  "pyramiding_rule": "Strictly prohibit adding to positions unless the primary trade is floating at least +$8.00 in unearned profit and volatility contraction is confirmed on the 1-minute order flow.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require multi-timeframe directional alignment (15m MACD and 1m Order Book Delta) combined with a mandatory zero-spread verification filter before any order execution.",
+  "profit_harvest_threshold": "Disable micro-peak harvesting; enforce a trailing profit lock that only triggers after the position achieves a minimum unearned threshold of +$15.00."
 }
