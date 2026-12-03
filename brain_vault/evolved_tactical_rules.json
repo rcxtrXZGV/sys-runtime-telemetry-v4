@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions within 30 seconds of prior entry; require a confirmed 15-pip structural breakout before scaling volume.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero order entry allowed within 5 minutes of high-impact macroeconomic data releases and without confirmed order-book imbalance confirmation.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stop activation once floating profit surpasses $5.00 to lock in gains prior to standard TP targets."
+  "pyramiding_rule": "Strictly prohibit adding to positions during active price retracements; only permit scaling in when existing open positions have crossed +$5.00 in floating profit and volatility contraction is confirmed.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require a multi-timeframe volume-weighted momentum confirmation and ATR expansion filter before any XAUUSD order is authorized to prevent entry into chop zones.",
+  "profit_harvest_threshold": "Disable aggressive micro-harvesting; enforce a minimum floating profit threshold of +$15.00 before activating dynamic trailing stops to let winners run."
 }
