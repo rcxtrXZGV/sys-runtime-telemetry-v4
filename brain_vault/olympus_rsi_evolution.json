@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-03T19:27:21.403918+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Premature peak harvesting ('SENTINEL_PEAK_HARVEST') triggered during volatile intraday expansions on XAUUSD, cutting potential $15-$30 winners short while fixed and tight structural stop losses (\u2212$3.77 max loss) absorbed full friction during consolidation whipsaws.",
-        "risk_asymmetry_flaw": "Loss-to-win distribution ratio inverted; average losing trades compressed equity by $1.89 while winning deals prematurely capped out at an average of +$2.56, failing to achieve the structural 3:1 reward-to-risk vector.",
-        "market_regime_mismatch": "Entering high-velocity breakout setups without filtering micro-pullback exhaustion, resulting in entries directly into liquidity sweeps that triggered tight trailing stops before continuation."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Prohibit scaling into losing positions; subsequent entries on XAUUSD are restricted strictly to momentum continuation phases where preceding positions have already achieved at least +$6.00 unrealized profit and moved to break-even.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a validated 3-period Volume-Weighted Average Price (VWAP) cross combined with an Order Flow Imbalance (OFI) delta > 65% prior to order execution.",
-        "profit_harvest_threshold": "Disable early peak harvesting; allow winning trades to run unimpeded until structural trailing stop triggers lock in a minimum of +$15.00."
-      },
-      "synthesis_directive": "Enforce strict asymmetry by locking stop losses at a maximum of $5.00 while expanding profit targets via dynamic trailing structures to ensure a minimum $15.00 win capture on every trending cycle."
-    },
-    {
       "evolution_timestamp": "2026-12-03T19:29:05.804780+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Premature volatility exhaustion exits via 'SENTINEL_PEAK_HARVEST' on widening XAUUSD spreads and high-impact news wicks, combined with tight manual stop-losses being swept before mean reversion.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Scale out 50% at +$10.00 and let remaining runners trail tightly to capture the $15-$30+ target window."
       },
       "synthesis_directive": "Enforce strict risk containment under $5 per trade while dynamically trailing winners toward the $15-$30 asymmetry bracket, banning rapid-fire micro-entry clustering."
+    },
+    {
+      "evolution_timestamp": "2026-12-03T21:09:17.725651+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Rapid micro-scalp execution clustering in high-frequency XAUUSD noise bands, resulting in overlapping drawdown entries without adequate volatility clearance.",
+        "risk_asymmetry_flaw": "Loss magnitude (-$1.80 max) frequently exceeded peak win magnitude (+$1.71) due to premature win harvesting and sluggish loss cutting during localized momentum spikes.",
+        "market_regime_mismatch": "Executing fixed-pip delta entries inside compressed consolidation wicks where spread and commission drag (-$0.04/ticket) erode marginal alpha."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 4.5,
+        "pyramiding_rule": "Strict prohibition of grid-style or sequential scaling into losing sequences; subsequent lots only authorized upon confirmed structural breakout and positive floating equity on prior tranche.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require dynamic ATR(14) expansion ratio > 1.2 combined with order-book imbalance confirmation before placing any market order.",
+        "profit_harvest_threshold": "Scale out 50% of position at +$10.00, trailing remaining balance to lock in asymmetric payouts up to +$30.00."
+      },
+      "synthesis_directive": "Enforce hard risk capping at $4.50 per trade with strict ATR volatility filtering to completely eliminate micro-scalp clustering and ensure winners expand past $15.00."
     }
   ]
 }
