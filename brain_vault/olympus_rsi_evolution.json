@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-03T20:49:44.461338+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "High-frequency micro-scalping cluster entries under 'SENTINEL_PEAK_HARVEST' executed rapidly within seconds, resulting in over-clustering and negative slippage during high-volatility tick velocity on XAUUSD.",
-        "risk_asymmetry_flaw": "Losses (-$18.32 total across 13 deals) exceeded wins (+$8.89 across 7 deals) because entries were fired during tightly consolidated liquidity nodes without sufficient structural distance, causing stop-outs to hit before asymmetric expansion could materialize.",
-        "market_regime_mismatch": "The strategy attempted to scale multi-ticket executions inside tight intra-second tick fluctuations, getting caught on the wrong side of rapid micro-reversals."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit sequential multi-ticket micro-entries within a 5-second window; subsequent layers require a minimum structural price displacement of 1.5 ATR.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Mandatory order block confirmation and volume delta alignment on the 1-minute chart prior to any trade execution.",
-        "profit_harvest_threshold": "Instantly initiate trailing profit lock when floating profit reaches +$15.00, terminating execution before retracement erodes gains."
-      },
-      "synthesis_directive": "Enforce strict inter-ticket timing dispersion and cap max dollar risk strictly within the $4-$6 envelope while scaling successful runners to $15-$30+."
-    },
-    {
       "evolution_timestamp": "2026-12-03T20:51:19.436532+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Rapid micro-scalping sequence during high volatility execution clusters on XAUUSD, where consecutive close-proximity entries suffered compounding slippage and premature trailing stop exits.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing stop locking at +$3.50 per 0.01 lot to prevent floating green from evaporating into negative closes."
       },
       "synthesis_directive": "Enforce strict volatility-gated entry filters and hard-capped risk-reward ratios to ensure maximum drawdowns never breach the $5.00 limit while letting winners run past $15.00."
+    },
+    {
+      "evolution_timestamp": "2026-12-03T23:00:00.000000+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Rapid micro-lot clustering and rapid-fire execution within a 3-second window triggered over-leveraged drawdowns during a localized liquidity vacuum.",
+        "risk_asymmetry_flaw": "Losses (-$1.80 max) outweighed standard wins due to premature profit-taking on micro-scalps while allowing minor adverse wicks to bleed deeper than intended.",
+        "market_regime_mismatch": "The 'SENTINEL_PEAK_HARVEST' algorithm fired multiple consecutive entries into high-frequency order-book noise around the $3745.00 handle without validating structural continuation."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against opening consecutive micro-lots within a 10-second window; minimum 150-pip price displacement required before adding to a winning position.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Volume delta and order book imbalance must exceed 65% in favor of trade direction on the 1-second timeframe prior to execution.",
+        "profit_harvest_threshold": "Initiate trailing stop-loss locking at +$3.50 profit, with mandatory scale-out scaling triggers at +$15.00 and +$30.00."
+      },
+      "synthesis_directive": "Enforce strict temporal spacing between sequential trades and lock maximum risk per position to strictly bounded structural stops."
     }
   ]
 }
