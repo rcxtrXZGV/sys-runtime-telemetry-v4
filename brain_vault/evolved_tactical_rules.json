@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; pyramiding is limited exclusively to positions showing an unrealized profit greater than +$8.00 with a confirmed structural break.",
+  "pyramiding_rule": "Strict prohibition against adding size to losing legs; scaling in is restricted exclusively to validated breakout momentum with a minimum 2R unconstrained profit cushion.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require an Order Flow Imbalance (OFI) delta greater than 2.5 standard deviations alongside an authenticated 1-minute VWAP cross before any execution on XAUUSD.",
-  "profit_harvest_threshold": "Disable rigid micro-take-profits under $2.00; allow runners to compound dynamically using a 3-ATR trailing stop until minimum $15.00 threshold or structural exhaustion is reached."
+  "new_mandatory_entry_filter": "Multi-timeframe volume-weighted momentum alignment coupled with an absolute ban on taking entries within 15 minutes of high-impact macroeconomic data release wicks.",
+  "profit_harvest_threshold": "Disable early tactical exits below $15.00 unless the volatility regime shifts; enforce trailing stop-locks that allow winning legs to scale toward $30.00."
 }
