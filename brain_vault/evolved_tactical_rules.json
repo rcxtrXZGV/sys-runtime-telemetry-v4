@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; multi-tier scaling is only permitted when the initial position is in a confirmed profit state of at least +$2.00.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require an ATR expansion threshold and zero structural wick rejection within the prior 3 candles before firing any market order.",
-  "profit_harvest_threshold": "Scale out 50% at +$3.00 and trail the remainder with a dynamic ATR lock to achieve the $15-$30+ asymmetry target."
+  "pyramiding_rule": "Strictly prohibit sequential entries within less than a 500ms window or within a 1.00 ATR band to prevent clustered failure states.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require a minimum order book imbalance ratio of 1.6:1 and a confirmed multi-tick momentum displacement before executing volume.",
+  "profit_harvest_threshold": "Scale out 50% of position size at +$8.00 and trail the remaining balance to target +$15.00 to +$30.00 asymmetric payouts."
 }
