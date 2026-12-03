@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of adding positions during high-velocity directional wicks; pyramid only on verified volume-weighted retracement confirmations.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory 3-period exponential moving average cross aligned with order-book depth imbalance before authorization.",
-  "profit_harvest_threshold": "Aggressively lock in gains once floating profit hits +$15.00 using a trailing volatility step."
+  "pyramiding_rule": "Strict prohibition against adding to positions within 1.0 ATR of a macro liquidity pool or during active high-impact news wicks.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require a minimum 3-bar structural volume confirmation and a 5-pip buffer beyond the localized micro-consolidation boundary prior to order execution.",
+  "profit_harvest_threshold": "Disable micro-peak triggers under $15.00 profit; enforce trailing ATR profit locks to force winning trades to expand toward the $15.00-$30.00 target bracket."
 }
