@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of adding units into a retracement candle; scale-in permitted only on confirmed higher-low/lower-high structural breakouts with a minimum 2.5x volatility offset.",
+  "pyramiding_rule": "Prohibit adding to positions unless the primary trade is in profit by at least 1.5x the initial risk ATR, preventing exposure amplification during localized mean-reversion wicks.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Multi-timeframe momentum convergence (M15 MACD histogram slope alignment + H1 ATR expansion) required before order execution.",
-  "profit_harvest_threshold": "Disable micro-harvest triggers below $15 profit; utilize trailing ATR channel locks rather than static price point closures to let asymmetric wins expand to $30+."
+  "new_mandatory_entry_filter": "Require volume profile confirmation and a 3-bar directional close away from key institutional liquidity levels prior to order execution.",
+  "profit_harvest_threshold": "Allow winning runs to reach at least $15-$30 target space by implementing trailing ATR lock-steps instead of static micro-harvests."
 }
