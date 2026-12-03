@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding positions within 30 seconds of an existing cluster; require a verified 15-pip structural breakout before scaling.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero entry authorized unless order flow imbalance exceeds 65% and spread is under 35 points on XAUUSD.",
-  "profit_harvest_threshold": "Instantly lock in profits via trailing stop when floating PnL hits +$3.00 to prevent evaporation into negative territory."
+  "pyramiding_rule": "Strict prohibition of opening multiple scale-in orders within a 10-second window; subsequent entries require at least a +$3.00 unrealized profit confirmation on the primary position and a 15-second volatility cool-down.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require an order-flow imbalance score > 0.65 and an ATR(14) expansion confirmation on the 1-minute chart before executing any XAUUSD breakout or harvest entry.",
+  "profit_harvest_threshold": "Trigger aggressive partial profit-taking at $4.00 and lock remaining exposure with a trailing stop once floating profits reach $8.00 to prevent evaporation."
 }
