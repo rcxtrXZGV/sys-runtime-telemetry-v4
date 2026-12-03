@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding to positions within 3 dollars of a prior entry or inside high-frequency volatility clusters; pyramiding is limited to confirmed structural retests with positive delta confirmation.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory multi-timeframe volume profile and order-book imbalance filter verifying institutional liquidity absorption before order dispatch.",
-  "profit_harvest_threshold": "Disable premature peak harvesting on initial impulse moves; permit trailing stops to lock in breakeven only after open profit exceeds +$8.00, allowing runners to clear the $15.00-$30.00 objective."
+  "pyramiding_rule": "Strict prohibition of adding to positions within 30 minutes of a prior stop-loss event; scaling in only permitted after a verified 15-pip structural breakout.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require multi-timeframe MACD zero-line alignment and volume-weighted order book imbalance confirmation before order authorization.",
+  "profit_harvest_threshold": "Disable aggressive micro-harvesting; lock in trailing stops only after hitting a minimum +$15.00 unrealized profit threshold to let winners expand to the $15-$30+ zone."
 }
