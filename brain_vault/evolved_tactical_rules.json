@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions within a 15-pip window of prior entries to prevent compounding exposure into local retracement wicks.",
+  "pyramiding_rule": "Prohibit averaging down or pyramiding into high-impact volatility wicks; only add to positions when momentum velocity exceeds 2.5 standard deviations with structural volume confirmation.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a confirmed 3-period volume delta expansion and an ATR-adjusted buffer before initiating any breakout execution on XAUUSD.",
-  "profit_harvest_threshold": "Disable aggressive trailing locks until unrealized profit exceeds $8.00; thereafter scale out dynamically to capture target runs between $15.00 and $30.00."
+  "new_mandatory_entry_filter": "Require a 5-period Exponential Moving Average alignment coupled with an Order Book Delta Imbalance exceeding 65% favoring the directional vector prior to execution.",
+  "profit_harvest_threshold": "Disable rigid micro-scalp stop-outs on primary runners; mandate trailing stops using a 3-period ATR envelope to permit wins to expand into the $15-$30+ structural objective zone."
 }
