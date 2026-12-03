@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strict prohibition against adding positions within 1-second intervals; minimum 30-second dispersion required between consecutive entries to prevent cascading exposure.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strictly prohibit sequential trade stacking within 1-second intervals on the same symbol to prevent correlated order bunching and slippage amplification.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "ATR expansion check must be below the 90th percentile to prevent entry during erratic high-impact noise wicks.",
-  "profit_harvest_threshold": "Instant partial scale-out when floating profit reaches +$3.00 with trailing stop locked to breakeven + commission."
+  "new_mandatory_entry_filter": "Mandatory 500ms cool-down buffer between consecutive executions and verification of order-book depth exceeding 3x standard volume.",
+  "profit_harvest_threshold": "Lock in partial profits dynamically at $1.50 with a trailing activation step of 0.50 to guarantee net-positive capture before spreads widen."
 }
