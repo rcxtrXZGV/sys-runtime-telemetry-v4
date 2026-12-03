@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions during high-velocity directional wicks; require a 15-minute consolidation base before scaling into a trending move.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a confirmed 5-period Exponential Moving Average (EMA) cross combined with an RSI sweep outside the 30-70 band before opening any new XAUUSD order.",
-  "profit_harvest_threshold": "Scale out 50% of position size at $10.00 profit, and trail the remainder with a dynamic ATR-based trailing stop to capture $15-$30+ runs."
+  "pyramiding_rule": "Strict prohibition of scaling into positions during high-velocity directional impulses; pyramiding is limited to pullback zones confirmed by a 5-period VWAP bounce.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "No order is authorized unless the local micro-structure confirms a minimum 3:1 reward-to-risk ratio based on Average True Range (ATR) expansion and volume delta alignment.",
+  "profit_harvest_threshold": "Initiate dynamic trailing profit locks only after the asset exceeds +$8.00 floating gain, allowing runners to expand into the $15.00-$30.00+ zone."
 }
