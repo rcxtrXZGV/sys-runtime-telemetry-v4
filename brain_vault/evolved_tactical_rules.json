@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit adding to positions unless the initial trade has moved at least +$6.00 in profit and volatility expansion is confirmed via volume delta.",
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Strictly prohibit adding to positions within 3 dollars of a previous fill or during high-velocity momentum wicks; scale only on confirmed structural pullbacks.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a 3-bar structural liquidity sweep confirmation and an institutional volume imbalance trigger before opening any XAUUSD order.",
-  "profit_harvest_threshold": "Disable early micro-harvesting; enforce a trailing profit lock that activates only after reaching +$15.00 with a strict target window of +$15 to +$30+."
+  "new_mandatory_entry_filter": "Require a minimum 3-bar multi-timeframe volume confirmation and structural liquidity sweep clearance before authorizing any order.",
+  "profit_harvest_threshold": "Disable aggressive peak harvesting below $12.00 profit; utilize a trailing ATR step-lock to allow winning trades to expand into the $15-$30+ target zone."
 }
