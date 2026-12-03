@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; secondary orders in XAUUSD require prior primary order to be at least +$3.00 in profit with stop-loss moved to breakeven.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strict prohibition of adding to positions during high-frequency volatility wicks; pyramiding is limited to confirmed structural breakouts with a minimum 2R cushion on the initial tranche.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "No XAUUSD market entry permitted unless the 14-period ADX > 25 confirming directional momentum AND current spread/volatility is within 1.5x of the 20-period median.",
-  "profit_harvest_threshold": "Scale out 50% of position at +$10.00 and lock trailing stop on remainder at +$5.00 to force asymmetric $15-$30+ wins."
+  "new_mandatory_entry_filter": "Zero entry allowed within 15 minutes of high-impact macroeconomic data releases; algorithmic confirmation via multi-timeframe ATR expansion and order book imbalance is required prior to execution.",
+  "profit_harvest_threshold": "Disable micro-harvesting comments under $3.00; enforce dynamic trailing activation only after reaching a +$12.00 floating profit target to allow runners to hit the $15-$30+ bracket."
 }
