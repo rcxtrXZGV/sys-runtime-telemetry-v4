@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-03T22:00:00.000000+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Premature execution during high-volatility peak wicks combined with trailing stops that choked out the expansion phase of rapid trend acceleration.",
-        "risk_asymmetry_flaw": "Several 'SENTINEL_PEAK_HARVEST' and explicit stop-loss executions (-$3.77, -$2.47) eroded capital faster than the smaller micro-wins because profit trails closed out too early before structural targets were reached.",
-        "market_regime_mismatch": "Aggressive counter-trend trapping around key psychological XAUUSD handles (e.g., 3655.00) where micro-pullbacks triggered tight protective stops before the true directional move resumed."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.5,
-        "pyramiding_rule": "Prohibit adding to positions within 15 points of a prior high-impact wick; only pyramid when momentum confirmation exceeds 2 standard deviations on the 5-minute timeframe.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a validated 3-bar structural rejection wick and order-flow imbalance score > 0.65 prior to trade authorization on XAUUSD.",
-        "profit_harvest_threshold": "Scale out 50% of position at +$10.00, trail remaining position with a dynamic ATR-based trailing stop to capture up to +$30.00."
-      },
-      "synthesis_directive": "Enforce strict price action confirmation filters to eliminate premature entries, capping absolute maximum loss risk at $4.50 while letting winning trades expand to the +$15.00 to +$30.00 band."
-    },
-    {
       "evolution_timestamp": "2026-12-03T20:23:48.328151+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Premature exit of winning runs via 'SENTINEL_PEAK_HARVEST' coupled with tight trailing stops that triggered during normal high-volatility XAUUSD retracement wicks.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Instantly lock in trailing stops or execute partial harvests when profit exceeds +$1.50 per 0.01 lot to prevent evaporation."
       },
       "synthesis_directive": "Enforce strict risk asymmetry caps on XAUUSD, capping maximum loss per trade strictly below $5.00 while expanding winning exits to the $15.00-$30.00 target bracket through dynamic trailing structures."
+    },
+    {
+      "evolution_timestamp": "2026-12-03T22:26:32.511186+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Rapid micro-scalping cluster execution during high-frequency volatility wicks resulted in multiple simultaneous executions without structural spacing.",
+        "risk_asymmetry_flaw": "Losses (-$1.80 max) clustered larger than wins (+$1.71 max) due to premature closing of winning tranches and lagging exits on fading momentum.",
+        "market_regime_mismatch": "Executed consecutive orders during a high-noise liquidity sweep where tight stop placement invited clustered stop-outs."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against stacking sequential micro-lots within a 1-second interval; minimum 15-second spacing and confirmed ATR expansion required.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Order execution strictly blocked unless Volume Profile Delta confirms directional institutional imbalance exceeding 2.5 standard deviations.",
+        "profit_harvest_threshold": "Secure 50% of position at +$10.00, trail remainder dynamically to lock in target asymmetry of +$15.00 to +$30.00."
+      },
+      "synthesis_directive": "Enforce a hard correlation block on sub-second entries and raise profit harvest triggers to lock asymmetric returns between $15 and $30."
     }
   ]
 }
