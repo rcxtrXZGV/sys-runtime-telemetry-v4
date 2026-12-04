@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-04T08:40:59.865685+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Rapid micro-scalp clustering and slippage during volatile XAUUSD wicks, compounded by fixed stop-loss placements that failed to adapt to local order-book liquidity shifts.",
-        "risk_asymmetry_flaw": "Pyramiding during rapid execution bursts led to stacked micro-losses that offset potential wins, failing to achieve the desired $15-$30 asymmetric pay-off profile.",
-        "market_regime_mismatch": "High-frequency mean-reversion entries executed inside aggressive expansion wicks without sufficient volatility suppression filters."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding to losing positions; multi-tier entries require a minimum +$4 floating profit on the parent order before scaling in.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Zero order execution within 300 seconds of a macro high-impact liquidity sweep or when ATR exceeds the 20-period moving average by 2.5x.",
-        "profit_harvest_threshold": "Initiate aggressive trailing stop locking at +$8.00 floating profit to ensure secure capture toward the $15-$30 target bracket."
-      },
-      "synthesis_directive": "Enforce absolute capital preservation by capping maximum risk per trade strictly between $4-$6 while blocking all rapid-fire secondary entries during high-volatility expansions."
-    },
-    {
       "evolution_timestamp": "2026-12-04T08:42:48.679499+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Rapid-fire micro-scalping cluster entries during high-velocity price discovery caused multiple concurrent negative closures around 3745-3748, compounding slippage and commission drag.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing stop-lock once floating profit reaches +$10.00, targeting asymmetric runners up to +$30.00 while guaranteeing a minimum +$4.00 lock-in."
       },
       "synthesis_directive": "Enforce strict anti-clustering execution pacing and mandate a minimum +$10 profit trigger threshold before activating aggressive trailing harvest sweeps."
+    },
+    {
+      "evolution_timestamp": "2026-12-04T10:30:41.147997+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Execution cluster panic-closing via SENTINEL_PEAK_HARVEST where multiple sub-second micro-positions were liquidated simultaneously during local noise wicks at floating losses.",
+        "risk_asymmetry_flaw": "Premature profit harvesting on winning deals ($0.69 to $1.71) truncated positive asymmetry, preventing trades from reaching the $15-$30 target range while clustered micro-losses accumulated.",
+        "market_regime_mismatch": "Trading during low-liquidity transition windows without an ATR-expansion filter, resulting in stops being swept by micro-structure spikes."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly forbid adding new positions within 45 seconds of an active position; prohibit pyramiding unless floating position is in profit by at least +1.5x ATR.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require 15-minute Trend Alignment with ATR volatility expansion (>2.0) and a minimum 30-second cooldown period between execution fills.",
+        "profit_harvest_threshold": "Lock 30% partial profit at +$5.00 gain, shift SL to Breakeven + $1.00, and engage trailing sentinel only after floating profit exceeds +$12.00."
+      },
+      "synthesis_directive": "Enforce a mandatory 30-second execution cooldown to eliminate order stacking and clamp maximum drawdown per cycle to $5.00 while allowing winners to run past $15.00."
     }
   ]
 }
