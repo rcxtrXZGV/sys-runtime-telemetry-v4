@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly prohibit adding positions within 15 seconds or 0.50 price points of an existing open ticket to eliminate falling-knife clustering.",
+  "pyramiding_rule": "Strictly prohibit sequential scaling into the same price tier within a 60-second window; subsequent entries require a minimum structural price displacement of 1.5 ATR.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require an explicit volume-weighted volatility expansion confirmation and a minimum 3-pip breakout candle close before firing execution orders.",
-  "profit_harvest_threshold": "Instantly initiate trailing lock-in when floating profit hits $8.00 to prevent erosion down to sub-$1 returns."
+  "new_mandatory_entry_filter": "Order execution is blocked unless multi-timeframe order book imbalance confirms immediate directional momentum and ATR expansion.",
+  "profit_harvest_threshold": "Trigger trailing lock-in whenever floating profit crosses +$3.50 to protect gains from evaporating."
 }
