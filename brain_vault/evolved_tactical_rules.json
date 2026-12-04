@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly forbid adding to positions within 100ms of a prior fill; enforce a minimum 5-pip price displacement and confirmed momentum divergence before scaling in.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strict prohibition against scaling into positions within 5 seconds of a prior fill; minimum price displacement of $2.00 required before adding incremental volume.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require Order Flow Imbalance (OFI) > 65% and zero spread expansion above 3x baseline before ticket authorization.",
-  "profit_harvest_threshold": "Instantly initiate trailing lock-step liquidation on any position once unrealized profit hits +$4.00 to prevent evaporation."
+  "new_mandatory_entry_filter": "Zero entry authorization during top-of-the-hour liquidity gaps and unless order book imbalance exceeds a 3:1 bid/ask delta.",
+  "profit_harvest_threshold": "Scale out 50% of position size at +$5.00 floating profit, trailing the remaining position dynamically to capture asymmetric runs up to +$25.00."
 }
