@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit sequential entries within a 60-second window; subsequent lots require a minimum structural price displacement of $1.50 in favorable direction.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Volume-weighted order flow confirmation with a minimum 3-tick spread stability check prior to execution.",
-  "profit_harvest_threshold": "Initiate trailing profit locks at $3.00 gain, ensuring aggressive preservation of green runs before hitting the $15-$30 target."
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Strictly prohibit consecutive multi-ticket entries within a 5-second window; mandatory 30-second temporal buffer between sequential scale-ins to eliminate clustered execution failure.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require dynamic ATR expansion confirmation on the 1-minute chart plus institutional order-flow imbalance metrics before triggering any XAUUSD order placement.",
+  "profit_harvest_threshold": "Secure 50% of floating position size instantly upon reaching a $5.00 profit mark, converting trailing stops to break-even to protect against micro-reversals."
 }
