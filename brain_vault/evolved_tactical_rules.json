@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit sequential multi-ticket entries within the exact same minute; enforce a minimum 120-second temporal separation between scale-in orders to prevent correlated cluster execution during spikes.",
+  "pyramiding_rule": "Strict prohibition of scaling positions within a 1.0 USD price band to prevent over-concentration.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require minimum tick-volume imbalance delta and a 5-period ATR expansion confirmation before deploying any market order on XAUUSD.",
-  "profit_harvest_threshold": "Aggressively trigger trailing stop activation on any position achieving +$3.50 floating profit, locking in gains before mean-reversion counter-wicks occur."
+  "new_mandatory_entry_filter": "Require an ATR(14) expansion filter > 1.2x baseline before authorizing entries on XAUUSD.",
+  "profit_harvest_threshold": "Trigger trailing locks at +$3.50 to protect floating gains from evaporating back to negative."
 }
