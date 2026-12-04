@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit identical-timestamp multi-ticket entry clusters; sequential scaling is restricted to a minimum 30-second structural confirmation window.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Volume delta and order-flow imbalance must exceed a 1.5 standard deviation threshold away from the 20-period VWAP prior to order placement.",
-  "profit_harvest_threshold": "Initiate scaled partial profit-taking at $3.00, trailing the remaining allocation dynamically using an ATR-based multi-tier envelope."
+  "pyramiding_rule": "Strictly prohibit adding to existing positions within a 15-point price window; require a confirmed 15-minute structural break before any scaling action.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Zero order execution permitted without an active volatility compression filter and a minimum 3:1 reward-to-risk boundary.",
+  "profit_harvest_threshold": "Instantly lock trailing stops to breakeven once floating profit reaches +$3.00, and scale out 50% of volume at +$5.00."
 }
