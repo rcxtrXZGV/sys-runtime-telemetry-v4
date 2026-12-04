@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding positions within 60 seconds or 20 pips of an existing open trade on XAUUSD.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require dynamic spread-to-ATR ratio < 0.12 and a mandatory 45-second delay between consecutive SENTINEL trigger signals.",
-  "profit_harvest_threshold": "Lock 50% position profit at +$5.00 minimum run-up, moving trailing stop to breakeven + $1.50."
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Prohibit duplicate entries within 500ms and 1.5 ATR of an existing open position; scale-ins require confirmed momentum breakout on the 1-minute chart.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require Order Flow Imbalance (OFI) > 65% and spread < 0.20 pips on XAUUSD before initializing any execution sequence.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stop locking at +$3.50 floating profit to ensure asymmetric wins of $15-$30+ without premature closure."
 }
