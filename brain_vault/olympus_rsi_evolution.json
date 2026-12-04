@@ -4,22 +4,6 @@
     {
       "evolution_timestamp": "2026-12-04T13:00:00.000000+00:00",
       "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Multiple concurrent scalps clustered around identical XAUUSD price bands resulted in correlated drawdowns when micro-pullbacks triggered tight stops.",
-        "risk_asymmetry_flaw": "Pyramiding micro-lots during high-volatility momentum spikes caused cumulative loss exposure to surpass individual winning trade yields.",
-        "market_regime_mismatch": "Executing 'SENTINEL_PEAK_HARVEST' into rapid continuation wicks instead of waiting for true exhaustion confirmation."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.5,
-        "pyramiding_rule": "Strictly forbid opening multiple positions within a 1.00 price band on XAUUSD; enforce a 15-second minimum spacing between scale-in entries.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a confirmed volume delta divergence and a 5-tick price rejection wick before any counter-trend order execution.",
-        "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in when floating profit reaches +$3.50 to prevent evaporation back to negative territory."
-      },
-      "synthesis_directive": "Enforce strict spatial-temporal deconfliction on scale-ins and mandate immediate trailing activation at +$3.50 to protect asymmetric upside."
-    },
-    {
-      "evolution_timestamp": "2026-12-04T13:00:00.000000+00:00",
-      "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Clustered multi-ticket entries under the 'SENTINEL_PEAK_HARVEST' routine fired consecutively into micro-pullbacks, causing compounding losses when momentum reversed instantly.",
         "risk_asymmetry_flaw": "Pyramiding micro-lots too rapidly without validating localized liquidity sweep zones led to negative skew where sequential stops outpaced individual win returns.",
         "market_regime_mismatch": "High-frequency volatility wicks on XAUUSD near psychological price levels (3745-3748) triggered tight trailing stops prematurely before macro direction materialized."
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Activate dynamic trail when unrealized profit reaches +$3.00, securing 50% of peak floating gains."
       },
       "synthesis_directive": "BAN SUB-SECOND MULTI-ENTRY STACKING ON XAUUSD AND AUTOMATICALLY TRAIL STOPS TO LOCK IN 50% PROFIT AT +$3.00 FLOATING PNL."
+    },
+    {
+      "evolution_timestamp": "2026-12-04T15:57:18.117262+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Pyramiding dangerously into high-velocity XAUUSD liquidity wicks without waiting for structural confirmation, causing cascading multi-ticket stops.",
+        "risk_asymmetry_flaw": "Pyramiding trades (tickets ending in 2588, 2635, 2662) compounded exposure within seconds, overriding individual stop limits and creating a synthetic loss cluster of -$4.55.",
+        "market_regime_mismatch": "High-frequency volatility breakouts triggered premature execution during thin liquidity windows, while tight profit takes capped wins below $4.31."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "ABSOLUTE BAN on consecutive entries within 60 seconds; sequential scaling is strictly prohibited unless prior order achieves +$5.00 unrealized profit and moves to break-even.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Volume delta and 14-period ATR expansion filter must confirm directional momentum before order placement; reject all ticks within macro news windows.",
+        "profit_harvest_threshold": "Initiate trailing stop protection at +$8.00 and execute aggressive partial scale-out when reaching +$15.00 to prevent profit evaporation."
+      },
+      "synthesis_directive": "Enforce strict anti-pyramiding cooldowns and hard dollar caps on every asset class, ensuring zero clustered entries without structural trend validation."
     }
   ]
 }
