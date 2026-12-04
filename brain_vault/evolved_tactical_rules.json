@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition on scaling within 1.5 ATR of an existing open position; mandatory 60-second temporal separation between sequential fills to prevent cluster liquidation.",
+  "pyramiding_rule": "Strictly prohibit adding positions within 50 ticks of an existing cluster; require a confirmed 15-minute structural break before any scale-in.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Order execution requires an uncrossed multi-timeframe volume delta confirmation and a minimum 3:1 reward-to-risk spread from the local order block.",
-  "profit_harvest_threshold": "Initiate partial profit locks at +$3.50 and trail remaining volume dynamically to capture asymmetric tails up to +$25.00."
+  "new_mandatory_entry_filter": "Multi-timeframe momentum convergence filter requiring 1H and 5M RSI alignment away from extreme liquidity nodes prior to execution.",
+  "profit_harvest_threshold": "Initiate trailing profit locks at +$4.00 and execute mandatory scaling out at +$15.00 to force asymmetric reward capture."
 }
