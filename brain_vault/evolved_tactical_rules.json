@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "ABSOLUTE BAN on consecutive entries within 60 seconds; sequential scaling is strictly prohibited unless prior order achieves +$5.00 unrealized profit and moves to break-even.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Volume delta and 14-period ATR expansion filter must confirm directional momentum before order placement; reject all ticks within macro news windows.",
-  "profit_harvest_threshold": "Initiate trailing stop protection at +$8.00 and execute aggressive partial scale-out when reaching +$15.00 to prevent profit evaporation."
+  "pyramiding_rule": "Strictly prohibit sequential scaling into the exact same price node within a 60-second window; require a minimum 3.5 ATR price displacement and confirmed volume expansion before adding secondary volume.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Multi-timeframe liquidity sweep confirmation combined with order-book imbalance metrics prior to order placement.",
+  "profit_harvest_threshold": "Initiate aggressive trailing or partial profit-taking once floating PnL hits +$15.00, ensuring runners can extend unhindered to +$30.00."
 }
