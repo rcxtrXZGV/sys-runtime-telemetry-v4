@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit rapid consecutive scaling within tight temporal windows; require a minimum 30-second ATR expansion filter between cumulative order placements.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory structural liquidity sweep check and zero-spread-expansion confirmation prior to order execution.",
-  "profit_harvest_threshold": "Secure 50% of floating capital when unrealized profit hits +$10.00 and trail the remaining balance with a strict breakeven lock."
+  "pyramiding_rule": "Strict prohibition against opening new stacked orders within 1.0 ATR of an existing cluster unless floating profit of the parent ticket exceeds +$3.00.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require a 3-bar confirmation close beyond the micro-structure pivot alongside an instantaneous order-flow imbalance reading before placing any XAUUSD market order.",
+  "profit_harvest_threshold": "Instantly lock trailing stop to breakeven +$0.50 once any single ticket reaches +$2.50 floating profit, executing partial scale-outs targeting the $15-$30+ asymmetry window."
 }
