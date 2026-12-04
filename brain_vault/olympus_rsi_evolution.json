@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-04T00:29:23.017629+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Rapid micro-lot clustering and execution overlap during high-volatility XAUUSD momentum wicks, causing simultaneous stop-outs on tightly correlated grid entries.",
-        "risk_asymmetry_flaw": "Loss sum (-$16.99 across 12 deals) exceeded win sum (+$14.65 across 8 deals) due to premature profit harvesting on minor fluctuations while allowing clustered stop-losses to completely fill.",
-        "market_regime_mismatch": "Executing high-frequency 'SENTINEL_PEAK_HARVEST' entries during rapid price expansion without recognizing spread widening and latency-induced slippage."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding positions within 1000ms of a prior fill on the same directional vector to eliminate correlated cascading losses during market wicks.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require confirmed order-book imbalance and volatility compression breakout before executing any micro-lot tranche on XAUUSD.",
-        "profit_harvest_threshold": "Instantly initiate trailing locks once open floating profit reaches $15.00 to guarantee the targeted $15-$30+ asymmetric payout profile."
-      },
-      "synthesis_directive": "Enforce strict spatial-temporal dispersion between entries to prevent clustered stop-outs, capping maximum individual loss exposure at $5.00 while aggressively trailing winners toward $30.00."
-    },
-    {
       "evolution_timestamp": "2026-12-04T00:52:19.795159+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Rapid-fire micro-scalp executions during high-volatility tick clusters resulting in negative slippage and overlapping trades",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in via stepped multi-tier triggers as soon as individual positions cross +$10.00 to prevent floating gains from evaporating."
       },
       "synthesis_directive": "Enforce strict spatial separation between stacked orders and mandate dynamic trailing profit lock-ins to ensure wins scale to the $15-$30+ asymmetry target while capping risk at $5."
+    },
+    {
+      "evolution_timestamp": "2026-12-04T09:13:00.339755+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Rapid-fire multi-ticket cluster execution during high volatility ticks triggered cascading drawdowns, exacerbated by tight stop-losses being cleanly swept by micro-wicks around the $3745-$3748 XAUUSD level.",
+        "risk_asymmetry_flaw": "Pyramiding multiple 0.01 volume orders into tight ranges without dispersed scaling caused concurrent losses to aggregate up to -$2.63 per trade, neutralizing the smaller positive alpha gains.",
+        "market_regime_mismatch": "Executing micro-scalping sentinel harvests during liquidity vacuum periods where algorithmic spread widening converts minor retracements into premature stop-outs."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit sequential stacking within a 50-cent price band; subsequent entries require a verified structural breakout of at least $1.50 plus a 180-second cooling interval.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require Order Flow Imbalance (OFI) confirmation and a 5-pip delta away from recent liquidity pools before firing any XAUUSD order.",
+        "profit_harvest_threshold": "Instantly initiate trailing lock-steps once floating profit crosses +$2.00 to guarantee asymmetric win-to-loss ratios of $15-$30+."
+      },
+      "synthesis_directive": "Cease dense ticket clustering during consolidation regimes, enforce strict spatial-temporal dispersion on entries, and lock trailing triggers at +$2.00 to protect capital."
     }
   ]
 }
