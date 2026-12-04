@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition on adding to losing positions or executing multiple rapid sequential micro-entries within a 60-second window; scale-in only permitted on verified 5-minute structural impulse continuation.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Volume delta and tick momentum must confirm directional persistence via a 3-bar moving average expansion before opening orders on XAUUSD, Crypto, or Forex.",
-  "profit_harvest_threshold": "Initiate aggressive partial or full profit lock-in when unrealized gains reach $12-$15 to prevent give-backs, while allowing runners with a break-even stop to target $30."
+  "pyramiding_rule": "Strict prohibition on sequential order stacking within 500ms windows; consecutive entries must be spaced by a minimum ATR expansion period.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Mandatory 3-tier confirmation: Order Book Delta imbalance > 65%, Tick Volume > 2.5x 20-period EMA, and zero high-impact macroeconomic news releases within +/- 15 minutes.",
+  "profit_harvest_threshold": "Initiate trailing stop-loss locking at +$4.00 profit and execute aggressive partial scale-outs at +$15.00 to protect runners aiming for +$30.00."
 }
