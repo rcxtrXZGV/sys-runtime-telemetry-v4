@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly prohibit opening multiple scaling tickets within a 1-dollar price band of existing positions to eliminate correlated cascading losses.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strictly prohibit consecutive entries within a 3-pip window of existing open positions; require a minimum 1.5 ATR price displacement and confirmed momentum divergence before scaling in.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a minimum 15-second multi-timeframe order book imbalance confirmation and absolute avoidance of high-impact macroeconomic candle wicks before order dispatch.",
-  "profit_harvest_threshold": "Instant partial or full profit locking when floating gains cross +$5.00 on micro-lots, preventing retracement evaporation."
+  "new_mandatory_entry_filter": "Zero order execution unless order book imbalance ratio exceeds 1.65:1 and spread is under 2.2 pips for XAUUSD.",
+  "profit_harvest_threshold": "Instant partial scale-out at +$3.50, locking breakeven on remainder to let runners target $15-$30 asymmetric expansion."
 }

@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-04T09:07:39.212654+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Over-clustering micro-entries during rapid spread-widening intervals (SENTINEL_PEAK_HARVEST) causing simultaneous slippage-driven stop outs, compounded by an unbuffered hard stop on ticket 1725273541.",
-        "risk_asymmetry_flaw": "The average win sum ($1.62) is failing to outpace the average loss sum ($1.52) due to premature profit harvesting on minor fluctuations while allowing drawdowns to test maximum structural limits.",
-        "market_regime_mismatch": "Executing scaling orders into high-frequency liquidity vacuums around XAUUSD psychological round numbers without confirming instantaneous order book depth."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of grid-style multi-ticket entries within a 5-second execution window; consecutive entries require a minimum price displacement of 1.5 ATR and confirmed order-flow momentum.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Zero entry authorization if the current 1-second tick volume exceeds the 50-period moving average by >300%, protecting against news wicks and liquidity sweeps.",
-        "profit_harvest_threshold": "Initiate aggressive trailing profit locks at +$10.00 floating, forcing asymmetric wins toward the $15-$30 target band while cutting stagnant trades instantly."
-      },
-      "synthesis_directive": "Enforce a strict 5-second cooldown and 1.5 ATR displacement filter between consecutive XAUUSD entries to eliminate clustered stop-outs, while locking trailing stops dynamically to secure +$15+ asymmetric runners."
-    },
-    {
       "evolution_timestamp": "2026-12-04T09:09:27.444832+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Rapid micro-lot clustering and dense pyramiding into local high-impact volatility wicks, causing simultaneous slippage and stop-loss cascading.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Instant partial or full profit locking when floating gains cross +$5.00 on micro-lots, preventing retracement evaporation."
       },
       "synthesis_directive": "Enforce a strict anti-clustering execution matrix on XAUUSD, capping individual risk to $4.50 and locking floating wins instantly above $5.00."
+    },
+    {
+      "evolution_timestamp": "2026-12-04T11:02:52.235454+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Rapid micro-lot clustering and cascading entries during high-frequency volatility spikes around 3745-3748 XAUUSD resulted in compounded negative slippage and premature stop-out sweeps.",
+        "risk_asymmetry_flaw": "Pyramiding into tightening consolidation ranges caused multiple small entries to stack right before a directional liquidity sweep, capping winning velocity while grouping losses.",
+        "market_regime_mismatch": "Executing aggressive peak-harvest orders inside low-liquidity, high-spread transition windows where price whipsawed through tight structural stops."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit consecutive entries within a 3-pip window of existing open positions; require a minimum 1.5 ATR price displacement and confirmed momentum divergence before scaling in.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Zero order execution unless order book imbalance ratio exceeds 1.65:1 and spread is under 2.2 pips for XAUUSD.",
+        "profit_harvest_threshold": "Instant partial scale-out at +$3.50, locking breakeven on remainder to let runners target $15-$30 asymmetric expansion."
+      },
+      "synthesis_directive": "Enforce strict spatial separation between stacked orders and mandate dynamic volatility-adjusted entry gating to eliminate clustered micro-losses."
     }
   ]
 }
