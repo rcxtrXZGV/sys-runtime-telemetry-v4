@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding into unconfirmed moves; secondary entries authorized only when primary entry achieves minimum +1.5 ATR unrealized profit.",
+  "pyramiding_rule": "Prohibit sub-second position stacking; require minimum 1.5 ATR spacing between scale-in entries with previous leg locked at breakeven.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require M5 ATR > 1.80 and spread < $0.30, with a mandatory 3-second hysteresis buffer on SENTINEL exit triggers.",
-  "profit_harvest_threshold": "Lock break-even stop strictly at +$3.00 floating gain; hold partial closes until trailing ATR target reaches minimum +$15.00."
+  "new_mandatory_entry_filter": "Require M15 trend confirmation and spread < 0.30 XAUUSD points prior to authorizing any order execution.",
+  "profit_harvest_threshold": "Lock minimum $10.00 unrealized gain before Sentinel Peak Harvest trigger is permitted to arm."
 }
