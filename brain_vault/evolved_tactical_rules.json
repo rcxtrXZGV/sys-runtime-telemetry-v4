@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly prohibit opening multiple scaling tickets within a 10-second window on the same symbol; enforce a minimum 60-second temporal separation and a mandatory 50% profit cushion on the preceding ticket before adding size.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strict prohibition on opening secondary positions within $2.00 of an existing open order; minimum $5.00 price displacement required for any scale-in.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require Volume Profile delta confirmation and an ATR-based volatility filter exceeding the rolling 14-period median before any entry order is transmitted to the broker.",
-  "profit_harvest_threshold": "Scale out 50% of position size upon reaching +$3.50 floating profit and trail the remaining stop-loss to breakeven instantly to prevent profit evaporation."
+  "new_mandatory_entry_filter": "Require a validated ATR volatility filter and a minimum 3-candle momentum confirmation block before triggering entries.",
+  "profit_harvest_threshold": "Immediate partial scale-out when floating profit reaches +$3.00, locking break-even on remainder to prevent evaporation."
 }
