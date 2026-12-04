@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strict prohibition against opening consecutive identical direction lots within a 60-second window; subsequent scale-ins require a minimum 1.5 ATR retracement confirmation.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strictly prohibit sequential entries within 60 seconds of a previous order on the same instrument; require a minimum price displacement of $3.50 before adding to a winning position.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero entry authorization during top-of-the-hour liquidity auction windows unless order book imbalance exceeds 72% bid/ask delta.",
-  "profit_harvest_threshold": "Instant partial profit lock-in at +$3.00 per sub-ticket to prevent floating profits from evaporating into commission drags."
+  "new_mandatory_entry_filter": "Zero order execution during high-impact volume spikes; enforce an Order Flow Imbalance (OFI) filter requiring bid/ask volume delta to exceed 65% in the direction of the trade.",
+  "profit_harvest_threshold": "Initiate trailing profit locks instantly when floating profit hits +$5.00, with step-wise trailing activation every +$2.50 gain to protect against profit evaporation."
 }
