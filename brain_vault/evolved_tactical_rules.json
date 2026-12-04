@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly prohibit stacked scaling into the exact same price neighborhood within a 60-second window; require a 1500ms separation and mandatory price displacement.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; multi-ticket entries within the same minute (e.g., 2144492635 and 2144492662) are banned to prevent compounding drawdown.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Volume and order-book imbalance must exceed 1.8x standard deviation above the 20-period moving average before order execution.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit locks at +$3.50 to prevent floating gains from eroding into negative territory."
+  "new_mandatory_entry_filter": "Require a validated 3-bar structural liquidity sweep confirmation and zero high-impact macroeconomic print windows within 15 minutes before executing any order.",
+  "profit_harvest_threshold": "Disable rigid micro-TP brackets; instead, trail profit via an ATR-based step-stop once unrealized gain exceeds +$3.50, forcing wins to run toward the +$15.00-$30.00 objective."
 }

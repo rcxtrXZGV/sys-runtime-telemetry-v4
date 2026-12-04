@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-04T13:02:26.106031+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Rapid micro-lot clustering and sequential pyramiding into high-volatility XAUUSD retracement wicks triggered cascading stop-outs under the SENTINEL_PEAK_HARVEST routine.",
-        "risk_asymmetry_flaw": "Multiple correlated 0.01 lot entries fired simultaneously within seconds of each other without sufficient spacing, turning a single localized liquidity sweep into a compounded monetary loss.",
-        "market_regime_mismatch": "The trading engine executed tight trailing stops during high-frequency mean-reversion impulses, chopping out profitable floating legs prematurely while allowing adverse spikes to hit hard stop-losses."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.5,
-        "pyramiding_rule": "Strict prohibition of secondary entries within 60 seconds and 3.0 ATR of any existing open position on the same asset.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Volume and spread stability check: entries are aborted if order book delta exceeds historical 5-minute tick-rate by >250%.",
-        "profit_harvest_threshold": "Instant partial harvest of 50% position size once floating profit crosses +$3.50, trailing remaining legs with a strict breakeven lock."
-      },
-      "synthesis_directive": "Enforce strict temporal and spatial dispersion on all scaling entries to prevent clustered loss accumulation during high-volatility sweeps."
-    },
-    {
       "evolution_timestamp": "2026-12-04T13:05:39.182167+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Rapid-fire execution clusters on XAUUSD under the 'SENTINEL_PEAK_HARVEST' comment indicate high-frequency scaling into local volatility wicks, resulting in multiple concurrent negative closes totaling -$5.74 in rapid succession.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing profit locks at +$3.50 to prevent floating gains from eroding into negative territory."
       },
       "synthesis_directive": "Enforce strict risk caps of $4.50 per trade with zero duplicate fills in identical price zones and mandatory sub-second execution filters."
+    },
+    {
+      "evolution_timestamp": "2026-12-04T16:51:59.639266+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Unchecked micro-trend chasing and premature peak harvest triggers firing against strong continuation momentum, resulting in heavy -$4.89 stops and compressed win profiles.",
+        "risk_asymmetry_flaw": "The average loss (-$1.67) is approaching the magnitude of average wins, breaking the required $4-$6 loss cap relative to $15-$30+ win targets due to tight, sub-optimal take-profits.",
+        "market_regime_mismatch": "High-volatility bursts in XAUUSD during New York session crossovers triggered arbitrary stop-loss brackets (e.g., ticket 1726907993 at -$4.89) while failing to let winners stretch."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding to losing positions; multi-ticket entries within the same minute (e.g., 2144492635 and 2144492662) are banned to prevent compounding drawdown.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require a validated 3-bar structural liquidity sweep confirmation and zero high-impact macroeconomic print windows within 15 minutes before executing any order.",
+        "profit_harvest_threshold": "Disable rigid micro-TP brackets; instead, trail profit via an ATR-based step-stop once unrealized gain exceeds +$3.50, forcing wins to run toward the +$15.00-$30.00 objective."
+      },
+      "synthesis_directive": "Enforce strict volatility-filtered entry gates, ban multi-ticket same-minute cluster stacking, and replace micro-take-profits with trailing momentum steps to guarantee asymmetric $15-$30 payouts."
     }
   ]
 }
