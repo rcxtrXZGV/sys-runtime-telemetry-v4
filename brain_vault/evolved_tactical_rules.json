@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Prohibit consecutive scaling entries within a 3-second window or within 0.50 price points of an existing position on XAUUSD.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require confirmed volume expansion and a minimum 1.5 ATR breakout candle closure prior to order authorization.",
-  "profit_harvest_threshold": "Scale out 50% at +$10.00 and lock remaining position with a tight trailing stop targeting +$20.00 to +$30.00."
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strictly prohibit adding to positions within 1.0 ATR or 60 seconds of a prior entry to eliminate clustered directional exposure.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require confirmed multi-timeframe directional momentum divergence and localized liquidity sweep validation before any order authorization.",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit-locking once floating profit reaches +$8.00 to prevent asymmetric giveback while allowing runners to stretch to +$25.00."
 }
