@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; subsequent entries on XAUUSD require a confirmed 15-pip structural breakout and minimum +$3.00 floating profit on the primary tranche.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strict prohibition on sequential micro-lot clustering within a 500ms window; subsequent entries require a minimum price displacement of $1.50 and confirmed institutional volume expansion.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero-order execution allowed during high-frequency tick clustering; mandate a mandatory 60-second cooldown and 12-EMA volatility envelope confirmation prior to market entry.",
-  "profit_harvest_threshold": "Initiate trailing profit locks at +$10.00 to force wins toward the $15-$30+ structural objective while aggressively cutting stagnant trades."
+  "new_mandatory_entry_filter": "Zero entry authorized unless the 14-period ATR exceeds 0.80 and order book imbalance reflects directional delta > 65% in favor of the trade.",
+  "profit_harvest_threshold": "Immediately trigger partial scaling and move stop-loss to breakeven + commission once floating profit crosses $3.50, ensuring target runners reach $15.00+."
 }
