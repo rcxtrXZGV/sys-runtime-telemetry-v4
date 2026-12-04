@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-04T12:10:59.265151+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Rapid micro-lot clustering during high-volatility peak rejections led to compounding negative slippage and premature stop-out cascades.",
-        "risk_asymmetry_flaw": "Multi-entry cluster executions on XAUUSD compressed reward-to-risk profiles, allowing single-tick whipsaws to wipe out accumulated fractional wins.",
-        "market_regime_mismatch": "Executing 'SENTINEL_PEAK_HARVEST' into congested liquidity nodes during high-velocity price discovery without sufficient structural buffer."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.5,
-        "pyramiding_rule": "Strict prohibition of scaling into positions within 30 seconds of a prior fill; mandatory trend-confirmation threshold required per tier.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Volume-weighted momentum divergence must confirm alongside an order-book imbalance index exceeding 65% prior to execution authorization.",
-        "profit_harvest_threshold": "Initiate aggressive trailing stop-lock once floating profit crosses +$8.00 to guarantee net green preservation."
-      },
-      "synthesis_directive": "Enforce strict anti-clustering spacing on XAUUSD, capping maximum risk per ticket at $4.50 while demanding quantitative volume confirmation on every entry."
-    },
-    {
       "evolution_timestamp": "2026-12-04T12:12:51.974807+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Rapid-fire micro-pyramiding (tickets 1724731440 through 1724731538) into local volatility wicks combined with a lagging stop-loss response on ticket 1725273541 (-$2.63).",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Instantly initiate trailing lock-stops once floating profit crosses +$3.50 to secure asymmetrical $15-$30 targets."
       },
       "synthesis_directive": "Enforce strict single-ticket execution limits per momentum node and instantly lock trailing stops at +$3.50 to eliminate profit evaporation."
+    },
+    {
+      "evolution_timestamp": "2026-12-04T14:11:02.033658+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Rapid micro-lot clustering and dense pyramiding into identical XAUUSD price bands (3745.xx) during high-volatility mean reversion, resulting in compounding slippage and premature stop-loss cascades.",
+        "risk_asymmetry_flaw": "Multiple concurrent micro-lot entries fired within seconds of each other lacked individual structural insulation, effectively multiplying fixed-risk exposure into a single oversized losing block.",
+        "market_regime_mismatch": "Executing peak-harvest exits and tight bracket stops inside rapid liquidity sweeps where micro-wicks triggered stop-losses before momentum could materialize."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit sequential entries within 1.00 price handle of an existing open position on the same asset; enforce a minimum 120-second temporal buffer and confirmed structural breakout confirmation.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Mandatory order-flow imbalance confirmation and micro-structure sweep filter before triggering execution on XAUUSD or BTCUSD.",
+        "profit_harvest_threshold": "Aggressively trail and secure partial harvests when floating profit hits +$4.00 to prevent evaporation during retracement wicks."
+      },
+      "synthesis_directive": "Enforce strict spatial and temporal spacing between all micro-lot entries to eliminate correlated basket stop-outs and strictly cap downside risk at $5.00."
     }
   ]
 }

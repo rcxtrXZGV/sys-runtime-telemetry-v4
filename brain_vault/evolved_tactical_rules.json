@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Prohibit consecutive multi-ticket scaling within a 60-second window unless momentum exceeds 3 standard deviations of average true range.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strictly prohibit sequential entries within 1.00 price handle of an existing open position on the same asset; enforce a minimum 120-second temporal buffer and confirmed structural breakout confirmation.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require institutional volume confirmation and order-book imbalance above 65% prior to executing any XAUUSD or BTCUSD order.",
-  "profit_harvest_threshold": "Instantly initiate trailing lock-stops once floating profit crosses +$3.50 to secure asymmetrical $15-$30 targets."
+  "new_mandatory_entry_filter": "Mandatory order-flow imbalance confirmation and micro-structure sweep filter before triggering execution on XAUUSD or BTCUSD.",
+  "profit_harvest_threshold": "Aggressively trail and secure partial harvests when floating profit hits +$4.00 to prevent evaporation during retracement wicks."
 }
