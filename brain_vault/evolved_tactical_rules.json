@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition on sequential order stacking within a 1.0-dollar price band; subsequent scaling into a position requires a minimum 3.0-dollar verified directional displacement and an independent structural trigger.",
+  "pyramiding_rule": "Strictly prohibit adding secondary positions unless primary entry achieves +1.5x ATR floating profit with stop-loss locked at breakeven.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero-order execution permitted unless the multi-timeframe ATR expansion ratio exceeds 1.2 and order flow imbalance confirms directional dominance away from high-density liquidity nodes.",
-  "profit_harvest_threshold": "Scale out 50% of volume at +$10.00 profit, locking break-even on the remainder to let winners stretch unimpeded toward the +$25.00-$30.00 objective."
+  "new_mandatory_entry_filter": "Require minimum 15-period ATR volatility expansion filter and 30-second minimum cooldown between consecutive order entries.",
+  "profit_harvest_threshold": "Secure 50% partial volume at +$3.00 floating gain; hold remaining position for target expansion above $15.00 using dynamic ATR trailing stops."
 }

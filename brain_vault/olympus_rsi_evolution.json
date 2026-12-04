@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-04T11:07:55.128639+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Rapid micro-lot clustering and execution overlap during high-frequency volatility spikes caused multiple concurrent entries (tickets 1724731440 through 1724731538) into an unstable retracement, compounded by a wide stop-loss breach on ticket 1725273541.",
-        "risk_asymmetry_flaw": "Pyramiding multiple 0.01 lots into a single volatile localized zone without isolated individual profit lock-ins allowed cumulative floating drawdowns to outpace fragmented single-order wins.",
-        "market_regime_mismatch": "The trading engine engaged aggressive peak harvesting routines during rapid tick velocity periods where micro-reversals instantly triggered trailing stops before targets were reached."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against adding correlated positions within 1.5 ATR of an existing open ticket; subsequent entries require prior positive migration of existing stop-losses to break-even.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Zero order execution permitted unless order book imbalance ratio confirms directional momentum and spread is within 25% of the 20-period baseline.",
-        "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in when unrealized gains reach +$3.50 on XAUUSD to ensure wins consistently clear the $15-$30+ structural objective."
-      },
-      "synthesis_directive": "Enforce strict anti-clustering spacing and cap individual gold position risk strictly under $5.00 while aggressively trailing floating winners toward the $15.00+ threshold."
-    },
-    {
       "evolution_timestamp": "2026-12-04T11:09:29.336277+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Rapid micro-scalp execution clustering and chasing high-frequency price swings on XAUUSD, resulting in multiple small negative closures and a wider stop-loss sweep on ticket 1725273541 (-$2.63).",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Scale out 50% of volume at +$10.00 profit, locking break-even on the remainder to let winners stretch unimpeded toward the +$25.00-$30.00 objective."
       },
       "synthesis_directive": "Enforce strict anti-clustering spacing for all scaling entries and mandate structural ATR filters to ensure losses remain strictly capped under $5 while letting asymmetric runners reach full expansion."
+    },
+    {
+      "evolution_timestamp": "2026-12-04T13:00:31.105947+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Clustered order execution during rapid micro-reversals, triggering simultaneous SENTINEL_PEAK_HARVEST liquidations while in floating drawdown.",
+        "risk_asymmetry_flaw": "Sub-dollar profit harvesting ($0.69, $0.85) capped positive asymmetry while position stacking amplified aggregate dollar losses during sharp wicks.",
+        "market_regime_mismatch": "Executing peak-harvest trailing mechanisms within chop regimes on XAUUSD, causing premature stop-outs before trend continuation."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding secondary positions unless primary entry achieves +1.5x ATR floating profit with stop-loss locked at breakeven.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require minimum 15-period ATR volatility expansion filter and 30-second minimum cooldown between consecutive order entries.",
+        "profit_harvest_threshold": "Secure 50% partial volume at +$3.00 floating gain; hold remaining position for target expansion above $15.00 using dynamic ATR trailing stops."
+      },
+      "synthesis_directive": "Block SENTINEL_PEAK_HARVEST execution when net unrealized trade profit is negative and enforce single-order position caps on XAUUSD."
     }
   ]
 }
