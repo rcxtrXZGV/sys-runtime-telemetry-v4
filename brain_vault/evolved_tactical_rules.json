@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit stacking identical price-level entries within a 60-second window; subsequent additions require a minimum 1.5 ATR price displacement.",
+  "pyramiding_rule": "Strict prohibition against adding positions within 5 seconds or 0.50 price points of an existing trade; require confirmed multi-bar momentum continuity before scaling.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require Order Flow Imbalance and Volume Delta to exceed 2 standard deviations in the direction of the trade before execution approval.",
-  "profit_harvest_threshold": "Instantly lock in 50% of open volume trailing profits once the position crosses +$4.00 to prevent evaporation."
+  "new_mandatory_entry_filter": "Mandatory order-flow imbalance and ATR expansion check (ATR(14) > 1.2x baseline) before any XAUUSD execution is authorized.",
+  "profit_harvest_threshold": "Scale out 50% of position at +$10.00 and trail remaining volume dynamically to capture +$20 to +$30 runs."
 }
