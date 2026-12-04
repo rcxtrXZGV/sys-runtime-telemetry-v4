@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit sequential ticket piling within a 3-second window; ensure a minimum 1.50 USD price displacement and confirmed momentum divergence before adding secondary volume.",
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Zero pyramiding permitted within 30 seconds or 1.5 ATR of an existing open position on the same instrument to prevent cluster liquidation.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require volumetric delta confirmation and a 5-period ATR expansion filter before any execution is authorized on XAUUSD.",
-  "profit_harvest_threshold": "Initiate trailing profit locks at +$3.50 with a strict time-decay exit if floating profit stagnates for longer than 120 seconds."
+  "new_mandatory_entry_filter": "Require a 3-bar multi-timeframe volume confirmation and spread filter below 35 points on XAUUSD before order placement is authorized.",
+  "profit_harvest_threshold": "Initiate partial profit locking at +$3.50 and hard trail remaining exposure to secure asymmetric $15-$30+ winners."
 }
