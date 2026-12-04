@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding secondary positions unless the primary position is secured at Breakeven +0.5 ATR profit.",
+  "pyramiding_rule": "Strict prohibition against adding position volume within 300 seconds of a prior entry; subsequent lots are only authorized if the initial lot has achieved a +$5.00 trailing profit lock.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Block all new entries if 1-minute ATR is > 2.5x the 20-period ATR average or within 5 minutes of high-impact news releases.",
-  "profit_harvest_threshold": "Lock in 50% profit harvest at +$10.00 gain and activate dynamic trailing stop set to 1.2x ATR."
+  "new_mandatory_entry_filter": "Zero order execution permitted during the 15-minute window preceding and following Tier-1 high-impact macroeconomic data releases, confirmed via multi-timeframe ATR expansion filters.",
+  "profit_harvest_threshold": "Initiate automated partial scaling and dynamic trailing activation the instant a position reaches +$10.00 to prevent profit evaporation."
 }

@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-04T13:16:06.715658+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "High-frequency clustered entries on XAUUSD around high-volatility wicks caused rapid multi-ticket drawdown before profit triggers could engage.",
-        "risk_asymmetry_flaw": "Pyramiding closely timed small orders into volatile market oscillations resulted in cumulative losses (-$7.74 across four concurrent XAUUSD trades) outpacing individual standard wins.",
-        "market_regime_mismatch": "Executing 'SENTINEL_PEAK_HARVEST' into tight micro-reversals during expanding liquidity bands triggered premature stop-outs and erratic loss profiles."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Absolute ban on opening multiple sub-orders within a 60-second window; second-layer entries require at least +$3.00 floating profit security on the initial leg.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require Volume Delta and ATR expansion confirmation before entry, completely blocking orders during low-liquidity micro-consolidation wicks.",
-        "profit_harvest_threshold": "Instantly lock trailing stops to breakeven at +$2.50 and trigger partial harvesting at +$5.00 to prevent unrealized gains from fully evaporating."
-      },
-      "synthesis_directive": "Enforce strict anti-clustering execution rules and mandatory ATR volatility filters to ensure individual asset risk never breaches the $5.00 ceiling while allowing asymmetrical winners to run to +$20.00+."
-    },
-    {
       "evolution_timestamp": "2026-12-04T13:18:01.049113+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Clustered multi-ticket entries under the 'SENTINEL_PEAK_HARVEST' comment on XAUUSD indicate aggressive pyramiding into local micro-wicks, leading to compounding drawdowns when momentum abruptly inverted.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Lock in 50% profit harvest at +$10.00 gain and activate dynamic trailing stop set to 1.2x ATR."
       },
       "synthesis_directive": "Cap absolute per-order risk at $5.00 and enforce strict single-entry execution until initial positions are completely de-risked."
+    },
+    {
+      "evolution_timestamp": "2026-12-04T19:10:16.621234+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "XAUUSD high-volatility session closes triggered clustering stop-outs up to -$7.21, exceeding the $4-$6 risk containment threshold due to tight stops placed directly inside high-frequency noise bands during macro news windows.",
+        "risk_asymmetry_flaw": "Simultaneous execution of multiple tickets (e.g., tickets 1727099386 and 1727099389) during identical impulse candles amplified drawdown when stops were simultaneously breached, distorting expected risk-reward ratios.",
+        "market_regime_mismatch": "Entry models failed to dynamically widen or shift volatility buffers during London/New York session crossovers, resulting in premature stop-hunting and truncated floating profits."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against adding position volume within 300 seconds of a prior entry; subsequent lots are only authorized if the initial lot has achieved a +$5.00 trailing profit lock.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Zero order execution permitted during the 15-minute window preceding and following Tier-1 high-impact macroeconomic data releases, confirmed via multi-timeframe ATR expansion filters.",
+        "profit_harvest_threshold": "Initiate automated partial scaling and dynamic trailing activation the instant a position reaches +$10.00 to prevent profit evaporation."
+      },
+      "synthesis_directive": "Enforce strict absolute risk caps of $5.00 per individual ticket and mandate trailing profit harvests at +$10.00 while completely banning multi-ticket simultaneous entries in high-volatility XAUUSD regimes."
     }
   ]
 }
