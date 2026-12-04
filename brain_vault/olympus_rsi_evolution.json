@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-04T09:37:34.775225+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Rapid micro-lot clustering and dense pyramiding into high-velocity liquidity sweeps (SENTINEL_PEAK_HARVEST congestion) followed by an unbuffered breakout stop-out at -$2.63.",
-        "risk_asymmetry_flaw": "Losses ($1.20 - $2.63) rivaled or exceeded standard win sizes ($0.69 - $1.71) due to overlapping entries before price could form a clean directional drift.",
-        "market_regime_mismatch": "Entering high-frequency consecutive trades during localized micro-consolidations where spread costs and rapid tick oscillations triggered premature exits and stop-loss hunting."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.5,
-        "pyramiding_rule": "Prohibit identical-timestamp grid clustering; mandatory 120-second cooldown and 150-pip structural breakout confirmation required before scaling into any existing XAUUSD position.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "ATR(14) expansion filter: Entry is strictly blocked unless the current 1-minute candle body exceeds 1.5x the average rolling volatility range.",
-        "profit_harvest_threshold": "Instant partial harvest triggers when floating profit reaches +$3.50 to lock in gains before volatility reversion occurs."
-      },
-      "synthesis_directive": "Enforce a strict 120-second execution cooldown between consecutive XAUUSD entries and hard-cap maximum single-trade loss risk to exactly $4.50 while activating aggressive partial profit harvesting at +$3.50."
-    },
-    {
       "evolution_timestamp": "2026-12-04T09:39:12.009912+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Rapid sub-second multi-order cascading under SENTINEL_PEAK_HARVEST during micro-reversals, creating simultaneous clustered stop-outs and broker slippage.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate tiered profit-taking at $3.00, $6.00, and fully secure trailing stops at breakeven plus commission once floating profit exceeds $2.00."
       },
       "synthesis_directive": "Strictly cap individual gold stop-losses at $4.50, ban unhedged multi-ticket clustering during high volatility nodes, and enforce a mandatory volume-weighted ATR expansion filter on all new entries."
+    },
+    {
+      "evolution_timestamp": "2026-12-04T11:38:50.127070+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Rapid micro-scalp clustering and slippage during volatile XAUUSD liquidity sweeps, compounded by premature execution loops (SENTINEL_PEAK_HARVEST) firing multiple fractional tickets into localized reversals.",
+        "risk_asymmetry_flaw": "Pyramiding multiple simultaneous 0.01 lots into tight price bands without staggered structural invalidation points, causing correlated drawdowns that eclipsed individual win yields.",
+        "market_regime_mismatch": "Entering mean-reversion harvesting logic during high-velocity directional impulse wicks, resulting in stop-losses being clipped immediately after entry."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 4.5,
+        "pyramiding_rule": "Prohibit identical-price micro-lot stacking within a 60-second execution window; subsequent entries require a minimum 1.5 ATR displacement and structural liquidity confirmation.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Zero-order execution permitted during 1-minute volume spikes exceeding 3.5x the rolling 20-period moving average unless confirmed by a multi-timeframe directional order-flow imbalance.",
+        "profit_harvest_threshold": "Initiate aggressive trailing profit locks at +$3.50 on single tickets and enforce mandatory partial scale-outs when aggregate position floating profit reaches +$10.00."
+      },
+      "synthesis_directive": "Enforce strict temporal spacing and price displacement filters on all XAUUSD entries to eliminate clustered micro-lot drawdown loops."
     }
   ]
 }

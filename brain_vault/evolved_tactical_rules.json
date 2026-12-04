@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Zero pyramiding permitted within 50 ticks of an active cluster; subsequent entries require a minimum 3-bar structural break and positive floating cushion.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Volume-weighted order block rejection combined with a 5-period ATR expansion filter to avoid micro-wicks.",
-  "profit_harvest_threshold": "Initiate tiered profit-taking at $3.00, $6.00, and fully secure trailing stops at breakeven plus commission once floating profit exceeds $2.00."
+  "pyramiding_rule": "Prohibit identical-price micro-lot stacking within a 60-second execution window; subsequent entries require a minimum 1.5 ATR displacement and structural liquidity confirmation.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Zero-order execution permitted during 1-minute volume spikes exceeding 3.5x the rolling 20-period moving average unless confirmed by a multi-timeframe directional order-flow imbalance.",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit locks at +$3.50 on single tickets and enforce mandatory partial scale-outs when aggregate position floating profit reaches +$10.00."
 }
