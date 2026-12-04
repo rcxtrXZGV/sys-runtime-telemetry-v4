@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-04T08:52:37.339390+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Rapid micro-lot clustering under 'SENTINEL_PEAK_HARVEST' comments compounded execution slippage and negative spread impact during high-frequency volatility spikes.",
-        "risk_asymmetry_flaw": "Losses (-$15.26 aggregate across 10 deals) outpaced the wins (+\u0b4d16.19 aggregate across 10 deals) due to premature micro-profit trimming ($0.69 - $1.71) while allowing drawdowns on clustered entries to peak at -$2.63.",
-        "market_regime_mismatch": "Executing sequential market orders within seconds of each other (e.g., 2026-12-03T20:25:26 to 2026-12-03T20:25:29) caused self-induced fills into spread widenings and erratic mean-reversion wicks."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of consecutive multi-ticket entries within a 60-second window; scaling into positions requires a minimum 0.50 ATR price displacement in favor of the trade.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Volume and volatility must clear an institutional micro-structure liquidity threshold; entry blocked if spread exceeds 35% of the 14-period average true range.",
-        "profit_harvest_threshold": "Initiate aggressive trailing stop-lock once floating profit hits +$5.00 to guarantee asymmetric win capture between $15.00 and $30.00."
-      },
-      "synthesis_directive": "Enforce a strict 60-second cool-down window between sequential orders on XAUUSD and mandate hard trailing locks once positions cross +$5.00."
-    },
-    {
       "evolution_timestamp": "2026-12-04T08:54:13.320112+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Aggressive high-frequency pyramiding into compressed XAUUSD micro-volatility ranges caused cascading slippage and multiple simultaneous stop-outs during localized liquidity sweeps.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Scale out 50% of position size upon reaching +$8.00 floating profit, trailing the remainder with a 1.5 ATR lock to allow runs to $15-$30+."
       },
       "synthesis_directive": "Enforce strict anti-clustering parameters on XAUUSD scaling and let winning tails run past $15 by shifting from premature peak harvesting to partial scaling."
+    },
+    {
+      "evolution_timestamp": "2026-12-04T10:42:59.180306+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Rapid micro-lot clustering and dense pyramiding into high-volatility XAUUSD retracements, compounded by tight trailing stops getting whipped out prior to trend continuation.",
+        "risk_asymmetry_flaw": "Sum of losses (-$15.26) nearly equaled the sum of wins (+$16.19) due to multiple simultaneous entries scaling into a localized price band that suffered sudden liquidity sweeps.",
+        "market_regime_mismatch": "Executing aggressive SENTINEL_PEAK_HARVEST scaling orders during erratic news/session-transition wicks without verifying structural liquidity bounds."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition on scaling within 1.5 ATR of an existing open position; mandatory 60-second temporal separation between sequential fills to prevent cluster liquidation.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Order execution requires an uncrossed multi-timeframe volume delta confirmation and a minimum 3:1 reward-to-risk spread from the local order block.",
+        "profit_harvest_threshold": "Initiate partial profit locks at +$3.50 and trail remaining volume dynamically to capture asymmetric tails up to +$25.00."
+      },
+      "synthesis_directive": "Enforce strict temporal spacing and spatial distribution on all XAUUSD entries, terminating dense micro-clustering to ensure risk per trade cluster never breaches the $5.00 absolute hard cap while asymmetry targets $25+."
     }
   ]
 }
