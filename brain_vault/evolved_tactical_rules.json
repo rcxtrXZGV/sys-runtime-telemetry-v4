@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; multi-tier entry scaling is only authorized if the preceding tranche has achieved a minimum +$3.00 floating profit and moved to breakeven.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require an multi-timeframe order book imbalance confirmation and an ATR expansion filter exceeding 1.5x before opening any new XAUUSD or BTCUSD position.",
-  "profit_harvest_threshold": "Initiate dynamic partial profit locks when floating profit reaches +$6.00, trailing the remaining allocation to capture extended runs up to +$25.00."
+  "pyramiding_rule": "Strictly prohibit adding positions within 60 seconds of an existing entry; scale-in authorized only when existing position is at >= +1.5 ATR in profit.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require 5-minute Volatility/ATR spread normalization filter and enforce a mandatory 120-second cooldown after any SENTINEL_PEAK_HARVEST trigger.",
+  "profit_harvest_threshold": "Lock 50% partial profit at +$3.00 unrealized gain and trail remainder with a dynamic 1.2 ATR trailing stop."
 }
