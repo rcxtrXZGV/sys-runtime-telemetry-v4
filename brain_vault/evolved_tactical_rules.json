@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly prohibit sequential scaling into the same directional leg within a 60-second execution window; subsequent tranches require a verified 1.5 ATR structural pullback.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strict prohibition against stacking identical symbol orders within a 5-second window; minimum 15-second time separation and mandatory volatility contraction confirmation required before scaling.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero entry authorization without multi-timeframe order book imbalance confirmation and absolute avoidance of high-impact macroeconomic print windows.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit-lock triggers as soon as floating PnL crosses +$8.00 to guarantee asymmetric win capture."
+  "new_mandatory_entry_filter": "Order execution authorized only when micro-price velocity confirms alignment with the 14-period EMA and order book imbalance exceeds 65%.",
+  "profit_harvest_threshold": "Scale out 50% at $10 floating profit, trailing the remaining position to secure a guaranteed asymmetric $15-$30+ outcome."
 }
