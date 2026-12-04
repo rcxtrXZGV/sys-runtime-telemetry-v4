@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "ABSOLUTE BAN on multi-ticket firing within a 10-second window; subsequent entries require a minimum 1.5 ATR price displacement and confirmed volume delta.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strictly prohibit opening multiple sequential 0.01 lots within a 5-minute window on the same asset; enforce a mandatory cooldown period of 300 seconds between successive position entries.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero-order execution permitted unless Order Book Imbalance ratio exceeds 65% and tick-level spread is within historical 25th percentile.",
-  "profit_harvest_threshold": "Trigger trailing take-profit lock-in instantly when floating profit crosses +$5.00 on XAUUSD to prevent evaporation back to negative territory."
+  "new_mandatory_entry_filter": "Require a validated 15-minute structural breakout candle closure past the Bollinger Band extreme alongside an RSI confirmation before any order execution is authorized.",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit locks (breakeven + commission offset) once floating profits exceed $3.00 to guarantee the targeted $15-$30+ asymmetric runs."
 }
