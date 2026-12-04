@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-04T09:45:04.745668+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "High-frequency clustered entries under the 'SENTINEL_PEAK_HARVEST' comment created unintended pyramiding into micro-reversals, resulting in simultaneous compounding of drawdowns during tight range consolidations.",
-        "risk_asymmetry_flaw": "The loss-to-win ratio was heavily compressed because multiple small sequential stop-outs eroded capital faster than the sporadic medium wins could compensate.",
-        "market_regime_mismatch": "Executing rapid multi-ticket entries during low-volatility liquidity sweeps caused immediate spread crossing losses and premature stop-out on standard market noise wicks."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit opening multiple sequential 0.01 lots within a 5-minute window on the same asset; enforce a mandatory cooldown period of 300 seconds between successive position entries.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a validated 15-minute structural breakout candle closure past the Bollinger Band extreme alongside an RSI confirmation before any order execution is authorized.",
-        "profit_harvest_threshold": "Initiate aggressive trailing profit locks (breakeven + commission offset) once floating profits exceed $3.00 to guarantee the targeted $15-$30+ asymmetric runs."
-      },
-      "synthesis_directive": "Eliminate clustered high-frequency execution loops by enforcing a 300-second inter-trade cooldown and hard-locking trailing stops at $3.00 profit to protect asymmetric upside."
-    },
-    {
       "evolution_timestamp": "2026-12-04T09:51:00.690880+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Premature execution of SENTINEL_PEAK_HARVEST during high-frequency volatility wicks, executing rapid sub-second position liquidations at negative PnL values.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate trailing profit locks at +$6.00 floating gain, scaling out 50% of volume while leaving the remainder unconstrained to target the $15-$30+ structural asymmetry objective."
       },
       "synthesis_directive": "Enforce strict spatial spacing between orders to eradicate correlated micro-lot stop-outs and lock down asymmetrical runner expansion parameters."
+    },
+    {
+      "evolution_timestamp": "2026-12-04T11:49:09.276131+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "High-frequency clustered entries via 'SENTINEL_PEAK_HARVEST' triggered consecutive micro-scalps into adverse momentum wicks, compounding open risk near structural resistance.",
+        "risk_asymmetry_flaw": "Losses such as the -$2.63 stop-loss hit on ticket 1725273541 eroded too much of the accumulated win equity due to lack of dynamic volatility-scaled stops.",
+        "market_regime_mismatch": "Executing mean-reversion harvesting comments during high-velocity breakout candles on XAUUSD caused immediate premature scaling before optimal trend exhaustion."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of scaling into consecutive trades within a 5-second window unless a confirmed volume-weighted average price (VWAP) delta confirms trend continuation.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require an order-book imbalance filter and a 14-period ATR expansion check before permitting any XAUUSD execution.",
+        "profit_harvest_threshold": "Secure 50% of position size at $15.00 open profit and trail remaining half with a hard 1.5 ATR trailing stop to capture $30+ runners."
+      },
+      "synthesis_directive": "Enforce strict inter-trade cooldowns to prevent micro-clustering of orders and cap maximum individual loss exposure strictly between $4.00 and $6.00."
     }
   ]
 }
