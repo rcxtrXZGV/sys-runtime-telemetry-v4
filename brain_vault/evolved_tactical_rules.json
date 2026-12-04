@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Absolute ban on scaling into positions when unrealized variance expands beyond 1.5 ATR without a confirmed structural liquidity pullback.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a minimum 3-candle momentum confirmation vector combined with an institutional order block validation filter before firing market orders.",
-  "profit_harvest_threshold": "Initiate trailing profit capture precisely at +$10.00 to prevent floating profits from deteriorating into commission-dragged losses."
+  "pyramiding_rule": "Strictly prohibit stacked scaling into the exact same price neighborhood within a 60-second window; require a 1500ms separation and mandatory price displacement.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Volume and order-book imbalance must exceed 1.8x standard deviation above the 20-period moving average before order execution.",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit locks at +$3.50 to prevent floating gains from eroding into negative territory."
 }
