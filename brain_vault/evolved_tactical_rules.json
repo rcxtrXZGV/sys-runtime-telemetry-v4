@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit duplicate ticket stacking on the same asset within a 15-minute window; maximum 1 active position per instrument.",
+  "pyramiding_rule": "STRICTLY PROHIBITED: No secondary position entry permitted on XAUUSD unless the primary trade floating profit exceeds +1.5x ATR and stop-loss is trailing in profit.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require volumetric delta confirmation and a 3-bar ATR cooldown filter prior to executing any XAUUSD order.",
-  "profit_harvest_threshold": "Initiate trailing stop-lock or partial profit harvest automatically when floating profit reaches $15.00 to prevent evaporation."
+  "new_mandatory_entry_filter": "Require minimum 1:2.5 Risk-to-Reward clearance with volatility wick filters (ATR 14 check) before order authorization.",
+  "profit_harvest_threshold": "Lock 50% volume at +$5.00 floating profit and immediately shift stop-loss to entry price + commission cost."
 }
