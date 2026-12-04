@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strict prohibition against opening new scale-in orders within 500 milliseconds of a previous order on the same asset.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strictly prohibit adding positions within 1-second intervals; enforce a minimum 15-point price displacement and confirmed momentum continuation before scaling.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a validated ATR expansion confirmation and structural liquidity sweep pattern before permitting micro-lot execution.",
-  "profit_harvest_threshold": "Secure 50% of floating profit dynamically at $1.50 scale increments while trailing the remainder to achieve $15-$30 asymmetric distributions."
+  "new_mandatory_entry_filter": "Order execution is blocked unless the 14-period ATR expansion ratio exceeds 1.2 and volume profile confirms institutional order flow alignment.",
+  "profit_harvest_threshold": "Scale out 50% of position at +$10.00 unrealized gain, trailing the remainder to capture extended $15-$30+ runs."
 }
