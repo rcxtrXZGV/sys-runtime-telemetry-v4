@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit consecutive scaling in within a 5-second window; mandatory 15-pip directional confirmation required before adding a sub-lot.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Multi-timeframe order book imbalance validation and tick momentum filter to prevent entry directly into liquidity vacuum wicks.",
-  "profit_harvest_threshold": "Scale-out 50% of position size at +$3.00 and trail the remainder with a hard structural stop to guarantee asymmetric payout windows of +$15.00 to +$30.00."
+  "pyramiding_rule": "Strictly prohibit adding positions within 60 seconds or 20 pips of an existing open trade on XAUUSD.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require dynamic spread-to-ATR ratio < 0.12 and a mandatory 45-second delay between consecutive SENTINEL trigger signals.",
+  "profit_harvest_threshold": "Lock 50% position profit at +$5.00 minimum run-up, moving trailing stop to breakeven + $1.50."
 }
