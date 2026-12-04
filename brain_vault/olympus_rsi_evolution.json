@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-04T13:05:39.182167+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Rapid-fire execution clusters on XAUUSD under the 'SENTINEL_PEAK_HARVEST' comment indicate high-frequency scaling into local volatility wicks, resulting in multiple concurrent negative closes totaling -$5.74 in rapid succession.",
-        "risk_asymmetry_flaw": "Losses such as the -$2.63 stop-loss hit on XAUUSD breached the target risk boundary due to widening spreads during thin liquidity windows, while several winning trades were clipped prematurely before reaching the $15-$30 target band.",
-        "market_regime_mismatch": "The trading engine attempted to pyramid or hold positions through erratic micro-pullbacks during transition hours, treating standard noise as directional exhaustion points."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.5,
-        "pyramiding_rule": "Strict prohibition on sequential entries within 10 seconds of a prior fill; any subsequent scale-in requires a confirmed 15-pip structural breakout and positive floating PnL on the lead tranche.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Mandatory ATR volatility contraction filter combined with a 5-period volume moving average confirmation to block high-impact spread-widening wicks.",
-        "profit_harvest_threshold": "Initiate aggressive trailing stops when unrealized profit hits +$8.00 to protect against evaporation, allowing runners to stretch to the +$15.00-$30.00 objective."
-      },
-      "synthesis_directive": "Enforce strict time-space spacing between orders and lock in hard trailing stops once trades breach +$8.00 to guarantee asymmetric win-to-loss ratios."
-    },
-    {
       "evolution_timestamp": "2026-12-04T13:07:37.816517+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Rapid micro-lot clustering and dense sequence entries near local peaks (SENTINEL_PEAK_HARVEST churn) leading to multi-ticket cumulative drawdowns exceeding individual win capacity.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Disable rigid micro-TP brackets; instead, trail profit via an ATR-based step-stop once unrealized gain exceeds +$3.50, forcing wins to run toward the +$15.00-$30.00 objective."
       },
       "synthesis_directive": "Enforce strict volatility-filtered entry gates, ban multi-ticket same-minute cluster stacking, and replace micro-take-profits with trailing momentum steps to guarantee asymmetric $15-$30 payouts."
+    },
+    {
+      "evolution_timestamp": "2026-12-04T17:08:29.803801+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Multiple concurrent entries (tickets 1727099386 and 1727099389) during high-volatility liquidity sweeps triggered cascading stop-losses totaling -$9.31.",
+        "risk_asymmetry_flaw": "Losses ($7.21 max loss) exceeded the target win distribution ($0.48 to $4.31), inverting the required 3:1 reward-to-risk ratio.",
+        "market_regime_mismatch": "Static stop-losses placed inside active algorithmic noise bands on XAUUSD resulted in premature exits before directional continuation."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit scale-in entries on the same asset within a 15-minute rolling window to prevent correlated drawdown stacking.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require an order-book imbalance confirmation and a minimum 3-ATR volatility expansion filter prior to execution.",
+        "profit_harvest_threshold": "Initiate aggressive trailing profit-locking via micro-TP increments as soon as unrealized PnL crosses +$4.00."
+      },
+      "synthesis_directive": "Enforce a strict hard cap of $5.00 maximum risk per trade with zero co-directional scaling until the parent order achieves breakeven + commission offset."
     }
   ]
 }

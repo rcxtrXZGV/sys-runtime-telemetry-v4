@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; multi-ticket entries within the same minute (e.g., 2144492635 and 2144492662) are banned to prevent compounding drawdown.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a validated 3-bar structural liquidity sweep confirmation and zero high-impact macroeconomic print windows within 15 minutes before executing any order.",
-  "profit_harvest_threshold": "Disable rigid micro-TP brackets; instead, trail profit via an ATR-based step-stop once unrealized gain exceeds +$3.50, forcing wins to run toward the +$15.00-$30.00 objective."
+  "pyramiding_rule": "Strictly prohibit scale-in entries on the same asset within a 15-minute rolling window to prevent correlated drawdown stacking.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require an order-book imbalance confirmation and a minimum 3-ATR volatility expansion filter prior to execution.",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit-locking via micro-TP increments as soon as unrealized PnL crosses +$4.00."
 }
