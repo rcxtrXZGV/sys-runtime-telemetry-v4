@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding position volume within 300 seconds of a prior entry; subsequent lots are only authorized if the initial lot has achieved a +$5.00 trailing profit lock.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero order execution permitted during the 15-minute window preceding and following Tier-1 high-impact macroeconomic data releases, confirmed via multi-timeframe ATR expansion filters.",
-  "profit_harvest_threshold": "Initiate automated partial scaling and dynamic trailing activation the instant a position reaches +$10.00 to prevent profit evaporation."
+  "pyramiding_rule": "Strict freeze on opening duplicate or secondary scale-in orders on XAUUSD within 300 seconds of active trade execution; pyramiding permitted only after initial order stop is moved to positive break-even.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Mandatory 5-minute MFI/RSI divergence validation combined with an ATR filter; reject entries if spread exceeds $0.35 or during high-impact news release windows.",
+  "profit_harvest_threshold": "Automatically ratchet trailing stop to risk-free (+ $1.00 locked) at +$5.00 floating gain, initiating aggressive Sentinel trailing when floating equity exceeds +$15.00."
 }

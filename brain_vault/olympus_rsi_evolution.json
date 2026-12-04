@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-04T13:18:01.049113+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Clustered multi-ticket entries under the 'SENTINEL_PEAK_HARVEST' comment on XAUUSD indicate aggressive pyramiding into local micro-wicks, leading to compounding drawdowns when momentum abruptly inverted.",
-        "risk_asymmetry_flaw": "Pyramiding multiple simultaneous 0.01 lots during choppy reversal zones bypassed single-ticket risk boundaries, causing clustered simultaneous losses that violated the target risk-to-reward ratio.",
-        "market_regime_mismatch": "High-frequency mean-reversion triggers fired prematurely during expansion impulses on Gold, mistaking continuation breakouts for exhaustion tops."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.5,
-        "pyramiding_rule": "Strictly prohibit consecutive entries within a 5-pip band of an existing position; require a minimum 10-pip confirmed price displacement and positive floating profit on prior tickets before adding volume.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require multi-timeframe RSI divergence combined with order-book volume delta confirmation prior to initiating any counter-trend scalp or peak harvest.",
-        "profit_harvest_threshold": "Instantly initiate trailing stops or partial scaling when individual position profits reach $4.00 to prevent evaporation of floating gains."
-      },
-      "synthesis_directive": "Enforce strict spatial decorrelation on entries to eliminate clustered compounding losses and lock in green runs before reversal wicks erode value."
-    },
-    {
       "evolution_timestamp": "2026-12-04T13:19:54.686476+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Rapid micro-lot clustering and dense stop-loss saturation during high-volatility spikes in XAUUSD caused correlated compounding drawdowns.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate automated partial scaling and dynamic trailing activation the instant a position reaches +$10.00 to prevent profit evaporation."
       },
       "synthesis_directive": "Enforce strict absolute risk caps of $5.00 per individual ticket and mandate trailing profit harvests at +$10.00 while completely banning multi-ticket simultaneous entries in high-volatility XAUUSD regimes."
+    },
+    {
+      "evolution_timestamp": "2026-12-04T19:53:55.228151+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Simultaneous double-ticket entry execution at identical timestamp (17:01:24) without position-level hard dollar ceiling, compounding drawdowns into a -$9.31 single-event cluster loss.",
+        "risk_asymmetry_flaw": "Static stop-loss placement on ticket 1727099386 allowed drawdown to hit -$7.21, violating the strict $4-$6 loss ceiling while dynamic harvest locked partial gains prematurely.",
+        "market_regime_mismatch": "Entering during high ATR volatility expansion without dynamic volatility-adjusted entry padding, leading to stop-outs at structural extremes right before reversal."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict freeze on opening duplicate or secondary scale-in orders on XAUUSD within 300 seconds of active trade execution; pyramiding permitted only after initial order stop is moved to positive break-even.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Mandatory 5-minute MFI/RSI divergence validation combined with an ATR filter; reject entries if spread exceeds $0.35 or during high-impact news release windows.",
+        "profit_harvest_threshold": "Automatically ratchet trailing stop to risk-free (+ $1.00 locked) at +$5.00 floating gain, initiating aggressive Sentinel trailing when floating equity exceeds +$15.00."
+      },
+      "synthesis_directive": "Enforce strict single-ticket execution per symbol and hard-cap maximum equity loss at $5.00 per position without exception."
     }
   ]
 }
