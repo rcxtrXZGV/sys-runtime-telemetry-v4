@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding positions within 1000ms of a prior fill on the same directional vector to eliminate correlated cascading losses during market wicks.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require confirmed order-book imbalance and volatility compression breakout before executing any micro-lot tranche on XAUUSD.",
-  "profit_harvest_threshold": "Instantly initiate trailing locks once open floating profit reaches $15.00 to guarantee the targeted $15-$30+ asymmetric payout profile."
+  "pyramiding_rule": "Strictly prohibit sequential multi-ticket entries within a 5-second window; enforce a mandatory 15-second cooldown between consecutive fills",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require order-book imbalance confirmation and a minimum 3-pip directional displacement prior to triggering execution",
+  "profit_harvest_threshold": "Scale out 50% of volume at $3.00 profit and lock remaining half with a trailing stop to capture $15-$30 asymmetric runs"
 }
