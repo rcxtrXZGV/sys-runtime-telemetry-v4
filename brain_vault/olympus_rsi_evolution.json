@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-03T23:18:30.680604+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Rapid micro-lot clustering and simultaneous execution during high-frequency volatility wicks led to clustered negative slippage and compressed win-to-loss ratios.",
-        "risk_asymmetry_flaw": "Losses (-$1.80 max) slightly exceeded average wins due to premature profit-taking on micro-scalps while allowing minor drawdown tails to expand unmonitored.",
-        "market_regime_mismatch": "High-frequency mean-reversion entries executed inside aggressive expansion wicks without sufficient volatility-adjusted buffer zones."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.5,
-        "pyramiding_rule": "Prohibit multi-ticket concurrent entries within a 2-second rolling window; enforce strict ATR-based spacing before adding exposure.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require zero spread expansion beyond 1.5x rolling median and confirmation of localized order-book imbalance before order placement.",
-        "profit_harvest_threshold": "Instantly initiate trailing lock-steps once floating profit crosses +$2.50 to eliminate evaporative profit decay."
-      },
-      "synthesis_directive": "Enforce strict inter-trade time spacing, cap absolute risk per ticket at $4.50, and lock in asymmetric profits aggressively above +$2.50."
-    },
-    {
       "evolution_timestamp": "2026-12-03T23:20:09.031124+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Rapid micro-lot clustering during high-volatility tick bursts resulted in simultaneous stop-outs and negative slippage.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing stop-lock once floating profit crosses +$8.00, ensuring baseline exits achieve the $15-$30+ asymmetry goal."
       },
       "synthesis_directive": "Cull rapid-fire multi-ticket entry bursts on Gold, enforce a strict 60-second structural spacing rule between orders, and hard-lock trailing exits to capture $15-$30 asymmetric wins while keeping max losses capped under $5."
+    },
+    {
+      "evolution_timestamp": "2026-12-04T08:44:27.622869+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Rapid micro-lot clustering and dense pyramiding into an accelerating high-volatility XAUUSD tape at 3745-3748, culminating in stop-loss hits and premature harvesting during erratic liquidity wicks.",
+        "risk_asymmetry_flaw": "Multiple concurrent micro-traders opened simultaneously within the exact same second, multiplying drawdown exposure without scaling asymmetric profit targets up to the required $15-$30+ band.",
+        "market_regime_mismatch": "Executing mean-reversion harvesting protocols during strong momentum bursts or high-frequency liquidation sweeps without enforcing a minimum time-between-fills filter."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit opening multiple concurrent trades within the same 5-second liquidity window; mandatory minimum spacing of 30 seconds and a 1.5 ATR delta between sequential scale-ins.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require Order Book Imbalance > 65% and multi-timeframe EMA slope alignment before market execution, filtering out choppy micro-wicks.",
+        "profit_harvest_threshold": "Scale out 50% of position at $8.00 floating profit, and trail the remainder with a tight 1.0 ATR chandelier stop to force captures into the $15-$30+ range."
+      },
+      "synthesis_directive": "Enforce strict temporal spacing between sequential entries and lock in dynamic trailing stops to ensure asymmetric profit expansion without clustering risk."
     }
   ]
 }
