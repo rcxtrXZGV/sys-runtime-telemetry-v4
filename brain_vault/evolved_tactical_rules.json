@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly prohibit sequential entry clustering within 60-second windows; subsequent positions require a minimum confirmed price displacement of 1.5 ATR and positive unrealized profit on existing units.",
+  "pyramiding_rule": "Strictly prohibit opening multiple scaling tickets within a 1-dollar price band of existing positions to eliminate correlated cascading losses.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero-tolerance rule requiring a validated order-book imbalance index (>65% directional bias) and elimination of entries during rolling 5-minute ATR expansions exceeding 3x the session baseline.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stop activation the moment unrealized profit crosses +$3.00 on XAUUSD to lock in gains before mean-reversion wicks occur."
+  "new_mandatory_entry_filter": "Require a minimum 15-second multi-timeframe order book imbalance confirmation and absolute avoidance of high-impact macroeconomic candle wicks before order dispatch.",
+  "profit_harvest_threshold": "Instant partial or full profit locking when floating gains cross +$5.00 on micro-lots, preventing retracement evaporation."
 }
