@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-04T09:18:05.518606+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Multiple rapid-fire entries ('SENTINEL_PEAK_HARVEST') within seconds on XAUUSD led to cluster over-exposure and cascading stop-outs during localized volatility wicks.",
-        "risk_asymmetry_flaw": "The aggregate loss profile ($15.26 across 10 losses) completely neutralized the win sum ($16.19 across 10 wins), failing the strict 1:3 to 1:6 risk-reward mandate ($4-$6 max loss vs $15-$30+ wins).",
-        "market_regime_mismatch": "Executing micro-scalps during high-frequency micro-reversals without wider structural volatility filters caused entries to get clipped by institutional spread expansion and stop-hunting wicks."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit sequential multi-ticket compounding within the same 60-second window; enforce a minimum 5-minute cooldown and structural break of high/low before scaling into XAUUSD positions.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Zero entry authorization unless the absolute bid-ask spread is under 25% of the average 10-period ATR and momentum divergence is confirmed on dual M1/M5 timeframes.",
-        "profit_harvest_threshold": "Instantly initiate trailing mitigation when floating profit hits $10.00, locking in a hard floor at breakeven plus commission to guarantee wins reach the $15-$30+ target zone."
-      },
-      "synthesis_directive": "Eliminate micro-ticket clustering on XAUUSD, enforce absolute $5.00 maximum stop-loss boundaries per trade, and strictly require multi-timeframe structural validation before executing any order."
-    },
-    {
       "evolution_timestamp": "2026-12-04T09:20:46.151166+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Rapid micro-scalp clustering under 'SENTINEL_PEAK_HARVEST' comments caused simultaneous multi-ticket drawdowns, and improper trailing stop placement resulted in a direct -$2.63 hit on a single order due to tight volatility traps.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing stop activation at +$4.00 profit on micro-lots to protect gains before drawdown reversion."
       },
       "synthesis_directive": "Enforce strict anti-clustering spacing on all XAUUSD entries, locking maximum dollar losses at $5.00 while dynamically trailing green runs toward the $15-$30+ asymmetry target."
+    },
+    {
+      "evolution_timestamp": "2026-12-04T11:19:34.309789+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Rapid micro-scalp clustering and slippage during high-velocity price retracements around XAUUSD psychological round numbers.",
+        "risk_asymmetry_flaw": "Pyramiding multiple 0.01 lots into short-term counter-trend momentum caused cumulative drawdowns that eclipsed individual win sizes.",
+        "market_regime_mismatch": "Executing aggressive peak-harvest loops during volatile liquidity gaps where spread widening and rapid whipsaws violated stop parameters."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding to positions within 15 seconds of a prior entry or against a micro-trend shift; maximum cluster exposure capped at 0.02 lots total per directional bias.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require an order book imbalance coefficient > 1.4 and a confirmed 5-tick structural momentum continuation prior to order placement.",
+        "profit_harvest_threshold": "Trigger hard trailing profit locks at +$3.50 to prevent floating gains from eroding into negative commission outcomes."
+      },
+      "synthesis_directive": "Enforce strict cluster rate-limiting on XAUUSD, capping maximum risk per trade tranche at $5.00 while mandating aggressive trailing profit locks at +$3.50."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit sequential entries within a 60-second window; subsequent layers require a minimum favorable price displacement of 1.5 ATR and confirmed structural continuation.",
+  "pyramiding_rule": "Strictly prohibit adding to positions within 15 seconds of a prior entry or against a micro-trend shift; maximum cluster exposure capped at 0.02 lots total per directional bias.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero-order execution permitted during high-frequency spread expansion intervals; require volume-weighted order book imbalance confirmation prior to trigger.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stop activation at +$4.00 profit on micro-lots to protect gains before drawdown reversion."
+  "new_mandatory_entry_filter": "Require an order book imbalance coefficient > 1.4 and a confirmed 5-tick structural momentum continuation prior to order placement.",
+  "profit_harvest_threshold": "Trigger hard trailing profit locks at +$3.50 to prevent floating gains from eroding into negative commission outcomes."
 }
