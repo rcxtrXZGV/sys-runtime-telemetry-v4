@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-04T09:27:28.629414+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Rapid multi-position exposure stacking in 1-second intervals combined with premature SENTINEL_PEAK_HARVEST triggers executing during negative price wicks instead of peak floating equity.",
-        "risk_asymmetry_flaw": "Micro-winning trades ($0.69 to $0.85) were harvested too early, while high-frequency sequential positions aggregated negative slippage and stacked individual losses up to -$2.63.",
-        "market_regime_mismatch": "High-volatility consolidation regime during US late session triggered false momentum signals, causing rapid entry clustering into sudden mean-reversions."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of secondary entry execution within 30 seconds of an active order on the same instrument unless trailing profit exceeds +2.0 ATR.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require minimum 15M ATR expansion signal and absolute spread check (< 25 points) before authorizing any order.",
-        "profit_harvest_threshold": "Lock in 50% position volume at +1.5 R:R and trail remaining position with dynamic ATR stop; enforce absolute zero negative harvest."
-      },
-      "synthesis_directive": "Enforce strict minimum 30-second trade spacing, eliminate multi-entry stacking during drawdowns, and require a minimum 2:1 Risk-Reward horizon on all XAUUSD entries."
-    },
-    {
       "evolution_timestamp": "2026-12-04T09:30:57.123389+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Rapid micro-lot clustering and simultaneous peak harvesting failures during high-frequency XAUUSD momentum reversals, compounded by a tight fixed stop-loss triggered at $3748.04.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Trigger trailing lock-in at +$3.50 profit on 0.01 lots, forcing partial execution and shifting stop-loss to breakeven + commission offset."
       },
       "synthesis_directive": "Enforce strict anti-clustering filters on XAUUSD, capping maximum risk at $4.50 while aggressively locking down trailing profit triggers at $3.50 to eliminate evaporation of floating gains."
+    },
+    {
+      "evolution_timestamp": "2026-12-04T12:00:00.000000+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Rapid micro-scalp execution clustering (multiple tickets in rapid succession at 20:25:26-29) caused over-leveraged localized exposure during high-volatility tick whipsaws, compounded by a wide structural stop on ticket 1725273541 leading to a -$2.63 maximum draw.",
+        "risk_asymmetry_flaw": "The system allowed consecutive entries during choppy price discovery phases without scaling down position size or widening confirmation filters, turning paper drawdowns into realized losses that exceeded standard win sizes.",
+        "market_regime_mismatch": "The 'SENTINEL_PEAK_HARVEST' comments on consecutive 0.01 lots indicate the engine was aggressively scalping counter-trend or chasing micro-reversals inside a dense tick cluster, triggering stops when spread expansion and noise breached local thresholds."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 4.5,
+        "pyramiding_rule": "Strictly prohibit opening multiple scaling tickets within a 10-second window on the same symbol; enforce a minimum 60-second temporal separation and a mandatory 50% profit cushion on the preceding ticket before adding size.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require Volume Profile delta confirmation and an ATR-based volatility filter exceeding the rolling 14-period median before any entry order is transmitted to the broker.",
+        "profit_harvest_threshold": "Scale out 50% of position size upon reaching +$3.50 floating profit and trail the remaining stop-loss to breakeven instantly to prevent profit evaporation."
+      },
+      "synthesis_directive": "Enforce strict temporal spacing between sequential entries and cap maximum individual stop-loss risk at $4.50 while locking in partial profits at +$3.50."
     }
   ]
 }

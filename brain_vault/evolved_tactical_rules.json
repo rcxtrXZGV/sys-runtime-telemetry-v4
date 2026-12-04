@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strict prohibition against opening sequential scalps within 5 seconds or 2 points of an existing position; scale-ins require a minimum 3.0 ATR price displacement in the direction of the trend.",
+  "pyramiding_rule": "Strictly prohibit opening multiple scaling tickets within a 10-second window on the same symbol; enforce a minimum 60-second temporal separation and a mandatory 50% profit cushion on the preceding ticket before adding size.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero entry authorization unless Order Flow Imbalance (OFI) exceeds +0.65 and spread is below 35% of the 14-period average ATR.",
-  "profit_harvest_threshold": "Trigger trailing lock-in at +$3.50 profit on 0.01 lots, forcing partial execution and shifting stop-loss to breakeven + commission offset."
+  "new_mandatory_entry_filter": "Require Volume Profile delta confirmation and an ATR-based volatility filter exceeding the rolling 14-period median before any entry order is transmitted to the broker.",
+  "profit_harvest_threshold": "Scale out 50% of position size upon reaching +$3.50 floating profit and trail the remaining stop-loss to breakeven instantly to prevent profit evaporation."
 }
