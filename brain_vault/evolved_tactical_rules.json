@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition on stacking entries within a 5-point price window; subsequent scale-ins require a minimum 300ms time delay and proven directional expansion of at least $3.00 in floating equity.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero entry authorized unless the 14-period ATR is expanding and order flow imbalance confirms aggressive bid/ask dominance free of high-impact spread widening.",
-  "profit_harvest_threshold": "Instantly initiate trailing lock-in via stepped ATR multipliers once floating profit crosses +$4.00 to prevent positive states from decaying into negative closures."
+  "pyramiding_rule": "Strictly prohibit consecutive micro-lot scaling within sub-second intervals; enforce a minimum 15-second time delta and ATR expansion filter between consecutive scaling orders.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require a confirmed 3-bar structural liquidity sweep and a minimum volume threshold of 0.05 standard deviation above the 20-period moving average before order placement is authorized.",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit lock at +$10.00 unrealized, forcing partial closures to ensure asymmetric $15-$30+ payout runs."
 }
