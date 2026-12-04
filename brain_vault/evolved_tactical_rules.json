@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to existing positions within a 15-point price window; require a confirmed 15-minute structural break before any scaling action.",
+  "pyramiding_rule": "Strict prohibition against adding volume to a position undergoing local consolidation or during high-impact spread widening.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero order execution permitted without an active volatility compression filter and a minimum 3:1 reward-to-risk boundary.",
-  "profit_harvest_threshold": "Instantly lock trailing stops to breakeven once floating profit reaches +$3.00, and scale out 50% of volume at +$5.00."
+  "new_mandatory_entry_filter": "Require multi-timeframe ATR expansion confirmation and zero macro-news blackout overlap before trade initiation.",
+  "profit_harvest_threshold": "Disable micro-harvest triggers below +$10.00; allow runners to compound until structural trend exhaustion signals fire at +$15.00 to +$30.00."
 }
