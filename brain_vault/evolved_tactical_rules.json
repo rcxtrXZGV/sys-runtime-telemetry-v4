@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strict prohibition of scaling into trades within 1.5 ATR of an active cluster; all subsequent lot additions require a minimum 3-pip profitable displacement and prior position break-even lock.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero entry authorized within 300 seconds of a high-volume tick cluster unless order flow imbalance confirms directional delta > 65%.",
-  "profit_harvest_threshold": "Scale out 50% of position size upon hitting +$4.00 profit, locking remaining runner with a tight trailing ATR stop to guarantee asymmetric $15-$30 targets without giving back floating gains."
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Prohibit identical-timestamp multi-ticket entry clusters; sequential scaling is restricted to a minimum 30-second structural confirmation window.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Volume delta and order-flow imbalance must exceed a 1.5 standard deviation threshold away from the 20-period VWAP prior to order placement.",
+  "profit_harvest_threshold": "Initiate scaled partial profit-taking at $3.00, trailing the remaining allocation dynamically using an ATR-based multi-tier envelope."
 }
