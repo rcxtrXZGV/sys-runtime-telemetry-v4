@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit scale-in entries on the same asset within a 15-minute rolling window to prevent correlated drawdown stacking.",
+  "pyramiding_rule": "Strictly prohibit duplicate ticket stacking on the same asset within a 15-minute window; maximum 1 active position per instrument.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require an order-book imbalance confirmation and a minimum 3-ATR volatility expansion filter prior to execution.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit-locking via micro-TP increments as soon as unrealized PnL crosses +$4.00."
+  "new_mandatory_entry_filter": "Require volumetric delta confirmation and a 3-bar ATR cooldown filter prior to executing any XAUUSD order.",
+  "profit_harvest_threshold": "Initiate trailing stop-lock or partial profit harvest automatically when floating profit reaches $15.00 to prevent evaporation."
 }

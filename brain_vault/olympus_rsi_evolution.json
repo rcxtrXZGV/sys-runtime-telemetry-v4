@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-04T13:07:37.816517+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Rapid micro-lot clustering and dense sequence entries near local peaks (SENTINEL_PEAK_HARVEST churn) leading to multi-ticket cumulative drawdowns exceeding individual win capacity.",
-        "risk_asymmetry_flaw": "Pyramiding multiple 0.01 positions into tight high-frequency reversals where commissions and adverse wicks compounded loss density.",
-        "market_regime_mismatch": "Entering high-velocity breakout candles on XAUUSD without acknowledging localized liquidity sweeps, causing premature trailing stop hits."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit sequential entries within 5 seconds or 0.50 points of an existing position; require confirmed structural continuation before scaling.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Zero entry authorized unless Order Flow Imbalance and micro-volatility Z-score confirm divergence from recent peak wicks.",
-        "profit_harvest_threshold": "Aggressively lock in green runs via trailing triggers once floating profit hits +$3.50 to protect against evaporation."
-      },
-      "synthesis_directive": "Enforce strict spatial-temporal de-confliction on micro-lot scaling to eliminate clustered peak-harvest losses and cap per-trade downside strictly below $5."
-    },
-    {
       "evolution_timestamp": "2026-12-04T13:09:29.730522+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Rapid-fire multi-ticket entries in close time proximity during high-volatility expansions, compounded by trailing stops getting triggered prematurely during liquidity sweeps.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing profit-locking via micro-TP increments as soon as unrealized PnL crosses +$4.00."
       },
       "synthesis_directive": "Enforce a strict hard cap of $5.00 maximum risk per trade with zero co-directional scaling until the parent order achieves breakeven + commission offset."
+    },
+    {
+      "evolution_timestamp": "2026-12-04T17:56:21.347415+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Simultaneous multi-ticket executions (tickets 1727099386 and 1727099389) during high-volatility XAUUSD trend expansions caused compounding stop-loss breaches exceeding $7.21 per hit.",
+        "risk_asymmetry_flaw": "Loss magnitude (-$7.21) significantly breached the $4-$6 risk threshold due to correlated duplicate stacking during high-impact market wicks.",
+        "market_regime_mismatch": "Static stop-losses placed inside aggressive intraday volatility channels failed to adapt to sudden liquidity sweeps on Gold."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit duplicate ticket stacking on the same asset within a 15-minute window; maximum 1 active position per instrument.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require volumetric delta confirmation and a 3-bar ATR cooldown filter prior to executing any XAUUSD order.",
+        "profit_harvest_threshold": "Initiate trailing stop-lock or partial profit harvest automatically when floating profit reaches $15.00 to prevent evaporation."
+      },
+      "synthesis_directive": "Enforce absolute single-ticket isolation per asset and hard-cap maximum drawdown at $5.00 while allowing winning runs to scale up to $30.00."
     }
   ]
 }
