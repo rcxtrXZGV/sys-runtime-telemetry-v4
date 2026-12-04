@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-04T12:38:29.792805+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Rapid compounding and clustering of entries (multiple micro-lots within seconds on XAUUSD) right into localized volatility wicks, causing simultaneous drawdown amplification.",
-        "risk_asymmetry_flaw": "Pyramiding sequences on XAUUSD allowed consecutive entries without spacing, turning localized consolidation noise into multi-ticket aggregated losses exceeding single-trade limits.",
-        "market_regime_mismatch": "Executing 'SENTINEL_PEAK_HARVEST' routines during high-frequency micro-reversals where spreads and tick-noise triggered premature stops or inefficient exits."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly forbid stacking identical volume tickets within 15 seconds or 2.0 ATR units on the same asset; consecutive scaling requires a minimum favorable price displacement of +$3.00.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a validated multi-timeframe order flow imbalance and a 3-bar volatility contraction check before authorizing any market order on XAUUSD or BTCUSD.",
-        "profit_harvest_threshold": "Initiate aggressive trailing stop activation or scale-out execution as soon as floating profit crosses +$3.50 to eliminate evaporation on micro-spikes."
-      },
-      "synthesis_directive": "Enforce strict temporal and spatial spacing on all scaling orders to eliminate clustered drawdown amplification while aggressively locking in profits past +$3.50."
-    },
-    {
       "evolution_timestamp": "2026-12-04T12:40:21.216819+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Pyramiding multiple 0.01 lots into tight cluster zones on XAUUSD during high-frequency micro-reversals, triggering stacked cumulative losses under the SENTINEL_PEAK_HARVEST execution.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing capture when unrealized profit crosses $8.00, locking in a hard floor at $4.00 to prevent evaporation."
       },
       "synthesis_directive": "Enforce strict anti-pyramiding thresholds on micro-pullbacks and cap maximum dollar drawdowns at $4.50 while allowing asymmetric winners to expand beyond $15.00."
+    },
+    {
+      "evolution_timestamp": "2026-12-04T15:05:52.258185+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Pyramiding rapidly into high-velocity micro-wicks on XAUUSD during volatile peak periods, compounding downside before trail triggers engaged.",
+        "risk_asymmetry_flaw": "Premature profit-harvesting cut wins short (+0.48 to +4.31) while clustered sequence entries caused overlapping losses (-1.23 to -2.63), inverting the required $15-$30 win profile.",
+        "market_regime_mismatch": "Executing sequential entries ('SENTINEL_PEAK_HARVEST') inside rapid order-book sweep zones without spacing intervals."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 4.5,
+        "pyramiding_rule": "Prohibit consecutive scaling entries within a 3-second window or within 0.50 price points of an existing position on XAUUSD.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require confirmed volume expansion and a minimum 1.5 ATR breakout candle closure prior to order authorization.",
+        "profit_harvest_threshold": "Scale out 50% at +$10.00 and lock remaining position with a tight trailing stop targeting +$20.00 to +$30.00."
+      },
+      "synthesis_directive": "Enforce strict spatial-temporal spacing on all gold entries and eliminate micro-pyramiding to preserve asymmetry and lock multi-dollar runs."
     }
   ]
 }
