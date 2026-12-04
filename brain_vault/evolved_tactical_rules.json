@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding allowed within a 60-second window of a prior fill; any subsequent entry must wait for a confirmed structural breakout or a minimum 1.5 ATR retracement.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Volume and spread velocity check: reject execution if tick-to-tick spread exceeds 3x normal baseline or during high-impact localized liquidity sweeps.",
-  "profit_harvest_threshold": "Instantly initiate trailing lock when floating profit hits +$12.00 to guarantee asymmetric payouts scaling up to +$30.00."
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Prohibit rapid-fire micro-scaling in identical price zones; consecutive entries on the same asset must be separated by a minimum of 1.5 ATR and confirmed by secondary momentum divergence.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Zero entry authorization unless Order Book Imbalance exceeds 65% and tick volume confirms directional velocity on the 1-minute chart.",
+  "profit_harvest_threshold": "Initiate trailing profit capture or scale-out execution immediately upon crossing +$10.00 floating profit to ensure winners reliably reach the $15-$30+ asymmetric target."
 }
