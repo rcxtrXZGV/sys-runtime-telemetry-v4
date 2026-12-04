@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly prohibit sequential scaling within a 60-second window; second-tier entries require confirmed structural pullback and +$3.00 floating cushion on prior tranches.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strictly prohibit sequential scaling within a 1.0-second window; subsequent micro-lots require minimum 30-pip price displacement and confirmed order-flow exhaustion.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero entry authorization unless the multi-timeframe ATR expansion ratio exceeds 1.25 and spread is within 35% of the 20-period median.",
-  "profit_harvest_threshold": "Instant partial scale-out at +$4.00, trailing stop lock at break-even + commission for remaining volume targeting +$15.00 to +$30.00."
+  "new_mandatory_entry_filter": "Zero entry authorization without an integrated multi-timeframe order book imbalance confirmation and localized volatility bandwidth check.",
+  "profit_harvest_threshold": "Trigger trailing micro-locks immediately upon reaching +$3.00 floating profit to lock in asymmetry and prevent profit evaporation."
 }
