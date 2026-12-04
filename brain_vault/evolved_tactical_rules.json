@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Prohibit identical-price micro-lot stacking within a 60-second execution window; subsequent entries require a minimum 1.5 ATR displacement and structural liquidity confirmation.",
+  "pyramiding_rule": "Strictly prohibit adding positions within 60 seconds or 1.00 ATR of a preceding entry; scale-ins must require confirmed structural breakouts.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero-order execution permitted during 1-minute volume spikes exceeding 3.5x the rolling 20-period moving average unless confirmed by a multi-timeframe directional order-flow imbalance.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit locks at +$3.50 on single tickets and enforce mandatory partial scale-outs when aggregate position floating profit reaches +$10.00."
+  "new_mandatory_entry_filter": "Require an active Volatility Expansion Index (VEI) greater than 1.2 and a minimum 3-bar directional candle body closure prior to order authorization.",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit-locking once floating profit crosses +$4.00, protecting wins from evaporating back to negative."
 }
