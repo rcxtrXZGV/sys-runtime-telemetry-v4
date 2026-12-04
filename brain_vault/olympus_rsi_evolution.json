@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-04T12:14:34.861763+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Rapid micro-scalp execution clustering and chasing high-frequency swings near psychological round numbers (3745.00-3748.00) triggered multiple simultaneous exit losses under heavy spread noise.",
-        "risk_asymmetry_flaw": "Pyramiding multiple 0.01 lots into tight localized retracements caused aggregate drawdown to outweigh fragmented winning exits.",
-        "market_regime_mismatch": "Low-liquidity Asian/Early European session overlaps caused erratic mean-reverting wicks that breached stop thresholds before momentum could materialize."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly forbid adding to positions within 2.00 points of an existing open ticket; require a minimum 3.50 point favorable displacement before scaling in.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Zero-order execution permitted during high-volatility spread expansion windows; require a confirmed 15-second tick-volume moving average crossover and a 3-pip breakout confirmation.",
-        "profit_harvest_threshold": "Instantly initiate trailing stop activation or scale-out execution when floating profit on XAUUSD reaches +$3.50 to prevent evaporation."
-      },
-      "synthesis_directive": "Enforce absolute capital preservation by capping maximum single-trade loss at $4.00, prohibiting clustered micro-entries, and hard-locking partial profits at +$3.50."
-    },
-    {
       "evolution_timestamp": "2026-12-04T12:16:23.477844+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Rapid-fire execution bursts ('SENTINEL_PEAK_HARVEST') opened closely clustered tickets that compounded into negative drawdowns during micro-pullbacks on XAUUSD, alongside a fixed stop-loss breach on ticket 1725273541.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing profit harvest once floating profit touches +$12.00, securing absolute minimum +$8.00 gains to maintain a 3:1 reward-to-risk payoff ratio."
       },
       "synthesis_directive": "Enforce strict anti-clustering parameters on XAUUSD, capping maximum risk per micro-tranche at $4.50 while driving asymmetric reward expansion toward the $15.00-$30.00 target bracket."
+    },
+    {
+      "evolution_timestamp": "2026-12-04T14:14:26.292029+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Rapid micro-lot clustering under 'SENTINEL_PEAK_HARVEST' signals caused cascading exits during localized XAUUSD volatility contractions, resulting in unnecessary aggregate slippage and fee drag.",
+        "risk_asymmetry_flaw": "Floating profit evaporation occurred because exit triggers lacked dynamic trailing activation thresholds, allowing mid-range pullbacks to consume gains before hard profit targets were achieved.",
+        "market_regime_mismatch": "Fixed-pip and tight time-based stop-losses triggered prematurely during standard high-frequency liquidity sweeps in XAUUSD around the 3745-3748 price zones."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 4.5,
+        "pyramiding_rule": "Strictly prohibit consecutive entries within 500 milliseconds and 0.50 price increments on XAUUSD to eliminate falling knife clustering.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require a minimum 3-tick volume imbalance confirmation and zero high-impact spread expansion before order execution.",
+        "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in once floating profit reaches +$3.00 on micro-lots, securing wins before volatility reversion."
+      },
+      "synthesis_directive": "Enforce strict spatial-temporal spacing on all micro-lot entries and lock in partial gains immediately upon reaching the +$3.00 profit threshold."
     }
   ]
 }
