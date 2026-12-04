@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of simultaneous micro-lot clustering; require a minimum 30-second temporal buffer and confirmed structural breakout before adding exposure.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory ATR-based volatility filter and order-flow imbalance check to block entries during micro-wicks and low-liquidity transition zones.",
-  "profit_harvest_threshold": "Aggressively trail stops to lock in gains once floating profit on XAUUSD crosses the $3.00 threshold to prevent evaporation."
+  "pyramiding_rule": "Strict ban on adding positions while unrealized PnL is negative; minimum 15-pip separation and positive equity required for additions.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Block orders when spread exceeds 2.5 pips or within 5 minutes of low-liquidity session rolls; disable peak harvest on negative floating equity.",
+  "profit_harvest_threshold": "Lock trailing stop only after floating profit crosses +$3.00 to enforce a minimum 1:2.5 risk-reward trajectory."
 }
