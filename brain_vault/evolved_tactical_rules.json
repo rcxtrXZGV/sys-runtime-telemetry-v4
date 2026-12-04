@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of adding entries unless previous position is floating in profit by at least 15 pips ($1.50 XAUUSD delta).",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require M5/M15 EMA20 directional slope alignment and minimum 1.5 ATR spatial buffer prior to trade initialization.",
-  "profit_harvest_threshold": "Lock dynamic trailing stop at +$2.50 once floating profit touches $5.00, allowing winners to run to $15-$30 target bands."
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Absolute ban on scaling into positions when unrealized variance expands beyond 1.5 ATR without a confirmed structural liquidity pullback.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require a minimum 3-candle momentum confirmation vector combined with an institutional order block validation filter before firing market orders.",
+  "profit_harvest_threshold": "Initiate trailing profit capture precisely at +$10.00 to prevent floating profits from deteriorating into commission-dragged losses."
 }
