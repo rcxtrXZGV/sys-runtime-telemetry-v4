@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of sub-minute position stacking; mandatory minimum 300-point ($3.00) price distance and positive floating profit before adding scale-in lots.",
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; multi-tier entries require a minimum +$4 floating profit on the parent order before scaling in.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Block all entries unless 5-minute ATR > 1.8 and price is aligned with H1 directional market structure bias.",
-  "profit_harvest_threshold": "Lock breakeven at +$5.00 profit; trail stops dynamically beyond 1.5x ATR, strictly forbidding profit harvest below +$15.00 unless structural H1 reversal is confirmed."
+  "new_mandatory_entry_filter": "Zero order execution within 300 seconds of a macro high-impact liquidity sweep or when ATR exceeds the 20-period moving average by 2.5x.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stop locking at +$8.00 floating profit to ensure secure capture toward the $15-$30 target bracket."
 }
