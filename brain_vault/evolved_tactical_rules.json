@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict freeze on opening duplicate or secondary scale-in orders on XAUUSD within 300 seconds of active trade execution; pyramiding permitted only after initial order stop is moved to positive break-even.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandatory 5-minute MFI/RSI divergence validation combined with an ATR filter; reject entries if spread exceeds $0.35 or during high-impact news release windows.",
-  "profit_harvest_threshold": "Automatically ratchet trailing stop to risk-free (+ $1.00 locked) at +$5.00 floating gain, initiating aggressive Sentinel trailing when floating equity exceeds +$15.00."
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; multi-ticket entries on XAUUSD must share a unified trailing structural stop and never exceed a combined risk envelope of $5.00.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require Volume Profile delta confirmation and a 5-period Exponential Moving Average slope alignment prior to authorizing any order execution.",
+  "profit_harvest_threshold": "Trigger trailing profit locks immediately upon reaching +$8.00 per ticket to secure asymmetric payouts between $15.00 and $30.00."
 }
