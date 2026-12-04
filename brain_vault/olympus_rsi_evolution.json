@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-04T09:43:21.496449+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Rapid-fire multi-ticket entry execution (ticket clusters around 20:25:26-29) caused over-leveraged accumulation into localized liquidity sweeps, compounding drawdowns.",
-        "risk_asymmetry_flaw": "Losses such as ticket 1725273541 (-$2.63) exceeded individual average wins due to trailing stop-losses failing to lock in floating gains before micro-reversals.",
-        "market_regime_mismatch": "Executing micro-scalping entries during high-frequency volatility spikes caused premature stop-loss triggering and immediate mean-reversion counter-moves."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.5,
-        "pyramiding_rule": "ABSOLUTE BAN on multi-ticket firing within a 10-second window; subsequent entries require a minimum 1.5 ATR price displacement and confirmed volume delta.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Zero-order execution permitted unless Order Book Imbalance ratio exceeds 65% and tick-level spread is within historical 25th percentile.",
-        "profit_harvest_threshold": "Trigger trailing take-profit lock-in instantly when floating profit crosses +$5.00 on XAUUSD to prevent evaporation back to negative territory."
-      },
-      "synthesis_directive": "Enforce strict single-ticket isolation per signal window with a hard $4.50 max stop-loss cap and aggressive +$5.00 profit locking."
-    },
-    {
       "evolution_timestamp": "2026-12-04T09:45:04.745668+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "High-frequency clustered entries under the 'SENTINEL_PEAK_HARVEST' comment created unintended pyramiding into micro-reversals, resulting in simultaneous compounding of drawdowns during tight range consolidations.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Instantaneous partial close activation when floating profit hits +$3.50 per lot to lock in asymmetric gains"
       },
       "synthesis_directive": "Enforce a hard ban on rapid-fire cluster scaling in tight zones and hard-cap maximum individual stop-losses at $4.50 while mandating swift partial profit harvesting at +$3.50."
+    },
+    {
+      "evolution_timestamp": "2026-12-04T12:00:00.000000+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Rapid micro-lot clustering and dense accumulation of positions within narrow price bands (e.g., ticket series 1724731440-172538) caused a cascading drawdown when mean-reversion stalled, amplified by fixed stop-loss placements that triggered simultaneously during localized liquidity sweeps.",
+        "risk_asymmetry_flaw": "Pyramiding into micro-fluctuations resulted in multiple concurrent small-to-medium losses that outweighed individual harvest peaks, violating the objective of keeping maximum downside capped at $4-$6 while letting runners expand to $15-$30+.",
+        "market_regime_mismatch": "Aggressive peak harvesting comments ('SENTINEL_PEAK_HARVEST') indicate the system attempted premature top-picking or bottom-fishing in trending volatility phases instead of waiting for true exhaustion structures."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding positions within 1.5 ATR of an existing open ticket; subsequent entries require a verified structural breakout confirmation and a minimum of +$8.00 floating profit on the primary tranche.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Zero-order authorization unless the real-time spread-to-ATR ratio is below 0.12 and the multi-timeframe volume profile confirms divergence against the immediate micro-trend.",
+        "profit_harvest_threshold": "Initiate trailing profit locks at +$6.00 floating gain, scaling out 50% of volume while leaving the remainder unconstrained to target the $15-$30+ structural asymmetry objective."
+      },
+      "synthesis_directive": "Enforce strict spatial spacing between orders to eradicate correlated micro-lot stop-outs and lock down asymmetrical runner expansion parameters."
     }
   ]
 }

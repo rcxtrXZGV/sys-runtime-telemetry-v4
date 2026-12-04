@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly forbid stacking multiple micro-lots within a 1.5 USD price band; require a minimum 3.0 USD structural breakout clearance before adding exposure",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strictly prohibit adding positions within 1.5 ATR of an existing open ticket; subsequent entries require a verified structural breakout confirmation and a minimum of +$8.00 floating profit on the primary tranche.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero-tolerance rule against opening new positions if the 14-period ATR on XAUUSD drops below $0.80 or during known high-impact spread-widening windows",
-  "profit_harvest_threshold": "Instantaneous partial close activation when floating profit hits +$3.50 per lot to lock in asymmetric gains"
+  "new_mandatory_entry_filter": "Zero-order authorization unless the real-time spread-to-ATR ratio is below 0.12 and the multi-timeframe volume profile confirms divergence against the immediate micro-trend.",
+  "profit_harvest_threshold": "Initiate trailing profit locks at +$6.00 floating gain, scaling out 50% of volume while leaving the remainder unconstrained to target the $15-$30+ structural asymmetry objective."
 }
