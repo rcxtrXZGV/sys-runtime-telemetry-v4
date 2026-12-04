@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Prohibit scale-in orders on XAUUSD unless the preceding ticket has locked in at least +$2.50 net profit and price has cleared a 15-pip structural breakout.",
+  "pyramiding_rule": "Strictly prohibit sequential scaling into the same directional leg within a 60-second execution window; subsequent tranches require a verified 1.5 ATR structural pullback.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require Volume Profile delta confirmation and 5-minute ATR expansion threshold check prior to order execution.",
-  "profit_harvest_threshold": "Initiate trailing profit locks dynamically at +$5.00 with a stepped ratchet to ensure wins stretch toward the $15.00-$30.00 target bracket."
+  "new_mandatory_entry_filter": "Zero entry authorization without multi-timeframe order book imbalance confirmation and absolute avoidance of high-impact macroeconomic print windows.",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit-lock triggers as soon as floating PnL crosses +$8.00 to guarantee asymmetric win capture."
 }
