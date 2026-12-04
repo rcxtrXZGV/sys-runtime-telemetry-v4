@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-03T22:10:36.197221+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Rapid micro-scalp execution clustering during high-volatility XAUUSD momentum shifts, resulting in sequential adverse fills and immediate drawdown.",
-        "risk_asymmetry_flaw": "Multi-ticket executions compounded directional exposure without dynamic exit scaling, allowing floating losses to outpace modest win targets.",
-        "market_regime_mismatch": "Entering during high-frequency price oscillations where mean-reversion whipsawed tight trailing stops."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding to losing positions; multi-ticket scaling is capped at 2 concurrent entries only when the primary trade is at least +$3.00 in profit.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Zero order dispatch permitted within 60 seconds of high-impact volatility spikes or when 1-minute ATR exceeds 3.5 standard deviations.",
-        "profit_harvest_threshold": "Trigger partial profit harvest at +$8.00 and lock remaining exposure with a trailing stop to capture +$15.00 to +$30.00 runs."
-      },
-      "synthesis_directive": "Enforce strict anti-clustering execution filters and limit maximum individual loss exposure to exactly $5.00 while forcing winning trades to run past $15.00."
-    },
-    {
       "evolution_timestamp": "2026-12-03T22:12:08.429422+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Rapid micro-lot clustering and simultaneous execution during localized XAUUSD high-frequency liquidation sweeps, causing consecutive slippage and unhedged drawdowns under the 'SENTINEL_PEAK_HARVEST' routine.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Scale out 50% of position at +$10.00 unrealized gain, trailing the remainder to capture extended $15-$30+ runs."
       },
       "synthesis_directive": "Enforce absolute entry gating via volatility-expansion filters and cap individual losses strictly between $4.00 and $6.00 while forcing winners to scale past $15.00."
+    },
+    {
+      "evolution_timestamp": "2026-12-04T00:29:23.017629+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Rapid micro-lot clustering and execution overlap during high-volatility XAUUSD momentum wicks, causing simultaneous stop-outs on tightly correlated grid entries.",
+        "risk_asymmetry_flaw": "Loss sum (-$16.99 across 12 deals) exceeded win sum (+$14.65 across 8 deals) due to premature profit harvesting on minor fluctuations while allowing clustered stop-losses to completely fill.",
+        "market_regime_mismatch": "Executing high-frequency 'SENTINEL_PEAK_HARVEST' entries during rapid price expansion without recognizing spread widening and latency-induced slippage."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding positions within 1000ms of a prior fill on the same directional vector to eliminate correlated cascading losses during market wicks.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require confirmed order-book imbalance and volatility compression breakout before executing any micro-lot tranche on XAUUSD.",
+        "profit_harvest_threshold": "Instantly initiate trailing locks once open floating profit reaches $15.00 to guarantee the targeted $15-$30+ asymmetric payout profile."
+      },
+      "synthesis_directive": "Enforce strict spatial-temporal dispersion between entries to prevent clustered stop-outs, capping maximum individual loss exposure at $5.00 while aggressively trailing winners toward $30.00."
     }
   ]
 }
