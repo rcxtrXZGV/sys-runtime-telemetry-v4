@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit sequential multi-ticket entries within a 5-second window; enforce a mandatory 15-second cooldown between consecutive fills",
+  "pyramiding_rule": "Strict prohibition on opening consecutive secondary positions within 1000ms of a prior entry; require a proven price displacement of at least 2.5 ATR before scaling.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require order-book imbalance confirmation and a minimum 3-pip directional displacement prior to triggering execution",
-  "profit_harvest_threshold": "Scale out 50% of volume at $3.00 profit and lock remaining half with a trailing stop to capture $15-$30 asymmetric runs"
+  "new_mandatory_entry_filter": "Require zero high-impact liquidity wicks across the 1-minute order-flow imbalance indicator and a minimum 3-pip spread boundary check before routing.",
+  "profit_harvest_threshold": "Instantly secure partials at +$15.00 minimum while trailing stops dynamically to lock in +$5.00 baseline protection."
 }
