@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-04T10:16:36.428849+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Rapid micro-lot clustering and dense sequence scaling (SENTINEL_PEAK_HARVEST firing rapid multi-ticket entries within the exact same second) created localized over-exposure right before counter-trend volatility wicks.",
-        "risk_asymmetry_flaw": "Loss sums (-$15.26 across 10 losses) closely matched win sums (+$16.19 across 10 wins), destroying the required 3x-6x asymmetry where losses must stay capped at $4-$6 while winners run to $15-$30+.",
-        "market_regime_mismatch": "Entering during tight high-frequency clusters in XAUUSD without filtering out sub-second localized liquidity voids caused multiple parallel stop-outs before directional expansion could occur."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of simultaneous multi-ticket entry bursts; subsequent positions in XAUUSD are forbidden until the prior ticket achieves a minimum +$5.00 floating profit and moves stop-loss to breakeven.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require an ATR(14) volatility expansion confirmation and a minimum 3-candle structural sweep of prior liquidity before order execution is authorized.",
-        "profit_harvest_threshold": "Initiate aggressive trailing profit harvest triggers once the position crosses +$15.00 to ensure winners reach the mandatory $15-$30+ target zone."
-      },
-      "synthesis_directive": "Enforce strict single-ticket execution gating with a hard maximum loss cap of $5.00 and mandatory profit trailing above $15.00 to restore mathematical skew."
-    },
-    {
       "evolution_timestamp": "2026-12-04T10:20:09.528760+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Rapid micro-lot clustering and dense execution during high-frequency volatility spikes caused multiple concurrent losses (-$1.19 to -$2.63) before trend stabilization occurred.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Instantly lock in trailing stops upon hitting a +$3.00 floating profit threshold to prevent value evaporation."
       },
       "synthesis_directive": "Enforce strict spatial-temporal isolation on all Gold entries and lock in trailing protection the moment a trade crosses +$3.00."
+    },
+    {
+      "evolution_timestamp": "2026-12-04T12:14:34.861763+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Rapid micro-scalp execution clustering and chasing high-frequency swings near psychological round numbers (3745.00-3748.00) triggered multiple simultaneous exit losses under heavy spread noise.",
+        "risk_asymmetry_flaw": "Pyramiding multiple 0.01 lots into tight localized retracements caused aggregate drawdown to outweigh fragmented winning exits.",
+        "market_regime_mismatch": "Low-liquidity Asian/Early European session overlaps caused erratic mean-reverting wicks that breached stop thresholds before momentum could materialize."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly forbid adding to positions within 2.00 points of an existing open ticket; require a minimum 3.50 point favorable displacement before scaling in.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Zero-order execution permitted during high-volatility spread expansion windows; require a confirmed 15-second tick-volume moving average crossover and a 3-pip breakout confirmation.",
+        "profit_harvest_threshold": "Instantly initiate trailing stop activation or scale-out execution when floating profit on XAUUSD reaches +$3.50 to prevent evaporation."
+      },
+      "synthesis_directive": "Enforce absolute capital preservation by capping maximum single-trade loss at $4.00, prohibiting clustered micro-entries, and hard-locking partial profits at +$3.50."
     }
   ]
 }

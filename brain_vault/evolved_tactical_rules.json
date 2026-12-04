@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding secondary positions within 1.5 ATR of an existing open ticket; scale-ins require minimum 30-second temporal separation and confirmed momentum continuation.",
+  "pyramiding_rule": "Strictly forbid adding to positions within 2.00 points of an existing open ticket; require a minimum 3.50 point favorable displacement before scaling in.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandate a multi-timeframe micro-structure volume confirmation and a minimum 1.2x ATR spread buffer before authorizing any market execution.",
-  "profit_harvest_threshold": "Instantly lock in trailing stops upon hitting a +$3.00 floating profit threshold to prevent value evaporation."
+  "new_mandatory_entry_filter": "Zero-order execution permitted during high-volatility spread expansion windows; require a confirmed 15-second tick-volume moving average crossover and a 3-pip breakout confirmation.",
+  "profit_harvest_threshold": "Instantly initiate trailing stop activation or scale-out execution when floating profit on XAUUSD reaches +$3.50 to prevent evaporation."
 }
