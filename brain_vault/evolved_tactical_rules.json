@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit consecutive entries within a 3-pip window of existing open positions; require a minimum 1.5 ATR price displacement and confirmed momentum divergence before scaling in.",
+  "pyramiding_rule": "Strictly prohibit sequential entries within a 60-second window; subsequent lots require a minimum structural price displacement of $1.50 in favorable direction.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero order execution unless order book imbalance ratio exceeds 1.65:1 and spread is under 2.2 pips for XAUUSD.",
-  "profit_harvest_threshold": "Instant partial scale-out at +$3.50, locking breakeven on remainder to let runners target $15-$30 asymmetric expansion."
+  "new_mandatory_entry_filter": "Volume-weighted order flow confirmation with a minimum 3-tick spread stability check prior to execution.",
+  "profit_harvest_threshold": "Initiate trailing profit locks at $3.00 gain, ensuring aggressive preservation of green runs before hitting the $15-$30 target."
 }
