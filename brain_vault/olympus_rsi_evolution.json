@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-04T12:41:51.520723+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Execution clustering during high-volatility XAUUSD momentum shifts caused simultaneous multi-ticket drawdowns under the 'SENTINEL_PEAK_HARVEST' comment, with tight trailing/stop parameters triggering prematurely into micro-wicks.",
-        "risk_asymmetry_flaw": "The average loss of -$1.43 across clustered trades nearly matched or exceeded smaller winning tickets, violating the target $15-$30 payout asymmetry due to premature structural exit triggers.",
-        "market_regime_mismatch": "High-frequency scalping filters entered XAUUSD and BTCUSD micro-reversals during compressed liquidity windows, catching sudden spread expansions and cascading stop orders."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against grid scaling or adding consecutive positions within 500ms intervals; mandatory dispersion of at least 15 ATR units between secondary entries.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a validated 3-bar multi-timeframe volume imbalance confirmation and a zero-spread window before authorizing any 0.01 lot order execution on XAUUSD or BTCUSD.",
-        "profit_harvest_threshold": "Secure 50% of open floating profit immediately upon reaching +$10.00, trailing the remaining allocation aggressively to lock in the target $15-$30 asymmetric win zone."
-      },
-      "synthesis_directive": "Enforce strict execution spacing and higher asymmetry thresholds, ensuring micro-scalps never exceed $5 losses while holding winners to the $15-$30 band."
-    },
-    {
       "evolution_timestamp": "2026-12-04T12:43:22.998495+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "High-frequency clustered entries into volatile XAUUSD micro-pullbacks triggered cascading stop-outs during rapid liquidity sweeps.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing profit-locking once floating profit reaches +$8.00 to prevent asymmetric giveback while allowing runners to stretch to +$25.00."
       },
       "synthesis_directive": "Enforce absolute time and distance spacing between stacked entries while locking in aggressive trailing stops to guarantee asymmetry across all asset classes."
+    },
+    {
+      "evolution_timestamp": "2026-12-04T15:16:49.295259+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Premature peak harvesting ('SENTINEL_PEAK_HARVEST') exiting trades before reaching minimum $15-$30 targets, combined with micro-scalping sequence losses on XAUUSD during high-volatility tick spikes.",
+        "risk_asymmetry_flaw": "Inverted risk-reward profile where floating profits were clipped for micro-gains ($0.48 to $4.31) while consecutive adverse tick sweeps resulted in cumulative losses up to -$2.63 per leg.",
+        "market_regime_mismatch": "Executing rapid multi-entry sequence orders during choppy Gold liquidity windows without adequate structural breakout confirmation, causing whipsaws that trigger tight stops."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of grid/martingale pyramiding into falling or rising knives; subsequent entries require a minimum 30-pip structural continuation confirmation and positive floating profit on the preceding leg.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Multi-timeframe ATR volatility expansion filter combined with order-book imbalance confirmation; zero entries permitted during low-liquidity consolidation wicks.",
+        "profit_harvest_threshold": "Disable early micro-harvesting on XAUUSD and enforce trailing structural profit locks designed exclusively to capture $15.00 to $30.00 asymmetric expansion legs."
+      },
+      "synthesis_directive": "Cease clipping micro-profits under $10 and enforce strict structural trailing stops to let winning XAUUSD and Crypto legs run cleanly to the $15-$30 target band."
     }
   ]
 }

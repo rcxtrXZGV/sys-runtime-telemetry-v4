@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions within 1.0 ATR or 60 seconds of a prior entry to eliminate clustered directional exposure.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require confirmed multi-timeframe directional momentum divergence and localized liquidity sweep validation before any order authorization.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit-locking once floating profit reaches +$8.00 to prevent asymmetric giveback while allowing runners to stretch to +$25.00."
+  "pyramiding_rule": "Strict prohibition of grid/martingale pyramiding into falling or rising knives; subsequent entries require a minimum 30-pip structural continuation confirmation and positive floating profit on the preceding leg.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Multi-timeframe ATR volatility expansion filter combined with order-book imbalance confirmation; zero entries permitted during low-liquidity consolidation wicks.",
+  "profit_harvest_threshold": "Disable early micro-harvesting on XAUUSD and enforce trailing structural profit locks designed exclusively to capture $15.00 to $30.00 asymmetric expansion legs."
 }
