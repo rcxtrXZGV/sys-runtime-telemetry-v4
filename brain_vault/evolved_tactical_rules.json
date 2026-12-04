@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly prohibit consecutive entries within 5 seconds on the same symbol; enforce a minimum 1.5 ATR spacing between scaled tiers.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Zero pyramiding into correlated ticks within a 5-second window; strictly require a minimum 1.5 ATR price displacement before scaling into an active trend.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require order flow imbalance confirmation and localized volume profile support/resistance clearance prior to executing any 0.01 micro-tier.",
-  "profit_harvest_threshold": "Instantly lock trailing stops to breakeven once floating profit hits +$3.00, scaling out partials rapidly before sentinel peak retrace triggers."
+  "new_mandatory_entry_filter": "Mandatory order-flow imbalance confirmation via tick-volume delta exceeding 2.5 sigma above the 20-period moving average prior to execution.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stop activation at +$8.00 floating profit, locking in a minimum floor of +$4.00 to guarantee asymmetric win distribution."
 }
