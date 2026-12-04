@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-04T11:28:13.315617+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Rapid micro-scalp clustering and tight stop-loss trapping during high-volatility XAUUSD retracements, compounded by overlapping sequential orders (tickets 1724731440 through 1724731538) that acted as self-inflicted pyramiding into localized counter-trend wicks.",
-        "risk_asymmetry_flaw": "The average loss of -$1.54 on recent stops approached or exceeded smaller wins due to premature execution decay and lack of dynamic trailing thresholds during micro-momentum shifts.",
-        "market_regime_mismatch": "Executing high-frequency sentinel harvests during compressed liquidity windows where choppy spreads and micro-reversals instantly triggered mechanical stop-outs before directional expansion could occur."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.5,
-        "pyramiding_rule": "Strict prohibition against opening sequential scalps within 5 seconds or 2 points of an existing position; scale-ins require a minimum 3.0 ATR price displacement in the direction of the trend.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Zero entry authorization unless Order Flow Imbalance (OFI) exceeds +0.65 and spread is below 35% of the 14-period average ATR.",
-        "profit_harvest_threshold": "Trigger trailing lock-in at +$3.50 profit on 0.01 lots, forcing partial execution and shifting stop-loss to breakeven + commission offset."
-      },
-      "synthesis_directive": "Enforce strict anti-clustering filters on XAUUSD, capping maximum risk at $4.50 while aggressively locking down trailing profit triggers at $3.50 to eliminate evaporation of floating gains."
-    },
-    {
       "evolution_timestamp": "2026-12-04T12:00:00.000000+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Rapid micro-scalp execution clustering (multiple tickets in rapid succession at 20:25:26-29) caused over-leveraged localized exposure during high-volatility tick whipsaws, compounded by a wide structural stop on ticket 1725273541 leading to a -$2.63 maximum draw.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Instantly lock trailing stops to breakeven at +$2.50 and trigger partial harvesting at +$5.00 to prevent unrealized gains from fully evaporating."
       },
       "synthesis_directive": "Enforce strict anti-clustering execution rules and mandatory ATR volatility filters to ensure individual asset risk never breaches the $5.00 ceiling while allowing asymmetrical winners to run to +$20.00+."
+    },
+    {
+      "evolution_timestamp": "2026-12-04T13:18:01.049113+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Clustered multi-ticket entries under the 'SENTINEL_PEAK_HARVEST' comment on XAUUSD indicate aggressive pyramiding into local micro-wicks, leading to compounding drawdowns when momentum abruptly inverted.",
+        "risk_asymmetry_flaw": "Pyramiding multiple simultaneous 0.01 lots during choppy reversal zones bypassed single-ticket risk boundaries, causing clustered simultaneous losses that violated the target risk-to-reward ratio.",
+        "market_regime_mismatch": "High-frequency mean-reversion triggers fired prematurely during expansion impulses on Gold, mistaking continuation breakouts for exhaustion tops."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 4.5,
+        "pyramiding_rule": "Strictly prohibit consecutive entries within a 5-pip band of an existing position; require a minimum 10-pip confirmed price displacement and positive floating profit on prior tickets before adding volume.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require multi-timeframe RSI divergence combined with order-book volume delta confirmation prior to initiating any counter-trend scalp or peak harvest.",
+        "profit_harvest_threshold": "Instantly initiate trailing stops or partial scaling when individual position profits reach $4.00 to prevent evaporation of floating gains."
+      },
+      "synthesis_directive": "Enforce strict spatial decorrelation on entries to eliminate clustered compounding losses and lock in green runs before reversal wicks erode value."
     }
   ]
 }

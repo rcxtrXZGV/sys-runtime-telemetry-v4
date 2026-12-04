@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Absolute ban on opening multiple sub-orders within a 60-second window; second-layer entries require at least +$3.00 floating profit security on the initial leg.",
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Strictly prohibit consecutive entries within a 5-pip band of an existing position; require a minimum 10-pip confirmed price displacement and positive floating profit on prior tickets before adding volume.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require Volume Delta and ATR expansion confirmation before entry, completely blocking orders during low-liquidity micro-consolidation wicks.",
-  "profit_harvest_threshold": "Instantly lock trailing stops to breakeven at +$2.50 and trigger partial harvesting at +$5.00 to prevent unrealized gains from fully evaporating."
+  "new_mandatory_entry_filter": "Require multi-timeframe RSI divergence combined with order-book volume delta confirmation prior to initiating any counter-trend scalp or peak harvest.",
+  "profit_harvest_threshold": "Instantly initiate trailing stops or partial scaling when individual position profits reach $4.00 to prevent evaporation of floating gains."
 }
