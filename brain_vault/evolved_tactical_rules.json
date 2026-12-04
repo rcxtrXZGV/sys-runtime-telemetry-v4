@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of grid/martingale pyramiding into falling or rising knives; subsequent entries require a minimum 30-pip structural continuation confirmation and positive floating profit on the preceding leg.",
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Prohibit scale-in orders on XAUUSD unless the preceding ticket has locked in at least +$2.50 net profit and price has cleared a 15-pip structural breakout.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Multi-timeframe ATR volatility expansion filter combined with order-book imbalance confirmation; zero entries permitted during low-liquidity consolidation wicks.",
-  "profit_harvest_threshold": "Disable early micro-harvesting on XAUUSD and enforce trailing structural profit locks designed exclusively to capture $15.00 to $30.00 asymmetric expansion legs."
+  "new_mandatory_entry_filter": "Require Volume Profile delta confirmation and 5-minute ATR expansion threshold check prior to order execution.",
+  "profit_harvest_threshold": "Initiate trailing profit locks dynamically at +$5.00 with a stepped ratchet to ensure wins stretch toward the $15.00-$30.00 target bracket."
 }
