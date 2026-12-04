@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit consecutive entries within identical 1-dollar price bands on XAUUSD; require a minimum 3.0 ATR price displacement before scaling into existing exposure.",
+  "pyramiding_rule": "Strict prohibition of consecutive scaling within 0.50 price increments; minimum 1.50 point structural displacement required between sequential entries.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero entry authorization unless order flow imbalance exceeds 65% and multi-timeframe structural momentum (M15/H1) aligns with the execution vector.",
-  "profit_harvest_threshold": "Instantly initiate trailing locks when floating profit hits +$5.00, executing partial scalps at +$10.00 and letting runners stretch to +$25.00."
+  "new_mandatory_entry_filter": "Zero-order execution allowed if ATR(14) expands > 200% of its 20-period moving average without prior liquidity sweep confirmation.",
+  "profit_harvest_threshold": "Secure 50% position scale at +$8.00 floating profit and trail remainder with a strict dynamic 1.0 ATR lock."
 }
