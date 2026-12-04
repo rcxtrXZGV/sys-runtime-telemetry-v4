@@ -4,22 +4,6 @@
     {
       "evolution_timestamp": "2026-12-04T12:00:00.000000+00:00",
       "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Rapid micro-lot clustering and pyramiding into volatile XAUUSD wicks at 20:25:26 UTC, leading to synchronized stop breaches and cumulative drawdowns exceeding the individual $1.50 threshold.",
-        "risk_asymmetry_flaw": "Pyramiding trades activated in close temporal proximity without sufficient spacing, turning a single localized liquidity sweep into multiple consecutive losses.",
-        "market_regime_mismatch": "High-frequency algorithmic mean-reversion entries executed during rapid momentum breakouts, triggering immediate stop-loss hits near psychological round numbers like 3748.00."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit sequential entries within 60 seconds of a previous order on the same instrument; require a minimum price displacement of $3.50 before adding to a winning position.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Zero order execution during high-impact volume spikes; enforce an Order Flow Imbalance (OFI) filter requiring bid/ask volume delta to exceed 65% in the direction of the trade.",
-        "profit_harvest_threshold": "Initiate trailing profit locks instantly when floating profit hits +$5.00, with step-wise trailing activation every +$2.50 gain to protect against profit evaporation."
-      },
-      "synthesis_directive": "Enforce a strict 60-second temporal lockout between consecutive lot entries and hard-cap maximum single-trade downside risk strictly between $4.00 and $6.00 while allowing winners to scale to $15.00+."
-    },
-    {
-      "evolution_timestamp": "2026-12-04T12:00:00.000000+00:00",
-      "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Rapid micro-lot clustering and execution slippage during high-velocity price retracements around the 3745-3748 XAUUSD level, exacerbated by tight trailing exits.",
         "risk_asymmetry_flaw": "Pyramiding into localized volatility nodes caused stacked losses (-1.27, -1.19, -1.23, -1.52, -1.80) to aggregate beyond the single-trade risk threshold before structural trend continuation.",
         "market_regime_mismatch": "Executing peak-harvest comments during rapid counter-trend wick expansions instead of waiting for true multi-timeframe exhaustion confirmation."
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing structural lock-in as soon as floating profit crosses +$5.00 to guarantee runner extension toward +$15.00."
       },
       "synthesis_directive": "Enforce strict single-ticket execution limits per price node with a hard 4.5-dollar maximum stop-loss cap, strictly forbidding clustered micro-pyramiding during high-frequency volatility wicks."
+    },
+    {
+      "evolution_timestamp": "2026-12-04T13:27:15.659249+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Cascading multi-ticket entries (cluster execution) during high volatility XAUUSD expansion phases triggered simultaneous drawdown accumulation, while wide trailing stops failed to protect floating gains before triggering stop-loss orders up to -$2.63.",
+        "risk_asymmetry_flaw": "The system allowed clustered executions to compound exposure without proportional scaling of take-profit targets, causing the aggregate loss sum of -$12.89 to cut aggressively into the +$20.50 win sum.",
+        "market_regime_mismatch": "The SENTINEL_PEAK_HARVEST logic misread rapid liquidity wicks on XAUUSD as structural reversals, closing or stopping positions prematurely during high-velocity price discovery."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 4.5,
+        "pyramiding_rule": "Strictly prohibit sequential trade stacking within a 5-second execution window; enforce a minimum 1.5 ATR spacing and a max of 2 active concurrent tickets per symbol.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require a confirmed Volume-Weighted Average Price (VWAP) cross and an order-book imbalance filter >65% prior to order authorization.",
+        "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in when unrealized gains reach +$3.50 to guarantee $15-$30+ asymmetry targets are protected."
+      },
+      "synthesis_directive": "Enforce strict anti-clustering execution limits and dynamic volatility-adjusted stops to lock in asymmetric gains without risking more than $4.50 per individual trade ticket."
     }
   ]
 }
