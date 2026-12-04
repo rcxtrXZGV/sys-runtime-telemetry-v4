@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Prohibit identical-timestamp grid clustering; mandatory 120-second cooldown and 150-pip structural breakout confirmation required before scaling into any existing XAUUSD position.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "ATR(14) expansion filter: Entry is strictly blocked unless the current 1-minute candle body exceeds 1.5x the average rolling volatility range.",
-  "profit_harvest_threshold": "Instant partial harvest triggers when floating profit reaches +$3.50 to lock in gains before volatility reversion occurs."
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Mandate a 45-second execution cooldown between entries; strictly prohibit simultaneous multi-ticket execution on identical trigger signals.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require M1 ATR(14) expansion confirmation and clear market structure swing rejection prior to authorizing any harvest signal.",
+  "profit_harvest_threshold": "Lock trailing stop at +$3.00 floating gain, allowing winners to run toward a strict 3:1 R:R target ($15.00+ profit profile)."
 }
