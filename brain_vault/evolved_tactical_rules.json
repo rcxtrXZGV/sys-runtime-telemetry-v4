@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit sequential entries within 60 seconds of a previous order on the same instrument; require a minimum price displacement of $3.50 before adding to a winning position.",
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Zero pyramiding permitted within 50 ticks of an active cluster; subsequent entries require a minimum 3-bar structural break and positive floating cushion.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero order execution during high-impact volume spikes; enforce an Order Flow Imbalance (OFI) filter requiring bid/ask volume delta to exceed 65% in the direction of the trade.",
-  "profit_harvest_threshold": "Initiate trailing profit locks instantly when floating profit hits +$5.00, with step-wise trailing activation every +$2.50 gain to protect against profit evaporation."
+  "new_mandatory_entry_filter": "Volume-weighted order block rejection combined with a 5-period ATR expansion filter to avoid micro-wicks.",
+  "profit_harvest_threshold": "Initiate tiered profit-taking at $3.00, $6.00, and fully secure trailing stops at breakeven plus commission once floating profit exceeds $2.00."
 }
