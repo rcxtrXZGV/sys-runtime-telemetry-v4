@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "ABSOLUTE BAN on multi-ticket clustering within 5-second windows; enforce minimum 30-second spacing and structural confirmation between consecutive 0.01 lot additions.",
+  "pyramiding_rule": "Strictly prohibit sequential ticket piling within a 3-second window; ensure a minimum 1.50 USD price displacement and confirmed momentum divergence before adding secondary volume.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require zero-lag Order Flow Imbalance (OFI) confirmation and a 3-pip breakout buffer past the local micro-range before triggering market execution.",
-  "profit_harvest_threshold": "Instant partial harvest at +$3.00, trailing remaining size with a strict time-decay exit if momentum stalls for >45 seconds."
+  "new_mandatory_entry_filter": "Require volumetric delta confirmation and a 5-period ATR expansion filter before any execution is authorized on XAUUSD.",
+  "profit_harvest_threshold": "Initiate trailing profit locks at +$3.50 with a strict time-decay exit if floating profit stagnates for longer than 120 seconds."
 }
