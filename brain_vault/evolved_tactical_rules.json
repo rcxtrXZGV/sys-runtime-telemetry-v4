@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit sub-second position stacking; require minimum 1.5 ATR spacing between scale-in entries with previous leg locked at breakeven.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require M15 trend confirmation and spread < 0.30 XAUUSD points prior to authorizing any order execution.",
-  "profit_harvest_threshold": "Lock minimum $10.00 unrealized gain before Sentinel Peak Harvest trigger is permitted to arm."
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; multi-ticket entries require a minimum +$3.00 floating profit confirmation on the primary ticket.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Mandate a 5-period ATR volatility expansion check and zero-spread confirmation prior to opening any XAUUSD order.",
+  "profit_harvest_threshold": "Trigger trailing stop locks automatically when unrealized profit hits +$4.00 to guarantee asymmetric $15-$30+ run potential."
 }
