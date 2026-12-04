@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-04T08:07:11.982326+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Rapid micro-lot clustering and cascading entries during high-frequency volatility wicks caused simultaneous stop-outs and erratic negative drawdowns.",
-        "risk_asymmetry_flaw": "Pyramiding closely-timed positions into localized liquidity sweeps without proper spatial separation resulted in multiple concurrent losses that outweighed small, early-harvested wins.",
-        "market_regime_mismatch": "Executing counter-trend or tight trailing stops during high-velocity price discovery phases on XAUUSD led to premature whipsaw harvesting."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict spatial and temporal separation: No new orders allowed within 1.5 ATR or 15 seconds of an existing open position to prevent cascading slippage losses.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a validated multi-timeframe order block or liquidity sweep confirmation combined with zero high-impact macro news releases within a +/- 15 minute window.",
-        "profit_harvest_threshold": "Secure 50% of floating positions at +$10.00 and lock remaining exposure with a breakeven trailing stop to let winners run to the +$15.00 - $30.00 target zone."
-      },
-      "synthesis_directive": "Enforce strict spatial-temporal clustering blocks on XAUUSD entries and mandate aggressive profit scaling at +$10.00 to guarantee asymmetric risk-reward."
-    },
-    {
       "evolution_timestamp": "2026-12-04T08:08:48.016083+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Rapid micro-lot clustering and dense execution bursts in XAUUSD triggered cascading drawdowns during high-volatility momentum shifts.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Lock Breakeven at +$3.00 floating; activate SENTINEL_PEAK_HARVEST trailing algorithm only after reaching +$10.00 minimum target profit."
       },
       "synthesis_directive": "Suppress position clustering at session closes and mandate a strict minimum target threshold of +$10.00 before activating SENTINEL trailing harvests."
+    },
+    {
+      "evolution_timestamp": "2026-12-04T09:35:56.582434+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Rapid-fire micro-scalping entries (tickets 1724731440 to 1724731538) created over-concentration and cascading fills during high-volatility peak harvesting, compounded by a wide stop-loss on ticket 1725273541 that resulted in a -$2.63 drawdown.",
+        "risk_asymmetry_flaw": "Losses (-$15.26 aggregate across 10 deals) severely lagged the win total (+|16.19 across 10 deals), yielding a near 1:1 risk-to-reward ratio instead of capturing the desired $15-$30+ outlier winner profile due to premature micro-exits.",
+        "market_regime_mismatch": "Executing dense successive entries into tight XAUUSD consolidation bands triggered immediate stop-outs and erratic slippage during liquidity shifts."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against placing multiple orders within a 5-second execution window; spacing must exceed 60 seconds and require a minimum 3-pip structural breakout confirmation.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Volume delta and order-book imbalance must exceed 1.5 standard deviations in the direction of the trade before execution, with zero active fills in the same direction within the last 60 seconds.",
+        "profit_harvest_threshold": "Initiate trailing stops once floating profit reaches $3.00, securing profit dynamically to prevent the $1.50+ givebacks observed in recent losses."
+      },
+      "synthesis_directive": "Enforce strict temporal spacing between sequential entries to eradicate cascading over-concentration and lock in structural trailing stops at +$3.00 to safeguard asymmetry."
     }
   ]
 }
