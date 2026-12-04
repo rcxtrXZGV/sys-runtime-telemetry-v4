@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding positions within 5 seconds or 0.50 price points of an existing trade; require confirmed multi-bar momentum continuity before scaling.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandatory order-flow imbalance and ATR expansion check (ATR(14) > 1.2x baseline) before any XAUUSD execution is authorized.",
-  "profit_harvest_threshold": "Scale out 50% of position at +$10.00 and trail remaining volume dynamically to capture +$20 to +$30 runs."
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Strictly prohibit sequential scaling within a 60-second window; second-tier entries require confirmed structural pullback and +$3.00 floating cushion on prior tranches.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Zero entry authorization unless the multi-timeframe ATR expansion ratio exceeds 1.25 and spread is within 35% of the 20-period median.",
+  "profit_harvest_threshold": "Instant partial scale-out at +$4.00, trailing stop lock at break-even + commission for remaining volume targeting +$15.00 to +$30.00."
 }
