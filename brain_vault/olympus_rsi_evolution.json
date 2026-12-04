@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-03T23:35:32.252826+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Rapid micro-scalp execution clustering (multiple 0.01 lots within seconds) during high-volatility XAUUSD retracements, resulting in negative slippage and commission drag that compounded losses.",
-        "risk_asymmetry_flaw": "Pyramiding into micro-swings without dynamic structural stops allowed adverse price ticks to erode capital before the profit harvesting algorithm could trigger.",
-        "market_regime_mismatch": "High-frequency mean-reversion filters were active during a turbulent directional momentum phase, causing entries to fight the immediate order-flow imbalance."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.5,
-        "pyramiding_rule": "Strictly prohibit adding positions within 500ms of a previous fill; require a confirmed 1.5 ATR breakout on the 1-second timeframe before scaling.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Volume-weighted order book imbalance must exceed 65% in the direction of the trade with zero high-impact macroeconomic news releases in a +/- 5 minute window.",
-        "profit_harvest_threshold": "Instantly initiate trailing lock-steps once floating profit crosses +$2.50 to guarantee asymmetry."
-      },
-      "synthesis_directive": "Enforce a strict 4-to-1 reward-to-risk ratio ceiling and halt high-frequency burst entries during unconfirmed liquidity sweeps."
-    },
-    {
       "evolution_timestamp": "2026-12-03T23:37:05.698685+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Rapid-fire micro-lot executions clustered within milliseconds (e.g., 20:25:26 to 20:25:29) resulted in over-pyramiding into high-volatility tick noise on XAUUSD, triggering cascading losses as spreads widened.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing stop-lock once floating profit hits +$5.00 to guarantee asymmetric win capture between $15.00 and $30.00."
       },
       "synthesis_directive": "Enforce a strict 60-second cool-down window between sequential orders on XAUUSD and mandate hard trailing locks once positions cross +$5.00."
+    },
+    {
+      "evolution_timestamp": "2026-12-04T08:54:13.320112+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Aggressive high-frequency pyramiding into compressed XAUUSD micro-volatility ranges caused cascading slippage and multiple simultaneous stop-outs during localized liquidity sweeps.",
+        "risk_asymmetry_flaw": "The average win sum (+1.61 per win) failed to overcome the clustering of losses in tight windows, where multi-ticket entry stacks compounded drawdown beyond acceptable parameters.",
+        "market_regime_mismatch": "System attempted peak harvest scalping during low-liquidity transition intervals, causing spread widening and premature stop-loss execution at 3748.04."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of multi-ticket batch entries within a 500-millisecond window; subsequent adds require a confirmed 1.5x Average True Range break from the initial fill.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Order execution is blocked unless the 5-period Exponential Moving Average slope aligns with the 20-period Bollinger Band expansion vector on the 1-minute chart.",
+        "profit_harvest_threshold": "Initiate aggressive trailing profit lock at $15.00 floating gain, forcing immediate partial closure if momentum decelerates by 40%."
+      },
+      "synthesis_directive": "Enforce strict spatial-temporal de-confliction on multi-ticket entries and cap maximum XAUUSD loss per basket at $5.00."
     }
   ]
 }
