@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-04T08:13:59.141279+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Rapid micro-lot clustering and dense execution during high-volatility tick bursts caused overlapping drawdown loops, culminating in an unhedged directional stop-out of -$2.63.",
-        "risk_asymmetry_flaw": "Pyramiding multiple sequential positions into micro-ranges failed to adjust for expanding spread/slippage, compressing net win-to-loss ratios.",
-        "market_regime_mismatch": "High-frequency mean-reversion triggers incorrectly assumed liquidity absorption during sudden directional momentum expansions."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.5,
-        "pyramiding_rule": "Strictly prohibit consecutive entries within 500 milliseconds of a prior fill; require a confirmed structural breakout or retest before scaling in.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Volume delta and order-book imbalance must align with the intended direction for at least three consecutive 1-second ticks prior to execution.",
-        "profit_harvest_threshold": "Instantly initiate trailing lock-in whenever an open position hits +$3.50 to guarantee progression toward the $15-$30 asymmetric win target."
-      },
-      "synthesis_directive": "Enforce strict temporal spacing between sequential entries and cap maximum risk at $5.00 while expanding profit targets toward the $15-$30 asymmetric band."
-    },
-    {
       "evolution_timestamp": "2026-12-04T08:15:37.926140+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Rapid micro-scalp execution clustering (multiple tickets within milliseconds at 20:25:26-29) caused rapid accumulation of negative slippage and commission friction, compounded by a wide stop-loss event on ticket 1725273541 reaching -$2.63.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Trigger trailing structural locking once floating profits cross +$4.50 to prevent evaporation into negative closures."
       },
       "synthesis_directive": "Enforce strict temporal separation between scaled entries and hard-cap maximum risk per basket to ensure asymmetric $15-$30 return potential."
+    },
+    {
+      "evolution_timestamp": "2026-12-04T09:43:21.496449+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Rapid-fire multi-ticket entry execution (ticket clusters around 20:25:26-29) caused over-leveraged accumulation into localized liquidity sweeps, compounding drawdowns.",
+        "risk_asymmetry_flaw": "Losses such as ticket 1725273541 (-$2.63) exceeded individual average wins due to trailing stop-losses failing to lock in floating gains before micro-reversals.",
+        "market_regime_mismatch": "Executing micro-scalping entries during high-frequency volatility spikes caused premature stop-loss triggering and immediate mean-reversion counter-moves."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 4.5,
+        "pyramiding_rule": "ABSOLUTE BAN on multi-ticket firing within a 10-second window; subsequent entries require a minimum 1.5 ATR price displacement and confirmed volume delta.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Zero-order execution permitted unless Order Book Imbalance ratio exceeds 65% and tick-level spread is within historical 25th percentile.",
+        "profit_harvest_threshold": "Trigger trailing take-profit lock-in instantly when floating profit crosses +$5.00 on XAUUSD to prevent evaporation back to negative territory."
+      },
+      "synthesis_directive": "Enforce strict single-ticket isolation per signal window with a hard $4.50 max stop-loss cap and aggressive +$5.00 profit locking."
     }
   ]
 }
