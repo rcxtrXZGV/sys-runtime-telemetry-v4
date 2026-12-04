@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly prohibit consecutive entries within a 1-second interval; minimum 15-second structural confirmation required between layered tickets.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require Volume Profile delta confirmation and a 5-pip liquidity buffer away from known liquidity clusters before authorizing market execution.",
-  "profit_harvest_threshold": "Lock in 50% of floating profit immediately upon touching $10.00 valuation, trailing the remaining stake to capture $15.00-$30.00 extensions."
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "ABSOLUTE BAN on multi-ticket clustering within 5-second windows; enforce minimum 30-second spacing and structural confirmation between consecutive 0.01 lot additions.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require zero-lag Order Flow Imbalance (OFI) confirmation and a 3-pip breakout buffer past the local micro-range before triggering market execution.",
+  "profit_harvest_threshold": "Instant partial harvest at +$3.00, trailing remaining size with a strict time-decay exit if momentum stalls for >45 seconds."
 }
