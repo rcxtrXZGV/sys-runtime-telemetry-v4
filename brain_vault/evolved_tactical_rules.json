@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of grid/pyramid entries within 500 milliseconds or 0.50 price points of an existing position in XAUUSD.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory order-flow imbalance check and absolute spread filter (< 0.20 pips equivalent on XAUUSD) before execution authorization.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit locks at +$10.00 floating profit to force convergence toward the $15-$30 target envelope."
+  "pyramiding_rule": "Prohibit stacking duplicate tickets within a $2.00 range; require a minimum structural price displacement of $4.00 and positive floating equity on prior tranches before adding exposure.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require a validated 1-minute order-flow imbalance score > 0.65 combined with a Bollinger Band expansion breakout confirmation prior to trade execution.",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in via stepped multi-tier triggers as soon as individual positions cross +$10.00 to prevent floating gains from evaporating."
 }
