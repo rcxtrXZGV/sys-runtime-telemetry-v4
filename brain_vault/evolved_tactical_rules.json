@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit sequential entries within 500ms windows; require a minimum 1.5 ATR price displacement and confirmed momentum divergence before adding consecutive lots.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require 14-period ADX > 25 and volume exceeding the 20-period moving average to prevent entering during low-conviction chop wicks.",
-  "profit_harvest_threshold": "Instantly lock trailing stops to breakeven at +$3.00 floating profit and scale out 50% of volume at +$8.00 to guarantee asymmetric $15-$30 target paths."
+  "pyramiding_rule": "Strict prohibition of consecutive multi-ticket entries within a 60-second window; scaling into positions requires a minimum 0.50 ATR price displacement in favor of the trade.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Volume and volatility must clear an institutional micro-structure liquidity threshold; entry blocked if spread exceeds 35% of the 14-period average true range.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stop-lock once floating profit hits +$5.00 to guarantee asymmetric win capture between $15.00 and $30.00."
 }
