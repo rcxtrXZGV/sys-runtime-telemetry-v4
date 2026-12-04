@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit opening secondary or layered entries (pyramiding) within 15 seconds of an existing position; enforce a minimum 15-pip structural distance before scaling in.",
+  "pyramiding_rule": "Strictly prohibit sequential multi-ticket entries within the exact same minute; enforce a minimum 120-second temporal separation between scale-in orders to prevent correlated cluster execution during spikes.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require minimum 15-minute ATR expansion and directional RSI alignment (>60 for long, <40 for short) to prevent entry during consolidation chop.",
-  "profit_harvest_threshold": "Activate break-even stop immediately upon reaching +$3.00 floating profit; trigger dynamic trailing exit at 50% peak drawdown of floating gain."
+  "new_mandatory_entry_filter": "Require minimum tick-volume imbalance delta and a 5-period ATR expansion confirmation before deploying any market order on XAUUSD.",
+  "profit_harvest_threshold": "Aggressively trigger trailing stop activation on any position achieving +$3.50 floating profit, locking in gains before mean-reversion counter-wicks occur."
 }
