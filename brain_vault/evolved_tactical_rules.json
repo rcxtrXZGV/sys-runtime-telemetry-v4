@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly prohibit adding positions within 60 seconds or 1.00 ATR of a preceding entry; scale-ins must require confirmed structural breakouts.",
+  "pyramiding_rule": "Strictly forbid stacking multiple micro-lots within a 1.5 USD price band; require a minimum 3.0 USD structural breakout clearance before adding exposure",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require an active Volatility Expansion Index (VEI) greater than 1.2 and a minimum 3-bar directional candle body closure prior to order authorization.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit-locking once floating profit crosses +$4.00, protecting wins from evaporating back to negative."
+  "new_mandatory_entry_filter": "Zero-tolerance rule against opening new positions if the 14-period ATR on XAUUSD drops below $0.80 or during known high-impact spread-widening windows",
+  "profit_harvest_threshold": "Instantaneous partial close activation when floating profit hits +$3.50 per lot to lock in asymmetric gains"
 }
