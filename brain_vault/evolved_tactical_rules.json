@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly prohibit sequential scaling into identical price nodes within a 5-second interval to eliminate correlated cluster losses.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strict prohibition of scaling into falling knives or clustered rapid-fire entries within a 60-second window; subsequent lots require a minimum structural price displacement of 1.5 ATR.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a minimum 1.5 ATR breakout confirmation on the 1-minute chart plus order-book imbalance confirmation before execution.",
-  "profit_harvest_threshold": "Lock in trailing profit steps only after the position exceeds +$8.00 floating, allowing runners to achieve the $15-$30 asymmetric objective."
+  "new_mandatory_entry_filter": "Order execution strictly halted unless the short-term order flow imbalance exceeds a 3.5x threshold and confirms alignment with the 15-minute moving average slope.",
+  "profit_harvest_threshold": "Instantly initiate trailing lock-stop protocols once floating profit crosses +$5.00 to guarantee asymmetric win capture between $15 and $30."
 }
