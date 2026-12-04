@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition on adding to losing positions; multi-ticket entries restricted to strictly validated trend momentum triggers with a max correlation limit of 1 per asset.",
+  "pyramiding_rule": "Strict prohibition against grid or batch entries within 500ms windows; require a confirmed 15-pip structural breakout before scaling.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require dynamic ATR expansion confirmation and an institutional volume delta imbalance greater than 1.5 standard deviations prior to market order placement.",
-  "profit_harvest_threshold": "Initiate trailing stops once floating profit hits +$5.00 and execute tranche harvesting to lock in +$15.00 to +$30.00 asymmetric tails."
+  "new_mandatory_entry_filter": "Volume delta and order book imbalance must confirm directional momentum before order placement, filtering out chop wicks.",
+  "profit_harvest_threshold": "Initiate trailing profit locks at +$12.00 to ensure asymmetry guarantees $15-$30+ runners while capping losses at $4-$6."
 }
