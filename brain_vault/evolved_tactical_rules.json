@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict spatial and temporal separation: No new orders allowed within 1.5 ATR or 15 seconds of an existing open position to prevent cascading slippage losses.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a validated multi-timeframe order block or liquidity sweep confirmation combined with zero high-impact macro news releases within a +/- 15 minute window.",
-  "profit_harvest_threshold": "Secure 50% of floating positions at +$10.00 and lock remaining exposure with a breakeven trailing stop to let winners run to the +$15.00 - $30.00 target zone."
+  "pyramiding_rule": "Strict prohibition of simultaneous micro-lot clustering; require a minimum 30-second temporal buffer and confirmed structural breakout before adding exposure.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Mandatory ATR-based volatility filter and order-flow imbalance check to block entries during micro-wicks and low-liquidity transition zones.",
+  "profit_harvest_threshold": "Aggressively trail stops to lock in gains once floating profit on XAUUSD crosses the $3.00 threshold to prevent evaporation."
 }
