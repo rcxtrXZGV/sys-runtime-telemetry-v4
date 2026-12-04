@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-03T23:37:05.698685+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Rapid-fire micro-lot executions clustered within milliseconds (e.g., 20:25:26 to 20:25:29) resulted in over-pyramiding into high-volatility tick noise on XAUUSD, triggering cascading losses as spreads widened.",
-        "risk_asymmetry_flaw": "Pyramiding closely spaced entries without an independent volatility barrier caused average losses (-$1.42) to closely match or exceed small wins, failing the asymmetric requirement of limiting losses to $4-$6 while letting winners run to $15-$30+.",
-        "market_regime_mismatch": "The trading engine executed aggressive entries during compressed micro-reversals, confusing localized liquidity wicks with structural breakouts and causing premature stop-outs."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit sequential entries within a 5-second window on the same symbol; subsequent additions require a minimum price displacement of 1.5 ATR and confirmed momentum confirmation.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Mandate a multi-timeframe volatility and spread filter check; no order is authorized if the current 1-second tick velocity exceeds 3x the 20-period moving average of tick ranges.",
-        "profit_harvest_threshold": "Initiate trailing profit locks dynamically once open positions achieve +$3.00, escalating harvest aggressiveness to ensure winning runs extend to the $15-$30 target band."
-      },
-      "synthesis_directive": "Enforce a mandatory temporal spacing barrier of at least 5 seconds between consecutive scale-in orders and halt execution immediately if tick velocity exceeds 3x normal volatility parameters."
-    },
-    {
       "evolution_timestamp": "2026-12-03T23:42:23.417903+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Rapid micro-scalp clustering on XAUUSD during high-volatility tick bursts resulted in simultaneous multi-ticket drawdowns where spreads and slip consumed edge.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing profit lock at $15.00 floating gain, forcing immediate partial closure if momentum decelerates by 40%."
       },
       "synthesis_directive": "Enforce strict spatial-temporal de-confliction on multi-ticket entries and cap maximum XAUUSD loss per basket at $5.00."
+    },
+    {
+      "evolution_timestamp": "2026-12-04T08:56:10.283424+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "High-frequency micro-scalping cluster entries during high-volatility XAUUSD wicks caused simultaneous compounding losses and premature peak harvest triggers.",
+        "risk_asymmetry_flaw": "Loss magnitude (-$2.63) exceeded optimal win size because trailing mechanisms failed to lock in rapid liquid spikes before sudden mean-reversion counter-wicks.",
+        "market_regime_mismatch": "Executing sequential 0.01 lot orders into tight consolidation zones without checking local order-book depth or spread widening during news windows."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding to losing positions; multi-ticket scaling is only authorized after the initial entry confirms a minimum +$3.00 unrealized profit buffer.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require an ATR-normalized breakout confirmation combined with zero high-impact liquidity sweeps across the immediate 5-minute bar before order placement.",
+        "profit_harvest_threshold": "Instantly scale out 50% of position size upon hitting +$10.00 and trail remaining volume with a strict tight profit lock at +$5.00."
+      },
+      "synthesis_directive": "Enforce strict anti-clustering filters on XAUUSD, capping maximum risk per trade strictly below $5.00 while aggressively trailing floating gains past $10.00."
     }
   ]
 }
