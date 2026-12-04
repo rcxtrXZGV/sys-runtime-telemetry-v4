@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit consecutive order stacking within a $1.00 price band; mandatory minimum distance of $3.50 between scaled entries on XAUUSD.",
+  "pyramiding_rule": "Prohibit multi-ticket stacking within a 50-pip window; enforce minimum spatial and temporal separation of 120 seconds between sequential orders.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a confirmed 3-bar structural rejection wick and order book imbalance check before any micro-lot execution is unlocked.",
-  "profit_harvest_threshold": "Initiate trailing profit capture dynamically once floating profit crosses +$3.50 to guarantee minimum asymmetric green retention."
+  "new_mandatory_entry_filter": "Require Order Book Delta and tick-level volume exhaustion confirmation prior to triggering execution on XAUUSD.",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in when unrealized gains reach +$3.50 to prevent evaporation back to negative territory."
 }
