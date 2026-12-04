@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-04T12:20:54.876033+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Rapid micro-lot clustering and premature triggering of stop losses during high-volatility XAUUSD retracements.",
-        "risk_asymmetry_flaw": "Pyramiding multiple simultaneous micro-entries into tight price bands created aggregated drawdowns exceeding the individual win magnitudes.",
-        "market_regime_mismatch": "Executing sequential breakout attempts during choppy, mean-reverting liquidity sweeps around psychological round numbers."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.5,
-        "pyramiding_rule": "Prohibit stacking orders within a 2.00 price band of an existing open position; mandatory 15-second inter-trade cool-down.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Volume delta and order book imbalance must exceed 1.8x standard deviation of the 20-period moving average before firing an entry.",
-        "profit_harvest_threshold": "Initiate trailing stop-lock once floating profit reaches $3.50 to protect gains from evaporating."
-      },
-      "synthesis_directive": "Enforce strict spatial dispersion on all XAUUSD entries and lock in partial gains immediately upon reaching the $3.50 threshold."
-    },
-    {
       "evolution_timestamp": "2026-12-04T12:22:39.264076+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Rapid micro-lot clustering and sequential stop-loss activation during high-frequency volatility spikes in XAUUSD.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing lock-ins when floating profit exceeds $3.50 to secure asymmetrical $15-$30+ runners without giving back the core."
       },
       "synthesis_directive": "Enforce strict spatial-temporal spacing between scale-in orders and hard-cap individual XAUUSD risk at $4.50 while letting winning momentum run."
+    },
+    {
+      "evolution_timestamp": "2026-12-04T14:41:46.818919+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Aggressive sequential pyramiding into an accelerating XAUUSD micro-trend expansion led to compounding floating drawdowns and premature fixed-dollar stop-outs.",
+        "risk_asymmetry_flaw": "The system allowed losing continuation orders to scale up while winning exits were capped prematurely by tight mechanical profit targets.",
+        "market_regime_mismatch": "High-velocity momentum wicks during active US session handovers triggered clustered stop-losses and erratic sentinel trailing exits."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding to losing positions; multi-tier entry scaling is only authorized if the preceding tranche has achieved a minimum +$3.00 floating profit and moved to breakeven.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require an multi-timeframe order book imbalance confirmation and an ATR expansion filter exceeding 1.5x before opening any new XAUUSD or BTCUSD position.",
+        "profit_harvest_threshold": "Initiate dynamic partial profit locks when floating profit reaches +$6.00, trailing the remaining allocation to capture extended runs up to +$25.00."
+      },
+      "synthesis_directive": "Halt all unhedged scaling into momentum extremes, enforce a hard $5.00 maximum stop-loss cap per instrument, and mandate structural trailing profit locks to guarantee asymmetric win-to-loss ratios."
     }
   ]
 }

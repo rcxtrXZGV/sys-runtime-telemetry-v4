@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly prohibit adding to positions within 30 seconds or 1.5 ATR of a previous ticket to prevent clustering fills in noise wicks.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a minimum 3-tick directional volume delta confirmation and an aggregate spread filter below 35 points on XAUUSD prior to order submission.",
-  "profit_harvest_threshold": "Initiate aggressive trailing lock-ins when floating profit exceeds $3.50 to secure asymmetrical $15-$30+ runners without giving back the core."
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; multi-tier entry scaling is only authorized if the preceding tranche has achieved a minimum +$3.00 floating profit and moved to breakeven.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require an multi-timeframe order book imbalance confirmation and an ATR expansion filter exceeding 1.5x before opening any new XAUUSD or BTCUSD position.",
+  "profit_harvest_threshold": "Initiate dynamic partial profit locks when floating profit reaches +$6.00, trailing the remaining allocation to capture extended runs up to +$25.00."
 }
