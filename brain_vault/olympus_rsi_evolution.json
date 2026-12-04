@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-04T10:02:32.109401+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Rapid micro-scalp clustering and slippage during volatile XAUUSD high-frequency order book sweeps, leading to consecutive localized losses under 'SENTINEL_PEAK_HARVEST' execution.",
-        "risk_asymmetry_flaw": "Losses ($2.63 max single loss) frequently outpaced smaller wins (+$0.69, +$0.85) because of delayed profit harvesting and tight trailing stop triggers getting whipped out before the $15-$30 target asymmetry could materialize.",
-        "market_regime_mismatch": "Entering sequential positions in high-frequency spread expansion windows without accounting for instantaneous liquidity voids, causing negative slippage on exit."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition on adding to losing positions or executing multiple rapid sequential micro-entries within a 60-second window; scale-in only permitted on verified 5-minute structural impulse continuation.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Volume delta and tick momentum must confirm directional persistence via a 3-bar moving average expansion before opening orders on XAUUSD, Crypto, or Forex.",
-        "profit_harvest_threshold": "Initiate aggressive partial or full profit lock-in when unrealized gains reach $12-$15 to prevent give-backs, while allowing runners with a break-even stop to target $30."
-      },
-      "synthesis_directive": "Enforce strict single-ticket execution gating with a hard $5 risk cap, eliminating clustered rapid entries and prioritizing asymmetric $15-$30 profit extensions."
-    },
-    {
       "evolution_timestamp": "2026-12-04T10:04:14.151993+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Rapid-fire multi-ticket entry during micro-volatility spikes ('SENTINEL_PEAK_HARVEST') causing simultaneous drawdowns, compounded by an unbuffered fixed-price stop loss hit on ticket 1725273541.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate trailing profit locks at +$12.00 to ensure asymmetry guarantees $15-$30+ runners while capping losses at $4-$6."
       },
       "synthesis_directive": "Enforce strict inter-trade time delays to eliminate rapid-fire cluster entries, capping max downside per transaction at $5.00 while allowing winning XAUUSD trends to stretch unhindered toward $30."
+    },
+    {
+      "evolution_timestamp": "2026-12-04T12:00:00.000000+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Rapid micro-scalp clustering under 'SENTINEL_PEAK_HARVEST' comments followed by trailing stop-loss compression during high-velocity volatility bursts, causing sequential executions to trigger negative closures close to the spread.",
+        "risk_asymmetry_flaw": "Micro-lots entered closely together without sufficient structural distance, causing compounding drawdowns when momentum reversed sharply against the trailing barrier.",
+        "market_regime_mismatch": "Executing dense scaling loops in high-frequency whipsaws where mean-reversion impulses triggered stops before the macro trend could compensate."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 4.5,
+        "pyramiding_rule": "Strictly prohibit consecutive entries within a 1-second interval; minimum 15-second structural confirmation required between layered tickets.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require Volume Profile delta confirmation and a 5-pip liquidity buffer away from known liquidity clusters before authorizing market execution.",
+        "profit_harvest_threshold": "Lock in 50% of floating profit immediately upon touching $10.00 valuation, trailing the remaining stake to capture $15.00-$30.00 extensions."
+      },
+      "synthesis_directive": "Enforce strict temporal spacing between sequential orders and cap individual trade drawdowns under $4.50 while demanding asymmetric $15+ profit runs."
     }
   ]
 }
