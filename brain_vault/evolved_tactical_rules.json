@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strict prohibition on sequential entries within 10 seconds of a prior fill; any subsequent scale-in requires a confirmed 15-pip structural breakout and positive floating PnL on the lead tranche.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strictly prohibit sequential entries within 5 seconds or 0.50 points of an existing position; require confirmed structural continuation before scaling.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandatory ATR volatility contraction filter combined with a 5-period volume moving average confirmation to block high-impact spread-widening wicks.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stops when unrealized profit hits +$8.00 to protect against evaporation, allowing runners to stretch to the +$15.00-$30.00 objective."
+  "new_mandatory_entry_filter": "Zero entry authorized unless Order Flow Imbalance and micro-volatility Z-score confirm divergence from recent peak wicks.",
+  "profit_harvest_threshold": "Aggressively lock in green runs via trailing triggers once floating profit hits +$3.50 to protect against evaporation."
 }
