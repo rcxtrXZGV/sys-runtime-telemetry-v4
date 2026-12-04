@@ -4,22 +4,6 @@
     {
       "evolution_timestamp": "2026-12-04T12:00:00.000000+00:00",
       "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Rapid micro-scalp clustering under 'SENTINEL_PEAK_HARVEST' comments followed by trailing stop-loss compression during high-velocity volatility bursts, causing sequential executions to trigger negative closures close to the spread.",
-        "risk_asymmetry_flaw": "Micro-lots entered closely together without sufficient structural distance, causing compounding drawdowns when momentum reversed sharply against the trailing barrier.",
-        "market_regime_mismatch": "Executing dense scaling loops in high-frequency whipsaws where mean-reversion impulses triggered stops before the macro trend could compensate."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.5,
-        "pyramiding_rule": "Strictly prohibit consecutive entries within a 1-second interval; minimum 15-second structural confirmation required between layered tickets.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require Volume Profile delta confirmation and a 5-pip liquidity buffer away from known liquidity clusters before authorizing market execution.",
-        "profit_harvest_threshold": "Lock in 50% of floating profit immediately upon touching $10.00 valuation, trailing the remaining stake to capture $15.00-$30.00 extensions."
-      },
-      "synthesis_directive": "Enforce strict temporal spacing between sequential orders and cap individual trade drawdowns under $4.50 while demanding asymmetric $15+ profit runs."
-    },
-    {
-      "evolution_timestamp": "2026-12-04T12:00:00.000000+00:00",
-      "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Rapid micro-scalp execution clustering (SENTINEL_PEAK_HARVEST) fired multiple consecutive 0.01 lots during high-volatility tick velocity, leading to compound negative slippage and premature exit into whipsaws.",
         "risk_asymmetry_flaw": "Losses like ticket 1725273541 (-$2.63) exceeded optimal containment bounds due to trailing stop-losses lagging behind violent counter-trend mean reversions on XAUUSD.",
         "market_regime_mismatch": "Executing sequential entries during low-liquidity transition sessions where price compressed inside narrow algorithmic distribution bands before expanding."
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing profit lock at +$10.00 while scaling out tranches to allow runner positions to target the $15-$30+ zone."
       },
       "synthesis_directive": "Enforce strict spatial separation between sequential entries to prevent clustering stop-outs and mandate aggressive trailing locks once positions clear the +$10.00 threshold."
+    },
+    {
+      "evolution_timestamp": "2026-12-04T14:01:41.933555+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Rapid-fire multi-ticket cluster execution (pyramiding into micro-wicks) on XAUUSD during high volatility, causing cascading losses before profit targets could form.",
+        "risk_asymmetry_flaw": "Several cluster tickets executed in rapid succession without sufficient spatial spacing, allowing correlated entries to breach stop limits simultaneously.",
+        "market_regime_mismatch": "Executing peak-harvest entries during tight consolidation spikes where standard spreads and commission drags outweigh minor directional moves."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 4.5,
+        "pyramiding_rule": "Prohibit opening multiple tickets within a 10-second window on the same symbol; subsequent scale-ins require a minimum favorable price displacement of $2.00.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "ATR(14) expansion validation and zero-spread-anomaly check prior to order authorization",
+        "profit_harvest_threshold": "Scale out 50% of position at +$10.00 floating profit, lock remaining volume at breakeven + commission offset."
+      },
+      "synthesis_directive": "Enforce strict temporal spacing between scale-in orders and hard-cap maximum drawdown exposure per instrument cluster to maintain optimal asymmetric risk ratios."
     }
   ]
 }

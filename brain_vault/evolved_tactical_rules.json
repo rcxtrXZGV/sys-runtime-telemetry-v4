@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of consecutive order stacking within a 5-pip window; mandatory confirmation of structural trend continuation via higher timeframe MFI before scaling in.",
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Prohibit opening multiple tickets within a 10-second window on the same symbol; subsequent scale-ins require a minimum favorable price displacement of $2.00.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require an absolute minimum 3.0 ATR liquidity buffer and a validated order block rejection footprint before executing any volume order.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit lock at +$10.00 while scaling out tranches to allow runner positions to target the $15-$30+ zone."
+  "new_mandatory_entry_filter": "ATR(14) expansion validation and zero-spread-anomaly check prior to order authorization",
+  "profit_harvest_threshold": "Scale out 50% of position at +$10.00 floating profit, lock remaining volume at breakeven + commission offset."
 }
