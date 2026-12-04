@@ -4,22 +4,6 @@
     {
       "evolution_timestamp": "2026-12-03T23:00:00.000000+00:00",
       "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Rapid micro-scalping executions during high-frequency volatility clusters triggered premature stop-outs and negative slippage on XAUUSD.",
-        "risk_asymmetry_flaw": "Frequent multi-ticket entries clustered in tight price windows created over-leverage, causing total loss sums to exceed win sums despite a high win frequency.",
-        "market_regime_mismatch": "Executing mean-reversion peak harvests inside strong high-impact breakout momentum wicks without volatility-adjusted spacing."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition on adding to losing positions; mandatory minimum 1.5 ATR price separation for any secondary scaling orders.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Zero-order authorization during 5-minute ATR expansions exceeding 2.5x the 20-period moving average.",
-        "profit_harvest_threshold": "Initiate aggressive trailing stop locking at +$3.50 per 0.01 lot to prevent floating green from evaporating into negative closes."
-      },
-      "synthesis_directive": "Enforce strict volatility-gated entry filters and hard-capped risk-reward ratios to ensure maximum drawdowns never breach the $5.00 limit while letting winners run past $15.00."
-    },
-    {
-      "evolution_timestamp": "2026-12-03T23:00:00.000000+00:00",
-      "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Rapid micro-lot clustering and rapid-fire execution within a 3-second window triggered over-leveraged drawdowns during a localized liquidity vacuum.",
         "risk_asymmetry_flaw": "Losses (-$1.80 max) outweighed standard wins due to premature profit-taking on micro-scalps while allowing minor adverse wicks to bleed deeper than intended.",
         "market_regime_mismatch": "The 'SENTINEL_PEAK_HARVEST' algorithm fired multiple consecutive entries into high-frequency order-book noise around the $3745.00 handle without validating structural continuation."
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Trigger hard trailing take-profit locks as soon as floating P&L hits +$5.00 to prevent positive slippage evaporation."
       },
       "synthesis_directive": "Enforce strict temporal filters to block entries during low-liquidity session rollovers, capping maximum per-trade drawdown strictly below $5.00."
+    },
+    {
+      "evolution_timestamp": "2026-12-04T08:27:29.344193+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Rapid-fire execution of SENTINEL_PEAK_HARVEST on multiple layered orders during high-volatility micro-pullbacks, closing positions after floating profits evaporated into negative territory.",
+        "risk_asymmetry_flaw": "Sentinel harvest triggers allowed floating gains to completely decay, resulting in micro-losses (-$1.19 to -$2.63) across rapid multi-position clusters instead of securing minimum guaranteed profit locks.",
+        "market_regime_mismatch": "Low-liquidity off-peak momentum decay and choppy range compression caused trailing stops and sentinel harvesters to get hit repeatedly without price reaching expanded RR targets."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit opening secondary or layered entries (pyramiding) within 15 seconds of an existing position; enforce a minimum 15-pip structural distance before scaling in.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require minimum 15-minute ATR expansion and directional RSI alignment (>60 for long, <40 for short) to prevent entry during consolidation chop.",
+        "profit_harvest_threshold": "Activate break-even stop immediately upon reaching +$3.00 floating profit; trigger dynamic trailing exit at 50% peak drawdown of floating gain."
+      },
+      "synthesis_directive": "Enforce mandatory hard break-even lock at +$3.00 gain and block multi-position grid layering to ensure peak profit preservation and zero negative trailing harvests."
     }
   ]
 }
