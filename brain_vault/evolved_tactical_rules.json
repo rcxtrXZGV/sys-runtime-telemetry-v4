@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition on opening consecutive secondary positions within 1000ms of a prior entry; require a proven price displacement of at least 2.5 ATR before scaling.",
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Strict prohibition of scaling into consecutive orders within a 5-second window; mandatory 15-second cooling period between fills on the same asset.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require zero high-impact liquidity wicks across the 1-minute order-flow imbalance indicator and a minimum 3-pip spread boundary check before routing.",
-  "profit_harvest_threshold": "Instantly secure partials at +$15.00 minimum while trailing stops dynamically to lock in +$5.00 baseline protection."
+  "new_mandatory_entry_filter": "Require order book delta confirmation and minimum ATR expansion before dispatching micro-lot tickets on XAUUSD.",
+  "profit_harvest_threshold": "Trigger partial trailing micro-harvests at +$2.50 to guarantee positive skewness before attempting $15-$30 tail runs."
 }
