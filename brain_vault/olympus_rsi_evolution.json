@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-04T08:34:02.925650+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "High-frequency clustered entries via 'SENTINEL_PEAK_HARVEST' comment during a localized micro-reversal, resulting in multiple simultaneous negative tickets that compounded drawdowns.",
-        "risk_asymmetry_flaw": "Pyramiding multiple 0.01 lots into tight consecutive ranges without spacing buffers, allowing slippage and spreads to turn micro-scalps into -$1.20 to -$2.63 losses while wins capped prematurely around +$0.85 to +$5.76.",
-        "market_regime_mismatch": "Executing consecutive scale-in orders during high-volatility XAUUSD whipsaws where price retraced past entry clusters instantly, triggering hard stop-losses."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.5,
-        "pyramiding_rule": "Prohibit rapid-fire micro-scaling in identical price zones; consecutive entries on the same asset must be separated by a minimum of 1.5 ATR and confirmed by secondary momentum divergence.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Zero entry authorization unless Order Book Imbalance exceeds 65% and tick volume confirms directional velocity on the 1-minute chart.",
-        "profit_harvest_threshold": "Initiate trailing profit capture or scale-out execution immediately upon crossing +$10.00 floating profit to ensure winners reliably reach the $15-$30+ asymmetric target."
-      },
-      "synthesis_directive": "Enforce strict spatial dispersion for all scaling entries and lock in trailing stop-loss triggers to guarantee maximum profit capture of $15-$30 while capping max loss below $5.00."
-    },
-    {
       "evolution_timestamp": "2026-12-04T08:35:49.315757+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Rapid cluster executions during SENTINEL_PEAK_HARVEST closed multiple concurrent micro-positions in negative floating equity due to spread expansion and slippage.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing profit lock at +$10.00 unrealized, forcing partial closures to ensure asymmetric $15-$30+ payout runs."
       },
       "synthesis_directive": "Enforce a hard structural time-gate of 15 seconds between consecutive scale-ins on XAUUSD and mandate strict adherence to the $5.00 maximum risk boundary."
+    },
+    {
+      "evolution_timestamp": "2026-12-04T10:16:36.428849+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Rapid micro-lot clustering and dense sequence scaling (SENTINEL_PEAK_HARVEST firing rapid multi-ticket entries within the exact same second) created localized over-exposure right before counter-trend volatility wicks.",
+        "risk_asymmetry_flaw": "Loss sums (-$15.26 across 10 losses) closely matched win sums (+$16.19 across 10 wins), destroying the required 3x-6x asymmetry where losses must stay capped at $4-$6 while winners run to $15-$30+.",
+        "market_regime_mismatch": "Entering during tight high-frequency clusters in XAUUSD without filtering out sub-second localized liquidity voids caused multiple parallel stop-outs before directional expansion could occur."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of simultaneous multi-ticket entry bursts; subsequent positions in XAUUSD are forbidden until the prior ticket achieves a minimum +$5.00 floating profit and moves stop-loss to breakeven.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require an ATR(14) volatility expansion confirmation and a minimum 3-candle structural sweep of prior liquidity before order execution is authorized.",
+        "profit_harvest_threshold": "Initiate aggressive trailing profit harvest triggers once the position crosses +$15.00 to ensure winners reach the mandatory $15-$30+ target zone."
+      },
+      "synthesis_directive": "Enforce strict single-ticket execution gating with a hard maximum loss cap of $5.00 and mandatory profit trailing above $15.00 to restore mathematical skew."
     }
   ]
 }
