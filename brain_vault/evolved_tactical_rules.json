@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against placing multiple orders within a 5-second execution window; spacing must exceed 60 seconds and require a minimum 3-pip structural breakout confirmation.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Volume delta and order-book imbalance must exceed 1.5 standard deviations in the direction of the trade before execution, with zero active fills in the same direction within the last 60 seconds.",
-  "profit_harvest_threshold": "Initiate trailing stops once floating profit reaches $3.00, securing profit dynamically to prevent the $1.50+ givebacks observed in recent losses."
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Prohibit identical-timestamp grid clustering; mandatory 120-second cooldown and 150-pip structural breakout confirmation required before scaling into any existing XAUUSD position.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "ATR(14) expansion filter: Entry is strictly blocked unless the current 1-minute candle body exceeds 1.5x the average rolling volatility range.",
+  "profit_harvest_threshold": "Instant partial harvest triggers when floating profit reaches +$3.50 to lock in gains before volatility reversion occurs."
 }
