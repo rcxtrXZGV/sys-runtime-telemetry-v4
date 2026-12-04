@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-03T23:00:00.000000+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Rapid micro-lot clustering and dense multi-order execution during high-frequency volatility spikes caused simultaneous drawdowns exceeding individual profit buffers.",
-        "risk_asymmetry_flaw": "Losses clustered closely together (-$1.19 to -$1.80) outpaced the frequency of asymmetric outlier wins, resulting in a net negative session sum.",
-        "market_regime_mismatch": "High-velocity breakout/reversal conditions on XAUUSD bypassed standard trailing mechanisms, catching positions on the wrong side of sharp liquidity wicks."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit sequential micro-lot stacking within tight 1-second intervals; require a minimum 3-pip price displacement and confirmed momentum divergence before adding exposure.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Zero entry authorization during localized tick-velocity surges unless Order Book imbalance exceeds 75% in the direction of the trade.",
-        "profit_harvest_threshold": "Instant partial harvest at $3.00 floating profit, with trailing activation locking in minimum $1.50 on remaining tranches."
-      },
-      "synthesis_directive": "Enforce strict temporal spacing between entries to prevent clustered stop-outs while capping individual maximum loss exposure tightly below $5.00."
-    },
-    {
       "evolution_timestamp": "2026-12-03T22:48:58.156981+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Rapid micro-lot clustering and high-frequency order bunching into a volatile XAUUSD retracement wick, causing multiple sequential stop-outs.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Instantly lock in partial profits when the position crosses +$3.50 to secure asymmetrical risk-reward ratios without waiting for full reversal triggers."
       },
       "synthesis_directive": "Enforce a mandatory 60-second cool-down window between consecutive orders on XAUUSD to eliminate clustered drawdown spikes and preserve risk asymmetry."
+    },
+    {
+      "evolution_timestamp": "2026-12-04T08:19:13.862784+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Rapid micro-lot clustering and cascading entries during high-frequency volatility spikes triggered consecutive stop-outs within milliseconds.",
+        "risk_asymmetry_flaw": "Pyramiding into tight execution windows without a minimum structural distance caused multiple simultaneous drawdowns that eclipsed the typical micro-win size.",
+        "market_regime_mismatch": "Aggressive counter-trend entries attempting peak harvest during tight consolidation ranges resulted in commission drag and premature stop triggers."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Prohibit stacking orders within a 500ms window; subsequent positions require a minimum favorable price displacement of 1.5 ATR.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require zero spread expansion beyond 1.5x the 20-period median and a confirmed multi-timeframe directional momentum alignment prior to execution.",
+        "profit_harvest_threshold": "Initiate trailing stop protection immediately upon reaching +$3.50 floating profit to lock in gains and eliminate evaporation."
+      },
+      "synthesis_directive": "Enforce strict execution spacing and hard risk capping per asset class to guarantee that no multi-ticket drawdown exceeds the $5.00 limit while letting winners run past $15.00."
     }
   ]
 }

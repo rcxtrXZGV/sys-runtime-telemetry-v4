@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit sequential multi-entry scaling within a 60-second window on the same asset to avoid correlated micro-drawdowns.",
+  "pyramiding_rule": "Prohibit stacking orders within a 500ms window; subsequent positions require a minimum favorable price displacement of 1.5 ATR.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a 15-second volatility filter and an order-book imbalance confirmation before any entry ticket is dispatched.",
-  "profit_harvest_threshold": "Instantly lock in partial profits when the position crosses +$3.50 to secure asymmetrical risk-reward ratios without waiting for full reversal triggers."
+  "new_mandatory_entry_filter": "Require zero spread expansion beyond 1.5x the 20-period median and a confirmed multi-timeframe directional momentum alignment prior to execution.",
+  "profit_harvest_threshold": "Initiate trailing stop protection immediately upon reaching +$3.50 floating profit to lock in gains and eliminate evaporation."
 }
