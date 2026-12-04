@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against grid scaling or adding consecutive positions within 500ms intervals; mandatory dispersion of at least 15 ATR units between secondary entries.",
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Absolute prohibition against stacking multiple 0.01 volume orders within a 3-second window on the same price node to prevent clustered slippage.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a validated 3-bar multi-timeframe volume imbalance confirmation and a zero-spread window before authorizing any 0.01 lot order execution on XAUUSD or BTCUSD.",
-  "profit_harvest_threshold": "Secure 50% of open floating profit immediately upon reaching +$10.00, trailing the remaining allocation aggressively to lock in the target $15-$30 asymmetric win zone."
+  "new_mandatory_entry_filter": "Require a minimum 5-pip liquidity void confirmation and zero high-impact spread expansion before authorizing order dispatch.",
+  "profit_harvest_threshold": "Instantly lock in trailing stops once floating profit hits +$3.50 to protect gains from evaporating into commissions and spreads."
 }
