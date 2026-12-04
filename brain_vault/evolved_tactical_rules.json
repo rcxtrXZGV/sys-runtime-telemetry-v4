@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly forbid adding new positions within 45 seconds of an active position; prohibit pyramiding unless floating position is in profit by at least +1.5x ATR.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require 15-minute Trend Alignment with ATR volatility expansion (>2.0) and a minimum 30-second cooldown period between execution fills.",
-  "profit_harvest_threshold": "Lock 30% partial profit at +$5.00 gain, shift SL to Breakeven + $1.00, and engage trailing sentinel only after floating profit exceeds +$12.00."
+  "pyramiding_rule": "Absolute prohibition on opening concurrent positions within 60 seconds or within 2.0 ATR distance of an existing position; pyramid only allowed if existing trades are secured at +1.0 R profit.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require M1 Volatility Expansion Index (VEI) to be below 2.0x 1-hour baseline ATR prior to authorizing market execution.",
+  "profit_harvest_threshold": "Initiate dynamic ratchet lock only when trade exceeds +$3.00 floating gain, maintaining a 35% peak-to-trough trailing distance to allow upside expansion to $15-$30+."
 }
