@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit consecutive entries within the same 60-second structural window to prevent micro-pyramiding into high-frequency wicks.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a minimum 15-period ATR expansion threshold and zero macro high-impact news flags in a 10-minute buffer before authorizing order placement.",
-  "profit_harvest_threshold": "Instantly initiate partial profit locks when floating profit hits +$5.00, trailing the remaining balance dynamically to capture target runs of $15.00 to $30.00+."
+  "pyramiding_rule": "Strictly prohibit adding to positions unless floating profit of existing entry exceeds +$5.00; maximum 2 positions per symbol cluster.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require 5-minute ATR expansion (>2.50) and a minimum projected Risk-Reward ratio of 1:3 before authorizing any trade execution.",
+  "profit_harvest_threshold": "Lock 50% lot size at +$5.00 floating gain, move stop loss to breakeven +$1.00, and let remaining volume run to +$15.00 to +$30.00 target."
 }
