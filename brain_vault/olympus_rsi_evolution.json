@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-04T10:30:41.147997+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Execution cluster panic-closing via SENTINEL_PEAK_HARVEST where multiple sub-second micro-positions were liquidated simultaneously during local noise wicks at floating losses.",
-        "risk_asymmetry_flaw": "Premature profit harvesting on winning deals ($0.69 to $1.71) truncated positive asymmetry, preventing trades from reaching the $15-$30 target range while clustered micro-losses accumulated.",
-        "market_regime_mismatch": "Trading during low-liquidity transition windows without an ATR-expansion filter, resulting in stops being swept by micro-structure spikes."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly forbid adding new positions within 45 seconds of an active position; prohibit pyramiding unless floating position is in profit by at least +1.5x ATR.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require 15-minute Trend Alignment with ATR volatility expansion (>2.0) and a minimum 30-second cooldown period between execution fills.",
-        "profit_harvest_threshold": "Lock 30% partial profit at +$5.00 gain, shift SL to Breakeven + $1.00, and engage trailing sentinel only after floating profit exceeds +$12.00."
-      },
-      "synthesis_directive": "Enforce a mandatory 30-second execution cooldown to eliminate order stacking and clamp maximum drawdown per cycle to $5.00 while allowing winners to run past $15.00."
-    },
-    {
       "evolution_timestamp": "2026-12-04T10:32:45.678995+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Rapid multi-position cluster execution during a 4-second volatility window (20:25:26-20:25:29 UTC), causing localized drawdown accumulation and premature forced liquidations.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing structural lock-in the moment floating profit hits +$3.50 to protect against evaporation."
       },
       "synthesis_directive": "Enforce strict single-ticket execution per directional node with a hard $4.50 max stop-loss and instant structural trailing profit locks to eliminate compounding drawdown clusters."
+    },
+    {
+      "evolution_timestamp": "2026-12-04T12:20:54.876033+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Rapid micro-lot clustering and premature triggering of stop losses during high-volatility XAUUSD retracements.",
+        "risk_asymmetry_flaw": "Pyramiding multiple simultaneous micro-entries into tight price bands created aggregated drawdowns exceeding the individual win magnitudes.",
+        "market_regime_mismatch": "Executing sequential breakout attempts during choppy, mean-reverting liquidity sweeps around psychological round numbers."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 4.5,
+        "pyramiding_rule": "Prohibit stacking orders within a 2.00 price band of an existing open position; mandatory 15-second inter-trade cool-down.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Volume delta and order book imbalance must exceed 1.8x standard deviation of the 20-period moving average before firing an entry.",
+        "profit_harvest_threshold": "Initiate trailing stop-lock once floating profit reaches $3.50 to protect gains from evaporating."
+      },
+      "synthesis_directive": "Enforce strict spatial dispersion on all XAUUSD entries and lock in partial gains immediately upon reaching the $3.50 threshold."
     }
   ]
 }
