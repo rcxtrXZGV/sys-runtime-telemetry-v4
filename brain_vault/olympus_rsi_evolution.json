@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-04T10:14:56.602793+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Rapid-fire execution bursts ('SENTINEL_PEAK_HARVEST') within single-second intervals leading to cluster stop-outs during localized retracements, combined with unhedged single-directional drift resulting in a -$2.63 maximum loss on ticket 1725273541.",
-        "risk_asymmetry_flaw": "Loss magnitude (-$2.63 max loss) significantly outpaced standard low-end wins (e.g., +$0.69, +$0.85), breaking the required $4-$6 loss versus $15-$30+ win distribution.",
-        "market_regime_mismatch": "High-frequency micro-entries deployed during volatile XAUUSD liquidity sweeps without adequate structural confirmation, causing premature execution overlap and slippage."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit consecutive micro-lot scaling within sub-second intervals; enforce a minimum 15-second time delta and ATR expansion filter between consecutive scaling orders.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a confirmed 3-bar structural liquidity sweep and a minimum volume threshold of 0.05 standard deviation above the 20-period moving average before order placement is authorized.",
-        "profit_harvest_threshold": "Initiate aggressive trailing profit lock at +$10.00 unrealized, forcing partial closures to ensure asymmetric $15-$30+ payout runs."
-      },
-      "synthesis_directive": "Enforce a hard structural time-gate of 15 seconds between consecutive scale-ins on XAUUSD and mandate strict adherence to the $5.00 maximum risk boundary."
-    },
-    {
       "evolution_timestamp": "2026-12-04T10:16:36.428849+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Rapid micro-lot clustering and dense sequence scaling (SENTINEL_PEAK_HARVEST firing rapid multi-ticket entries within the exact same second) created localized over-exposure right before counter-trend volatility wicks.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing stop-lock once floating profit crosses +$8.00 to guarantee net green preservation."
       },
       "synthesis_directive": "Enforce strict anti-clustering spacing on XAUUSD, capping maximum risk per ticket at $4.50 while demanding quantitative volume confirmation on every entry."
+    },
+    {
+      "evolution_timestamp": "2026-12-04T12:12:51.974807+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Rapid-fire micro-pyramiding (tickets 1724731440 through 1724731538) into local volatility wicks combined with a lagging stop-loss response on ticket 1725273541 (-$2.63).",
+        "risk_asymmetry_flaw": "Pyramiding multiple 0.01 lots during choppy reversal attempts without sufficient spatial dispersion increased total exposure, resulting in stacked drawdowns that exceeded single optimal win values.",
+        "market_regime_mismatch": "Executing aggressive SENTINEL_PEAK_HARVEST logic in high-frequency whipsaw nodes where spread and micro-reversals trap entries before trend continuation."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding secondary positions within 1.5 ATR of an existing open ticket; scale-ins require minimum 30-second temporal separation and confirmed momentum continuation.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Mandate a multi-timeframe micro-structure volume confirmation and a minimum 1.2x ATR spread buffer before authorizing any market execution.",
+        "profit_harvest_threshold": "Instantly lock in trailing stops upon hitting a +$3.00 floating profit threshold to prevent value evaporation."
+      },
+      "synthesis_directive": "Enforce strict spatial-temporal isolation on all Gold entries and lock in trailing protection the moment a trade crosses +$3.00."
     }
   ]
 }
