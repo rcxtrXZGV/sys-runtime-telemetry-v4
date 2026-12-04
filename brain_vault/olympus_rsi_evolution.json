@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-04T09:53:17.394131+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Rapid-fire execution of Sentinel Peak Harvest on stacked sub-positions during sub-second spread spikes, realizing net negative exits.",
-        "risk_asymmetry_flaw": "Harvesting tiny micro-wins ($0.69\u2013$0.85) while absorbing full stop-loss exits ($1.80\u2013$2.63), creating a negative expectancy skew.",
-        "market_regime_mismatch": "Executing micro-scalps during illiquid session transitions (20:25 UTC) where spread widening triggers artificial peak harvest exits."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Prohibit sub-second position stacking; require minimum 1.5 ATR spacing between scale-in entries with previous leg locked at breakeven.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require M15 trend confirmation and spread < 0.30 XAUUSD points prior to authorizing any order execution.",
-        "profit_harvest_threshold": "Lock minimum $10.00 unrealized gain before Sentinel Peak Harvest trigger is permitted to arm."
-      },
-      "synthesis_directive": "Block rapid-fire exit cascades by requiring minimum $10 floating profit before harvest activation and locking a 5.0 max loss cap."
-    },
-    {
       "evolution_timestamp": "2026-12-04T09:55:40.221804+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Aggressive high-frequency scalar scaling and pyramiding into micro-volatility wicks during XAUUSD session closes, compounded by delayed stop activations.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing or tranche closing once floating profit touches +$12.00 to prevent evaporation back to negative territory."
       },
       "synthesis_directive": "Enforce strict anti-clustering parameters and cap total cumulative exposure per move to $5.00 maximum risk on XAUUSD."
+    },
+    {
+      "evolution_timestamp": "2026-12-04T12:00:00.000000+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Rapid micro-lot pyramiding during high-volatility peak consolidation zones (tickets 1724731440 through 1724731538) compounded drawdowns when the market flickered against the entry, while ticket 1725273541 suffered from an improperly anchored tight stop-loss caught in standard spread widening.",
+        "risk_asymmetry_flaw": "Clustered sequential entries without sufficient spacing allowed correlated micro-drawdowns to stack up, exceeding the intended single-trade risk envelope before the peak harvest logic could fire.",
+        "market_regime_mismatch": "Executing rapid multi-entry loops during low-liquidity transition candles where intraday noise breached tight threshold parameters."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 4.5,
+        "pyramiding_rule": "Strictly prohibit sequential entries within a 1.0 point price band; subsequent positions require a confirmed trend continuation trigger and minimum 1.5 ATR price displacement.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Mandatory order block confirmation with volume delta validation before any XAUUSD order execution.",
+        "profit_harvest_threshold": "Initiate aggressive trailing profit locks as soon as floating profit crosses +$3.50 to protect against volatile retracements."
+      },
+      "synthesis_directive": "Enforce mandatory spatial separation between consecutive entries and hard-cap maximum drawdown per trade cluster at $4.50."
     }
   ]
 }
