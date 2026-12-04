@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit sequential multi-ticket compounding within the same 60-second window; enforce a minimum 5-minute cooldown and structural break of high/low before scaling into XAUUSD positions.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero entry authorization unless the absolute bid-ask spread is under 25% of the average 10-period ATR and momentum divergence is confirmed on dual M1/M5 timeframes.",
-  "profit_harvest_threshold": "Instantly initiate trailing mitigation when floating profit hits $10.00, locking in a hard floor at breakeven plus commission to guarantee wins reach the $15-$30+ target zone."
+  "pyramiding_rule": "Strictly prohibit consecutive entries within the same 60-second structural window to prevent micro-pyramiding into high-frequency wicks.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require a minimum 15-period ATR expansion threshold and zero macro high-impact news flags in a 10-minute buffer before authorizing order placement.",
+  "profit_harvest_threshold": "Instantly initiate partial profit locks when floating profit hits +$5.00, trailing the remaining balance dynamically to capture target runs of $15.00 to $30.00+."
 }
