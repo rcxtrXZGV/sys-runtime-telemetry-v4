@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-04T08:05:39.072196+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Rapid micro-scalp clustering and pyramiding into volatile 1-second price wicks, compounded by a fixed stop-loss hitting immediately after entry during high-frequency execution spikes.",
-        "risk_asymmetry_flaw": "Frequent early exits on micro-losses ($1.19-$2.63) while high-potential runs failed to reach the intended $15-$30 target band due to premature 'SENTINEL_PEAK_HARVEST' triggers.",
-        "market_regime_mismatch": "Entering XAUUSD momentum bursts during low-liquidity rollover hours where spread widening and aggressive whipsaws trigger tight algorithmic safety stops."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of scaling into consecutive ticks within a 5-second window; subsequent orders require a validated structural breakout and positive floating equity on the parent order.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Zero execution permitted during high-impact spread expansion zones; require an ATR volatility normalization check and an order-flow imbalance confirmation before market entry.",
-        "profit_harvest_threshold": "Scale out 50% of volume at a $5.00 gain, trailing the remaining 50% with a dynamic ATR step-lock to capture extended $15-$30 institutional moves."
-      },
-      "synthesis_directive": "Enforce strict anti-clustering spacing for all entries and mandate dynamic trailing profit locks to eliminate premature harvesting while capping absolute losses at $5.00."
-    },
-    {
       "evolution_timestamp": "2026-12-04T08:07:11.982326+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Rapid micro-lot clustering and cascading entries during high-frequency volatility wicks caused simultaneous stop-outs and erratic negative drawdowns.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Scale out 50% of position at +$5.00, trailing the remaining balance dynamically with a tight institutional ATR step to capture extended $15-$30+ runs."
       },
       "synthesis_directive": "Enforce strict spatial-temporal spacing between entries and lock in trailing profit structures to eliminate micro-clustering drawdowns while forcing winners to run past $15."
+    },
+    {
+      "evolution_timestamp": "2026-12-04T09:34:10.900447+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Rapid multi-ticket cluster execution during SENTINEL_PEAK_HARVEST triggers on XAUUSD, where 5 orders closed simultaneously in a 3-second window at negative slippage.",
+        "risk_asymmetry_flaw": "Premature profit harvesting on winning trades (micro-wins ranging from $0.69 to $1.71) coupled with uncoordinated multi-position stack stop-outs ($7.01 total in one sub-second cascade).",
+        "market_regime_mismatch": "Executing dynamic peak harvesting during high-volatility session closes (20:25 UTC) without liquidity depth filters, causing premature stops on minor pullbacks."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding secondary entries (pyramiding) unless the primary entry is floating at least +$5.00 in profit with stop moved to Breakeven+1.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require 15-minute ATR(14) > 2.5 and minimum 20-pip distance from key liquidity sweeps before placing any market order on XAUUSD.",
+        "profit_harvest_threshold": "Lock Breakeven at +$3.00 floating; activate SENTINEL_PEAK_HARVEST trailing algorithm only after reaching +$10.00 minimum target profit."
+      },
+      "synthesis_directive": "Suppress position clustering at session closes and mandate a strict minimum target threshold of +$10.00 before activating SENTINEL trailing harvests."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit sequential multi-entry clustering within a 500-millisecond window; subsequent scaling into a trend requires minimum 1.5 ATR price displacement and confirmed volume confirmation.",
+  "pyramiding_rule": "Strictly prohibit adding secondary entries (pyramiding) unless the primary entry is floating at least +$5.00 in profit with stop moved to Breakeven+1.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero entry authorization unless the order book imbalance ratio exceeds 1.6:1 and the 5-second tick velocity confirms directional momentum away from local micro-levels.",
-  "profit_harvest_threshold": "Scale out 50% of position at +$5.00, trailing the remaining balance dynamically with a tight institutional ATR step to capture extended $15-$30+ runs."
+  "new_mandatory_entry_filter": "Require 15-minute ATR(14) > 2.5 and minimum 20-pip distance from key liquidity sweeps before placing any market order on XAUUSD.",
+  "profit_harvest_threshold": "Lock Breakeven at +$3.00 floating; activate SENTINEL_PEAK_HARVEST trailing algorithm only after reaching +$10.00 minimum target profit."
 }
