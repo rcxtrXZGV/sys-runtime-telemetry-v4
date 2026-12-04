@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-04T08:27:29.344193+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Rapid-fire execution of SENTINEL_PEAK_HARVEST on multiple layered orders during high-volatility micro-pullbacks, closing positions after floating profits evaporated into negative territory.",
-        "risk_asymmetry_flaw": "Sentinel harvest triggers allowed floating gains to completely decay, resulting in micro-losses (-$1.19 to -$2.63) across rapid multi-position clusters instead of securing minimum guaranteed profit locks.",
-        "market_regime_mismatch": "Low-liquidity off-peak momentum decay and choppy range compression caused trailing stops and sentinel harvesters to get hit repeatedly without price reaching expanded RR targets."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit opening secondary or layered entries (pyramiding) within 15 seconds of an existing position; enforce a minimum 15-pip structural distance before scaling in.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require minimum 15-minute ATR expansion and directional RSI alignment (>60 for long, <40 for short) to prevent entry during consolidation chop.",
-        "profit_harvest_threshold": "Activate break-even stop immediately upon reaching +$3.00 floating profit; trigger dynamic trailing exit at 50% peak drawdown of floating gain."
-      },
-      "synthesis_directive": "Enforce mandatory hard break-even lock at +$3.00 gain and block multi-position grid layering to ensure peak profit preservation and zero negative trailing harvests."
-    },
-    {
       "evolution_timestamp": "2026-12-04T08:29:16.601848+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "High-frequency cluster firing of 0.01 lots during microsecond volatility wicks (SENTINEL_PEAK_HARVEST comment triggers) caused simultaneous slippage, compounding negative PnL alongside rigid stop-loss sweeps.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate trailing stop-loss locking at +$4.00 profit and execute aggressive partial scale-outs at +$15.00 to protect runners aiming for +$30.00."
       },
       "synthesis_directive": "Enforce strict anti-clustering execution filters on XAUUSD to cap maximum risk strictly between $4.00-$6.00 while forcing asymmetric trailing profit captures toward the $15.00-$30.00 target bracket."
+    },
+    {
+      "evolution_timestamp": "2026-12-04T10:05:49.074208+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "High-frequency micro-scalping cluster entry under 'SENTINEL_PEAK_HARVEST' coupled with trailing stop collisions during local volatility spikes, causing rapid cumulative minor losses.",
+        "risk_asymmetry_flaw": "Losses ($15.26 across 10 deals) outpaced winning efficiency ($16.19 across 10 deals) because premature harvesting and tight trailing exits choked asymmetrical upside potential ($15-$30 target).",
+        "market_regime_mismatch": "Entering high-velocity XAUUSD pullbacks without accounting for immediate spread/commission drag (-$0.04 per trade) and micro-retracement whipsaws."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 4.5,
+        "pyramiding_rule": "Strictly prohibit sequential scaling into identical price nodes within a 5-second interval to eliminate correlated cluster losses.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require a minimum 1.5 ATR breakout confirmation on the 1-minute chart plus order-book imbalance confirmation before execution.",
+        "profit_harvest_threshold": "Lock in trailing profit steps only after the position exceeds +$8.00 floating, allowing runners to achieve the $15-$30 asymmetric objective."
+      },
+      "synthesis_directive": "Enforce strict spatial-temporal spacing on entries to prevent micro-cluster wipeouts while widening profit trailing thresholds to capture true $15-$30+ structural trends."
     }
   ]
 }
