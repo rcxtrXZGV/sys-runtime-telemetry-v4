@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit multi-ticket stacking within a 50-pip window; enforce minimum spatial and temporal separation of 120 seconds between sequential orders.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require Order Book Delta and tick-level volume exhaustion confirmation prior to triggering execution on XAUUSD.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in when unrealized gains reach +$3.50 to prevent evaporation back to negative territory."
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Strictly forbid stacking positions within 30 seconds or 1.00 ATR of an existing open ticket to eliminate correlated failure clusters.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require a validated 3-bar multi-timeframe structural volume imbalance confirmation before routing orders on XAUUSD.",
+  "profit_harvest_threshold": "Scale out 50% of position size upon reaching +$8.00 floating profit, trailing the remainder with a 1.5 ATR lock to allow runs to $15-$30+."
 }
