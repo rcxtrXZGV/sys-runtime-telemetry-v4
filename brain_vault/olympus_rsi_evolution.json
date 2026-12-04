@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-04T08:22:16.910924+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Rapid micro-scalp clustering and execution of multiple sequential entries into high-velocity spreads without localized structural confirmation, causing simultaneous stop triggers and commission drag.",
-        "risk_asymmetry_flaw": "Pyramiding closely spaced orders during micro-volatility impulses converted individual small risks into aggregated net losses exceeding individual win magnitudes.",
-        "market_regime_mismatch": "High-frequency mean-reversion triggers fired directly into expanding short-term momentum wicks during news or liquidity shifts."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against initiating secondary positions within 500 milliseconds or 0.50 price points of an existing open order in the same direction.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a validated ATR-based volatility buffer and order-book imbalance confirmation prior to executing any market entry.",
-        "profit_harvest_threshold": "Initiate automated trailing profit locks at +$10.00 to guarantee net positive payoff asymmetry targeting $15-$30+."
-      },
-      "synthesis_directive": "Enforce strict spatial separation between sequential entries and hard-cap maximum single-trade dollar risk at $5.00 while expanding trailing win captures to $20+."
-    },
-    {
       "evolution_timestamp": "2026-12-04T08:24:02.585829+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Rapid micro-lot clustering and dense sequence scaling around XAUUSD peak volatility intervals caused overlapping negative executions before the harvest routine could stabilize.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Trigger trailing stop locks automatically when unrealized profit hits +$4.00 to guarantee asymmetric $15-$30+ run potential."
       },
       "synthesis_directive": "Enforce strict anti-pyramiding on drawdowns and hard-cap maximum risk per ticket at $4.50 while activating dynamic profit-trailing matrices."
+    },
+    {
+      "evolution_timestamp": "2026-12-04T10:00:42.848256+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Rapid multi-ticket cluster executions under SENTINEL_PEAK_HARVEST closing 5 positions in under 3 seconds during volatility wicks, inflicting cumulative slippage and loss cascades.",
+        "risk_asymmetry_flaw": "Premature harvesting of green trades at micro-gains ($0.69-$0.85) while stacked micro-positions hit adverse exits ($1.19-$2.63), destroying risk-reward asymmetry.",
+        "market_regime_mismatch": "Deploying dense position grids inside micro-wicks without inter-trade execution throttles or minimum volatility regime filters."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit position stacking unless open position is at least +2.0 ATR in profit with stop-loss locked at breakeven + spread.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Mandate a 15-second minimum execution delay between consecutive orders and require M1 ATR > 1.8 before authorizing peak harvest triggers.",
+        "profit_harvest_threshold": "Lock 50% profit at +$5.00 floating gain; trail remainder via 1.2 ATR distance to preserve asymmetric $15-$30 target potential."
+      },
+      "synthesis_directive": "Enforce sub-second execution rate-limiting and block micro-profit harvesting below $3.00 to eliminate high-frequency loss compounding."
     }
   ]
 }

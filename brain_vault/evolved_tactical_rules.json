@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; multi-ticket entries require a minimum +$3.00 floating profit confirmation on the primary ticket.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strictly prohibit position stacking unless open position is at least +2.0 ATR in profit with stop-loss locked at breakeven + spread.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandate a 5-period ATR volatility expansion check and zero-spread confirmation prior to opening any XAUUSD order.",
-  "profit_harvest_threshold": "Trigger trailing stop locks automatically when unrealized profit hits +$4.00 to guarantee asymmetric $15-$30+ run potential."
+  "new_mandatory_entry_filter": "Mandate a 15-second minimum execution delay between consecutive orders and require M1 ATR > 1.8 before authorizing peak harvest triggers.",
+  "profit_harvest_threshold": "Lock 50% profit at +$5.00 floating gain; trail remainder via 1.2 ATR distance to preserve asymmetric $15-$30 target potential."
 }
