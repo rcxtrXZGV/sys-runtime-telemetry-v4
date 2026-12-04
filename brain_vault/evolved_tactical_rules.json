@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "STRICTLY PROHIBITED: No secondary position entry permitted on XAUUSD unless the primary trade floating profit exceeds +1.5x ATR and stop-loss is trailing in profit.",
+  "pyramiding_rule": "Strictly prohibit adding secondary positions unless the primary position is secured at Breakeven +0.5 ATR profit.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require minimum 1:2.5 Risk-to-Reward clearance with volatility wick filters (ATR 14 check) before order authorization.",
-  "profit_harvest_threshold": "Lock 50% volume at +$5.00 floating profit and immediately shift stop-loss to entry price + commission cost."
+  "new_mandatory_entry_filter": "Block all new entries if 1-minute ATR is > 2.5x the 20-period ATR average or within 5 minutes of high-impact news releases.",
+  "profit_harvest_threshold": "Lock in 50% profit harvest at +$10.00 gain and activate dynamic trailing stop set to 1.2x ATR."
 }
