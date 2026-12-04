@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly prohibit adding secondary positions within 300 seconds of an existing open trade or until initial trade is locked at breakeven +$1.50.",
+  "pyramiding_rule": "Strictly prohibit sequential entries within 500ms or 1.0 ATR of existing open tickets to eliminate self-inflicted clustering and falling knife exposure.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require minimum 15-minute ATR expansion (>1.8x baseline) and clear multi-timeframe directional alignment prior to trade signal authorization.",
-  "profit_harvest_threshold": "Activate trail lock only after unrealized gain exceeds +$3.50; hold core position for minimum 1:3 Risk-Reward ratio target."
+  "new_mandatory_entry_filter": "Require confirmed volume delta expansion and an ATR-normalized breakout barrier before ticket placement, blocking entries inside low-liquidity chop zones.",
+  "profit_harvest_threshold": "Aggressively lock in partial and full profits when trades reach +$15.00 to +$30.00 while instantly trailing breakeven on remaining tranches."
 }

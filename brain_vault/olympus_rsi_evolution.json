@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-04T11:04:31.909035+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Rapid-fire execution stacking (tickets 1724731440 through 1724731538) within single-second intervals caused self-cannibalization and excessive slippage during micro-reversals.",
-        "risk_asymmetry_flaw": "Pyramiding micro-lots into a shifting localized high without spacing constraints caused aggregate losses to outpace individual winning trades.",
-        "market_regime_mismatch": "High-frequency volatility wicks triggered premature stop-outs and erratic harvesting comments (SENTINEL_PEAK_HARVEST) during choppy consolidation phases."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit sequential entries within a 60-second window; subsequent lots require a minimum structural price displacement of $1.50 in favorable direction.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Volume-weighted order flow confirmation with a minimum 3-tick spread stability check prior to execution.",
-        "profit_harvest_threshold": "Initiate trailing profit locks at $3.00 gain, ensuring aggressive preservation of green runs before hitting the $15-$30 target."
-      },
-      "synthesis_directive": "Enforce a mandatory 60-second cooldown between consecutive fills and strictly cap single-position drawdown to $4.00."
-    },
-    {
       "evolution_timestamp": "2026-12-04T11:06:10.042236+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Rapid-fire execution clustering ('SENTINEL_PEAK_HARVEST') combined with static trailing stops during high-volatility tick micro-structures on XAUUSD, causing premature liquidation and loss accumulation.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Activate trail lock only after unrealized gain exceeds +$3.50; hold core position for minimum 1:3 Risk-Reward ratio target."
       },
       "synthesis_directive": "Enforce strict position decoupling to prevent simultaneous multi-order liquidation and clamp micro-harvesting until minimum profit ratio target is met."
+    },
+    {
+      "evolution_timestamp": "2026-12-04T12:57:10.493359+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Rapid-fire scaling into clustered XAUUSD price levels within milliseconds triggered compounding micro-drawdowns during high volatility wicks, while hard stops were placed too close to market noise.",
+        "risk_asymmetry_flaw": "Multi-ticket executions ('SENTINEL_PEAK_HARVEST') compounded directional exposure without independent risk per ticket, causing correlated losses to outstrip isolated small wins.",
+        "market_regime_mismatch": "Executing micro-scalps during high-velocity transition zones where spread widening and liquidity gaps bypassed strict tight stops."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 4.5,
+        "pyramiding_rule": "Strictly prohibit sequential entries within 500ms or 1.0 ATR of existing open tickets to eliminate self-inflicted clustering and falling knife exposure.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require confirmed volume delta expansion and an ATR-normalized breakout barrier before ticket placement, blocking entries inside low-liquidity chop zones.",
+        "profit_harvest_threshold": "Aggressively lock in partial and full profits when trades reach +$15.00 to +$30.00 while instantly trailing breakeven on remaining tranches."
+      },
+      "synthesis_directive": "Enforce strict anti-clustering spacing on all multi-ticket entries and cap maximum individual symbol loss strictly within the $4-$6 absolute boundary."
     }
   ]
 }
