@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly prohibit consecutive entries within 500 milliseconds of a prior fill; require a confirmed structural breakout or retest before scaling in.",
+  "pyramiding_rule": "Strictly prohibit consecutive entries within a 5-second window; mandate a minimum 1.5 ATR price displacement and confirmed momentum continuity before scaling into existing exposure.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Volume delta and order-book imbalance must align with the intended direction for at least three consecutive 1-second ticks prior to execution.",
-  "profit_harvest_threshold": "Instantly initiate trailing lock-in whenever an open position hits +$3.50 to guarantee progression toward the $15-$30 asymmetric win target."
+  "new_mandatory_entry_filter": "Volume and spread velocity filter: Reject any order execution if the bid-ask spread exceeds 0.35 points or if tick velocity deviates > 2.5 standard deviations from the 20-period moving average.",
+  "profit_harvest_threshold": "Trigger trailing profit lock-in at +$8.00 with a strict step-lock of $3.00 increments to ensure winning trades scale to the $15-$30+ asymmetric target."
 }
