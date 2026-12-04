@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions within 15 seconds of a prior entry or against a micro-trend shift; maximum cluster exposure capped at 0.02 lots total per directional bias.",
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Strictly prohibit adding positions within 15 seconds or 0.50 price points of an existing open ticket to eliminate falling-knife clustering.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require an order book imbalance coefficient > 1.4 and a confirmed 5-tick structural momentum continuation prior to order placement.",
-  "profit_harvest_threshold": "Trigger hard trailing profit locks at +$3.50 to prevent floating gains from eroding into negative commission outcomes."
+  "new_mandatory_entry_filter": "Require an explicit volume-weighted volatility expansion confirmation and a minimum 3-pip breakout candle close before firing execution orders.",
+  "profit_harvest_threshold": "Instantly initiate trailing lock-in when floating profit hits $8.00 to prevent erosion down to sub-$1 returns."
 }
