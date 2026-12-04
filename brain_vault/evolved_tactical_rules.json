@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly prohibit sequential trade stacking within a 5-second execution window; enforce a minimum 1.5 ATR spacing and a max of 2 active concurrent tickets per symbol.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strictly prohibit consecutive entries within 60 seconds on the same symbol; enforce a minimum 1.5 ATR spatial separation between scaled tranches.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a confirmed Volume-Weighted Average Price (VWAP) cross and an order-book imbalance filter >65% prior to order authorization.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in when unrealized gains reach +$3.50 to guarantee $15-$30+ asymmetry targets are protected."
+  "new_mandatory_entry_filter": "Require a validated order-flow imbalance score > 0.65 and structural liquidity sweep confirmation prior to routing any execution request.",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit locks as soon as floating PnL hits +$4.00 to guarantee net positive asymmetric returns."
 }
