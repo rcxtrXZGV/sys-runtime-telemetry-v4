@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Absolute prohibition against stacking multiple 0.01 volume orders within a 3-second window on the same price node to prevent clustered slippage.",
+  "pyramiding_rule": "Strictly prohibit consecutive entries within 5 seconds on the same symbol; enforce a minimum 1.5 ATR spacing between scaled tiers.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a minimum 5-pip liquidity void confirmation and zero high-impact spread expansion before authorizing order dispatch.",
-  "profit_harvest_threshold": "Instantly lock in trailing stops once floating profit hits +$3.50 to protect gains from evaporating into commissions and spreads."
+  "new_mandatory_entry_filter": "Require order flow imbalance confirmation and localized volume profile support/resistance clearance prior to executing any 0.01 micro-tier.",
+  "profit_harvest_threshold": "Instantly lock trailing stops to breakeven once floating profit hits +$3.00, scaling out partials rapidly before sentinel peak retrace triggers."
 }
