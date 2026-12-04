@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-04T12:27:17.606497+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "High-frequency multi-ticket entry clustering under 'SENTINEL_PEAK_HARVEST' triggered rapid sequential stop-outs during micro-pullbacks on XAUUSD, compounding slippage and commission drag.",
-        "risk_asymmetry_flaw": "Pyramiding into localized market tops without proper trailing locks caused accumulated floating profits to entirely evaporate, resulting in sub-optimal negative net outcomes on individual clusters.",
-        "market_regime_mismatch": "Executing micro-scalps during high-velocity volatility expansions without adjusting tick-level execution buffers caused premature stop-loss hits at 3748.04."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against opening new stacked orders within 1.0 ATR of an existing cluster unless floating profit of the parent ticket exceeds +$3.00.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a 3-bar confirmation close beyond the micro-structure pivot alongside an instantaneous order-flow imbalance reading before placing any XAUUSD market order.",
-        "profit_harvest_threshold": "Instantly lock trailing stop to breakeven +$0.50 once any single ticket reaches +$2.50 floating profit, executing partial scale-outs targeting the $15-$30+ asymmetry window."
-      },
-      "synthesis_directive": "Enforce strict single-ticket entry hygiene, eliminate unconfirmed micro-pyramiding on XAUUSD, and lock breakeven at +$2.50 to guarantee asymmetric $15-$30+ winners."
-    },
-    {
       "evolution_timestamp": "2026-12-04T12:30:16.889608+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Rapid micro-scalp clustering under 'SENTINEL_PEAK_HARVEST' triggered tight sequential entries during high-volatility mean-reversion wicks, causing multi-ticket slippage and negative accumulation.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Lock 50% partial profit at +$3.00 unrealized gain and trail remainder with a dynamic 1.2 ATR trailing stop."
       },
       "synthesis_directive": "Enforce a strict 120-second execution cooldown after peak harvest exits and enforce partial profit locks at +$3.00 to guarantee a minimum 3:1 reward-to-risk asymmetry."
+    },
+    {
+      "evolution_timestamp": "2026-12-04T15:00:00.000000+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Rapid sequential stacking into volatile micro-pullbacks (SENTINEL_PEAK_HARVEST slippage) and fixed stop-loss clipping during high-velocity spread widening.",
+        "risk_asymmetry_flaw": "Losses like -$2.63 on XAUUSD scaled beyond optimal parameters due to delayed exit tracking, while winning runs were periodically clipped prematurely by tight manual profit targets.",
+        "market_regime_mismatch": "High-frequency mean-reversion filters fired prematurely during institutional liquidity sweeps around the 3745 and 3748 XAUUSD price nodes, catching falling knives during momentum expansions."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 4.5,
+        "pyramiding_rule": "Strictly prohibit adding positions within 60 seconds or 1.5 ATR of a prior loss ticket on the same asset to eliminate cascading drawdown.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require confirmed order book imbalance and minimum 3-tick volatility contraction before executing entries on XAUUSD and BTCUSD.",
+        "profit_harvest_threshold": "Initiate trailing stop-loss locking at +$3.50 and trigger full exit if momentum decelerates by 50% on the 1-minute timeframe."
+      },
+      "synthesis_directive": "Enforce a strict hard cap of $4.50 on all stop-losses and ban immediate pyramiding into high-velocity wicks to protect asymmetric return ratios."
     }
   ]
 }

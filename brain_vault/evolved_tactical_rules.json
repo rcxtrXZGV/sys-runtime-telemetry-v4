@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding positions within 60 seconds of an existing entry; scale-in authorized only when existing position is at >= +1.5 ATR in profit.",
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Strictly prohibit adding positions within 60 seconds or 1.5 ATR of a prior loss ticket on the same asset to eliminate cascading drawdown.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require 5-minute Volatility/ATR spread normalization filter and enforce a mandatory 120-second cooldown after any SENTINEL_PEAK_HARVEST trigger.",
-  "profit_harvest_threshold": "Lock 50% partial profit at +$3.00 unrealized gain and trail remainder with a dynamic 1.2 ATR trailing stop."
+  "new_mandatory_entry_filter": "Require confirmed order book imbalance and minimum 3-tick volatility contraction before executing entries on XAUUSD and BTCUSD.",
+  "profit_harvest_threshold": "Initiate trailing stop-loss locking at +$3.50 and trigger full exit if momentum decelerates by 50% on the 1-minute timeframe."
 }
