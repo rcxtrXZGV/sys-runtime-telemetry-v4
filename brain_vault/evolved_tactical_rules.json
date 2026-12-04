@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit consecutive entries within 60 seconds on the same asset; subsequent layers require a minimum favorable price displacement of $3.00 and positive floating profit on prior tranches.",
+  "pyramiding_rule": "Strictly prohibit sequential entries within a 60-second window; subsequent layers require a minimum favorable price displacement of 1.5 ATR and confirmed structural continuation.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require Order Flow Imbalance (OFI) confirmation and ATR expansion matching the 5-minute timeframe prior to committing capital.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stop activation as soon as floating profit hits $4.00 to lock in gains and eliminate drawdown exposure."
+  "new_mandatory_entry_filter": "Zero-order execution permitted during high-frequency spread expansion intervals; require volume-weighted order book imbalance confirmation prior to trigger.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stop activation at +$4.00 profit on micro-lots to protect gains before drawdown reversion."
 }
