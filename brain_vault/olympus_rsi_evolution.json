@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-04T12:17:50.067981+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Rapid micro-scalping sequence execution (tickets 1724731440 through 1724731538) triggered clustered execution errors during high-volatility peak transitions, compounded by an overly rigid fixed stop-loss at 3748.04 on ticket 1725273541 that absorbed a localized liquidity sweep.",
-        "risk_asymmetry_flaw": "Losses clustered tightly within milliseconds of each other without sufficient distance between tranche entries, causing correlated drawdowns while wins failed to fully maximize asymmetric extensions past $15.",
-        "market_regime_mismatch": "Executing micro-tranches during rapid spread widening phases in XAUUSD caused premature structural exits before macro directional momentum could materialize."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against grid-style or high-frequency sequential entries within a 60-second window; subsequent tranches require a minimum 3.5 ATR price displacement and confirmed order-flow imbalance.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Mandatory multi-timeframe liquidity sweep confirmation and zero active high-impact news wicks within a 15-minute rolling window before order authorization.",
-        "profit_harvest_threshold": "Dynamic trailing stop activation once profit crosses +$4.00, securing base returns while allowing runners to scale toward the $15-$30 target band."
-      },
-      "synthesis_directive": "Enforce strict temporal spacing between tranches and cap maximum allowable stop-loss risk at $5.00 while expanding asymmetric profit targets to $15-$30+."
-    },
-    {
       "evolution_timestamp": "2026-12-04T12:19:26.381815+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Rapid micro-lot clustering and cascading entries during high-frequency volatility wicks caused simultaneous drawdown accumulation, while late-stage trailing stops failed to lock in peak floating gains.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate trailing profit locks at +$4.00 to prevent floating gains from eroding into negative commission outcomes."
       },
       "synthesis_directive": "Enforce strict inter-ticket spacing and lock down asymmetric profit triggers to ensure winners expand to $15-$30 while capping max drawdowns strictly below $5."
+    },
+    {
+      "evolution_timestamp": "2026-12-04T14:26:49.112442+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Clustered multi-ticket entries in XAUUSD during tight consolidation zones led to simultaneous stop breaches and negative slippage near the 3745-3748 handle.",
+        "risk_asymmetry_flaw": "The engine executed rapid multi-ticket pyramiding into local micro-reversals, allowing correlated mini-drawdowns to compound beyond the individual $1-$2 win profile.",
+        "market_regime_mismatch": "The SENTINEL_PEAK_HARVEST routine misidentified low-volatility liquidity sweeps as trend continuation, firing premature grid entries right before mean-reversion wicks."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 4.5,
+        "pyramiding_rule": "Strict prohibition on opening secondary tickets within 5 pips of an existing open position; mandatory 15-second lockout between consecutive executions.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require Order Flow Imbalance (OFI) > 65% and ATR expansion confirmation on the 1-minute chart prior to executing any market order.",
+        "profit_harvest_threshold": "Initiate aggressive trailing stops or partial scalping when floating profit crosses +$3.50 to prevent evaporation of unrealized gains."
+      },
+      "synthesis_directive": "Enforce strict anti-clustering filters on XAUUSD, capping maximum risk per batch at $4.00 and forcing early profit harvesting above +$3.50."
     }
   ]
 }
