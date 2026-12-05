@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit scale-in entries within 15 minutes of prior stop activations; require a confirmed structural breakout and minimum +$10.00 floating profit on the primary tranche before adding secondary volume.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Multi-timeframe Order Flow Imbalance (OFI) and Volume-Weighted Average Price (VWAP) band alignment required prior to order execution.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stop activation at +$10.00 profit and execute scale-out tranches at every +$5.00 increment up to +$30.00."
+  "pyramiding_rule": "Strict prohibition of multi-ticket scaling into the same immediate price node; subsequent positions require a minimum +$3.50 favorable price displacement and a locked breakeven on the parent order.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Zero entry authorized within 15 minutes of high-impact macroeconomic news wicks; mandatory volume-weighted average price (VWAP) cross confirmation required.",
+  "profit_harvest_threshold": "Initiate partial profit harvest (50% scale-out) at +$8.00 floating profit, shifting remaining runner stops to trailing lock +$2.00."
 }
