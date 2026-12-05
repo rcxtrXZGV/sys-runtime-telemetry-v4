@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit scale-in entries within 15 seconds or 2.0 ATR of a previous losing position to prevent compounding directional error.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a validated multi-timeframe volume profile imbalance confirmation and an ATR expansion filter before firing market orders.",
-  "profit_harvest_threshold": "Trigger trailing sentinel harvest immediately when floating profit hits +$10.00 to lock in asymmetric risk-reward ratios."
+  "pyramiding_rule": "Strictly prohibit simultaneous multi-ticket entry into the same asset within a 60-second window; scaling is capped at exactly 1 tranche until the initial tranche registers +$10.00 in floating profit.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Zero order execution allowed within 15 minutes of high-impact tier-1 macro news releases; volume confirmation via order-flow imbalance > 65% is mandatory.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stop activation or partial scale-out once an open position achieves +$10.00 profit to lock in asymmetric gains ($15-$30+ target profile)."
 }
