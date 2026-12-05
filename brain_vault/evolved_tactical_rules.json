@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding correlated lots within 15 minutes of a prior entry; pyramiding is locked unless the primary position has secured at least +$8.00 in floating profit.",
+  "pyramiding_rule": "Strictly prohibit stacked multi-ticket entries within a 1.00 price band on XAUUSD; require a minimum 3.00 price displacement and confirmed liquidity sweep before scaling in.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero entry authorized unless order-flow imbalance exceeds 1.6x rolling 20-period volume mean and ATR expansion confirms directional breakout.",
-  "profit_harvest_threshold": "Trigger trailing take-profit lock once unrealized gains exceed +$10.00, securing minimum +$4.00 net on all sub-tickets via SENTINEL_PEAK_HARVEST."
+  "new_mandatory_entry_filter": "Zero entry authorized during high-impact structural liquidity windows unless order book imbalance exceeds 70% in the direction of the trade and ATR is expanding.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stop activation at +$4.00 profit per 0.01 lot to lock in asymmetric $15-$30 runs and prevent profit evaporation."
 }
