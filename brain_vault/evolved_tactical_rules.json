@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of stacking identical directional tickets within a 2.00 ATR window; scaling in is only permitted after the initial position has hit +$10.00 floating profit and moved stop to breakeven.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero entry authorized within 15 minutes of high-impact macro data releases; order placement requires structural sweep confirmation on the 5-minute order block.",
-  "profit_harvest_threshold": "Initiate trailing micro-harvests at +$10.00 and force absolute position closure when velocity drops below 0.3 ATR to prevent floating profits from evaporating."
+  "pyramiding_rule": "Prohibit secondary entries (pyramiding) unless the initial position is secured at Break-Even + 0.50 USD.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Mandate 15-minute ATR stability check and block entries within 15 minutes of major macroeconomic release wicks.",
+  "profit_harvest_threshold": "Activate aggressive trailing profit lock once position reaches +$5.00 floating gain to guarantee minimum win harvest."
 }
