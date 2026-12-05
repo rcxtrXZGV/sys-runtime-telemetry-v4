@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding positions within 0.15% of a prior order's entry to eliminate compounding losses during volatility spikes.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require confirmation from an institutional liquidity sweep indicator and a minimum 3-bar volume delta alignment before opening any XAUUSD or BTCUSD transaction.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit locks via SENTINEL_PEAK_HARVEST once unrealized gains exceed +$10.00 to guarantee runner extensions toward the +$15 to +$30 zone."
+  "pyramiding_rule": "Strictly prohibit opening multiple correlation tickets within the same 60-second window; second-layer entries require a confirmed 1R profit lock on the pioneer position.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Mandate an institutional order-flow volume confirmation and ATR-based buffer before executing any breakout entry on XAUUSD and BTCUSD.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stop activation at +$10.00 floating profit to guarantee asymmetric capture between $15 and $30+."
 }
