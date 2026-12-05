@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of scaling into consecutive orders within 120 seconds on the same asset unless the primary entry has already reached +$10.00 floating profit and moved stop to breakeven.",
+  "pyramiding_rule": "Strict prohibition on sequential multi-ticket entries within a 30-minute rolling window unless the preceding position has achieved at least 1.5R floating profit and moved its stop-loss to break-even.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero entry authorized during high-impact structural price wicks; require confirmation of order-book imbalance via multi-timeframe volume profile delta before order execution.",
-  "profit_harvest_threshold": "Initiate automated trailing profit locks or scale-out execution when open positions hit +$12.00 to prevent floating gains from evaporating."
+  "new_mandatory_entry_filter": "Zero order placement within 15 minutes before and after high-impact tier-1 macroeconomic data releases, coupled with a mandatory ATR volatility contraction filter.",
+  "profit_harvest_threshold": "Initiate dynamic partial profit harvesting and trailing stop activation once an open position crosses +$10.00, ensuring peak floating profits never fully evaporate."
 }
