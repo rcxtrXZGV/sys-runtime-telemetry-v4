@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit duplicate ticket stacking within a 5-pip range during high-impact volatility windows; secondary scaling entries are strictly forbidden unless the primary position has secured a trailing break-even plus +$3.00 profit lock.",
+  "pyramiding_rule": "Strict prohibition against adding position volume within 0.15% of an active stop-loss level or during high-frequency volatility spikes; scale-ins only permitted after a verified 1:1 R/R structural break.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory ATR-based volatility expansion filter combined with order book imbalance checks; no orders authorized if spread widens beyond 1.5x median or within 15 minutes of high-impact macroeconomic data releases.",
-  "profit_harvest_threshold": "Aggressively trigger partial scaling and sentinel peak harvest when open profit reaches +$10.00 to prevent floating gains from evaporating into commissions and minor retracements."
+  "new_mandatory_entry_filter": "Mandatory 3-tier confirmation: Zero-latency liquidity sweep identification, localized tick-volume exhaustion, and Bollinger/ATR expansion threshold validation before order submission.",
+  "profit_harvest_threshold": "Initiate trailing stop-loss protection or partial scale-outs (50% volume) the moment floating profit hits +$10.00 to prevent profit evaporation seen in legacy execution logs."
 }
