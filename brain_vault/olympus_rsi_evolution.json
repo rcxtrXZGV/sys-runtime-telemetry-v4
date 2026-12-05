@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-04T16:19:02.845882+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Premature execution under volatile micro-reversals triggering tight stop-losses, compounded by high slippage on XAUUSD during peak harvesting comments.",
-        "risk_asymmetry_flaw": "The maximum recorded loss of -$4.89 severely breached our target risk ceiling ($4.00), driven by static stops placed too close to aggressive liquidity sweep zones.",
-        "market_regime_mismatch": "Executing breakout strategies during low-liquidity institutional transition intervals, causing false breakouts that immediately reversed into structural stop clusters."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.5,
-        "pyramiding_rule": "Absolute ban on scaling into positions when unrealized variance expands beyond 1.5 ATR without a confirmed structural liquidity pullback.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require a minimum 3-candle momentum confirmation vector combined with an institutional order block validation filter before firing market orders.",
-        "profit_harvest_threshold": "Initiate trailing profit capture precisely at +$10.00 to prevent floating profits from deteriorating into commission-dragged losses."
-      },
-      "synthesis_directive": "Strictly enforce maximum $4.00 risk containment per trade and deploy dynamic volatility-adjusted trailing stops on all XAUUSD positions."
-    },
-    {
       "evolution_timestamp": "2026-12-04T16:20:51.896867+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Multiple concurrent entries (tickets 1724731522 & 1724731538) and delayed stop-loss placement on volatile spikes led to clustered drawdowns reaching -$4.89 on ticket 1726907993.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate dynamic trailing lock-in once open profit crosses +$10.00, securing minimum $4.00 profit via trailing steps."
       },
       "synthesis_directive": "Enforce absolute $5.00 dollar-risk caps on XAUUSD by deploying ATR-adjusted dynamic volatility brackets and banning unconfirmed counter-trend scalps."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T09:01:31.703830+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Unchecked volatility expansion on XAUUSD during high-impact structural breaks caused stop-losses to trigger up to -$7.21, violating the strict $4-$6 loss ceiling.",
+        "risk_asymmetry_flaw": "Failure to instantly trail breakeven or lock in floating profits allowed high-volatility spikes to breach fixed physical stops before trailing logic could compress exposure.",
+        "market_regime_mismatch": "Entering during rapid momentum phases without accounting for mean-reverting wick spikes around psychological gold handle zones (e.g., 3720 and 3765)."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against adding consecutive volume (scaling in) within a 5-pip window of an active structural support/resistance pivot to prevent multi-ticket stop-loss cascades.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require Volume Delta confirmation and an Average True Range (ATR) volatility contraction filter before executing trades on XAUUSD and Crypto.",
+        "profit_harvest_threshold": "Aggressively trigger partial scaling and move stops to breakeven (+0.0) the exact millisecond floating profit hits +$8.00."
+      },
+      "synthesis_directive": "Enforce absolute hard stops at $5.00 max per ticket and deploy aggressive trailing profit locking to ensure wins consistently outpace losses."
     }
   ]
 }
