@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of scaling into positions within 15 minutes of a prior entry or inside an active ATR expansion band; stacking is restricted to confirmed structural higher lows/lower highs only.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero entry authorized during top-tier high-impact news windows (+/- 10 minutes), and order execution requires cross-asset volume confirmation via order-flow imbalance metrics.",
-  "profit_harvest_threshold": "Initiate automated trailing profit locks at +$10.00 floating profit, securing partials to guarantee the asymmetric $15-$30+ tail while locking out negative slippage."
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Strictly prohibit scale-in entries until primary position achieves +1.5 ATR floating profit and SL is moved to break-even.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Block orders within 15 minutes of high-impact macroeconomic releases and require 5-minute candle closure beyond ATR envelope.",
+  "profit_harvest_threshold": "Lock 50% partial profit at +$10.00 gain and trailing stop activation at +$15.00."
 }
