@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T10:20:01.128054+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Consecutive stop-loss hits on XAUUSD near major round-number liquidity zones ($3720.00 and $3765.00) compounded by tight clustering, causing drawdowns of -$7.21 and -$4.89 which violated the strict $4-$6 loss containment band.",
-        "risk_asymmetry_flaw": "Multi-ticket scaling into localized volatility without immediate breakeven locking allowed floating losses to exceed individual win sizes before tactical exit triggers engaged.",
-        "market_regime_mismatch": "High-frequency algorithmic stop-hunting wicks during New York afternoon overlapping sessions penetrated static structural stops before momentum could sustain the direction."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against adding correlated tickets within 15 minutes of a previous stop-loss event; scaling is permitted only after the primary position registers +$8.00 floating profit.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Zero execution allowed within 0.50 of psychological round numbers on XAUUSD unless volume delta confirms institutional absorption via order-book imbalance.",
-        "profit_harvest_threshold": "Initiate trailing micro-lock triggers at +$10.00 profit and execute full SENTINEL_PEAK_HARVEST if momentum deceleration exceeds 40% on the 1-minute timeframe."
-      },
-      "synthesis_directive": "Enforce hard structural containment capping every single loss strictly below $5.00 while aggressively trailing profit locks on all runners to guarantee asymmetry."
-    },
-    {
       "evolution_timestamp": "2026-12-05T10:21:42.206398+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Multiple concurrent entries near XAUUSD market inflection peaks triggered tight stop-losses consecutively (e.g., tickets 1726907993, 1727099386, 1727099389), resulting in compounded drawdowns exceeding $7.21 per trade cluster.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing stop activation or partial profit sweeps the moment open floating profit crosses +$10.00 to prevent evaporation of gains."
       },
       "synthesis_directive": "Enforce strict $5.00 max risk per XAUUSD position, ban unhedged multi-ticket pyramiding, and mandate volatility-buffered structural stops to guarantee asymmetric risk-reward ratios."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T12:04:10.228151+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Unchecked volatility expansion during New York afternoon sessions resulting in immediate stop-loss hits up to -$7.21 on XAUUSD.",
+        "risk_asymmetry_flaw": "Simultaneous execution of multiple tickets (e.g., tickets 1727099386 and 1727099389) doubled downward exposure without dynamic volatility scaling.",
+        "market_regime_mismatch": "Attempting to hold through expanding high-impact macro sweep wicks without tightening trailing profit locks."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of scaling into consecutive orders within a 60-second window unless primary position exhibits a verified +$10.00 floating unrealized profit buffer.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Zero order execution allowed if ATR(14) on M5 exceeds 2.5x the 20-period historical average, filtering out impulsive expansion wicks.",
+        "profit_harvest_threshold": "Initiate aggressive trailing profit locks at +$10.00 and execute full Sentinel Peak Harvest when momentum oscillators cross critical overbought/oversold boundaries."
+      },
+      "synthesis_directive": "Capped maximum loss per ticket strictly at $5.00 by enforcing dynamic volatility-adjusted stops and banning multi-ticket stacking during high-volatility expansions."
     }
   ]
 }
