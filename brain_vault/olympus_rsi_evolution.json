@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T13:44:16.214837+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Tight stop-losses placed directly inside institutional high-liquidity order blocks on XAUUSD, causing premature stop-outs followed by immediate trend continuation.",
-        "risk_asymmetry_flaw": "Simultaneous multi-ticket executions (e.g., tickets 1727099386 and 1727099389) compounded localized slippage and stop-loss clustering failures, allowing drawdowns to spike to -$7.21 against the $5.00 ceiling.",
-        "market_regime_mismatch": "Executing breakout and continuation models during high-volatility peak hours without dynamic ATR-based buffers, rendering static stops vulnerable to noise wicks."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Absolute prohibition against concurrent scaling into identical price zones; subsequent scale-in orders require a confirmed minimum 1.5 ATR displacement and breakeven protection on the primary tranche.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Zero order execution permitted within 15 minutes of high-impact macro news windows, and strictly require a multi-timeframe volume-weighted momentum confirmation.",
-        "profit_harvest_threshold": "Initiate aggressive trailing stop activation or partial scale-outs (50%) the moment floating profit achieves +$10.00 to prevent erosion back to breakeven or loss."
-      },
-      "synthesis_directive": "Enforce a strict hard cap of $5.00 on all individual stop-losses while mandating staggered tranche deployment to eliminate correlated cluster failures."
-    },
-    {
       "evolution_timestamp": "2026-12-05T13:45:57.732291+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "XAUUSD momentum chasing resulted in clustered stop-loss hits around volatile $3,720-$3,765 liquidity nodes, compounded by improper multi-ticket scaling into counter-trend exhaustion wicks.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Trigger trailing volatility stops via SENTINEL_PEAK_HARVEST the exact moment floating profit reaches +$12.00 to lock in asymmetric $15-$30 payouts."
       },
       "synthesis_directive": "Enforce strict single-ticket execution caps per volatility pocket with a hard $5.00 stop-loss ceiling and automated trailing profit locks at +$12.00."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T15:20:21.240727+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Unchecked compounding into adverse XAUUSD volatility spikes, resulting in cluster stop-outs up to -$7.21 while smaller wins were capped.",
+        "risk_asymmetry_flaw": "Simultaneous multi-ticket entries in close price proximity caused correlated stop-losses to stack, breaching the strict $4-$6 loss boundary on ticket 1727099386 (-$7.21).",
+        "market_regime_mismatch": "High-frequency momentum chasing during European/US session overlaps caused premature entry before high-impact liquidity sweeps, catching the engine in wide wicks."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of stacking identical directional tickets within a 2.00 ATR window; scaling in is only permitted after the initial position has hit +$10.00 floating profit and moved stop to breakeven.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Zero entry authorized within 15 minutes of high-impact macro data releases; order placement requires structural sweep confirmation on the 5-minute order block.",
+        "profit_harvest_threshold": "Initiate trailing micro-harvests at +$10.00 and force absolute position closure when velocity drops below 0.3 ATR to prevent floating profits from evaporating."
+      },
+      "synthesis_directive": "Enforce a hard structural cap of $5.00 max risk per trade with zero correlated ticket stacking, ensuring wins run past $15.00 via dynamic trailing stops."
     }
   ]
 }
