@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit duplicate simultaneous entries on the same asset class within a 5-minute window; subsequent scaling requires a minimum of +$8.00 floating profit locked via break-even trail.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Volume delta and order-book imbalance must confirm directional momentum past a 3-standard-deviation Bollinger Band extension before entry authorization.",
-  "profit_harvest_threshold": "Scale out 50% of position at +$10.00 profit, trailing the remainder aggressively to secure $15-$30+ asymmetry."
+  "pyramiding_rule": "Strictly prohibit adding to positions within 30 minutes of a prior loss or during high-volatility news wicks; pyramiding is limited to confirmed momentum extensions exceeding 2 ATR.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require a 5-minute volume confirmation candle close past structural resistance/support combined with zero high-impact macroeconomic event windows in the next 15 minutes.",
+  "profit_harvest_threshold": "Initiate aggressive trailing or partial profit-taking once floating profit reaches +$10.00 to prevent evaporation into negative closures."
 }
