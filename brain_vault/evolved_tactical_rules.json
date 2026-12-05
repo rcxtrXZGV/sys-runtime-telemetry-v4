@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Maximum 1 active order per symbol; secondary entries prohibited unless initial position floating profit exceeds +$10.00 with stop-loss locked at breakeven.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require 15-minute ATR contraction and 3-bar consolidation confirmation before executing any XAUUSD order.",
-  "profit_harvest_threshold": "Activate dynamic trailing lock when floating profit hits +$10.00, securing minimum 60% of peak gains."
+  "pyramiding_rule": "Strictly prohibit sequential scaling into the same price node within a 120-second window; second-stage entries require a confirmed 1.5 ATR extension in the direction of the primary trend.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Zero-order execution allowed during active spread expansion phases; mandatory multi-timeframe order-flow imbalance confirmation (>65% directional delta).",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit harvest lock-ins when floating gain exceeds +$10.00 to guarantee asymmetric $15-$30+ targets."
 }
