@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of opening concurrent sub-orders within 60 seconds or 2.0 price points of an existing losing position; no scaling into expanding volatility.",
+  "pyramiding_rule": "Strictly prohibit adding positions to the same directional basket within 15 minutes of an initial entry; subsequent lots require a verified break of structure and locked-in break-even on prior tickets.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero entry authorized during high-impact structural liquidity sweeps unless confirmed by a multi-timeframe volume-weighted delta confirmation.",
-  "profit_harvest_threshold": "Scale out 50% of position size upon reaching +$10.00 floating profit and trail remaining stop-loss to breakeven instantly."
+  "new_mandatory_entry_filter": "Zero order execution allowed during high-impact news windows (T-5 to T+10 minutes) and volume delta confirmation must exceed 1.5x the 20-period moving average.",
+  "profit_harvest_threshold": "Trigger dynamic trailing stop locks once floating profit hits +$10.00 to prevent evaporation, securing parabolic runs toward the $15-$30 target range."
 }

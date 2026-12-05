@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T11:35:26.779720+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Unchecked accumulation during high-volatility XAUUSD momentum extensions, resulting in multi-ticket stop-loss cascades (-$7.21 and -$4.89 clusters).",
-        "risk_asymmetry_flaw": "Stop-losses on scaling positions were placed too wide relative to structural micro-pivots, allowing single-event sweeps to take out multiple active lots simultaneously.",
-        "market_regime_mismatch": "Executing breakout entries during aggressive New York close liquidity transitions without checking localized order-book depth."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of scaling into positions within 15 minutes of a previous stop-loss hit or during high-velocity spread expansion phases.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Multi-timeframe volume-weighted momentum alignment combined with an explicit spread-check filter to bypass wide wicks.",
-        "profit_harvest_threshold": "Secure 50% of floating open profits automatically upon reaching +$10.00, trailing the remainder with a tight 30-pip structural lock."
-      },
-      "synthesis_directive": "Enforce a strict $5.00 hard cap on maximum dollar loss per trade and mandate automatic partial profit harvesting at +$10.00 to eliminate unhedged drawdown clusters."
-    },
-    {
       "evolution_timestamp": "2026-12-05T11:37:14.272975+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Unchecked trend continuation entries on XAUUSD during high-volatility expansion phases, causing immediate stop-loss hits up to -$7.21 due to insufficient breakout validation and fixed-width parameters.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Scale out 50% of position size upon reaching +$10.00 floating profit and trail remaining stop-loss to breakeven instantly."
       },
       "synthesis_directive": "Enforce strict hard-cap risk limits of $5.00 maximum drawdown per trade on XAUUSD while forcing profit runs to target the $15.00-$30.00 asymmetric band."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T13:04:07.142310+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "XAUUSD high-volatility breakout sessions triggered consecutive stop-loss orders (tickets 1726907993 and 1727099386) where tight fixed pips failed to absorb institutional liquidity sweeps, resulting in losses up to -$7.21.",
+        "risk_asymmetry_flaw": "Multi-ticket scaling/pyramiding into falling or rising momentum without sufficient confirmation caused clustered exits on stop hits before asymmetric upside targets ($15-$30) could be realized.",
+        "market_regime_mismatch": "Executing trades during erratic news-wicks and session transition liquidity gaps where spread widening and high-frequency noise breached structural stops."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding positions to the same directional basket within 15 minutes of an initial entry; subsequent lots require a verified break of structure and locked-in break-even on prior tickets.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Zero order execution allowed during high-impact news windows (T-5 to T+10 minutes) and volume delta confirmation must exceed 1.5x the 20-period moving average.",
+        "profit_harvest_threshold": "Trigger dynamic trailing stop locks once floating profit hits +$10.00 to prevent evaporation, securing parabolic runs toward the $15-$30 target range."
+      },
+      "synthesis_directive": "Enforce absolute capital preservation by capping individual Gold risk strictly under $5.00 while expanding trailing profit capture limits to ensure winners scale to $15+."
     }
   ]
 }
