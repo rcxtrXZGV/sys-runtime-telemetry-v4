@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-05T17:17:54.496836+00:00",
+  "timestamp": "2026-12-05T17:21:01.174348+00:00",
   "verdict": "WAIT",
-  "symbol": "XAUUSD",
-  "confidence_score": 50,
+  "symbol": "BTCUSD",
+  "confidence_score": 85,
   "trade_style": "INTRADAY",
   "lot_size": 0.01,
-  "sl_price": 3770.0,
-  "tp_price": 3830.0,
+  "sl_price": 42720.0,
+  "tp_price": 43820.0,
   "trailing_activation_profit": 5.0,
-  "reversal_sentinel_assessment": "The open BTCUSD position (ticket 2149326445) is currently showing a small drawdown of -3.78 USD. Price action reveals consolidation near 43041 after a sharp swing, but no immediate reversal trigger or peak exhaustion has materialized yet to warrant a harvest. The trade remains within its parameters.",
-  "trade_thesis": "XAUUSD just experienced a sharp rejection wick down to 3783.3 after probing the 3821.8 intraday high, demonstrating high volatility and choppy two-way liquidity sweeps on the 15-minute timeframe. Desks advise waiting for clear directional confirmation rather than chasing erratic candle prints."
+  "reversal_sentinel_assessment": "The active BTCUSD long position (#2149326445) is currently sitting safely in profit at $0.52 with market price holding firm around 43309. Recent 15m structure shows a solid recovery and higher lows formed from the 41985 base, pushing back toward 43400 without signs of severe exhaustion or blowoff traps. Trend continuation toward the 43820 liquidity pool remains structurally intact. No harvesting required; let the trade breathe and run freely.",
+  "trade_thesis": "Global traditional markets (XAUUSD, USTEC, FX) are closed for the weekend. Bitcoin exhibits constructive ascending consolidation above the 43000 threshold following a sweep of sub-42000 liquidity. With an active long position already deployed at optimal risk parameters (SL 42720, TP 43820) and low-volume weekend conditions, forcing a duplicate entry is sub-optimal. The Sentinel maintains active monitoring while allowing the existing runner to compound toward target."
 }
