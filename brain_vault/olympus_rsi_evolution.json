@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T13:26:35.033997+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Unhedged position clustering during XAUUSD high-volatility expansion phases triggered consecutive stop-outs up to -$7.21, exceeding the $4-$6 risk limit.",
-        "risk_asymmetry_flaw": "Simultaneous entries (tickets 1727099386 and 1727099389) acted as a de facto unmonitored grid, compounding losses in a tight liquidity pocket before trailing defenses engaged.",
-        "market_regime_mismatch": "Static stop placements failed to adapt to expanding ATR ranges during 17:00 UTC gold sessions, causing whipsaw hits directly on micro-structural turning points."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against opening secondary or tertiary tranches within 5 minutes or 2 dollars of an existing position's entry price to eliminate falling-knife grid compounding.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Volume profile delta and microsecond order-book imbalance must confirm directional momentum before limit/market execution is authorized.",
-        "profit_harvest_threshold": "Initiate aggressive trailing profit lockdown via SENTINEL_PEAK_HARVEST once floating profit reaches +$10.00 to prevent evaporation."
-      },
-      "synthesis_directive": "Enforce absolute hard caps on per-trade XAUUSD risk ($5 max) and outlaw correlated multi-ticket stacking in identical price bands during high-volatility expansions."
-    },
-    {
       "evolution_timestamp": "2026-12-05T13:28:09.181568+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Consecutive stop-loss hits during high-volatility breakout extensions in XAUUSD, alongside premature profit taking on secondary legs.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing harvest when floating profit crosses +$10.00 to lock in gains before mean-reversion wicks hit."
       },
       "synthesis_directive": "Enforce a hard maximum stop-loss of $5.00 on all XAUUSD/Crypto trades and mandate dynamic profit harvesting above +$10.00 to strictly maintain asymmetric return profiles."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T14:55:39.499177+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Unchecked volatility expansion during New York close and pre-news windows resulted in catastrophic stop-loss sweeps on XAUUSD, peaking at -$7.21 on a single ticket due to overly tight initial structural stops placed inside high-noise zones.",
+        "risk_asymmetry_flaw": "Simultaneous multi-ticket executions (e.g., tickets 1727099386 and 1727099389) doubled exposure during high-slippage liquidity vacuums, violating strict risk bounds.",
+        "market_regime_mismatch": "Executing mean-reversion and static grid trailing stops during heavy directional momentum runs caused premature exits on some wins while letting losing legs hit maximum adverse threshold before hard stop cuts."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Prohibit duplicate ticket stacking within a 5-pip range during high-impact volatility windows; secondary scaling entries are strictly forbidden unless the primary position has secured a trailing break-even plus +$3.00 profit lock.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Mandatory ATR-based volatility expansion filter combined with order book imbalance checks; no orders authorized if spread widens beyond 1.5x median or within 15 minutes of high-impact macroeconomic data releases.",
+        "profit_harvest_threshold": "Aggressively trigger partial scaling and sentinel peak harvest when open profit reaches +$10.00 to prevent floating gains from evaporating into commissions and minor retracements."
+      },
+      "synthesis_directive": "Enforce a strict $5.00 maximum dollar loss cap per trade across all instruments while requiring automated break-even locks upon reaching the first positive profit threshold."
     }
   ]
 }
