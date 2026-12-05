@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-04T13:54:08.112435+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Premature triggering of 'SENTINEL_PEAK_HARVEST' algorithms and tight stop losses during localized XAUUSD volatility spikes, causing multi-ticket slippage clustering.",
-        "risk_asymmetry_flaw": "While individual losses were contained below $3.00, cumulative concurrent ticket execution (pyramiding micro-lots) multiplied downside exposure without proportional upside conversion.",
-        "market_regime_mismatch": "High-frequency micro-wicks during late-session liquidity shifts triggered tight trailing stop-outs before macro directional expansion could materialize."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Prohibit identical-timestamp multi-ticket entry clusters; sequential scaling is restricted to a minimum 30-second structural confirmation window.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Volume delta and order-flow imbalance must exceed a 1.5 standard deviation threshold away from the 20-period VWAP prior to order placement.",
-        "profit_harvest_threshold": "Initiate scaled partial profit-taking at $3.00, trailing the remaining allocation dynamically using an ATR-based multi-tier envelope."
-      },
-      "synthesis_directive": "Enforce strict temporal separation between scaled entries and widen volatility buffers to insulate against micro-structural liquidity sweeps."
-    },
-    {
       "evolution_timestamp": "2026-12-04T13:55:59.681724+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Rapid-fire execution stacking (tickets 1724731459 through 1724731538) into an unstable XAUUSD order block caused clustered slippage and compounding negative returns.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Trigger aggressive trailing harvest when floating gain reaches +$8.00 to guarantee a minimum 60% drawdown protection on unrealized peaks."
       },
       "synthesis_directive": "Cap all single position XAUUSD stop-losses at $5.00 maximum and strictly ban unhedged concurrent entry stacking."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T08:10:25.454060+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Uncontrolled slippage and lack of immediate micro-stop protection during high-volatility liquidity sweeps on XAUUSD, resulting in tail-risk losses up to -$7.21 exceeding the strict $6 risk limit.",
+        "risk_asymmetry_flaw": "Multi-ticket scaling (e.g., tickets 1727099386 and 1727099389) accumulated correlated exposure during a single directional breakdown without proportional trailing activation, breaching the maximum allowed dollar loss threshold.",
+        "market_regime_mismatch": "Executing breakout entries during late-session momentum exhaustion phases where mean-reversion wicks hit structural stop-loss zones prematurely."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of simultaneous multi-ticket execution on the same asset unless the primary position has achieved at least +$10.00 floating profit and moved stop-loss to breakeven.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require a confirmed 3-bar structural volume delta confirmation and elimination of high-impact macroeconomic event windows (+/- 15 minutes) prior to order generation.",
+        "profit_harvest_threshold": "Initiate aggressive trailing scalar profit locks when position reaches +$12.00 to guarantee asymmetric win-to-loss ratios ($15-$30+ vs $4-$5)."
+      },
+      "synthesis_directive": "Enforce a hard absolute dollar stop-loss cap of $5.00 per individual ticket across all assets and mandate trailing profit acceleration once a trade hits +$12.00 to permanently eliminate oversized drawdown events."
     }
   ]
 }
