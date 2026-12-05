@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T09:57:08.851573+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Unchecked volatility expansion in XAUUSD triggered clusters of hard stop-loss orders up to -$7.21, exceeding acceptable risk boundaries, while premature profit-taking or tight execution caused floating profits to evaporate.",
-        "risk_asymmetry_flaw": "Losses on consecutive failed XAUUSD trades breached the intended $4-$6 ceiling due to late identification of momentum shifts and ill-timed multi-ticket entries.",
-        "market_regime_mismatch": "High-velocity breakout periods in Gold during US afternoon sessions caused whipsaws that invalidated tight trailing stops and triggered premature execution walls."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of averaging down into falling knives; subsequent orders on the same asset are blocked unless the initial position has achieved at least +$8.00 in floating profit and trail stop is locked at breakeven.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Multi-timeframe structural liquidity sweep confirmation paired with an ATR-based volatility filter before opening any new position in XAUUSD or BTCUSD.",
-        "profit_harvest_threshold": "Initiate aggressive trailing harvest via SENTINEL_PEAK_HARVEST protocol the moment open profit hits +$12.00 to ensure capture of $15-$30+ outlier moves."
-      },
-      "synthesis_directive": "Enforce a strict maximum loss cap of $5.00 across all assets while locking in dynamic trailing profit harvests at +$12.00+ to guarantee asymmetric risk-reward dominance."
-    },
-    {
       "evolution_timestamp": "2026-12-05T09:58:36.393228+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Multiple concurrent entries near local peaks in XAUUSD triggered clustered stop-losses totaling -$14.45 within a narrow time window, amplified by premature take-profits on winners.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing profit harvest or scale-out once floating profit hits +$10.00 to lock in asymmetric gains ($15-$30 target profile)."
       },
       "synthesis_directive": "Enforce a hard maximum risk ceiling of $5.00 per trade across all instruments and dynamically trigger partial profit harvests at +$10.00 to protect wins from evaporation."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T11:42:14.882012+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Consecutive stop-loss hits on XAUUSD during high-volatility expansion phases where multiple sequential orders (tickets 1727099386 and 1727099389) compounded localized drawdowns up to -$7.21, exceeding the target risk envelope due to simultaneous scaling into a moving tape.",
+        "risk_asymmetry_flaw": "Clustered entries during volatile momentum extensions led to overlapping stops being triggered before profit harvest triggers could lock in expansion legs, resulting in a negative risk-reward skew for those specific sequences.",
+        "market_regime_mismatch": "Operating tight fixed-pip or dollar stops during institutional London/NY gold crossover spikes where sudden liquidity sweeps invalidate localized structural micro-levels."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly forbid adding positions within 60 seconds or 1.5 ATR of a preceding order to eliminate correlated compounding during stop-hunt wicks.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require Volume Delta confirmation and Order Flow Imbalance > 65% alongside structural breakout validation prior to order execution.",
+        "profit_harvest_threshold": "Initiate aggressive trailing profit-locking via Sentinel Peak Harvest as soon as position floating profit crosses +$3.00 to protect against rapid mean-reversion."
+      },
+      "synthesis_directive": "Enforce absolute per-trade dollar risk limits capped strictly at $5.00 while eliminating simultaneous scaling into volatile breakout vectors."
     }
   ]
 }
