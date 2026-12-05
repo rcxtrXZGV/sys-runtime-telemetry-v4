@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict zero-pyramiding unless initial order holds minimum +1.5x ATR unrealized gain and initial stop-loss is locked at breakeven.",
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Strictly forbid multi-tranche scaling into the same price node within a 120-second window; subsequent adds require a verified 150% ATR breakout confirmation and a locked breakeven on the foundational tranche.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Enforce a mandatory 300ms inter-order execution delay and demand dynamic ATR Volatility Filter > 1.25 on M5 frame prior to ticket dispatch.",
-  "profit_harvest_threshold": "Lock trailing stop to +50% of peak equity upon hitting +$10.00 floating gain, harvesting full peak at +$15.00+."
+  "new_mandatory_entry_filter": "Zero order execution allowed within 15 minutes of high-impact macroeconomic data releases, and mandatory volume profile delta confirmation showing institutional accumulation.",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit lockouts via SENTINEL_PEAK_HARVEST once floating profit reaches +$10.00 to prevent evaporation."
 }
