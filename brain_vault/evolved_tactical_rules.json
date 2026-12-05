@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict ban on adding secondary positions (pyramiding) unless primary position is secured at Breakeven + 1.5 ATR.",
+  "pyramiding_rule": "Strict prohibition against adding position volume within 15 minutes of a prior stop-loss event on the same symbol to prevent cascading drawdowns.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandatory 15-minute ATR check ensuring dynamic SL distance strictly enforces max drawdown <= $5.00 per 0.01 lot before order authorization.",
-  "profit_harvest_threshold": "Lock 50% volume at +$10.00 float gain and trigger aggressive trailing Sentinel Harvest once floating profit exceeds 2x ATR."
+  "new_mandatory_entry_filter": "Zero order execution during high-impact ATR expansion candles unless backed by an explicit multi-timeframe structural volume divergence confirmation.",
+  "profit_harvest_threshold": "Instantly lock in 50% of floating open position units the moment unrealized gains cross +$15.00."
 }
