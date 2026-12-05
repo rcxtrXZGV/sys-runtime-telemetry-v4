@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T08:33:10.491893+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Uncapped stop-losses during explosive XAUUSD momentum extensions reaching up to -$7.21, alongside premature exits on BTCUSD (-$0.46) failing to capture full asymmetry.",
-        "risk_asymmetry_flaw": "Multiple simultaneous entries (tickets 1727099386 and 1727099389) accumulated correlated stop-out damage exceeding the hard $4-$6 absolute risk boundary.",
-        "market_regime_mismatch": "High-velocity breakout sessions in Gold induced volatility wicks that triggered trailing stops prematurely before macro trends could mature."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of secondary entries within 15 minutes or 2 dollars of an existing position to eliminate correlated drawdown stacking.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require confirmed multi-timeframe structural volume imbalance and an ATR-normalized volatility filter prior to order dispatch.",
-        "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in when unrealized gains cross +$10.00 to guarantee asymmetric $15-$30+ payouts."
-      },
-      "synthesis_directive": "Enforce absolute per-trade risk containment under $5.00 while aggressively trailing winning positions to ensure asymmetric $15-$30+ payoffs."
-    },
-    {
       "evolution_timestamp": "2026-12-05T08:34:55.683918+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Consecutive stop-loss hits on XAUUSD near high-volatility institutional liquidity zones, compounded by clustered order entries breaching the max $6 loss boundary (e.g., ticket 1727099386 resulting in -$7.21).",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing profit lock at +$12.00 to guarantee asymmetric retention matching the +$15 to +$30 win-run targets."
       },
       "synthesis_directive": "Enforce strict $5 maximum loss hard-stops on XAUUSD, eliminate unhedged pyramiding during drawdown sequences, and lock in profits aggressively once +$12 is cleared."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T09:57:08.851573+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Unchecked volatility expansion in XAUUSD triggered clusters of hard stop-loss orders up to -$7.21, exceeding acceptable risk boundaries, while premature profit-taking or tight execution caused floating profits to evaporate.",
+        "risk_asymmetry_flaw": "Losses on consecutive failed XAUUSD trades breached the intended $4-$6 ceiling due to late identification of momentum shifts and ill-timed multi-ticket entries.",
+        "market_regime_mismatch": "High-velocity breakout periods in Gold during US afternoon sessions caused whipsaws that invalidated tight trailing stops and triggered premature execution walls."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of averaging down into falling knives; subsequent orders on the same asset are blocked unless the initial position has achieved at least +$8.00 in floating profit and trail stop is locked at breakeven.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Multi-timeframe structural liquidity sweep confirmation paired with an ATR-based volatility filter before opening any new position in XAUUSD or BTCUSD.",
+        "profit_harvest_threshold": "Initiate aggressive trailing harvest via SENTINEL_PEAK_HARVEST protocol the moment open profit hits +$12.00 to ensure capture of $15-$30+ outlier moves."
+      },
+      "synthesis_directive": "Enforce a strict maximum loss cap of $5.00 across all assets while locking in dynamic trailing profit harvests at +$12.00+ to guarantee asymmetric risk-reward dominance."
     }
   ]
 }
