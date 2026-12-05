@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit scaling into any position unless the initial order has achieved a minimum of +$8.00 in floating profit and its stop-loss is locked at break-even.",
+  "pyramiding_rule": "Strictly prohibit adding to positions within 15 minutes of a prior loss ticket on the same symbol; scale-in only permitted after structural break-even activation.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero order execution within +/- 3 minutes of high-impact macroeconomic news wicks, confirmed by a multi-timeframe ATR expansion filter.",
-  "profit_harvest_threshold": "Aggressively secure 50% of the position when floating profit hits +$15.00 and trail the remainder dynamically using a 5-period exponential moving average."
+  "new_mandatory_entry_filter": "Require volumetric delta confirmation and spread compression below 30 points on XAUUSD before market order execution.",
+  "profit_harvest_threshold": "Initiate trailing profit locks at +$10.00 floating gain to guarantee asymmetric payouts between $15 and $30+"
 }
