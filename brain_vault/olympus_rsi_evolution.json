@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T08:41:29.560378+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Unchecked volatility expansion during high-impact XAUUSD liquidity sweeps, leading to consecutive stop-loss triggers up to -$7.21 while floating profits on premature entries evaporated.",
-        "risk_asymmetry_flaw": "Stop-loss distances were dynamically expanding past the hard tolerance threshold of $5.00 on XAUUSD, allowing outlier losses (-$7.21, -$4.89) to eclipse optimal harvest runs.",
-        "market_regime_mismatch": "Entering mean-reversion and scaling tickets during aggressive directional breakout wicks without verifying structural order-book depth."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of scaling into positions when unrealized drawdowns exceed 15% of the volatility band; subsequent entries require verified multi-timeframe momentum convergence.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Zero-order authorization during 5-minute ATR expansions > 2.5x historical baseline unless confirmed by volume-weighted liquidity vacuum rejection.",
-        "profit_harvest_threshold": "Initiate aggressive trailing profit locks when trades reach +$10.00 to guarantee asymmetric retention between $15-$30+."
-      },
-      "synthesis_directive": "Enforce a hard maximum risk ceiling of $5.00 per instrument trade with an aggressive trailing profit harvest to structurally eliminate tail-end drawdowns."
-    },
-    {
       "evolution_timestamp": "2026-12-05T08:43:16.268802+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Tight stop-losses placed directly in high-density volatility clusters on XAUUSD, resulting in consecutive stop-hunts and premature liquidations of $-7.21 and $-4.89 before major directional expansions.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing stop-lock or partial scale-outs the moment floating profit hits +$10.00 to prevent evaporation."
       },
       "synthesis_directive": "Enforce absolute $5.00 maximum stop-loss cap on XAUUSD and execute immediate partial profit harvest once trades reach +$10.00."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T10:05:38.941358+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Unchecked accumulation of positions near structural micro-resistance points in XAUUSD combined with excessively wide trailing stops resulting in severe drawdown (-$7.21 and -$4.89).",
+        "risk_asymmetry_flaw": "Losses exceeded the strict $4-$6 target envelope on multiple XAUUSD tickets due to delayed trailing activation and overlapping multi-ticket execution during high-volatility sweeps.",
+        "market_regime_mismatch": "Aggressive scalping entries deployed during late-session XAUUSD liquidity contractions caused stop-loss hunting right at structural round numbers."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of multi-ticket scale-ins within a 1.0 point range; mandatory minimum 3.0 point dispersion and proven unrealized profit cushion (+ $3.00) on base position before scaling.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Zero order execution allowed during 15-minute high-impact volatility wicks; requires confirmed volume-weighted momentum alignment across two consecutive candles.",
+        "profit_harvest_threshold": "Aggressively engage SENTINEL_PEAK_HARVEST at +$10.00 unrealized profit to secure asymmetric returns without waiting for manual or wide trailing triggers."
+      },
+      "synthesis_directive": "Enforce absolute hard stops strictly within the $4-$6 risk corridor and instantly trigger peak harvest locks on all XAUUSD positions achieving double-digit gains."
     }
   ]
 }
