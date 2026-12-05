@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T14:08:54.437867+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "XAUUSD high-volatility breakout fakeouts triggered clustered stop-losses (-$7.21, -$4.89) due to tight noise-level placement during aggressive price expansion phases.",
-        "risk_asymmetry_flaw": "Multi-ticket entries on identical price levels created correlated cluster risk without staggered divergence, leading to multiple simultaneous maximum stop-loss hits.",
-        "market_regime_mismatch": "Executing mean-reversion and static trailing stops inside high-velocity XAUUSD directional momentum regimes caused premature stop-outs followed by runaway trends."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of scaling into positions within 0.5 ATR of a recent liquidity sweep or high-impact news window.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require confirmed volume-weighted spread contraction and 15-minute order book imbalance alignment prior to order authorization.",
-        "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in via SENTINEL_PEAK_HARVEST once floating profit reaches +$10.00 to prevent evaporation."
-      },
-      "synthesis_directive": "Enforce strict non-correlated entry spacing on XAUUSD, cap maximum single-trade stop losses at $5.00, and aggressively harvest profits at +$10.00 to preserve positive risk asymmetry."
-    },
-    {
       "evolution_timestamp": "2026-12-05T14:10:30.772422+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Tight stop-losses placed inside high-volatility micro-ranges on XAUUSD, combined with premature micro-profit closures and unprotected sequential scaling into aggressive pullbacks.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Trigger 50% partial close at +$10.00 profit and trail remaining stop tightly at +$4.00 locked gain."
       },
       "synthesis_directive": "Cap absolute aggregate per-symbol downside to $5.00 total exposure and lock break-even status on all active legs before permitting additional scaling."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T16:33:55.877985+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Unchecked volatility expansion during London-to-New York closing overlaps led to wide stop breaches up to -$7.21, while multi-ticket entry clustering (tickets 1727099386 & 1727099389) effectively doubled downside exposure on a single directional error.",
+        "risk_asymmetry_flaw": "Stop-losses were positioned too close to high-frequency micro-pivots without accounting for intraday spread widening, allowing noise to trigger exits before the desired asymmetric upside of $15-$30+ could materialize.",
+        "market_regime_mismatch": "High-velocity momentum breakouts in XAUUSD triggered late chasing entries right as mean-reversion exhaustion wicks swept liquidity."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 4.5,
+        "pyramiding_rule": "Strict prohibition on adding positions within 10 pips of an existing active cluster; subsequent entries require a minimum 1.5 ATR continuation confirmation and verified unrealized profit on the base ticket.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Zero-entry window during macro news candles and mandatory multi-timeframe volume profile confirmation (1M + 5M alignment) before order execution.",
+        "profit_harvest_threshold": "Initiate aggressive trailing steps once open profit exceeds +$8.00 to lock in gains and eliminate giveback."
+      },
+      "synthesis_directive": "Enforce strict hard-cap risk limits per individual ticket not exceeding $4.50, eliminate multi-ticket clustering during high-impact time windows, and mandate real-time dynamic trailing once positions reach +$8.00."
     }
   ]
 }
