@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit secondary entries (pyramiding) unless the initial position is secured at Break-Even + 0.50 USD.",
+  "pyramiding_rule": "Absolute ban on adding secondary positions unless trade 1 is secured at minimum +1.5 ATR floating profit with stop-loss locked at break-even or better.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandate 15-minute ATR stability check and block entries within 15 minutes of major macroeconomic release wicks.",
-  "profit_harvest_threshold": "Activate aggressive trailing profit lock once position reaches +$5.00 floating gain to guarantee minimum win harvest."
+  "new_mandatory_entry_filter": "Require 15-minute ATR stability check and block entries 5 minutes before and after high-impact macroeconomic candle opens.",
+  "profit_harvest_threshold": "Lock dynamic trailing stop at +$5.00 profit mark and execute peak scale-out harvest upon 1-minute momentum deceleration."
 }
