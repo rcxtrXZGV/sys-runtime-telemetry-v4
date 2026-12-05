@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against opening secondary or tertiary tickets within 50 pips of an existing position unless floating profit on the primary ticket exceeds +$10.00.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero order execution allowed during periods where Average True Range (ATR 14) exceeds 2.5x its 50-period moving average; strictly require a volatility compression pullback before entry.",
-  "profit_harvest_threshold": "Aggressively trigger partial profit locks at +$10.00 and initiate trailing stops at breakeven + commission to ensure zero evaporation of floating gains."
+  "pyramiding_rule": "Strictly prohibit opening multiple correlation tickets on the same asset within a 15-minute window; scale-ins require prior position to be at least +$10 in floating profit with break-even stop locked.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Zero entry authorized within 10 minutes of high-impact macroeconomic data releases and require multi-timeframe order book imbalance confirmation.",
+  "profit_harvest_threshold": "Trigger trailing volatility stops immediately when position profit hits +$12.00 to prevent degradation of floating gains."
 }
