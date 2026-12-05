@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T09:46:36.158722+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Uncoordinated multi-ticket pyramiding during expansion wicks at 17:01 UTC, resulting in double-exposure stopped out simultaneously for -$9.31 total loss.",
-        "risk_asymmetry_flaw": "Individual stop-loss distance on XAUUSD trade 1727099386 reached -$7.21, breaching the mandatory $4.00-$6.00 maximum risk threshold due to improper position sizing and volatility slippage.",
-        "market_regime_mismatch": "Attempting momentum entries into overextended volatility expansions on Gold without waiting for pullback confirmation or ATR compression."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of secondary entry orders within 300 seconds of an existing position; pyramid orders are only authorized once active trade floating profit exceeds +1.5x initial risk.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require ATR(14) stability check and cap combined asset exposure to maximum 0.01 lot single-ticket execution per symbol.",
-        "profit_harvest_threshold": "Trigger immediate 50% partial harvest at +$10.00 profit and move trailing stop to +$1.50 floating profit."
-      },
-      "synthesis_directive": "Enforce hard $5.00 maximum loss per asset cluster by banning simultaneous multi-ticket entries and enforcing immediate break-even locks on Gold momentum trades."
-    },
-    {
       "evolution_timestamp": "2026-12-05T09:48:28.609743+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Tight structural stop placement on XAUUSD during high-volatility liquidity sweeps, compounded by delayed breakout execution resulting in negative slippage and premature stop-outs exceeding the $5 target maximum.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate dynamic trailing via SENTINEL_PEAK_HARVEST once unrealized profit hits +$10.00, locking in a guaranteed +$4.00 baseline floor to secure asymmetric wins targeting +$15 to +$30."
       },
       "synthesis_directive": "Enforce a rigid $5.00 maximum dollar loss cap per trade on XAUUSD while widening the structural breathing room to prevent noise stop-outs, and mandate trailing profit harvesting starting at +$10.00 to guarantee asymmetric +$15-$30 payouts."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T11:32:00.817413+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Uncontrolled volatility expansion on XAUUSD during New York session overlap causing immediate stop-loss hits up to -$7.21, combined with multiple concurrent entries (pyramiding into momentum wicks).",
+        "risk_asymmetry_flaw": "Losses reached -$7.21 while smaller wins were prematurely clipped or eroded by wide stop placements relative to tight structural invalidation points.",
+        "market_regime_mismatch": "High-frequency trend exhaustion zones where mean-reversion filters failed to catch late-stage breakout wicks on Gold."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Prohibit consecutive order clustering within a 3-pip window; mandatory minimum price displacement of 1.5 ATR and verified volume expansion before scaling into positions.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Zero execution allowed during top-tier high-impact macro news windows; require Order Flow Imbalance (OFI) > 65% and tick-volume spike validation prior to signal authorization.",
+        "profit_harvest_threshold": "Initiate aggressive trailing stop activation or partial scale-outs once floating profits reach +$10.00 to guarantee net positive retention."
+      },
+      "synthesis_directive": "Enforce a strict hard cap of $5.00 max risk per XAUUSD trade while mandating aggressive partial profit harvesting above +$10.00 and complete suppression of correlated multi-ticket pyramiding."
     }
   ]
 }
