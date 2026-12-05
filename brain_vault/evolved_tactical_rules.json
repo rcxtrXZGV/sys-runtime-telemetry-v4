@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding into active retracement wicks; mandatory minimum 15-pip separation between scaled orders.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require Volume Delta confirmation and Order Flow imbalance alignment on the 5-minute chart prior to market execution.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in once unrealized gain exceeds +$10.00 to guarantee asymmetric outcomes."
+  "pyramiding_rule": "Strictly prohibit adding to losing or flat positions; scale-in is authorized only after price has moved >1.5R in favor of the primary entry and volatility compression is verified.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Zero-execution window 15 minutes before and after high-impact tier-1 USD/XAU macro data releases, requiring 3-period ATR expansion confirmation before entry.",
+  "profit_harvest_threshold": "Initiate trailing structural stops once profit reaches +$10.00 and execute aggressive partial scale-outs at +$15.00 to force runs toward the $30.00 target."
 }
