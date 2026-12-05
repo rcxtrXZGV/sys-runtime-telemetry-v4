@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding secondary positions unless existing position floating unrealized profit exceeds +1.5R ($7.50); zero scaling into active drawdown.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require 15-minute EMA alignment (20/50) plus ATR volatility expansion > 1.2 with 15-minute high-impact economic news blackout window.",
-  "profit_harvest_threshold": "Harvest 50% volume at +2R ($10.00), automatically trailing stop-loss to Breakeven + $0.50 once position reaches $5.00 in float."
+  "pyramiding_rule": "Strict prohibition of stacking multiple 0.01 lots within a 5-point window on XAUUSD unless the foundational trade is already at breakeven + trailing stop active.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Zero entry authorized within 15 minutes of high-impact news wicks or without confirmation from a multi-timeframe volume profile delta divergence filter.",
+  "profit_harvest_threshold": "Instantly secure partials and shift to trailing stops when floating profit crosses +$10.00 to prevent profit evaporation."
 }
