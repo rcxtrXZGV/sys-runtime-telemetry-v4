@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strict prohibition against adding positions (no averaging down or scaling into losing momentum) until the initial order achieves at least +$10.00 floating profit and the stop-loss is locked at breakeven.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strict prohibition against opening secondary orders within 15 minutes of a prior stop-loss or during recognized spread-widening windows.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero order placement within 15 minutes before and after high-impact macroeconomic data releases, combined with an institutional volume-profile imbalance confirmation.",
-  "profit_harvest_threshold": "Initiate aggressive trailing scalar locks the moment an asset hits +$12.00 profit to protect gains from evaporating."
+  "new_mandatory_entry_filter": "Volume and order-book imbalance confirmation required; entries must align with prevailing 5-minute VWAP slope.",
+  "profit_harvest_threshold": "Initiate aggressive trailing harvest when floating profit reaches +$10.00 to prevent evaporation."
 }
