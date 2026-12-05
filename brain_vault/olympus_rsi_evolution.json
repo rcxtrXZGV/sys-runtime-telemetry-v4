@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T12:18:28.847914+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Unchecked volatility expansion during aggressive XAUUSD high-impact session opens triggered consecutive wide stop-losses up to -$7.21, breaching the structural risk envelope.",
-        "risk_asymmetry_flaw": "Simultaneous multi-ticket executions created compounding directional exposure on single price spikes, turning isolated tactical losses into clustered drawdowns exceeding the $4-$6 target boundary.",
-        "market_regime_mismatch": "Entry models failed to adapt to rapid intraday liquidity vacuums around 17:00 UTC, leading to slippage and premature stop-out before directional continuation."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of scaling into positions within 15 minutes of prior stops; secondary entries require a verified 1.5 ATR pullback and confirmed structural liquidity sweep.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Zero order execution allowed during 10-minute windows prior to and following Tier-1 high-impact macroeconomic data releases, combined with mandatory order-flow imbalance confirmation.",
-        "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in via SENTINEL_PEAK_HARVEST once floating profit reaches +$10.00 to guarantee asymmetric win-to-loss ratios."
-      },
-      "synthesis_directive": "Enforce a hard absolute ceiling of $5.00 on all individual stop-losses and mandate immediate trailing peak harvesting once positions achieve +$10.00."
-    },
-    {
       "evolution_timestamp": "2026-12-05T12:20:08.148613+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Simultaneous position execution and correlated stop-out during high-volatility wicks (e.g., tickets 1727099386 and 1727099389 closing concurrently at 17:01:24 for combined -$9.31 loss).",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Scale out 50% of position size upon reaching +$10.00 floating profit, locking trailing stop to breakeven + commission."
       },
       "synthesis_directive": "Enforce a strict maximum loss ceiling of $5.00 per trade on XAUUSD and completely ban unhedged multi-ticket compounding during high-volatility regimes."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T13:42:32.575350+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Unchecked high-volatility slippage on XAUUSD breakout attempts hitting fixed tight stop-losses (-$7.21 and -$4.89), compounded by simultaneous multi-ticket scaling into accelerating trend extensions.",
+        "risk_asymmetry_flaw": "Stop-losses on multiple simultaneous XAUUSD entries breached the $4-$6 risk containment boundary due to clustered execution near high-impact liquidity sweeps.",
+        "market_regime_mismatch": "Aggressive trend continuation models entered during erratic macroeconomic wick expansions, treating noise as genuine directional impulse."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against adding correlated positions within 120 seconds or 3 dollars of a previous entry to prevent cascading drawdown during sudden whipsaws.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Zero entry authorization during the 5-minute window surrounding Tier-1 macroeconomic data releases, and mandatory ATR volatility filter confirmation.",
+        "profit_harvest_threshold": "Initiate trailing profit locks at +$10.00 and execute aggressive partial liquidation when momentum velocity decays by 40%."
+      },
+      "synthesis_directive": "Enforce strict per-trade risk caps of $5.00 maximum on XAUUSD while disabling multi-ticket clustering during high-volatility expansions."
     }
   ]
 }
