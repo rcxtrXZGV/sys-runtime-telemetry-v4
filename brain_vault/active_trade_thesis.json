@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-05T10:07:17.655326+00:00",
-  "verdict": "SELL",
+  "timestamp": "2026-12-05T10:09:03.187688+00:00",
+  "verdict": "WAIT",
   "symbol": "XAUUSD",
-  "confidence_score": 88,
+  "confidence_score": 40,
   "trade_style": "INTRADAY",
   "lot_size": 0.01,
-  "sl_price": 3828.5,
-  "tp_price": 3795.0,
+  "sl_price": 0.0,
+  "tp_price": 0.0,
   "trailing_activation_profit": 5.0,
-  "reversal_sentinel_assessment": "No open positions currently on broker; Reversal Sentinel stands ready for active harvest once deployment triggers profit threshold.",
-  "trade_thesis": "XAUUSD just spiked to an intraday high of 3821.80, sweeping liquidity above previous resistance before forming an immediate upper wick rejection on the latest 15-minute candle closing at 3820.10. With DXY firming near 104.945 and US10Y yields pressing highs at 5.022%, momentum exhaustion on gold's aggressive push creates a high-probability short-term mean-reversion setup targeting a sweep toward the 3795 support shelf."
+  "reversal_sentinel_assessment": "No open positions currently active on broker. Sentinel is on standby for the next liquidity sweep.",
+  "trade_thesis": "Gold (XAUUSD) just exhibited massive volatility on the latest 15m candle, spiking up to an intraday high of 3821.8 before retracing back down to close near 3820.1. Due to the high wicking and erratic range expansion, chasing momentum right here carries excessive chop risk. Desks recommend waiting for a clean retest or liquidity sweep before deploying capital."
 }
