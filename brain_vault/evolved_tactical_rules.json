@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of stacking multiple 0.01 lots within a 5-point window on XAUUSD unless the foundational trade is already at breakeven + trailing stop active.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero entry authorized within 15 minutes of high-impact news wicks or without confirmation from a multi-timeframe volume profile delta divergence filter.",
-  "profit_harvest_threshold": "Instantly secure partials and shift to trailing stops when floating profit crosses +$10.00 to prevent profit evaporation."
+  "pyramiding_rule": "Strict prohibition of secondary order entry unless primary position has locked in at least +1.5x ATR via break-even SL bump.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Block all new entries within +/- 5 minutes of top-of-hour candle closes and require ATR volatility ratio < 2.2.",
+  "profit_harvest_threshold": "Trigger 50% partial close at +$10.00 profit and trail remaining stop tightly at +$4.00 locked gain."
 }
