@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T09:55:44.309752+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Tight stop-losses placed directly inside institutional high-liquidity sweep zones on XAUUSD, coupled with micro-scalp executions that triggered premature stop-outs during normal market volatility spikes.",
-        "risk_asymmetry_flaw": "Losses of -$7.21 and -$4.89 breached the strict risk threshold ($4-$6) due to gap-downs and execution slippage past fixed price stops during aggressive trend extensions.",
-        "market_regime_mismatch": "The algorithm deployed counter-trend breakout entries during high-momentum NY closing hours without filtering for order book imbalances."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against adding positions (no scaling into falling knives) unless the primary trade has achieved +$10.00 floating profit and moved to breakeven.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require a multi-timeframe volume delta confirmation and a minimum 3-pip clearance from structural liquidity pools prior to order dispatch.",
-        "profit_harvest_threshold": "Initiate aggressive trailing profit lock at +$12.00 to guarantee asymmetric retention matching the +$15 to +$30 win-run targets."
-      },
-      "synthesis_directive": "Enforce strict $5 maximum loss hard-stops on XAUUSD, eliminate unhedged pyramiding during drawdown sequences, and lock in profits aggressively once +$12 is cleared."
-    },
-    {
       "evolution_timestamp": "2026-12-05T09:57:08.851573+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Unchecked volatility expansion in XAUUSD triggered clusters of hard stop-loss orders up to -$7.21, exceeding acceptable risk boundaries, while premature profit-taking or tight execution caused floating profits to evaporate.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Instantly initiate trailing lock-in when floating profit reaches +$10.00, securing minimum +$4.00 and letting the remaining scale to +$30.00+."
       },
       "synthesis_directive": "Enforce a hard maximum stop-loss cap of $5.00 across all XAUUSD orders and immediately trigger multi-tiered profit locking once positions hit +$10.00 floating gain."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T11:40:21.952200+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "XAUUSD high-volatility range-expansion candles triggered tight stop-losses while stacking multiple positions near local highs, resulting in compounding negative drawdowns up to -$7.21.",
+        "risk_asymmetry_flaw": "Stop-losses on XAUUSD allowed risk to expand up to $7.21 per ticket, breaching the structural hard ceiling of $4.0-$6.0, while some quick profit harvests exited too early for pennies.",
+        "market_regime_mismatch": "Entering breakout trades during liquidity sweeps without checking higher-timeframe order book imbalances, leading to immediate whipsaw hits on trailing stops."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition on scaling into positions within 15 pips of a recognized liquidity pool or structural high/low; mandatory minimum 2:1 favorable reward-to-risk confirmation before adding volume.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Zero order execution allowed within 5 minutes of high-impact macroeconomic data releases and without multi-timeframe RSI divergence confirmation.",
+        "profit_harvest_threshold": "Initiate aggressive trailing profit harvest or scale-out once floating profit hits +$10.00 to lock in asymmetric gains ($15-$30 target profile)."
+      },
+      "synthesis_directive": "Enforce a hard maximum risk ceiling of $5.00 per trade across all instruments and dynamically trigger partial profit harvests at +$10.00 to protect wins from evaporation."
     }
   ]
 }
