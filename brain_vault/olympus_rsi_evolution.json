@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T11:38:44.921204+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Uncapped stop-loss exposure during high-velocity momentum expansions, compounded by multiple simultaneous entries near local structural resistance (e.g., XAUUSD tickets 1727099386 and 1727099389).",
-        "risk_asymmetry_flaw": "Losses breached the targeted $4-$6 ceiling, hitting -$7.21 due to execution slippage and delayed trailing stop activation during volatility spikes, while floating profits failed to lock in via proactive triggers.",
-        "market_regime_mismatch": "Entering breakout continuation orders during high-impact expansion wicks without checking for immediate exhaustion patterns, causing entries right at local tops before sharp mean-reversion."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly forbid adding positions within 0.1% of an existing active stop-loss zone to prevent compounding losses into a sudden structural breakdown.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require an Order Book Imbalance confirmation > 65% and zero high-impact macroeconomic news releases scheduled within the next 15 minutes before execution.",
-        "profit_harvest_threshold": "Instantly initiate trailing lock-in when floating profit reaches +$10.00, securing minimum +$4.00 and letting the remaining scale to +$30.00+."
-      },
-      "synthesis_directive": "Enforce a hard maximum stop-loss cap of $5.00 across all XAUUSD orders and immediately trigger multi-tiered profit locking once positions hit +$10.00 floating gain."
-    },
-    {
       "evolution_timestamp": "2026-12-05T11:40:21.952200+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "XAUUSD high-volatility range-expansion candles triggered tight stop-losses while stacking multiple positions near local highs, resulting in compounding negative drawdowns up to -$7.21.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing stop or partial scale-out via SENTINEL_PEAK_HARVEST the moment floating profit reaches +$10.00 to prevent evaporation."
       },
       "synthesis_directive": "Enforce a rigid $5.00 absolute hard stop limit on all XAUUSD/Crypto positions and mandate peak profit harvesting at +$10.00 to guarantee risk-asymmetry compliance."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T13:07:11.753736+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Unchecked volatility expansion during high-impact structural breaks on XAUUSD, resulting in consecutive stop-loss hits up to -$7.21 due to static, non-adaptive trailing stops.",
+        "risk_asymmetry_flaw": "Losses exceeded strict micro-scaling thresholds because multiple concurrent tickets were fired on the same directional push without volatility-adjusted spacing, causing a cluster of stop breaches.",
+        "market_regime_mismatch": "Executing breakout entries during high-frequency mean-reversion wicks on gold price levels above 3720, leading to immediate whip-sawing into fixed stop losses."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against opening secondary or tertiary tickets within 50 pips of an existing position unless floating profit on the primary ticket exceeds +$10.00.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Zero order execution allowed during periods where Average True Range (ATR 14) exceeds 2.5x its 50-period moving average; strictly require a volatility compression pullback before entry.",
+        "profit_harvest_threshold": "Aggressively trigger partial profit locks at +$10.00 and initiate trailing stops at breakeven + commission to ensure zero evaporation of floating gains."
+      },
+      "synthesis_directive": "Enforce a hard dollar cap of $5.00 on all XAUUSD stop losses and mandate volatility-compressed pullback entries to eliminate cluster wipeouts."
     }
   ]
 }
