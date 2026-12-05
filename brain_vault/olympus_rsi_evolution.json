@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T09:12:08.041659+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Consecutive stop-loss hits on XAUUSD during high-volatility expansion phases where tight initial stops ($4.89 to $7.21 losses) were hunted by institutional liquidity sweeps before the true directional move materialized.",
-        "risk_asymmetry_flaw": "Simultaneous multi-ticket entries (e.g., tickets 1727099386 and 1727099389) compounded localized drawdown, causing total risk per swing event to breach the $5.00 ceiling.",
-        "market_regime_mismatch": "Entering breakout continuations without accounting for round-number psychological resistance liquidity pools on XAUUSD around 3720.00 and 3765.00."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.5,
-        "pyramiding_rule": "Strict prohibition of concurrent scaling into the exact same price handle; mandatory minimum 150-pip structural spacing and 50% profit cushion on the primary tranche before adding secondary volume.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Zero entry authorization within 30 minutes of high-impact macroeconomic tier-1 news releases, confirmed by a volume-weighted average price (VWAP) cross and an ATR expansion filter greater than 1.5x.",
-        "profit_harvest_threshold": "Initiate aggressive trailing stops and scale out 50% of position size upon reaching +$15.00 floating profit to protect against evaporation."
-      },
-      "synthesis_directive": "Enforce strict single-ticket risk caps under $4.50 on XAUUSD, eliminate clustered entry timestamps, and require dynamic profit harvesting at +$15.00 to lock in positive asymmetric expectancy."
-    },
-    {
       "evolution_timestamp": "2026-12-05T09:13:47.930788+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Unchecked volatility expansion in XAUUSD during New York session closing hours caused cascading stop-losses, compounded by fixed pip stops that failed to adapt to micro-structure breakout spikes.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Lock +50% of unrealized gains at +$6.00 float, initiating trailing stop to guarantee minimum +$3.00 payout."
       },
       "synthesis_directive": "Enforce absolute $5.00 hard stop-loss cap per order and strictly ban multi-ticket entry stacking on XAUUSD."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T10:38:05.971604+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Consecutive stop-loss hits during high-volatility XAUUSD momentum shifts (-$7.21, -$4.89) due to static stop placements placed directly behind liquidity pools.",
+        "risk_asymmetry_flaw": "Losses clustered around fixed volatility thresholds without dynamic trailing adjustments, allowing positions to transition from minor paper drawdowns straight into maximum allocated stops.",
+        "market_regime_mismatch": "Executing counter-trend entries and improper multi-ticket scaling during aggressive high-impact breakout sessions where wicks invalidate tight structural parameters."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of scaling into positions unless the initial ticket has achieved a minimum +$8.00 floating profit and moved its stop-loss to breakeven.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Zero execution within 15 minutes of high-impact macroeconomic data releases; require volume-weighted order block confirmation before entry.",
+        "profit_harvest_threshold": "Initiate aggressive trailing profit harvest triggers once an open position crosses +$12.00 to lock in asymmetric $15-$30+ gains."
+      },
+      "synthesis_directive": "Enforce a hard dollar risk ceiling of $5.00 on XAUUSD while requiring +$8.00 open-profit confirmation before permitting any position scaling or pyramiding."
     }
   ]
 }
