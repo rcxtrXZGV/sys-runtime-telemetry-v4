@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit adding secondary units unless initial order achieves >+15 pips in floating equity with stop-loss moved to breakeven.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Block simultaneous multi-ticket executions on the same symbol within a 120-second rolling window and require ATR volatility spread filtering.",
-  "profit_harvest_threshold": "Secure 50% volume at +15 pips ($1.50/0.01 lot) and initiate Sentinel Peak Trailing at 70% of peak unrealized profit."
+  "pyramiding_rule": "Strictly forbid stacking multiple trades within a 5-pip range; require a minimum 15-pip confirmed price displacement and positive trailing stop on the primary lot before scaling in.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Zero new market orders permitted during high-impact volatility clusters unless order book imbalance exceeds 72% in favor of the directional vector and spread is under 35 points.",
+  "profit_harvest_threshold": "Instantly lock in trailing profit locks at +$10.00 and execute a mandatory 50% partial harvest when floating PnL crosses +$15.00."
 }
