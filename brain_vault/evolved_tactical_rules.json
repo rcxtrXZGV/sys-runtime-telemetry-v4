@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit stacking duplicate tickets within a 1.0 USD range unless the initial position has achieved a minimum +$8.00 floating profit and moved stop-loss to breakeven.",
+  "pyramiding_rule": "Strictly prohibit adding to open positions unless the existing open position is already risk-free (SL moved to breakeven + commissions); max 1 concurrent order per symbol.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require confirmation of a 15-minute volume delta and a structural retest of liquidity pools before order submission to avoid high-impact wicks.",
-  "profit_harvest_threshold": "Trigger aggressive trailing stops or partial scale-outs (50% volume) once a position reaches +$12.00 to prevent profit evaporation."
+  "new_mandatory_entry_filter": "Require 15-minute ATR contraction filter and minimum 1.5:1 dynamic R:R clearance before order placement; block entries within 5 minutes of high-impact news wicks.",
+  "profit_harvest_threshold": "Lock 50% partial profits at +1.5 ATR and trailing stop activation at +$8.00 floating gain to guarantee asymmetric reward-to-risk."
 }

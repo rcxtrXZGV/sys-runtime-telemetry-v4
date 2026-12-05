@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T10:29:52.928703+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Multiple concurrent entries (e.g., tickets 1727099386 and 1727099389) during high-volatility expansion phases clustered around macro news releases, causing simultaneous stop-loss triggers that breached the $4-$6 loss ceiling (accumulating over $9 in combined losses on XAUUSD).",
-        "risk_asymmetry_flaw": "Stop-losses were positioned too wide relative to localized order-block imbalances, and floating profits were allowed to retrace into structural stop-levels instead of triggering rapid trailing profit harvests.",
-        "market_regime_mismatch": "Attempting mean-reversion entries during aggressive directional momentum wicks in XAUUSD, resulting in structural stop-outs before price continuation."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit scale-in entries on the same asset within a 15-minute window; subsequent scaling tiers require verified break-even displacement of the initial tranche.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Zero order execution allowed within +/- 15 minutes of high-impact tier-1 USD macro news releases; volume delta must confirm order-book imbalance.",
-        "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in via SENTINEL_PEAK_HARVEST once unrealized gains exceed +$10.00 to safeguard asymmetric win targets."
-      },
-      "synthesis_directive": "Enforce strict non-correlation across multi-ticket entries and cap max loss per trade strictly below $5.00 through dynamic ATR volatility bounding."
-    },
-    {
       "evolution_timestamp": "2026-12-05T10:31:24.340523+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Unchecked volatility expansion during high-impact session opens triggered multiple tight stop-outs (e.g., ticket 1727099386/1727099389 at -$7.21 and -$2.10), while premature micro-harvests failed to capitalize on the macro trend.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Trigger aggressive trailing stops or partial scale-outs (50% volume) once a position reaches +$12.00 to prevent profit evaporation."
       },
       "synthesis_directive": "Enforce strict spatial separation between concurrent orders on XAUUSD and cap absolute dollar risk per trade strictly between $4.00 and $5.00 while allowing asymmetric winners to run toward +$20.00+."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T12:12:07.456963+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Correlated double-position stacking at identical price levels (SL 3720.00) during a high-volatility news/session-open move resulted in compound loss (-$9.31 combined across tickets 1727099386 & 1727099389). Single position SL hit -$7.21 due to wide initial distance.",
+        "risk_asymmetry_flaw": "Uncapped multi-order position compounding increased single-event drawdown beyond the $5 limit, while multiple small winning harvest entries closed prematurely (+$0.44, +$1.92) rather than letting full dynamic dynamic runners hit target.",
+        "market_regime_mismatch": "Entering long/short breakouts directly during peak volatility expansion without volatility-adjusted ATR spacing, leading to stop slippage and instant wicking."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding to open positions unless the existing open position is already risk-free (SL moved to breakeven + commissions); max 1 concurrent order per symbol.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require 15-minute ATR contraction filter and minimum 1.5:1 dynamic R:R clearance before order placement; block entries within 5 minutes of high-impact news wicks.",
+        "profit_harvest_threshold": "Lock 50% partial profits at +1.5 ATR and trailing stop activation at +$8.00 floating gain to guarantee asymmetric reward-to-risk."
+      },
+      "synthesis_directive": "Cap absolute loss per trade block at $5.00 by enforcing single-order concurrency and moving stops to breakeven prior to any pyramid entry."
     }
   ]
 }
