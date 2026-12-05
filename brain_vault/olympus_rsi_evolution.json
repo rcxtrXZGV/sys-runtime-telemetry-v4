@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T12:31:25.263895+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Multiple concurrent entries (tickets 1727099386 and 1727099389) during high-volatility XAUUSD surges triggered clustered stop-losses, culminating in a severe -$7.21 drawdown.",
-        "risk_asymmetry_flaw": "Stop-loss thresholds were set too wide relative to immediate micro-reversals (-$7.21 loss vs optimal wins of +$11.83), violating the strict $4-$6 loss ceiling.",
-        "market_regime_mismatch": "Failing to recognize sudden liquidity wicks during high-impact New York session closes led to premature entries into momentum traps without trailing activation."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit entering multiple simultaneous tickets in the same direction within a 120-second window; mandate a minimum 0.5 ATR separation before adding exposure.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Zero order execution allowed within 15 minutes of high-impact macro news releases without an active volume-weighted volatility contraction confirmation.",
-        "profit_harvest_threshold": "Instantly lock in partials at +$8.00 and enforce a trailing breakeven step once floating profits exceed +$5.00 to prevent evaporations."
-      },
-      "synthesis_directive": "Hard-cap absolute loss per trade ticket strictly below $5.00 and block simultaneous multi-ticket pyramiding into high-volatility XAUUSD wicks."
-    },
-    {
       "evolution_timestamp": "2026-12-05T12:33:12.954850+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Unchecked volatility expansion during New York close hours led to slippage and wider-than-expected stop-outs, culminating in a -$7.21 loss on XAUUSD.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate trailing structural stops once profit reaches +$10.00 and execute aggressive partial scale-outs at +$15.00 to force runs toward the $30.00 target."
       },
       "synthesis_directive": "Hard-cap absolute stop-losses on all instruments at exactly $5.00 and enforce structural trailing profit triggers to secure asymmetric +$15.00+ expansion."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T13:55:28.007302+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Tight stop-losses placed directly inside institutional liquidity sweep zones during high-volatility expansion on XAUUSD, resulting in consecutive stop-outs (-$7.21, -$4.89) followed by immediate market reversal in the intended direction.",
+        "risk_asymmetry_flaw": "Losses on XAUUSD breached the $5.00 limit ($7.21) while winning runs occasionally terminated prematurely or failed to scale properly against maximum potential extension.",
+        "market_regime_mismatch": "Entering breakout orders during high-impact session overlaps without filtering for local order-book imbalances, causing vulnerability to sudden wick hunts."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding positions within 15 minutes of a prior stop-out or during aggressive price acceleration wicks; pyramiding is limited to confirmed structural retests only.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require a confirmed volume delta divergence and 1-minute order-book sweep exhaustion signal before any XAUUSD or BTCUSD market execution is authorized.",
+        "profit_harvest_threshold": "Trigger partial profit-taking dynamically once floating profit reaches +$10.00, trailing the remaining position with a locked-in breakeven plus commission offset."
+      },
+      "synthesis_directive": "Enforce a strict $5.00 max loss ceiling on all instruments and mandate liquidity-sweep exhaustion filters prior to executing any directional entry."
     }
   ]
 }
