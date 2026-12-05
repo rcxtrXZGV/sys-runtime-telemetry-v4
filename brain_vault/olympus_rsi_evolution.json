@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T09:03:01.755794+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Unchecked volatility expansion during New York close and pre-news windows resulted in wide stop-loss execution clusters up to -$7.21, alongside multi-ticket scaling into volatile XAUUSD retracements.",
-        "risk_asymmetry_flaw": "Simultaneous multi-ticket executions (tickets 1727099386 and 1727099389) compounded risk, violating the strict $4-$6 loss containment boundary and eroding profitability when momentum failed.",
-        "market_regime_mismatch": "Trend-continuation entries during high-frequency liquidity sweeps caused immediate structural reversals, hitting tight static stops before asymmetric expansion could materialize."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition on sequential order stacking within 60 seconds or 2.0 ATR of a prior entry; subsequent lots require a realized trailing stop profit on the primary ticket.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Volume-weighted order flow delta must confirm breakout direction alongside a 14-period ATR expansion filter before any execution authorization.",
-        "profit_harvest_threshold": "Initiate aggressive trailing stop locking when floating profit exceeds +$10.00, securing minimum +$4.00 net across all active sub-tickets."
-      },
-      "synthesis_directive": "Enforce absolute per-ticket loss containment under $5.00 via dynamic ATR stops and ban correlated multi-entry clustering during high-volatility regime shifts."
-    },
-    {
       "evolution_timestamp": "2026-12-05T09:04:32.960471+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Unchecked volatility expansion during macro economic release windows causing stop-loss hunting on XAUUSD, alongside premature profit termination on BTCUSD.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing stops and partial scale-outs once open profit reaches +$12.00 to prevent evaporation."
       },
       "synthesis_directive": "Enforce a hard maximum risk ceiling of $5.00 per trade across all instruments while prioritizing asymmetric $15+ profit harvests."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T10:29:52.928703+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Multiple concurrent entries (e.g., tickets 1727099386 and 1727099389) during high-volatility expansion phases clustered around macro news releases, causing simultaneous stop-loss triggers that breached the $4-$6 loss ceiling (accumulating over $9 in combined losses on XAUUSD).",
+        "risk_asymmetry_flaw": "Stop-losses were positioned too wide relative to localized order-block imbalances, and floating profits were allowed to retrace into structural stop-levels instead of triggering rapid trailing profit harvests.",
+        "market_regime_mismatch": "Attempting mean-reversion entries during aggressive directional momentum wicks in XAUUSD, resulting in structural stop-outs before price continuation."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit scale-in entries on the same asset within a 15-minute window; subsequent scaling tiers require verified break-even displacement of the initial tranche.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Zero order execution allowed within +/- 15 minutes of high-impact tier-1 USD macro news releases; volume delta must confirm order-book imbalance.",
+        "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in via SENTINEL_PEAK_HARVEST once unrealized gains exceed +$10.00 to safeguard asymmetric win targets."
+      },
+      "synthesis_directive": "Enforce strict non-correlation across multi-ticket entries and cap max loss per trade strictly below $5.00 through dynamic ATR volatility bounding."
     }
   ]
 }
