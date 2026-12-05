@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit opening secondary orders on the same asset within 10 minutes or 50 points of a prior open position to eliminate correlated cascading stops.",
+  "pyramiding_rule": "Strict prohibition of scaling into positions within a 120-second window of a prior entry; subsequent tranches require confirmed micro-structure pullbacks to avoid falling-knife executions.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "ATR-based volatility ceiling check: block entries when 5-minute ATR exceeds 3x the 50-period moving average to avoid high-impact wicks.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stop activation once unrealized profit per ticket crosses +$10.00, guaranteeing a minimum +$4.00 lock."
+  "new_mandatory_entry_filter": "Zero order placement allowed during institutional session open/close volatility windows unless 1-minute RSI divergence and volume profile delta confirm directional bias.",
+  "profit_harvest_threshold": "Initiate aggressive trailing harvest when floating profit crosses +$10.00 to lock in gains before mean-reversion wicks hit."
 }
