@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of multi-ticket scaling into the same immediate price node; subsequent positions require a minimum +$3.50 favorable price displacement and a locked breakeven on the parent order.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero entry authorized within 15 minutes of high-impact macroeconomic news wicks; mandatory volume-weighted average price (VWAP) cross confirmation required.",
-  "profit_harvest_threshold": "Initiate partial profit harvest (50% scale-out) at +$8.00 floating profit, shifting remaining runner stops to trailing lock +$2.00."
+  "pyramiding_rule": "Strict prohibition against adding correlated tickets within 15 minutes of a previous stop-loss event; scaling is permitted only after the primary position registers +$8.00 floating profit.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Zero execution allowed within 0.50 of psychological round numbers on XAUUSD unless volume delta confirms institutional absorption via order-book imbalance.",
+  "profit_harvest_threshold": "Initiate trailing micro-lock triggers at +$10.00 profit and execute full SENTINEL_PEAK_HARVEST if momentum deceleration exceeds 40% on the 1-minute timeframe."
 }
