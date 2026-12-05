@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit sequential scaling into the same directional leg within a 120-second window; second-tier entries require a minimum of +$8.00 floating profit on the primary ticket.",
+  "pyramiding_rule": "Strict zero-stacking mandate: Prohibit opening secondary positions on XAUUSD/Crypto unless primary position has moved SL to Breakeven (+0.50 points profit locked).",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero entry authorization during top-tier high-impact news windows and strictly require order flow imbalance (delta > 65%) confirmation on the 1-minute chart.",
-  "profit_harvest_threshold": "Initiate automated partial profit-taking scale-outs at +$10.00 and lock remaining exposure to breakeven instantly to protect gains from evaporating."
+  "new_mandatory_entry_filter": "Require 15-minute ATR compression check and zero high-impact news wicks within a 15-minute window prior to order authorization.",
+  "profit_harvest_threshold": "Harvest 50% lot size at +$10.00 float; activate dynamic trailing stop of 2.0x ATR once floating gain exceeds +$15.00."
 }
