@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T14:21:54.674232+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Unchecked accumulation of multiple small positions during high-volatility spikes without immediate breakeven locking, leading to clustered stop-loss breaches totaling -$7.21 and -$4.89 on XAUUSD.",
-        "risk_asymmetry_flaw": "Stop-loss distances allowed maximum individual drawdowns to breach the strict -$4.00 to -$6.00 boundary while profit harvests occasionally triggered prematurely below the target $15-$30+ range.",
-        "market_regime_mismatch": "Entering into rapid directional wicks on XAUUSD during explosive momentum shifts without confirming volatility compression first."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of pyramiding into positions unless the initial tranche has moved at least 2.5x ATR in profit and its stop-loss is locked to breakeven.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Zero order execution allowed within 15 minutes of high-impact macro news wicks; entries require dual confirmation from volume-weighted MACD divergence and order-book imbalance.",
-        "profit_harvest_threshold": "Initiate trailing profit capture dynamically when floating gains exceed $12.00, forcing the exit trigger to secure a minimum $15.00-$30.00 outcome on runner tranches."
-      },
-      "synthesis_directive": "Enforce hard structural caps on individual XAUUSD loss exposure at $5.00 maximum while prohibiting unhedged multi-ticket stacking during high-volatility momentum surges."
-    },
-    {
       "evolution_timestamp": "2026-12-05T14:23:41.754994+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "XAUUSD high-volatility momentum bursts repeatedly breached tight structural stops, exacerbated by multiple entries near local peaks (tickets 1727099386, 1727099389) causing cumulative losses up to -$7.21.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Trigger immediate partial scale-out when floating profit reaches +$10.00 to prevent profit evaporation seen in past sessions."
       },
       "synthesis_directive": "Enforce a hard max cap of $5.00 loss per trade, eliminate correlated multi-ticket stacking on XAUUSD, and execute aggressive partial harvests at +$10.00."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T17:19:23.454630+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Uncontrolled volatility wicks triggered tight stop-losses while consecutive multi-ticket entries in XAUUSD compounded drawdowns during high-impact breakout expansions.",
+        "risk_asymmetry_flaw": "Losses reached up to -$7.21 due to lagging dynamic stop adjustments and simultaneous multi-ticket layering into structural resistance.",
+        "market_regime_mismatch": "System entered counter-trend breakout contexts during heavy New York session momentum transitions without accounting for sudden liquidity sweeps."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of multi-ticket layering within 1.5 ATR of known resistance pools; scaling only permitted after a verified 1R profit lock.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Zero entry authorized within 15 minutes of high-impact macroeconomic data releases and without multi-timeframe RSI momentum divergence confirmation.",
+        "profit_harvest_threshold": "Initiate aggressive trailing stop activation or partial scale-outs the moment open profit hits +$10 to prevent evaporation of floating gains."
+      },
+      "synthesis_directive": "Enforce a hard absolute risk cap of $5.00 per trade on XAUUSD, eliminate clustered entry stacking during momentum expansions, and lock in partial profits instantly at +$10.00."
     }
   ]
 }
