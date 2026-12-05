@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T14:10:30.772422+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Tight stop-losses placed inside high-volatility micro-ranges on XAUUSD, combined with premature micro-profit closures and unprotected sequential scaling into aggressive pullbacks.",
-        "risk_asymmetry_flaw": "Losses on XAUUSD reached up to -$7.21, violating the strict maximum risk ceiling of $4-$6, while several winning orders were clipped prematurely for negligible amounts before reaching the $15-$30+ target zone.",
-        "market_regime_mismatch": "System attempted to trade counter-trend or late-stage breakout wicks during high-velocity NY session expansions, resulting in instant stop-hunting execution."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against adding positions into a moving drawdown; pyramiding is authorized only when existing open positions have achieved at least +$8.00 in floating profit and confirmed structural continuation.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Mandatory ATR-based volatility envelope check and a 15-minute order book imbalance confirmation before order placement to avoid high-impact liquidity wicks.",
-        "profit_harvest_threshold": "Initiate trailing stops and partial profit sweeps once the position crosses +$12.00, forcing the remaining tranche to run toward the $15.00-$30.00+ objective."
-      },
-      "synthesis_directive": "Enforce a hard absolute risk cap of $5.00 per trade while strictly prohibiting scaling into losing legs and locking in trailing profit triggers only after crossing the +$12.00 threshold."
-    },
-    {
       "evolution_timestamp": "2026-12-05T14:12:01.046349+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Uncapped stop-losses on high-volatility XAUUSD surges breaching the $5.00 threshold, combined with premature exits on micro-scalps while allowing losers to develop maximum adverse excursion.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing steps once open profit exceeds +$8.00 to lock in gains and eliminate giveback."
       },
       "synthesis_directive": "Enforce strict hard-cap risk limits per individual ticket not exceeding $4.50, eliminate multi-ticket clustering during high-impact time windows, and mandate real-time dynamic trailing once positions reach +$8.00."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T16:37:20.084157+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Stop-loss placement directly coincided with local institutional liquidity sweeps around high-volatility XAUUSD swing points (e.g., tickets 1726907993 and 1727099386), where overlapping positions multiplied downside exposure beyond the strict $4-$6 loss ceiling.",
+        "risk_asymmetry_flaw": "Unchecked concurrency during high-impact structural retests caused cumulative losses (-$7.21) to breach optimal risk-reward envelopes despite solid individual win spikes (+$11.83).",
+        "market_regime_mismatch": "Executing fixed-pip or tight structural stops into aggressive New York session liquidity wicks without accounting for micro-volatility expansion."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition on adding secondary positions within 30 seconds or 1.0 ATR of a preceding losing trade; maximum 1 active scale-in permitted per structural leg.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Volume-weighted order flow confirmation combined with an active spread check to bypass high-impact liquidity wicks before execution.",
+        "profit_harvest_threshold": "Trigger trailing micro-harvest locks once floating profit crosses +$8.00 to prevent evaporation of unrealized gains."
+      },
+      "synthesis_directive": "Enforce hard capital limits and volatility-adjusted stop-loss buffers on XAUUSD while scaling out incrementally on every surge past +$10."
     }
   ]
 }
