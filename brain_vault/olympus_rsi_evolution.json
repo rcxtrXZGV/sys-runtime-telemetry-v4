@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T11:54:23.993981+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Unbounded stop-losses breaching the $6 threshold on XAUUSD high-volatility spikes (e.g., -$7.21 loss on ticket 1727099386) combined with tight manual exits prematurely clipping optimal recovery entries.",
-        "risk_asymmetry_flaw": "Losses exceeded desired boundaries because secondary scaled-in legs entered at local structural extremes without proper volatility-adjusted spacing, causing multiple simultaneous stop-outs.",
-        "market_regime_mismatch": "Trend-following breakout executions triggered directly into institutional liquidity hunt wicks during peak NY session crossovers."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding to losing legs or entering within 15 pips of a major session liquidity sweep level; scaling is only permitted after the initial position achieves +$10.00 floating profit.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require Volume Delta confirmation and an ATR-based micro-pullback validation before authorizing any order execution across all asset classes.",
-        "profit_harvest_threshold": "Initiate aggressive trailing stop and partial profit harvesting once floating profit hits +$12.00 to prevent positive runs from evaporating into flat or negative closes."
-      },
-      "synthesis_directive": "Enforce absolute hard risk caps of $5.00 per trade on Gold while locking in partial profits at +$12.00 to guarantee net positive expectancy."
-    },
-    {
       "evolution_timestamp": "2026-12-05T11:56:02.854833+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Unchecked volatility expansion in XAUUSD triggered clustered stop-losses up to -$7.21, violating the strict max risk ceiling, while premature execution on minor wicks caused tiny slippage-driven losses.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing stop activation at +$10.00 floating profit to lock in asymmetric payouts exceeding 2:1."
       },
       "synthesis_directive": "Enforce strict $5.00 maximum risk per XAUUSD trade and require 15-minute structural confirmation before deploying any scale-in orders."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T13:21:59.879198+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Multiple concurrent entries on XAUUSD near high-volatility liquidity clusters triggered consecutive stop-losses exceeding -$7.00, bypassing tight risk bounds due to slippage and overlapping market orders.",
+        "risk_asymmetry_flaw": "Losses on tickets 1727099386 (-$7.21) and 1726907993 (-$4.89) violated the $4-$6 absolute drawdown guardrail, whereas multiple small wins failed to maximize the +$15 to +$30 upside potential seen in top-performing runs.",
+        "market_regime_mismatch": "High-impact momentum wicks during New York afternoon sessions caused sudden trend reversals, stopping out premature breakout entries and evaporating floating profits before structural peak harvest triggers could engage."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit scaling into positions within 15 minutes of prior stop hits or during high-volatility expansion candles; all subsequent adds require a validated 15m structural pullback.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require Volume Delta confirmation and an institutional Order Block rejection wick before opening any directional order on XAUUSD or BTCUSD.",
+        "profit_harvest_threshold": "Initiate aggressive trailing stop-lock once floating profit crosses +$10.00 to guarantee net positive retention and capture structural runs up to +$30.00."
+      },
+      "synthesis_directive": "Enforce absolute $5.00 maximum stop-loss boundaries per trade and demand multi-timeframe volume confirmation to prevent catastrophic slippage on XAUUSD breakouts."
     }
   ]
 }
