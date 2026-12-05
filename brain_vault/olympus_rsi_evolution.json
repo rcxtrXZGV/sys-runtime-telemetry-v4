@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T12:57:16.958074+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Tight stop-losses placed directly inside institutional liquidity sweeps during high-volatility XAUUSD momentum expansions, combined with premature scaling into volatile breakouts.",
-        "risk_asymmetry_flaw": "Several individual stop-outs on XAUUSD breached the target threshold, reaching up to -$7.21 while mid-sized wins were restricted, distorting the R:R ratio.",
-        "market_regime_mismatch": "Executing fixed-pip or narrow volatility stops during heavy macro-news liquidity hunts where wick expansion routinely triggers artificial exits before trend resumption."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of adding to positions (pyramiding) within 15 minutes of a prior entry or inside a known high-volume institutional liquidity node.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require confirmed delta-volume exhaustion and a 5-minute structural price rejection candle before trade execution on XAUUSD and BTCUSD.",
-        "profit_harvest_threshold": "Secure 50% of floating position profit immediately upon reaching +$10.00 to prevent evaporation, letting the remaining size run toward +$25.00."
-      },
-      "synthesis_directive": "Enforce a strict hard cap of $5.00 on all individual stop-losses and mandate multi-tier profit harvesting to lock in asymmetric wins above +$15.00."
-    },
-    {
       "evolution_timestamp": "2026-12-05T12:58:45.986548+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Unchecked volatility expansion during New York afternoon session crossover, causing clustered stop-loss hits up to -$7.21 on XAUUSD due to rigid price-level stops placed directly inside high-liquidity order blocks.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing stop-lock once floating profits achieve +$12.00 to prevent evaporation."
       },
       "synthesis_directive": "Enforce strict per-ticket hard caps of $5.00 maximum drawdown on Gold while deploying automated trailing profit locks at +$12.00 to eliminate unhedged clustering risks."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T14:18:41.243168+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Unchecked volatility expansion in XAUUSD during New York close hours led to multiple stop-loss hits exceeding -$7.00, bypassing tight structural bounds.",
+        "risk_asymmetry_flaw": "Simultaneous multi-ticket executions created clustered risk exposures without immediate partial profit-locking, causing cumulative drawdowns to outpace single winning distributions.",
+        "market_regime_mismatch": "Entering breakout orders during high-velocity directional impulses without confirming volume exhaustion led to whipsaw stop-hunting near key psychological round numbers (3720 and 3765)."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 4.5,
+        "pyramiding_rule": "Absolute ban on adding positions within 15 minutes of a prior execution; all secondary entries require a minimum +$5.00 unrealized profit cushion on the primary tranche.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require a 3-bar structural volume divergence confirmation and zero high-impact Tier-1 macroeconomic news events within a +/- 30-minute window prior to order placement.",
+        "profit_harvest_threshold": "Initiate aggressive trailing stop-tightening once floating profit reaches +$10.00, scaling out 50% of volume immediately to lock in asymmetric risk-reward."
+      },
+      "synthesis_directive": "Enforce strict single-ticket execution caps and hard $4.50 maximum stop-loss boundaries per trade to preserve capital asymmetry across all asset classes."
     }
   ]
 }
