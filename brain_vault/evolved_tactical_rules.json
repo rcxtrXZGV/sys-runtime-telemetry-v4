@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit opening multiple fractional tickets in the same direction within a 60-second window; second-leg entries require the first leg to have locked in a minimum of +$3.00 floating profit and moved stop-loss to breakeven.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero-order execution permitted during structural volatility expansions unless the 14-period ATR confirms tick-volume contraction below the 50-period moving average.",
-  "profit_harvest_threshold": "Aggressively execute partial scale-outs or tighten trailing stops to lock in gains the moment any trade crosses +$10.00 to guarantee progression toward the $15-$30 target envelope."
+  "pyramiding_rule": "Strictly prohibit adding to losing legs or entering within 15 pips of a major session liquidity sweep level; scaling is only permitted after the initial position achieves +$10.00 floating profit.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require Volume Delta confirmation and an ATR-based micro-pullback validation before authorizing any order execution across all asset classes.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stop and partial profit harvesting once floating profit hits +$12.00 to prevent positive runs from evaporating into flat or negative closes."
 }
