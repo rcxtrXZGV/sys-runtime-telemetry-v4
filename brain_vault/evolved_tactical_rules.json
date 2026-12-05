@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit scale-in entries on the same asset within a 15-minute window; subsequent scaling tiers require verified break-even displacement of the initial tranche.",
+  "pyramiding_rule": "Prohibit multi-ticket stacking into the exact same price handle within a 60-second window; scale-ins require a minimum 3.0 ATR price displacement in favorable direction.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero order execution allowed within +/- 15 minutes of high-impact tier-1 USD macro news releases; volume delta must confirm order-book imbalance.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in via SENTINEL_PEAK_HARVEST once unrealized gains exceed +$10.00 to safeguard asymmetric win targets."
+  "new_mandatory_entry_filter": "Zero order execution within +/- 7 minutes of high-impact Tier-1 macro news wicks, paired with mandatory Order Book Imbalance (OBI) confirmation > 0.65.",
+  "profit_harvest_threshold": "Initiate trailing structural stops once open profit crosses +$8.00 and execute partial scaling at +$15.00 to lock in asymmetric return profiles."
 }
