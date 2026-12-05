@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition on sequential multi-ticket entries within a 5-minute window; subsequent layers require a minimum 3.0 ATR price separation and positive open-trade floating equity.",
+  "pyramiding_rule": "Strict prohibition on sequential order stacking within a 5-minute window; subsequent entries require a minimum 3-ATR pullback and a newly established structural pivot.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero entry allowed within 15 minutes of high-impact macro data windows; order execution requires volume delta confirmation exceeding the 20-period moving average.",
-  "profit_harvest_threshold": "Trigger trailing lock at +$10.00 absolute gain with an aggressive step-function to secure wins in the $15-$30+ band."
+  "new_mandatory_entry_filter": "Zero-execution window 10 minutes before and after major high-impact news wicks, verified by real-time tick velocity analysis.",
+  "profit_harvest_threshold": "Initiate dynamic trailing stop-lock or partial harvest when unrealized profit reaches +$10.00 to prevent evaporation of floating gains."
 }
