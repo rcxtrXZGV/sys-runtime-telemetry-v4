@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit entering duplicate tickets within 500ms or identical price bands; scale-ins require a minimum 3.0 dollar favorable price displacement and a secured breakeven stop on the primary tranche.",
+  "pyramiding_rule": "Prohibit opening secondary orders on the same asset within 10 minutes or 50 points of a prior open position to eliminate correlated cascading stops.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero high-impact macro news window entries (15 minutes before/after tier-1 prints) and mandatory confirmation of order flow imbalance via tick velocity delta prior to execution.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit lock at +$10.00 and force partial scale-outs on any impulsive +$15.00+ expansion spike."
+  "new_mandatory_entry_filter": "ATR-based volatility ceiling check: block entries when 5-minute ATR exceeds 3x the 50-period moving average to avoid high-impact wicks.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stop activation once unrealized profit per ticket crosses +$10.00, guaranteeing a minimum +$4.00 lock."
 }
