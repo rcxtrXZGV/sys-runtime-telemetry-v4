@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "STRICT_SINGLE_POSITION: Prohibit secondary entry on the same symbol unless primary trade is secured at break-even + commission.",
+  "pyramiding_rule": "Strictly prohibit adding to positions (pyramiding) after the initial entry; scale-in is limited to single-tranche executions until the position achieves +$10 floating profit.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Execute entry only if 5-minute ATR volatility expansion is confirmed and total cluster risk is strictly under $5.00.",
-  "profit_harvest_threshold": "Lock 50% profits at +1.5x ATR (+$8.00) and immediately trail stop-loss to entry price."
+  "new_mandatory_entry_filter": "Require a 15-minute ATR volatility confirmation and zero Tier-1 macroeconomic news events within a +/- 30-minute window prior to order authorization.",
+  "profit_harvest_threshold": "Aggressively trigger trailing stop activation once profit crosses +$12.00 to lock in returns within the $15-$30+ target spectrum."
 }
