@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T11:20:15.978023+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Consecutive stop-loss hits on XAUUSD during high-volatility session closes (-$7.21, -$4.89) combined with micro-noise false breakouts that triggered tight fixed-pip stops immediately prior to massive directional expansions.",
-        "risk_asymmetry_flaw": "Multiple entries clustering around the same price zones caused correlated drawdowns that breached the $6 single-incident max threshold before structural runs could materialize.",
-        "market_regime_mismatch": "Executing mean-reversion filters and premature trailing stops inside aggressive macro trend continuations on Gold, causing floating profits to get chopped out by standard market noise wicks."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Prohibit stacking duplicate tickets within 100 pips of an existing active position; new risk units require a fully realized structural shift or a proven breakeven lock on prior tranches.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require institutional volume-weighted average price (VWAP) confirmation alongside an order-flow imbalance index exceeding 1.75 standard deviations before order execution.",
-        "profit_harvest_threshold": "Initiate aggressive trailing scalps and partial scale-outs the moment a trade reaches +$12.00 unrealized profit to secure the $15-$30 asymmetric win band."
-      },
-      "synthesis_directive": "Enforce a strict ceiling of $5.00 maximum risk per individual ticket while demanding automated partial profit locks at +$12.00 to permanently eliminate oversized drawdown tail-events."
-    },
-    {
       "evolution_timestamp": "2026-12-05T11:21:54.574662+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Multiple concurrent entries into high-volatility XAUUSD swing reversals triggered simultaneous stop-losses up to -$7.21, exceeding acceptable risk boundaries.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing stop activation the moment floating profits cross +$12.00 to lock in $15-$30+ asymmetry."
       },
       "synthesis_directive": "Enforce a hard maximum risk ceiling of $5.00 per trade on Gold while expanding winning targets through aggressive dynamic profit harvesting."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T12:47:38.812040+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Simultaneous position stacking on XAUUSD during intra-hour volatility expansion, leading to a single trade loss of -$7.21 on ticket 1727099386 and a combined cluster loss of -$9.31 at 17:01:24 UTC.",
+        "risk_asymmetry_flaw": "Stop-loss distance on XAUUSD scaled beyond the strict $5 max risk limit (72.1 points move), while profit harvest triggers on secondary positions closed prematurely at lower reward ratios (+0.44 to +2.08).",
+        "market_regime_mismatch": "High-impact US session trend breakout wick caused severe slippage and rapid trailing stop triggering across co-directional gold orders."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly forbid opening concurrent co-directional orders on the same symbol unless existing open positions are secured at risk-free breakeven (+0.5 ATR).",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "ATR expansion collar filter: Reject any entry if 15-minute ATR exceeds 2.5x baseline or if hard stop calculation exceeds $5.00 loss per 0.01 lot.",
+        "profit_harvest_threshold": "Trigger trail-locking sentinel once float reaches +$8.00, securing at least 60% of peak gains."
+      },
+      "synthesis_directive": "Enforce hard $5.00 stop-loss cap per order and absolute prohibition of concurrent unhedged position stacking on XAUUSD."
     }
   ]
 }
