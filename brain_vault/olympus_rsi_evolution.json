@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T13:39:31.966389+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Unchecked execution during high-volatility liquidity sweeps on XAUUSD, where consecutive tight stop-losses (-$7.21, -$4.89) were instantly triggered by sudden whipsaw wicks before price reversed into profit territory.",
-        "risk_asymmetry_flaw": "Simultaneous multi-ticket entries (scaling into losing zones) without unified structural stop-losses, allowing correlated micro-losses to compound beyond the $5 limit.",
-        "market_regime_mismatch": "Operating mean-reversion and static grid modules during aggressive London-to-New York macro close directional momentum phases."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of scaling into positions within 15 minutes of a prior stop-loss event on the same symbol; all stacked orders must trail a single synchronized master ATR stop.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Zero order execution allowed during the first 120 seconds of high-impact minute candle closes without a verified order-flow volume imbalance confirmation.",
-        "profit_harvest_threshold": "Trigger trailing micro-locks via SENTINEL_PEAK_HARVEST the exact moment unrealized profit crosses +$10.00 to prevent evaporation."
-      },
-      "synthesis_directive": "Enforce absolute capital preservation by capping individual gold risk strictly at $5.00, banning unhedged pyramiding during high-volatility regime shifts, and locking peak profits automatically."
-    },
-    {
       "evolution_timestamp": "2026-12-05T13:41:00.574335+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Stop losses on XAUUSD were placed inside immediate local liquidity pockets (e.g., ticket 1727099386 taking a -$7.21 hit), triggering premature exits before major trend continuation.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Instantly lock in trailing profit locks at +$10.00 and execute a mandatory 50% partial harvest when floating PnL crosses +$15.00."
       },
       "synthesis_directive": "Enforce strict single-ticket risk caps and dynamic volatility bands to guarantee absolute loss containment within the $4-$6 threshold while forcing winners past the $15 mark."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T15:15:23.134726+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Clustered multi-position pyramiding prior to trend confirmation, leading to simultaneous stop outs during sudden volatility spikes (e.g., dual XAUUSD stops hit concurrently at 17:01:24 totaling -$9.31).",
+        "risk_asymmetry_flaw": "Individual trade stops on secondary positions exceeded the target maximum drawdown due to wider price distance ($7.21 loss on ticket 1727099386) and uncoordinated cumulative account exposure.",
+        "market_regime_mismatch": "Entering range-expansion breakout trades during session-transition volatility wicks without ATR filtering, causing rapid whipsaws through static stop levels."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of adding secondary positions unless existing position floating profit is > 1.5x ATR and stop loss is adjusted to at least breakeven.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "ATR volatility contraction check combined with order-book liquidity imbalance filter; block entries 5 minutes before and after high-impact news.",
+        "profit_harvest_threshold": "Lock dynamic trailing stop at +$3.00 once floating profit hits +$6.00, and execute 50% peak harvest at +$12.00."
+      },
+      "synthesis_directive": "Cap absolute aggregate basket risk at $5.00 per symbol and lock open wins to breakeven before any secondary entry execution."
     }
   ]
 }
