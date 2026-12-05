@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "STRICT_PROHIBITION: No secondary entry allowed on XAUUSD until primary position is risk-free (SL moved to BE+0.5 ATR) with a minimum 15-minute time buffer between entries.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require ATR-normalized spread check and minimum 5-period momentum confirmation before authorizing any market order during high-impact time windows.",
-  "profit_harvest_threshold": "Trigger dynamic trailing sentinel at +$10.00 profit; auto-lock 60% of unrealized gain once floating profit crosses 2x risk parameter."
+  "pyramiding_rule": "Strictly prohibit adding positions to any asset experiencing adverse momentum; pyramiding is limited to trades showing a minimum of +$10.00 unrealized profit and trailing stops locked at breakeven.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Mandatory ATR-based volatility envelope filter and news-lockout window (15 minutes before/after high-impact macro releases) before order generation.",
+  "profit_harvest_threshold": "Initiate aggressive trailing scalar locking when floating profit exceeds +$12.00 to prevent evaporation of gains."
 }
