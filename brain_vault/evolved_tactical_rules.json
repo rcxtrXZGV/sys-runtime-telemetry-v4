@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit simultaneous multi-ticket entries at the exact same price node; require a minimum 1.5 ATR spacing and proven continuation before scaling.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero entry execution within 5 minutes of high-impact tier-1 news releases and absolute requirement for order-flow imbalance confirmation.",
-  "profit_harvest_threshold": "Trigger trailing sentinel harvest at +$12.00 to lock in alpha gains and prevent floating profits from fully evaporating."
+  "pyramiding_rule": "Prohibit adding secondary units unless initial order achieves >+15 pips in floating equity with stop-loss moved to breakeven.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Block simultaneous multi-ticket executions on the same symbol within a 120-second rolling window and require ATR volatility spread filtering.",
+  "profit_harvest_threshold": "Secure 50% volume at +15 pips ($1.50/0.01 lot) and initiate Sentinel Peak Trailing at 70% of peak unrealized profit."
 }
