@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding positions within 15 minutes of a prior stop-out or during aggressive price acceleration wicks; pyramiding is limited to confirmed structural retests only.",
+  "pyramiding_rule": "Strictly prohibit adding positions within 15 minutes of a prior stop-loss execution to prevent averaging down into a volatility sweep.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a confirmed volume delta divergence and 1-minute order-book sweep exhaustion signal before any XAUUSD or BTCUSD market execution is authorized.",
-  "profit_harvest_threshold": "Trigger partial profit-taking dynamically once floating profit reaches +$10.00, trailing the remaining position with a locked-in breakeven plus commission offset."
+  "new_mandatory_entry_filter": "Require Volume Delta confirmation and a 3-bar ATR check before order commitment to bypass news wicks.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stops once floating profit hits +$12.00 to guarantee $15-$30+ win outcomes."
 }
