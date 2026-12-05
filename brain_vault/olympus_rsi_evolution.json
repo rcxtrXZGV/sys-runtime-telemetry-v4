@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-04T14:06:31.743167+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Rapid micro-scalp clustering under 'SENTINEL_PEAK_HARVEST' comments on XAUUSD, where consecutive entries at virtually identical timestamps and prices resulted in compounded negative slippage and commissions during tight range oscillations.",
-        "risk_asymmetry_flaw": "Multi-ticket scaling into high-volatility nodes without staggered risk spacing caused individual loss blocks (-$1.19, -$1.23, -$1.52, -$1.80) to aggregate beyond optimal single-trade boundaries.",
-        "market_regime_mismatch": "Executing aggressive counter-trend or tight-grid scalps during localized micro-wicks around round-number price handles (e.g., 3745.00) before structural liquidity cleared."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition on concurrent multi-ticket entries within a 5-second execution window; subsequent orders require a minimum price displacement of 1.5 ATR and confirmed structural break.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Zero entry authorization within 3 pips of psychological round numbers or institutional liquidity blocks unless order-book imbalance exceeds 70% in the direction of the trade.",
-        "profit_harvest_threshold": "Initiate aggressive trailing stop-lock (breakeven + $0.50) once floating profit reaches $3.00 to prevent positive runs from evaporating into negative closes."
-      },
-      "synthesis_directive": "Enforce strict inter-trade time delays and eliminate rapid-fire entry clusters to prevent commission and slippage bleed on XAUUSD scalps."
-    },
-    {
       "evolution_timestamp": "2026-12-04T14:08:56.779012+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Premature scaling and clustered ticket fills under 'SENTINEL_PEAK_HARVEST' led to compounded drawdowns on XAUUSD during localized volatility spikes.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Scale out 50% of position volume upon reaching +$10.00 floating profit, and trail remaining stops strictly to guarantee minimum +$2.00 net capture."
       },
       "synthesis_directive": "Enforce a hard absolute risk cap of $5.00 per individual ticket with zero tolerance for stacked multi-entry cluster blowouts during high-volatility XAUUSD sessions."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T08:20:07.760819+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Unchecked expansion of stop-losses during high-volatility spikes in XAUUSD, leading to heavy drawdowns up to -$7.21, failing the strict $4-$6 loss capping boundary.",
+        "risk_asymmetry_flaw": "Simultaneous multi-ticket executions (e.g., tickets 1727099386 and 1727099389) accumulated correlated risk in a single asset without proper scaling barriers.",
+        "market_regime_mismatch": "Entering during aggressive high-impact news wicks without validating order book depth, causing premature stop-out before directional continuation."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of scaling into positions within 30 seconds of an existing entry; mandatory minimum +$10 floating profit on the primary ticket before any secondary lot addition.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Volume delta and order-book imbalance must align >65% in favor of the signal direction, with zero scheduled high-impact macro data releases within a +/- 15-minute window.",
+        "profit_harvest_threshold": "Initiate aggressive trailing stop capture once floating profit reaches +$12.00 to prevent evaporation of gains."
+      },
+      "synthesis_directive": "Enforce an absolute hard stop-loss ceiling of $5.00 per trade across all instruments and require a minimum +$10 primary profit cushion before authorizing any pyramiding sequence."
     }
   ]
 }
