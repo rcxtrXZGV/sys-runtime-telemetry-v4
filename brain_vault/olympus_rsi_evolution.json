@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T13:00:31.195030+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Unchecked volatility expansion during New York session high-impact windows caused multiple stops to trigger at once (-$7.21 and -$4.89 on XAUUSD), compounded by micro-lot pyramiding directly into structural resistance wicks.",
-        "risk_asymmetry_flaw": "Stop-losses on breakout entries were spaced too wide relative to immediate mean-reversion impulses, violating the mandatory $4-$6 risk cap on XAUUSD, while some winners were prematurely clipped before hitting the $15-$30 asymmetric return target.",
-        "market_regime_mismatch": "Entering trend-following continuation positions during low-liquidity exhaustion regimes on gold, resulting in whipsaw hits against tight localized trailing stops."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of scaling into positions within 15 minutes of high-impact macro data releases; secondary entries only permitted after a verified retest of the volume-weighted average price (VWAP) with a positive momentum confirmation.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Zero order placement allowed unless the order-book imbalance ratio exceeds 1.65:1 in favor of the entry direction and the short-term ATR(14) is below its 50-period moving average.",
-        "profit_harvest_threshold": "Scale out 50% of position size upon reaching +$10.00 floating profit, shifting the remainder to a breakeven stop plus commission to force the remaining half to run toward the +$20.00 to +$30.00 band."
-      },
-      "synthesis_directive": "Enforce a hard structural ceiling of $5.00 maximum dollar loss per trade across all instruments while systematically trailing winning trades past the $15.00 threshold using volume-profile sentiment validation."
-    },
-    {
       "evolution_timestamp": "2026-12-05T13:02:14.878888+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Unchecked volatility expansion during the XAUUSD European-US market overlap, leading to aggressive stop-loss execution exceeding -$7.00 per trade.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Trigger partial capital lock-in at +$8.00 and execute full trailing sentinel sweep if momentum velocity drops below 0.35 ATR."
       },
       "synthesis_directive": "Enforce a hard absolute loss cap of $5.00 per trade or basket while locking in progressive trailing wins at the first structural volatility exhaustion."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T14:21:54.674232+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Unchecked accumulation of multiple small positions during high-volatility spikes without immediate breakeven locking, leading to clustered stop-loss breaches totaling -$7.21 and -$4.89 on XAUUSD.",
+        "risk_asymmetry_flaw": "Stop-loss distances allowed maximum individual drawdowns to breach the strict -$4.00 to -$6.00 boundary while profit harvests occasionally triggered prematurely below the target $15-$30+ range.",
+        "market_regime_mismatch": "Entering into rapid directional wicks on XAUUSD during explosive momentum shifts without confirming volatility compression first."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of pyramiding into positions unless the initial tranche has moved at least 2.5x ATR in profit and its stop-loss is locked to breakeven.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Zero order execution allowed within 15 minutes of high-impact macro news wicks; entries require dual confirmation from volume-weighted MACD divergence and order-book imbalance.",
+        "profit_harvest_threshold": "Initiate trailing profit capture dynamically when floating gains exceed $12.00, forcing the exit trigger to secure a minimum $15.00-$30.00 outcome on runner tranches."
+      },
+      "synthesis_directive": "Enforce hard structural caps on individual XAUUSD loss exposure at $5.00 maximum while prohibiting unhedged multi-ticket stacking during high-volatility momentum surges."
     }
   ]
 }
