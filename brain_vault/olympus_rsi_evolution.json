@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T12:21:50.010477+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Uncapped stop-losses on high-velocity XAUUSD momentum breakouts resulted in clustered drawdowns up to -$7.21, exceeding acceptable risk boundaries.",
-        "risk_asymmetry_flaw": "Failure to enforce hard dollar caps on individual losing tickets while allowing multiple concurrent positions (e.g., tickets 1727099386 and 1727099389) to compound systemic exposure.",
-        "market_regime_mismatch": "Entering high-volatility liquidity sweeps without checking localized order-book depth, causing stops to be triggered during sharp mean-reversion wicks."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding positions to any asset experiencing adverse momentum; pyramiding is limited to trades showing a minimum of +$10.00 unrealized profit and trailing stops locked at breakeven.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Mandatory ATR-based volatility envelope filter and news-lockout window (15 minutes before/after high-impact macro releases) before order generation.",
-        "profit_harvest_threshold": "Initiate aggressive trailing scalar locking when floating profit exceeds +$12.00 to prevent evaporation of gains."
-      },
-      "synthesis_directive": "Enforce a hard absolute ceiling of $5.00 maximum loss per trade ticket across all instruments with zero tolerance for stacked unhedged drawdowns."
-    },
-    {
       "evolution_timestamp": "2026-12-05T12:23:20.774495+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Consecutive stop-loss triggers on XAUUSD during high-volatility mean-reversion sessions (16:00-19:00 UTC), exacerbated by premature pyramiding into expanding intraday breakout wicks.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing stop activation or partial scale-outs (50%) the moment floating profit achieves +$10.00 to prevent erosion back to breakeven or loss."
       },
       "synthesis_directive": "Enforce a strict hard cap of $5.00 on all individual stop-losses while mandating staggered tranche deployment to eliminate correlated cluster failures."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T13:45:57.732291+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "XAUUSD momentum chasing resulted in clustered stop-loss hits around volatile $3,720-$3,765 liquidity nodes, compounded by improper multi-ticket scaling into counter-trend exhaustion wicks.",
+        "risk_asymmetry_flaw": "Several simultaneous stop-loss executions on XAUUSD breached the $4-$6 target boundary, hitting up to -$7.21 while smaller wins were truncated prematurely.",
+        "market_regime_mismatch": "High-frequency breakout entries failed to adjust for expanding intraday ATR ranges on Gold, resulting in premature tight stops getting wicked out right before the correct directional move."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit scale-in orders on XAUUSD unless the initial trade is in floating profit exceeding +$6.00 and trailing stops are locked at break-even.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Mandatory order-flow imbalance confirmation via multi-timeframe volume profile checks; block all entries within 15 minutes of high-impact macroeconomic news wicks.",
+        "profit_harvest_threshold": "Instantly execute partial trailing harvests (50%) when floating profit touches +$12.00 to prevent evaporation of unrealized gains."
+      },
+      "synthesis_directive": "Enforce strict hard stop-loss ceilings of $5.00 on all instruments, eliminate unhedged scale-ins during high volatility regimes, and prioritize aggressive profit locking above +$12.00."
     }
   ]
 }
