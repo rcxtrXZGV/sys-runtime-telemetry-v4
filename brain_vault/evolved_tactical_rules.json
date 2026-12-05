@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of scaling into positions within 15 minutes of a prior loss or when floating drawdown exceeds 1.5x ATR.",
+  "pyramiding_rule": "Strict prohibition of adding to positions (pyramiding) within 15 minutes of a prior entry or inside a known high-volume institutional liquidity node.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Volume profile delta and order book imbalance must exceed 65% in the direction of the trade with zero high-impact macroeconomic news releases scheduled within a 30-minute window.",
-  "profit_harvest_threshold": "Initiate trailing profit locks at +$10.00 and execute full scale-out at +$15.00 to +$30.00 targets."
+  "new_mandatory_entry_filter": "Require confirmed delta-volume exhaustion and a 5-minute structural price rejection candle before trade execution on XAUUSD and BTCUSD.",
+  "profit_harvest_threshold": "Secure 50% of floating position profit immediately upon reaching +$10.00 to prevent evaporation, letting the remaining size run toward +$25.00."
 }

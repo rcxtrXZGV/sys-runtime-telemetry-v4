@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T11:28:45.684306+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Uncapped stop-loss placements clustering near key psychological liquidity nodes, resulting in severe slippage and a peak single loss of -$7.21 during high-volatility XAUUSD momentum bursts.",
-        "risk_asymmetry_flaw": "Multi-ticket executions (e.g., ticket 1727099386 and 1727099389) triggered simultaneously without staggered sizing, breaching the $4-$6 strict risk boundary.",
-        "market_regime_mismatch": "Failing to account for aggressive breakout wicks during London-US session overlap on Gold, resulting in premature stop-outs followed by uncaptured continuation moves."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition on adding position scale into active drawdown zones; pyramiding is limited to maximum 2 tranches only after position 1 has achieved a +$10 floating profit buffer and moved stop-loss to breakeven.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Zero entry execution within 15 minutes before or after Tier-1 macroeconomic data releases, combined with a mandatory ATR volatility contraction filter.",
-        "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in via SENTINEL_PEAK_HARVEST once open positions hit +$15.00 to guarantee asymmetric $15-$30+ payouts."
-      },
-      "synthesis_directive": "Enforce a hard maximum risk cap of $5.00 per trade configuration across all symbols while dynamically scaling out of winning tranches to lock in asymmetric $15-$30+ profiles."
-    },
-    {
       "evolution_timestamp": "2026-12-05T11:30:20.722693+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Consecutive stop-loss hits during high-volatility XAUUSD momentum extensions (e.g., tickets 1726907993 and 1727099386) where initial stops were placed inside standard market noise thresholds, coupled with premature trailing stops that choked out potential $15-$30 runs.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate trailing profit locks at +$10.00 and execute full scale-out at +$15.00 to +$30.00 targets."
       },
       "synthesis_directive": "Enforce a hard absolute dollar cap of $5.00 per trade stop-loss across all XAUUSD instances and ban concurrent multi-ticket layering during high-volatility expansions."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T12:57:16.958074+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Tight stop-losses placed directly inside institutional liquidity sweeps during high-volatility XAUUSD momentum expansions, combined with premature scaling into volatile breakouts.",
+        "risk_asymmetry_flaw": "Several individual stop-outs on XAUUSD breached the target threshold, reaching up to -$7.21 while mid-sized wins were restricted, distorting the R:R ratio.",
+        "market_regime_mismatch": "Executing fixed-pip or narrow volatility stops during heavy macro-news liquidity hunts where wick expansion routinely triggers artificial exits before trend resumption."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of adding to positions (pyramiding) within 15 minutes of a prior entry or inside a known high-volume institutional liquidity node.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require confirmed delta-volume exhaustion and a 5-minute structural price rejection candle before trade execution on XAUUSD and BTCUSD.",
+        "profit_harvest_threshold": "Secure 50% of floating position profit immediately upon reaching +$10.00 to prevent evaporation, letting the remaining size run toward +$25.00."
+      },
+      "synthesis_directive": "Enforce a strict hard cap of $5.00 on all individual stop-losses and mandate multi-tier profit harvesting to lock in asymmetric wins above +$15.00."
     }
   ]
 }
