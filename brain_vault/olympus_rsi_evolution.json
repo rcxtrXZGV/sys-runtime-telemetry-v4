@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T08:18:18.573206+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Uncontrolled slippage and widening stop-losses during high-velocity volatility bursts in XAUUSD, evidenced by tickets 1726907993 and 1727099386 causing losses up to -$7.21, breaching the maximum target risk threshold of $4-$6.",
-        "risk_asymmetry_flaw": "Simultaneous multiple scaling entries (tickets 1727099386 and 1727099389) triggered clustered stop-outs, combining individual ticket losses to exceed the risk-reward boundary while winning trades suffered from premature termination.",
-        "market_regime_mismatch": "Aggressive counter-trend entries during active New York session liquidity wicks caused immediate stop-loss activation before structural momentum could establish."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of scaling or pyramiding into any position unless the initial order has moved in-the-money by a minimum of 2.5x the initial risk unit and the stop-loss is locked at break-even.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Mandatory 5-minute order book imbalance check and ATR expansion filter; execution is blocked if spread exceeds 35 pips or volume indicates a high-impact news wick.",
-        "profit_harvest_threshold": "Scale out 50% of position volume upon reaching +$10.00 floating profit, and trail remaining stops strictly to guarantee minimum +$2.00 net capture."
-      },
-      "synthesis_directive": "Enforce a hard absolute risk cap of $5.00 per individual ticket with zero tolerance for stacked multi-entry cluster blowouts during high-volatility XAUUSD sessions."
-    },
-    {
       "evolution_timestamp": "2026-12-05T08:20:07.760819+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Unchecked expansion of stop-losses during high-volatility spikes in XAUUSD, leading to heavy drawdowns up to -$7.21, failing the strict $4-$6 loss capping boundary.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate trailing profit locks at +$10.00 floating gain to guarantee asymmetric payouts between $15 and $30+"
       },
       "synthesis_directive": "Enforce a hard absolute dollar stop-loss cap of $5.00 per trade and prohibit clustered multi-ticket entries during high-volatility XAUUSD expansions."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T09:41:59.051159+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Consecutive stop-loss hits on XAUUSD during high-volatility momentum expansion phases ($7.21 and $4.89 losses), compounded by premature execution errors and tight manual overrides.",
+        "risk_asymmetry_flaw": "Stop-losses were positioned too close to local micro-structure noise, causing premature exits before trend resumption, while multi-ticket clusters increased aggregate drawdown beyond optimal risk parameters.",
+        "market_regime_mismatch": "Aggressive scalping entries deployed directly into volatile breakout wicks without verifying liquidity exhaustion zones, rendering the engine vulnerable to mean-reverting whipsaws."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against adding volume into unconfirmed momentum extensions; secondary scaling is restricted to pullbacks holding above the 50-period EMA with an established minimum floating profit buffer of +$3.00 on the parent trade.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Zero order execution during high-impact macro news windows (+/- 15 minutes) and mandatory multi-timeframe ATR confirmation showing volume divergence before trigger validation.",
+        "profit_harvest_threshold": "Initiate trailing profit locks instantly when positions reach +$10.00, executing a 50% partial close via SENTINEL_PEAK_HARVEST to protect baseline capital against sharp retracements."
+      },
+      "synthesis_directive": "Enforce strict volatility-adjusted stop distances capped strictly at $5.00 maximum risk per ticket while scaling out at high-probability profit inflection points to preserve asymmetric return ratios."
     }
   ]
 }
