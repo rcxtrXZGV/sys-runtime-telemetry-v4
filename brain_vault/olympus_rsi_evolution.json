@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T10:05:38.941358+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Unchecked accumulation of positions near structural micro-resistance points in XAUUSD combined with excessively wide trailing stops resulting in severe drawdown (-$7.21 and -$4.89).",
-        "risk_asymmetry_flaw": "Losses exceeded the strict $4-$6 target envelope on multiple XAUUSD tickets due to delayed trailing activation and overlapping multi-ticket execution during high-volatility sweeps.",
-        "market_regime_mismatch": "Aggressive scalping entries deployed during late-session XAUUSD liquidity contractions caused stop-loss hunting right at structural round numbers."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of multi-ticket scale-ins within a 1.0 point range; mandatory minimum 3.0 point dispersion and proven unrealized profit cushion (+ $3.00) on base position before scaling.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Zero order execution allowed during 15-minute high-impact volatility wicks; requires confirmed volume-weighted momentum alignment across two consecutive candles.",
-        "profit_harvest_threshold": "Aggressively engage SENTINEL_PEAK_HARVEST at +$10.00 unrealized profit to secure asymmetric returns without waiting for manual or wide trailing triggers."
-      },
-      "synthesis_directive": "Enforce absolute hard stops strictly within the $4-$6 risk corridor and instantly trigger peak harvest locks on all XAUUSD positions achieving double-digit gains."
-    },
-    {
       "evolution_timestamp": "2026-12-05T10:07:12.697712+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Tight stop-losses placed directly in high-volatility micro-structures on XAUUSD, resulting in consecutive premature stop-outs followed by immediate trend continuation.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Scale out 50% of volume at +$10.00 profit, trailing the remaining position to lock in a minimum +$3.00 net outcome to prevent evaporation of floating gains."
       },
       "synthesis_directive": "Enforce strict $5.00 hard loss limits per ticket, eliminate correlated duplicate entries during high-volatility spikes, and force aggressive profit scaling on all runs exceeding +$10.00."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T11:51:05.240368+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Unchecked accumulation of trailing stop-loss sweeps during high-volatility XAUUSD momentum extensions, compounded by premature micro-harvesting on Bitcoin.",
+        "risk_asymmetry_flaw": "Losses on XAUUSD tickets (e.g., -$7.21, -$4.89) violated the strict $4-$6 risk ceiling because stop-losses were set too wide relative to structural volatility or failed to trigger dynamically before slippage.",
+        "market_regime_mismatch": "High-impact breakout wicks during New York session overlap triggered tight trailing stops on consecutive orders while allowing unhedged downside exposure."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of scaling into positions when price is within 0.15% of a recognized structural liquidity sweep level or high-impact news window.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Zero entry authorization unless Order Book Imbalance ratio exceeds 1.65:1 and ATR-normalized volatility contraction confirms a directional bias.",
+        "profit_harvest_threshold": "Initiate aggressive trailing profit locks (Sentinel Peak Harvest) as soon as unrealized PnL crosses +$10.00 to guarantee asymmetric win-to-loss ratios."
+      },
+      "synthesis_directive": "Enforce a hard absolute risk ceiling of $5.00 per trade across all instruments while prioritizing asymmetric trailing profit locks at +$10.00 or higher."
     }
   ]
 }

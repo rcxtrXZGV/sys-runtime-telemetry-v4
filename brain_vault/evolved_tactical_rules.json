@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of duplicate scaling into the exact same price handle within a 300-second window; scaling is restricted to confirmed trend-continuation pullbacks only.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory order-flow imbalance filter and structural liquidity sweep verification before executing any XAUUSD or BTCUSD market order.",
-  "profit_harvest_threshold": "Scale out 50% of volume at +$10.00 profit, trailing the remaining position to lock in a minimum +$3.00 net outcome to prevent evaporation of floating gains."
+  "pyramiding_rule": "Strict prohibition of scaling into positions when price is within 0.15% of a recognized structural liquidity sweep level or high-impact news window.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Zero entry authorization unless Order Book Imbalance ratio exceeds 1.65:1 and ATR-normalized volatility contraction confirms a directional bias.",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit locks (Sentinel Peak Harvest) as soon as unrealized PnL crosses +$10.00 to guarantee asymmetric win-to-loss ratios."
 }
