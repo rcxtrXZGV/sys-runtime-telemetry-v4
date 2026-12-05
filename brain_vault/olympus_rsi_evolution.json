@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T09:25:22.389714+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Unchecked volatility expansion during London-New York overlap causing structural stop-loss sweeps on XAUUSD, alongside premature exit of high-value winners compared to lingering stagnant positions.",
-        "risk_asymmetry_flaw": "Losses on XAUUSD reached up to -$7.21 due to fixed price-distance stops placed directly inside aggressive liquidity voids, violating the mandatory -$4 to -$6 ceiling.",
-        "market_regime_mismatch": "Entering breakout orders during high-impact momentum wicks without verifying order book depth, resulting in immediate slippage and stop-loss triggering before mean-reversion or trend continuation could initiate."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of scaling into positions during high-velocity directional impulses; pyramiding is limited to pullback structures confirmed by volume profile nodes.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Zero order placement within +/- 15 minutes of Tier-1 macroeconomic news events, verified by ATR expansion thresholds exceeding 2.5x the 20-period moving average.",
-        "profit_harvest_threshold": "Initiate trailing stop-lock or partial scale-out when floating profit reaches +$12.00 to guarantee risk-free capture toward the $15-$30+ target zone."
-      },
-      "synthesis_directive": "Enforce a strict $5.00 maximum dollar loss cap per trade across all instruments while requiring volume-weighted confirmation filters to eliminate premature stop-outs during liquidity sweeps."
-    },
-    {
       "evolution_timestamp": "2026-12-05T09:26:48.050291+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Consecutive stop-loss hits during elevated XAUUSD intraday volatility bursts (-$7.21, -$4.89) due to static stop placement within market noise boundaries.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Aggressively trigger trailing stop-locks as soon as floating profit exceeds $10.00 to guarantee asymmetric win capture between $15 and $30+."
       },
       "synthesis_directive": "Enforce a strict hard cap of $5.00 on all individual stop-losses while mandating automated profit harvesting at $15+ to maintain mathematical risk asymmetry."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T11:09:42.803291+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Unbounded slippage and aggressive stop-hunting during high-volatility XAUUSD breakout sessions, causing consecutive losses of -$7.21 and -$4.89 exceeding structural risk limits.",
+        "risk_asymmetry_flaw": "Stop-losses on XAUUSD were placed too tight relative to micro-volatility wicks while letting adverse moves breach the $6.00 threshold, inverting the intended risk-reward ratio.",
+        "market_regime_mismatch": "Executing mean-reversion entries during strong institutional momentum expansion phases, resulting in multiple consecutive stop hits."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of adding positions into falling or rising momentum wicks; scaling only permitted after a 1R verified continuation and trailing stop activation.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Mandatory order block confirmation combined with an ATR filter to block entries during high-impact expansion wicks.",
+        "profit_harvest_threshold": "Aggressively secure partial profits at +$10.00 and lock remaining exposure at breakeven when price tests dynamic ATR resistance."
+      },
+      "synthesis_directive": "Enforce strict $5.00 maximum stop-loss boundaries on XAUUSD and require multi-timeframe structural confirmation before authorizing any execution."
     }
   ]
 }
