@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition on sequential order stacking within 5 pips of an existing position; scale-ins must be separated by confirmed structural breaks and validated by volume delta.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory structural rejection confirmation (order book imbalance or delta divergence on lower timeframes) prior to execution; absolute ban on entering within 15 minutes of high-impact macro news wicks.",
-  "profit_harvest_threshold": "Trigger trailing volatility stops immediately upon reaching +$10.00 floating profit to lock in asymmetry, preventing wins from collapsing to sub-dollar outcomes."
+  "pyramiding_rule": "Strict prohibition against stacking multiple orders within a 1.00 ATR band; mandatory minimum spacing of 3.5 ATR between scaled entries.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Zero-entry authorization during 15-minute structural liquidity sweeps unless confirmed by an order-flow exhaustion footprint and volume profile delta reversal.",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit locks (breakeven + step) the moment floating profit achieves +$10.00 to guarantee asymmetrical $15-$30+ winners."
 }
