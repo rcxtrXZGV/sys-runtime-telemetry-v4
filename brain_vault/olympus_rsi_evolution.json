@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T14:03:58.574356+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Uncontrolled slippage and premature entry during high-velocity volatility expansions on XAUUSD, resulting in consecutive stop-loss hits up to -$7.21 exceeding target risk boundaries.",
-        "risk_asymmetry_flaw": "Multiple simultaneous entries (tickets 1727099386 and 1727099389) compounded localized drawdown without a unified cluster-risk cap, allowing correlated scale-ins into adverse price wicks.",
-        "market_regime_mismatch": "Static stop placements failed to adapt to macro liquidity sweeps around the $3,720-$3,765 handle on Gold, triggering stops right before major directional reversals."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of scaling into consecutive orders within 120 seconds on the same asset unless the primary entry has already reached +$10.00 floating profit and moved stop to breakeven.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Zero entry authorized during high-impact structural price wicks; require confirmation of order-book imbalance via multi-timeframe volume profile delta before order execution.",
-        "profit_harvest_threshold": "Initiate automated trailing profit locks or scale-out execution when open positions hit +$12.00 to prevent floating gains from evaporating."
-      },
-      "synthesis_directive": "Enforce a hard absolute risk ceiling of $5.00 per trade, ban unhedged scale-in clusters during high volatility, and secure partial harvests automatically at +$12.00."
-    },
-    {
       "evolution_timestamp": "2026-12-05T14:05:38.002127+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Unchecked cascading stop-outs on XAUUSD during high-volatility liquidity sweeps (tickets 1726907993 and 1727099386) resulting in drawdowns exceeding -$7.00, combined with premature micro-scalp exits on winning structures.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Dynamic trailing activation triggers immediately upon reaching +$8.00 floating profit, locking in baseline wins and avoiding evaporation."
       },
       "synthesis_directive": "Enforce strict single-unit risk caps per asset cluster with automated correlation lockout and immediate trailing profit locks at +$8.00 to guarantee asymmetric return profiles."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T16:10:16.981594+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Clustered multi-position entries on XAUUSD during high-volatility momentum bursts led to concurrent stop-outs at 17:01:24 UTC, yielding a cumulative loss of $9.31.",
+        "risk_asymmetry_flaw": "Single position stop-losses breached the maximum dollar risk threshold (reaching -$7.21 on ticket 1727099386), while floating profits were prematurely harvested for micro-gains as small as $0.44.",
+        "market_regime_mismatch": "Executing breakouts into high-impact volatility wicks without ATR dynamic buffering, causing position stop-out right before directional realignment."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding secondary positions unless existing position floating unrealized profit exceeds +1.5R ($7.50); zero scaling into active drawdown.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require 15-minute EMA alignment (20/50) plus ATR volatility expansion > 1.2 with 15-minute high-impact economic news blackout window.",
+        "profit_harvest_threshold": "Harvest 50% volume at +2R ($10.00), automatically trailing stop-loss to Breakeven + $0.50 once position reaches $5.00 in float."
+      },
+      "synthesis_directive": "Cap all individual XAUUSD losses to a hard $5.00 maximum risk limit and ban simultaneous same-direction order stacking during expansion wicks."
     }
   ]
 }

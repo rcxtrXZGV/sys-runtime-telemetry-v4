@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of secondary entries within 30 seconds of an existing position in the same direction; multi-ticket deployment is capped at max 2 correlated units per wave.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero order entry allowed within 5 minutes prior to or following high-impact Tier-1 news wicks, and confirmation via multi-timeframe ATR expansion is strictly required.",
-  "profit_harvest_threshold": "Dynamic trailing activation triggers immediately upon reaching +$8.00 floating profit, locking in baseline wins and avoiding evaporation."
+  "pyramiding_rule": "Strictly prohibit adding secondary positions unless existing position floating unrealized profit exceeds +1.5R ($7.50); zero scaling into active drawdown.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require 15-minute EMA alignment (20/50) plus ATR volatility expansion > 1.2 with 15-minute high-impact economic news blackout window.",
+  "profit_harvest_threshold": "Harvest 50% volume at +2R ($10.00), automatically trailing stop-loss to Breakeven + $0.50 once position reaches $5.00 in float."
 }
