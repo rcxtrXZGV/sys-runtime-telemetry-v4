@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to open positions unless the existing open position is already risk-free (SL moved to breakeven + commissions); max 1 concurrent order per symbol.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require 15-minute ATR contraction filter and minimum 1.5:1 dynamic R:R clearance before order placement; block entries within 5 minutes of high-impact news wicks.",
-  "profit_harvest_threshold": "Lock 50% partial profits at +1.5 ATR and trailing stop activation at +$8.00 floating gain to guarantee asymmetric reward-to-risk."
+  "pyramiding_rule": "Strictly forbid stacking identical timestamp orders in the same direction; subsequent scale-ins require a minimum 30-pip displacement and a trailing breakeven lock on the parent ticket.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Zero order execution allowed within +/- 15 minutes of high-impact macroeconomic data releases, verified via real-time ATR expansion filters greater than 2.5x the 20-period moving average.",
+  "profit_harvest_threshold": "Initiate automated partial scale-outs or tighten trailing stops to lock in profit whenever an open position reaches +$10.00 to prevent unrealized gains from fully evaporating."
 }

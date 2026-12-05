@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T10:31:24.340523+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Unchecked volatility expansion during high-impact session opens triggered multiple tight stop-outs (e.g., ticket 1727099386/1727099389 at -$7.21 and -$2.10), while premature micro-harvests failed to capitalize on the macro trend.",
-        "risk_asymmetry_flaw": "Losses on XAUUSD breached the intended $4-$6 ceiling (reaching -$7.21) because correlated multi-ticket entries amplified drawdown synchronously before the structural stop could safely execute.",
-        "market_regime_mismatch": "Entering breakout orders during high-frequency stop hunts around round-number psychological levels (3720.00 and 3765.00) without verifying localized order-book depth."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Prohibit multi-ticket stacking into the exact same price handle within a 60-second window; scale-ins require a minimum 3.0 ATR price displacement in favorable direction.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Zero order execution within +/- 7 minutes of high-impact Tier-1 macro news wicks, paired with mandatory Order Book Imbalance (OBI) confirmation > 0.65.",
-        "profit_harvest_threshold": "Initiate trailing structural stops once open profit crosses +$8.00 and execute partial scaling at +$15.00 to lock in asymmetric return profiles."
-      },
-      "synthesis_directive": "Enforce a hard absolute loss cap of $5.00 per trade configuration and strictly ban simultaneous multi-ticket pyramiding into high-velocity liquidity sweeps."
-    },
-    {
       "evolution_timestamp": "2026-12-05T10:33:00.424823+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Execution clustering during high-velocity volatility bursts on XAUUSD, where stop losses were placed within natural market noise bands (e.g., tickets 1726907993 and 1727099386 suffering losses up to -$7.21).",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Lock 50% partial profits at +1.5 ATR and trailing stop activation at +$8.00 floating gain to guarantee asymmetric reward-to-risk."
       },
       "synthesis_directive": "Cap absolute loss per trade block at $5.00 by enforcing single-order concurrency and moving stops to breakeven prior to any pyramid entry."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T12:16:37.988703+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Unchecked volatility expansion during high-impact sessions caused stop-loss hunting on XAUUSD, compounding into multi-ticket drawdown hits (-$7.21 and -$4.89) due to simultaneous correlated entries.",
+        "risk_asymmetry_flaw": "Simultaneous multiple order deployment (e.g., tickets 1727099386 and 1727099389) breached the max individual loss envelope of $4-$6, turning structural volatility whipsaws into oversized net balance drains.",
+        "market_regime_mismatch": "Executing breakout entries without filtering out low-liquidity intraday consolidation wicks led to premature stop placement inside standard market noise ranges."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly forbid stacking identical timestamp orders in the same direction; subsequent scale-ins require a minimum 30-pip displacement and a trailing breakeven lock on the parent ticket.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Zero order execution allowed within +/- 15 minutes of high-impact macroeconomic data releases, verified via real-time ATR expansion filters greater than 2.5x the 20-period moving average.",
+        "profit_harvest_threshold": "Initiate automated partial scale-outs or tighten trailing stops to lock in profit whenever an open position reaches +$10.00 to prevent unrealized gains from fully evaporating."
+      },
+      "synthesis_directive": "Enforce a strict hard cap of $5.00 maximum risk per ticket with zero correlated multi-entry stacking during high-ATR gold volatility regimes."
     }
   ]
 }
