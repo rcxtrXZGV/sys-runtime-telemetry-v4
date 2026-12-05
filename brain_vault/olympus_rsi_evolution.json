@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T08:11:58.698859+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Consecutive stop-loss hits on XAUUSD during high-volatility breakout extensions caused clustered losses up to -$7.21, while premature TP clipping limited win capital retention.",
-        "risk_asymmetry_flaw": "Stop-losses were positioned inside typical market noise bands without accounting for immediate spread-widening volatility wicks, resulting in uncompensated risk exposure relative to average winning trade magnitudes.",
-        "market_regime_mismatch": "Entering trending sessions without verifying multi-timeframe directional exhaustion, leading to multiple entries during false momentum reversals."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding to positions unless the initial trade has moved at least +1.5R in profit and the current volatility structure shows contracting ATR.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a confirmed 15-minute close outside of the rolling 20-period Donchian channel coupled with an RSI momentum divergence check prior to order execution.",
-        "profit_harvest_threshold": "Initiate trailing profit capture or scale out 50% of volume immediately upon hitting +$12.00 to prevent floating profits from evaporating."
-      },
-      "synthesis_directive": "Enforce strict $5.00 maximum stop-loss boundaries on XAUUSD and mandate volume scale-outs at +$12.00 to preserve asymmetric reward-to-risk ratios."
-    },
-    {
       "evolution_timestamp": "2026-12-05T08:13:42.650707+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Multiple concurrent entries near structural turning points in XAUUSD caused cascading stop-loss hits (-$7.21 and -$4.89), while premature or tight execution brackets cut winners short.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing profit harvest lock-ins when floating gain exceeds +$10.00 to guarantee asymmetric $15-$30+ targets."
       },
       "synthesis_directive": "Enforce strict per-ticket risk caps of $4.00-$5.00 on XAUUSD and mandate algorithmic multi-timeframe delta confirmation before deploying capital into momentum runs."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T09:35:39.913292+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Unchecked volatility expansion on XAUUSD generated stop-loss breaches up to -$7.21, while floating profits on BTCUSD and secondary XAUUSD orders evaporated due to static rather than trailing profit harvest limits.",
+        "risk_asymmetry_flaw": "Simultaneous entries (tickets 1727099386 and 1727099389) doubled exposure on a single directional breakdown without structural volatility validation, causing correlated losses to violate the strict $4-$6 cap.",
+        "market_regime_mismatch": "High-impact momentum wicks around 17:01 UTC and 16:15 UTC repeatedly triggered tight structural stop-losses before trend continuation materialized."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of simultaneous execution on identical asset nodes; sequential scaling is authorized only after the initial position achieves +$10.00 in floating profit and moves stop-loss to breakeven.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Mandatory ATR-normalized volatility contraction check and 3-bar high-impact news blackout window verification prior to order submission.",
+        "profit_harvest_threshold": "Initiate aggressive trailing profit harvest via SENTINEL_PEAK_HARVEST when unrealized gains reach +$12.00 to lock in asymmetric wins between $15-$30+."
+      },
+      "synthesis_directive": "Enforce absolute $5.00 maximum risk per XAUUSD transaction and restrict dual-ticket clustering during high-volatility momentum windows."
     }
   ]
 }
