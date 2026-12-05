@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T12:54:04.254496+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Unbounded slippage and aggressive stop-loss execution during high-volatility XAUUSD momentum extensions near multi-dollar inflection points, causing losses up to -$7.21 which breached the target risk boundary.",
-        "risk_asymmetry_flaw": "Failure to clamp individual stop-loss distances in monetary value before entry, allowing correlated XAUUSD multi-ticket entries (tickets 1727099386 & 1727099389) to compound losses beyond the strict $4-$6 ceiling.",
-        "market_regime_mismatch": "Entering breakout-continuation models during late-stage liquidity wicks without adapting to localized micro-reversals, leading to premature stop-out before the main trend expansion."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of scaling into positions within 15 minutes of a prior loss or when floating drawdown exceeds 1.5x ATR.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Volume profile delta and order book imbalance must exceed 65% in the direction of the trade with zero high-impact macroeconomic news releases scheduled within a 30-minute window.",
-        "profit_harvest_threshold": "Initiate trailing profit locks at +$10.00 and execute full scale-out at +$15.00 to +$30.00 targets."
-      },
-      "synthesis_directive": "Enforce a hard absolute dollar cap of $5.00 per trade stop-loss across all XAUUSD instances and ban concurrent multi-ticket layering during high-volatility expansions."
-    },
-    {
       "evolution_timestamp": "2026-12-05T12:57:16.958074+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Tight stop-losses placed directly inside institutional liquidity sweeps during high-volatility XAUUSD momentum expansions, combined with premature scaling into volatile breakouts.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in via SENTINEL_PEAK_HARVEST once unrealized gains exceed +$10.00 to prevent evaporation of floating profits."
       },
       "synthesis_directive": "Enforce absolute hard stops capped at $5.00 per trade and ban correlated multi-ticket stacking during high-volatility regime shifts."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T14:17:01.369011+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Multiple concurrent entries near local exhaustion zones in XAUUSD triggered clustered stop-losses, compounded by fixed dollar values exceeding the $4-$6 risk limit up to -$7.21.",
+        "risk_asymmetry_flaw": "Simultaneous scaling into high-volatility spikes without volatility-adjusted spacing caused multiple orders to absorb losses concurrently, breaching downside containment parameters.",
+        "market_regime_mismatch": "Aggressive trend-following during high-frequency intraday mean-reversion wicks caused premature stop-outs followed by uncaptured continuation runs."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against simultaneous multi-ticket scaling within a 2.0 ATR band; sequential scaling only permitted after a minimum +$8 floating profit lock on the primary tranche.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Zero entry authorization during the 5 minutes preceding and following high-impact macro data prints, verified via order-flow imbalance metrics.",
+        "profit_harvest_threshold": "Initiate aggressive trailing stop-lock once floating profits achieve +$12.00 to prevent evaporation."
+      },
+      "synthesis_directive": "Enforce strict per-ticket hard caps of $5.00 maximum drawdown on Gold while deploying automated trailing profit locks at +$12.00 to eliminate unhedged clustering risks."
     }
   ]
 }
