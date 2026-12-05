@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T08:03:51.895573+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Multiple concurrent entries (e.g., tickets 1727099386 and 1727099389) during high-volatility expansion on XAUUSD, resulting in compounded stop-loss breaches totaling over -$9.31 within minutes.",
-        "risk_asymmetry_flaw": "Stop-losses on breakout failures were placed too wide relative to immediate micro-structure volatility, allowing losses to breach the strict $4-$6 cap (reaching -$7.21) while certain micro-wins were clipped too early.",
-        "market_regime_mismatch": "Failing to recognize intra-candle mean reversion during aggressive Gold momentum pushes, leading to premature execution of breakout orders directly into structural liquidity voids."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.5,
-        "pyramiding_rule": "Zero pyramiding permitted within 300 seconds of an existing open position on the same asset; scale-ins require a minimum of +$10.00 floating profit locked on the initial tranche and confirmed structural continuation.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Mandatory order block confirmation and zero-spread confirmation on the 1-minute timeframe before entry; absolute prohibition of market orders during high-impact expansion wicks.",
-        "profit_harvest_threshold": "Initiate trailing stop-lock once floating profit hits +$8.00 on XAUUSD, and trigger aggressive 'SENTINEL_PEAK_HARVEST' on any 5-tick momentum deceleration."
-      },
-      "synthesis_directive": "Enforce a strict hard cap of $5.00 maximum risk per trade across all instruments with zero multi-ticket correlation stacking during high-volatility expansions."
-    },
-    {
       "evolution_timestamp": "2026-12-05T08:05:26.670012+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "XAUUSD high-volatility session closes triggered stop-losses up to -$7.21 because initial stops were set too wide relative to immediate micro-structure reversals, and multiple entries were clustered near structural resistance.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate trailing stop-lock or partial scale-out when floating profit reaches +$12.00 to guarantee risk-free capture toward the $15-$30+ target zone."
       },
       "synthesis_directive": "Enforce a strict $5.00 maximum dollar loss cap per trade across all instruments while requiring volume-weighted confirmation filters to eliminate premature stop-outs during liquidity sweeps."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T09:26:48.050291+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Consecutive stop-loss hits during elevated XAUUSD intraday volatility bursts (-$7.21, -$4.89) due to static stop placement within market noise boundaries.",
+        "risk_asymmetry_flaw": "Losses exceeded the ideal $4-$6 cap on multiple XAUUSD instances because trailing stops failed to lock in floating gains before counter-trend wicks breached the threshold.",
+        "market_regime_mismatch": "Executing breakout entries during high-impact liquidity sweeps without accounting for sudden mean-reversion impulses."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of adding to positions unless the initial trade has moved at least +$10.00 in profit and the stop-loss is locked at breakeven.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require Volume Delta confirmation and a 5-period EMA slope alignment prior to order dispatch to eliminate fakeout wicks.",
+        "profit_harvest_threshold": "Initiate aggressive trailing stop compression once open position profit crosses +$15.00 to guarantee net wins in the $15-$30+ band."
+      },
+      "synthesis_directive": "Enforce a hard $5.00 risk ceiling on XAUUSD while deploying aggressive profit harvesting triggers to lock down asymmetric upside."
     }
   ]
 }
