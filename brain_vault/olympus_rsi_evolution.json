@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T13:09:00.021621+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Multiple concurrent scalps on XAUUSD around 3720 and 3765 triggered hard stop-losses due to tight, reactive placements directly in high-volatility liquidity sweep zones, breaching the optimal risk threshold.",
-        "risk_asymmetry_flaw": "Simultaneous execution of multiple tickets on the same asset (e.g., tickets 1727099386 and 1727099389) effectively multiplied risk on a single directional bias, allowing aggregate losses (-$7.21 + -$2.10) to severely breach the desired -$4 to -$6 maximum loss parameter.",
-        "market_regime_mismatch": "Entering breakout and reversal strategies during aggressive XAUUSD high-frequency auction wicks caused immediate stop-hunting before structural trend extension could materialize."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit opening multiple correlation tickets on the same asset within a 15-minute window; scale-ins require prior position to be at least +$10 in floating profit with break-even stop locked.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Zero entry authorized within 10 minutes of high-impact macroeconomic data releases and require multi-timeframe order book imbalance confirmation.",
-        "profit_harvest_threshold": "Trigger trailing volatility stops immediately when position profit hits +$12.00 to prevent degradation of floating gains."
-      },
-      "synthesis_directive": "Enforce strict single-ticket capital allocation caps per asset and mandate structural volatility buffers to ensure maximum individual loss never exceeds $5.00."
-    },
-    {
       "evolution_timestamp": "2026-12-05T13:10:46.691133+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Unchecked volatility expansion in XAUUSD during late-session impulses, causing multiple sequential stop-losses (e.g., tickets 1726907993 and 1727099386) to breach the desired $4-$6 loss boundary.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate dynamic trailing profit locks once floating returns cross +$10.00 to guarantee minimum asymmetric wins."
       },
       "synthesis_directive": "Enforce a hard maximum risk ceiling of $5.00 per trade on Gold while widening structural profit targets to capture asymmetric $15-$30+ expansions."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T14:30:12.372455+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Multiple tickets (e.g., 1727099386, 1727099389) hit concurrent stop-losses around XAUUSD psychological pivot points due to structural over-leveraging and tight volatility bands during high-impact session opens.",
+        "risk_asymmetry_flaw": "Losses on XAUUSD breached the strict $4-$6 threshold reaching up to -$7.21, whereas winning executions were capped prematurely or eroded by spread/commission friction.",
+        "market_regime_mismatch": "Entries during high-velocity price discovery phases triggered stop-hunts on XAUUSD as volatility expanded past static algorithmic brackets."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of scaling into positions when spread exceeds 30% of Average True Range; scale-ins must be backed by confirmed momentum divergence.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Zero new market orders authorized within 15 minutes of Tier-1 macroeconomic releases; ATR-based volatility expansion filter must clear threshold before execution.",
+        "profit_harvest_threshold": "Initiate trailing stop-loss locking once floating profit exceeds $10.00 to guarantee asymmetric $15-$30+ runners."
+      },
+      "synthesis_directive": "Enforce strict hard-cap risk limits of $5.00 maximum drawdown per instrument and mandate aggressive trailing profit locks to guarantee asymmetric win-to-loss ratios."
     }
   ]
 }
