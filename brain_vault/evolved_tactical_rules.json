@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Absolute ban on multi-ticket entry scaling within a 120-second window on the same asset class to prevent correlated stop-loss cascades.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a confirmed volume-weighted average price (VWAP) cross and 14-period RSI divergence confirmation before placing any directional order.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stop activation once unrealized gains exceed +$10.00 to prevent floating profits from evaporating."
+  "pyramiding_rule": "Strict prohibition of averaging or pyramiding into trades until the initial position achieves a minimum unhedged floating profit of +$10.00 and the stop-loss is locked at break-even.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require a validated multi-timeframe liquidity sweep confirmation and zero high-impact macroeconomic news releases within a +/- 15-minute window prior to order execution.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stop compression and partial profit scaling as soon as open positions reach the +$12.00 to +$15.00 bracket to prevent profit evaporation."
 }
