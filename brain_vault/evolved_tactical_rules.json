@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit simultaneous multi-ticket entry into the same asset within a 60-second window; scaling is capped at exactly 1 tranche until the initial tranche registers +$10.00 in floating profit.",
+  "pyramiding_rule": "Strictly prohibit adding to positions unless the initial trade has moved at least 1.5R into unencumbered profit and volatility contracts.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero order execution allowed within 15 minutes of high-impact tier-1 macro news releases; volume confirmation via order-flow imbalance > 65% is mandatory.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stop activation or partial scale-out once an open position achieves +$10.00 profit to lock in asymmetric gains ($15-$30+ target profile)."
+  "new_mandatory_entry_filter": "Require a validated multi-timeframe liquidity sweep confirmation before order execution, ignoring raw momentum wicks.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stop compression once floating profit crosses +$12.00 to guarantee the $15-$30 asymmetric win objective."
 }
