@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T09:30:05.237959+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Consecutive scaling into adverse XAUUSD momentum spikes during high-volatility European/US session overlaps, triggering stacked stop-losses (e.g., tickets 1727099386 and 1727099389).",
-        "risk_asymmetry_flaw": "Floating losses on stacked orders exceeded maximum acceptable risk bands (-$7.21 on a single leg), failing to respect the hard $4-$6 loss ceiling.",
-        "market_regime_mismatch": "Aggressive trend continuation entries failed during sudden mean-reversion wicks, where trailing stops or fixed SL parameters were too tight for local noise yet too wide relative to capital constraints."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against adding positions (pyramiding) within 30 minutes of a prior stop-out or during high-impact expansion wicks on XAUUSD and BTCUSD.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a localized order book imbalance and a 3-bar volatility contraction confirmation before authorizing any breakout or trend-following entry.",
-        "profit_harvest_threshold": "Trigger immediate partial trailing locks via SENTINEL_PEAK_HARVEST whenever unrealized profit crosses +$10.00 to prevent evaporation into negative territory."
-      },
-      "synthesis_directive": "Enforce an absolute hard stop-loss ceiling of $5.00 per trade across all instruments while capping multi-ticket correlation exposure to eliminate oversized drawdown events."
-    },
-    {
       "evolution_timestamp": "2026-12-05T09:31:58.807198+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Pyramiding positions during intra-day XAUUSD expansion leading to simultaneous stop-outs (e.g., tickets 1727099386 and 1727099389 exiting concurrently at 17:01:24).",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate automated partial scale-outs of 50% volume at +$10.00 floating profit, locking trailing stops to break-even to protect against rapid mean-reversion wicks."
       },
       "synthesis_directive": "Enforce strict per-ticket risk encapsulation below $5.00 by eliminating concurrent correlated stacking and requiring aggressive partial profit harvesting on all initial momentum surges."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T11:15:10.169651+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Uncapped stop-losses during high-velocity volatility expansions (e.g., ticket 1727099386 hitting -$7.21) combined with premature micro-harvesting on minor fluctuations.",
+        "risk_asymmetry_flaw": "Losses exceeded the $4-$6 target boundary on multiple gold spikes because fixed pip stops failed to scale against local volatility expansion, allowing drawdowns to swell past theoretical risk limits.",
+        "market_regime_mismatch": "Entering high-impact trend continuations without dynamic ATR-based volatility buffers, causing premature stop-outs followed by immediate trend resumption."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition on adding to positions during high-impact expansion wicks; scaling allowed only after a confirmed 1.5R favorable structural break.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Zero entry authorized within 15 minutes of high-impact macro news windows, and order placement requires multi-timeframe volume-weighted momentum alignment.",
+        "profit_harvest_threshold": "Initiate aggressive trailing stop activation once unrealized profit crosses +$10.00 to lock in $15-$30+ asymmetry targets."
+      },
+      "synthesis_directive": "Enforce a hard absolute loss cap of $5.00 per trade across all instruments while dynamically trailing winning positions to harvest +$15 to +$30 runs."
     }
   ]
 }

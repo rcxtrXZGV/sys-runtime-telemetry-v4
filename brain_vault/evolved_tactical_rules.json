@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit stacked multi-ticket entries within a 1.5 ATR window; subsequent scaling blocks are authorized only after the initial position has achieved a trailing break-even state.",
+  "pyramiding_rule": "Strict prohibition on adding to positions during high-impact expansion wicks; scaling allowed only after a confirmed 1.5R favorable structural break.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero-latency order placement requires confirmation of order-book delta imbalance combined with a 5-pip liquidity void rejection wick on the 1-minute chart.",
-  "profit_harvest_threshold": "Initiate automated partial scale-outs of 50% volume at +$10.00 floating profit, locking trailing stops to break-even to protect against rapid mean-reversion wicks."
+  "new_mandatory_entry_filter": "Zero entry authorized within 15 minutes of high-impact macro news windows, and order placement requires multi-timeframe volume-weighted momentum alignment.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stop activation once unrealized profit crosses +$10.00 to lock in $15-$30+ asymmetry targets."
 }
