@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of stacking multiple orders on the same asset within a 60-second window to eliminate correlated drawdown clustering.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a confirmed multi-timeframe structural volume imbalance and zero high-impact macroeconomic event windows within 15 minutes before execution.",
-  "profit_harvest_threshold": "Initiate partial profit scaling at +$10.00 and enforce trailing stops on the remaining balance to allow runs toward +$25.00."
+  "pyramiding_rule": "Strict prohibition against adding positions within 15 minutes of a previous stop-loss activation; scaling allowed only after a validated 1R floating profit cushion.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Zero entry authorization unless order flow delta confirms volume expansion and price is outside the 20-period Bollinger mid-band by at least 0.5 ATR.",
+  "profit_harvest_threshold": "Trigger immediate partial profit lock-in when unrealized gains cross +$10.00 to prevent evaporation of floating gains."
 }

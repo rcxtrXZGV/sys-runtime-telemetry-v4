@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-04T14:12:40.881486+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "High-frequency clustered entries in XAUUSD triggered a cascading accumulation of fractional losses under high volatility wicks, compounded by premature execution against structural liquidity.",
-        "risk_asymmetry_flaw": "Losses ($1.20-$2.63 per micro-lot tranche) scaled faster than average micro-wins because multiple concurrent executions were fired into choppy, mean-reverting price nodes without adequate macro-filtering.",
-        "market_regime_mismatch": "The 'SENTINEL_PEAK_HARVEST' engine attempted to squeeze high-frequency scalps during turbulent structural shifts in gold, resulting in stop-outs when localized momentum inverted."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.5,
-        "pyramiding_rule": "Strict prohibition of multi-tranche scaling within a 60-second window; subsequent orders require confirmed structural break and minimum +$3.00 floating profit on the primary leg.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Zero entry authorized unless the 14-period ATR volatility expansion filter aligns with a multi-timeframe directional order-block confirmation.",
-        "profit_harvest_threshold": "Initiate aggressive trailing profit harvest once floating profit touches +$12.00, securing absolute minimum +$8.00 gains to maintain a 3:1 reward-to-risk payoff ratio."
-      },
-      "synthesis_directive": "Enforce strict anti-clustering parameters on XAUUSD, capping maximum risk per micro-tranche at $4.50 while driving asymmetric reward expansion toward the $15.00-$30.00 target bracket."
-    },
-    {
       "evolution_timestamp": "2026-12-04T14:14:26.292029+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Rapid micro-lot clustering under 'SENTINEL_PEAK_HARVEST' signals caused cascading exits during localized XAUUSD volatility contractions, resulting in unnecessary aggregate slippage and fee drag.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate partial profit scaling at +$10.00 and enforce trailing stops on the remaining balance to allow runs toward +$25.00."
       },
       "synthesis_directive": "Enforce strict non-correlated entry spacing on XAUUSD and cap individual trade drawdowns strictly below $5.00 while allowing asymmetric runners."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T08:24:57.427131+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Consecutive stop-loss hits on XAUUSD near major round psychological boundaries during high-volatility liquidity sweeps, compounded by multi-ticket scaling into losing directional momentum.",
+        "risk_asymmetry_flaw": "Losses on tickets 1726907993 and 1727099386 expanded past the $4.00 threshold because dynamic stops were placed too close to aggressive intraday consolidation noise without structural protection.",
+        "market_regime_mismatch": "Entering breakout orders during late-session XAUUSD volatility spikes where mean-reversion whipsaws triggered tightly clustered trailing stop-losses."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against adding positions within 15 minutes of a previous stop-loss activation; scaling allowed only after a validated 1R floating profit cushion.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Zero entry authorization unless order flow delta confirms volume expansion and price is outside the 20-period Bollinger mid-band by at least 0.5 ATR.",
+        "profit_harvest_threshold": "Trigger immediate partial profit lock-in when unrealized gains cross +$10.00 to prevent evaporation of floating gains."
+      },
+      "synthesis_directive": "Enforce a hard $5.00 maximum stop-loss cap per trade across all instruments while activating aggressive partial harvesting on any green surge exceeding +$10.00."
     }
   ]
 }
