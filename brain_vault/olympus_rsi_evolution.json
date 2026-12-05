@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T13:49:07.797582+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Unchecked volatility expansion in XAUUSD triggered clustered stop-losses up to -$7.21, violating the strict -$4 to -$6 risk parameter.",
-        "risk_asymmetry_flaw": "Simultaneous multi-ticket executions created compounding directional exposure without instantaneous profit-lock triggers, letting high-impact wicks breach floating capital.",
-        "market_regime_mismatch": "High-frequency breakout chasing during aggressive structural reversals caused premature entry into falling/rising wicks."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding positions to a moving leg unless the parent order has achieved at least +$15.00 floating profit and moved stop-loss to breakeven.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Zero order execution within +/- 5 minutes of Tier-1 macro news releases; volume-weighted average price (VWAP) cross required on the 5-minute timeframe prior to entry.",
-        "profit_harvest_threshold": "Aggressively secure 50% of position size upon hitting +$10.00 profit, trailing remaining volume via dynamic ATR-based steps."
-      },
-      "synthesis_directive": "Enforce a hard maximum risk ceiling of $5.00 per trade and instantly harvest profits at +$10.00 to guarantee asymmetric win-to-loss ratios."
-    },
-    {
       "evolution_timestamp": "2026-12-05T13:50:46.218052+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Unchecked volatility expansion during New York afternoon session crossover, resulting in stop-loss clusters getting hunted at key technical levels ($3720 and $3765) alongside minor consecutive ticket bleed.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Lock dynamic trailing stop at +$5.00 profit mark and execute peak scale-out harvest upon 1-minute momentum deceleration."
       },
       "synthesis_directive": "Hard-cap all Gold per-trade risk at $5.00 max loss, prohibit unhedged multi-position stacking, and mandate break-even stops before scaling up."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T15:32:02.602294+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Uncontrolled slippage and tight stop-loss placement during high-volatility XAUUSD breakout runs, combined with multi-ticket compounding into adverse price spikes.",
+        "risk_asymmetry_flaw": "Losses on Tickets 1726907993 and 1707099386 breached the $5 ceiling (-$4.89 and -$7.21) while early wins were clipped prematurely, inverting the required $15-$30 asymmetric return profile.",
+        "market_regime_mismatch": "System deployed aggressive entry triggers directly into high-momentum trend exhaustion zones where sudden liquidity wicks swept static stops."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against multiple scaling entries within a 30-pip window unless floating profit on the primary ticket exceeds +$10.00.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Zero order execution during institutional liquidity windows unless the 14-period ATR expansion ratio confirms directional momentum is non-mean-reverting.",
+        "profit_harvest_threshold": "Initiate aggressive trailing stop compression (Sentinel Peak Harvest) as soon as individual ticket profit crosses +$10.00 to guarantee net green outcomes."
+      },
+      "synthesis_directive": "Enforce a hard maximum risk ceiling of $5.00 per individual ticket while mandating trailing peak profit lock-ins to ensure wins expand toward the $15-$30 target band."
     }
   ]
 }
