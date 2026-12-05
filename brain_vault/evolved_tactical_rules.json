@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of pyramiding into positions unless the initial tranche has moved at least 2.5x ATR in profit and its stop-loss is locked to breakeven.",
+  "pyramiding_rule": "Strictly prohibit consecutive scaling into the exact same price handle; require a minimum 1.5 ATR price displacement and confirmed structural breakout before adding secondary exposure.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero order execution allowed within 15 minutes of high-impact macro news wicks; entries require dual confirmation from volume-weighted MACD divergence and order-book imbalance.",
-  "profit_harvest_threshold": "Initiate trailing profit capture dynamically when floating gains exceed $12.00, forcing the exit trigger to secure a minimum $15.00-$30.00 outcome on runner tranches."
+  "new_mandatory_entry_filter": "Zero entry execution allowed within 15 minutes of high-impact macro news wicks or when order book imbalance ratio drops below 1.62.",
+  "profit_harvest_threshold": "Trigger trailing sentinel activation automatically once floating profit crosses +$10.00 to lock in asymmetric $15-$30+ distributions."
 }
