@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of adding tranches to the same asset within a 15-minute rolling window unless the initial position has already secured a trailing stop-loss at breakeven.",
+  "pyramiding_rule": "Strict prohibition of secondary entry orders within 300 seconds of an existing position; pyramid orders are only authorized once active trade floating profit exceeds +1.5x initial risk.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero entry authorization within +/- 10 minutes of Tier-1 macro economic releases, combined with a confirmed multi-timeframe volume profile delta divergence.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in via SENTINEL_PEAK_HARVEST the moment floating profits reach the +$10.00 threshold to prevent evaporation."
+  "new_mandatory_entry_filter": "Require ATR(14) stability check and cap combined asset exposure to maximum 0.01 lot single-ticket execution per symbol.",
+  "profit_harvest_threshold": "Trigger immediate 50% partial harvest at +$10.00 profit and move trailing stop to +$1.50 floating profit."
 }
