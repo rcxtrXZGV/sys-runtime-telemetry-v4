@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit secondary position entries on XAUUSD unless the primary order floating profit is >= +$10.00 and the primary stop-loss is already locked at BE+0.50.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandate 15-minute ATR compression filter (< $4.50 ATR) and block simultaneous orders on the same asset within a 15-minute rolling window.",
-  "profit_harvest_threshold": "Lock 50% profit at +$10.00 float and activate dynamic peak-harvest trailing stop at 35% drawdown from max equity high once profit crosses +$15.00."
+  "pyramiding_rule": "Strictly prohibit adding to positions within 15 minutes of a prior drawdown event; only scale in when unrealized profit exceeds +$10.00 on the parent trade.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Mandate Order Flow Imbalance (OFI) confirmation > 65% and ATR expansion filter > 1.2x 20-period baseline prior to execution.",
+  "profit_harvest_threshold": "Initiate aggressive trailing lock-in at +$8.00 profit, sweeping 50% of volume at the first structural rejection node."
 }
