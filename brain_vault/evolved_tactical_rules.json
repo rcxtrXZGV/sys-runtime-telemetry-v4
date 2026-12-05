@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition on adding correlated sub-tickets within 150 pips of an active position; max 1 scale-in allowed only after primary position hits +$10 floating profit.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero order entry permitted during 3-sigma volatility expansion wicks unless confirmed by an institutional volume-weighted delta crossover on the 5M chart.",
-  "profit_harvest_threshold": "Initiate automated trailing profit lock at +$10.00 to prevent unrealized gains from evaporating."
+  "pyramiding_rule": "Strict prohibition of scaling into positions within 15 minutes of a prior loss or when floating drawdown exceeds 1.5x ATR.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Volume profile delta and order book imbalance must exceed 65% in the direction of the trade with zero high-impact macroeconomic news releases scheduled within a 30-minute window.",
+  "profit_harvest_threshold": "Initiate trailing profit locks at +$10.00 and execute full scale-out at +$15.00 to +$30.00 targets."
 }
