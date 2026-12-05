@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T12:23:20.774495+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Consecutive stop-loss triggers on XAUUSD during high-volatility mean-reversion sessions (16:00-19:00 UTC), exacerbated by premature pyramiding into expanding intraday breakout wicks.",
-        "risk_asymmetry_flaw": "Losses such as ticket 1727099386 (-$7.21) exceeded the desired $4-$6 absolute risk ceiling due to clustered entries hitting trailing stops simultaneously during erratic liquidity sweeps.",
-        "market_regime_mismatch": "Static stop placements failed to account for localized ATR expansions on gold during peak London/New York session overlaps, causing unnecessary stop-outs before directional continuation."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of scaling into positions within 15 minutes of a prior stop-out; consecutive entries must show a minimum 3.5 ATR separation.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Volume-weighted momentum divergence confirmation on the M5 timeframe plus a mandatory 0.2% spread buffer check to avoid news wicks.",
-        "profit_harvest_threshold": "Scale out 50% of position volume upon reaching +$10.00 floating profit, locking breakeven on the remainder to ensure run-up capture of +$15 to +$30+."
-      },
-      "synthesis_directive": "Enforce a hard maximum risk cap of $5.00 per trade across all instruments while prioritizing aggressive profit harvesting at +$10.00 to guarantee net positive payoff asymmetry."
-    },
-    {
       "evolution_timestamp": "2026-12-05T12:24:58.421481+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Tight stop-losses placed inside institutional volatility sweeps on XAUUSD, combined with premature truncation of winners and over-leveraged clustering near psychological local extremes.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Instantly execute partial trailing harvests (50%) when floating profit touches +$12.00 to prevent evaporation of unrealized gains."
       },
       "synthesis_directive": "Enforce strict hard stop-loss ceilings of $5.00 on all instruments, eliminate unhedged scale-ins during high volatility regimes, and prioritize aggressive profit locking above +$12.00."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T13:47:27.437368+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Consecutive stop-loss hits on XAUUSD near high-volatility regime shifts (-$7.21 and -$4.89), combined with premature micro-harvesting on BTCUSD (-$0.46) preventing wins from reaching the $15-$30 target.",
+        "risk_asymmetry_flaw": "Stop-losses on multiple simultaneous XAUUSD tickets widened unacceptably close to $7.21, violating the strict $4-$6 maximum loss envelope, while winners failed to consistently run to full potential.",
+        "market_regime_mismatch": "Entering breakout orders during erratic high-impact session transitions where liquidity wicks triggered tight structural stops before the directional trend could establish."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition on stacking identical-timestamp entries when volatility index > threshold; scaling only permitted after initial position reaches +$10 floating profit.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Multi-timeframe structural volume-weighted average price (VWAP) convergence check and zero-impact news window verification before order placement.",
+        "profit_harvest_threshold": "Scale out 50% at +$15, trail remaining position with an aggressive parabolic SAR to lock in runs up to +$30."
+      },
+      "synthesis_directive": "Enforce a strict hard cap of $5.00 maximum risk per trade on XAUUSD/Crypto while locking in partial profits at +$15 to eliminate drawdown bleed."
     }
   ]
 }
