@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit scaling into losing positions or opening multi-ticket clusters within a 1.00 ATR band of an existing active trade.",
+  "pyramiding_rule": "Zero pyramiding into positions showing floating negative momentum or within 15 minutes of high-impact NFP/CPI/FOMC news catalysts.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a validated 15-minute volume imbalance confirmation and zero Tier-1 macroeconomic news events within a 15-minute window prior to execution.",
-  "profit_harvest_threshold": "Initiate trailing stop-lock once floating profit reaches +$10.00 to prevent positive runs from evaporating."
+  "new_mandatory_entry_filter": "Require confirmed multi-timeframe order block rejection and ATR expansion validation before firing any market order.",
+  "profit_harvest_threshold": "Trigger trailing scalar lock-ins once floating profit exceeds $12.00 to guarantee asymmetric $15-$30+ payouts."
 }

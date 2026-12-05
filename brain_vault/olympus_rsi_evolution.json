@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-04T14:01:41.933555+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Rapid-fire multi-ticket cluster execution (pyramiding into micro-wicks) on XAUUSD during high volatility, causing cascading losses before profit targets could form.",
-        "risk_asymmetry_flaw": "Several cluster tickets executed in rapid succession without sufficient spatial spacing, allowing correlated entries to breach stop limits simultaneously.",
-        "market_regime_mismatch": "Executing peak-harvest entries during tight consolidation spikes where standard spreads and commission drags outweigh minor directional moves."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.5,
-        "pyramiding_rule": "Prohibit opening multiple tickets within a 10-second window on the same symbol; subsequent scale-ins require a minimum favorable price displacement of $2.00.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "ATR(14) expansion validation and zero-spread-anomaly check prior to order authorization",
-        "profit_harvest_threshold": "Scale out 50% of position at +$10.00 floating profit, lock remaining volume at breakeven + commission offset."
-      },
-      "synthesis_directive": "Enforce strict temporal spacing between scale-in orders and hard-cap maximum drawdown exposure per instrument cluster to maintain optimal asymmetric risk ratios."
-    },
-    {
       "evolution_timestamp": "2026-12-04T14:03:30.697307+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Rapid position clustering and multi-order pyramiding within 2-second windows (tickets 1724731459-1724731538) causing aggregated loss cascade when momentum abruptly reversed.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate trailing stop-lock once floating profit reaches +$10.00 to prevent positive runs from evaporating."
       },
       "synthesis_directive": "Enforce strict single-ticket isolation per asset class with a hard dollar loss ceiling of $5.00 and mandatory volatility expansion filters."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T08:16:49.269109+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Unchecked volatility expansion during macro economic release windows causing wide stop-loss breaches on XAUUSD, alongside premature profit harvesting on minor pullbacks.",
+        "risk_asymmetry_flaw": "Failure to hard-cap individual trade maximum loss, allowing multiple XAUUSD stops to breach the $5.00 limit up to -$7.21, while small wins were clipped at fractions of a dollar.",
+        "market_regime_mismatch": "Executing scaling entries during choppy high-frequency mean-reversion sequences without filtering structural liquidity sweeps."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Zero pyramiding into positions showing floating negative momentum or within 15 minutes of high-impact NFP/CPI/FOMC news catalysts.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require confirmed multi-timeframe order block rejection and ATR expansion validation before firing any market order.",
+        "profit_harvest_threshold": "Trigger trailing scalar lock-ins once floating profit exceeds $12.00 to guarantee asymmetric $15-$30+ payouts."
+      },
+      "synthesis_directive": "Enforce strict hard-dollar maximum risk caps at $5.00 per trade while extending profit runaways through aggressive trailing liquidity stops."
     }
   ]
 }
