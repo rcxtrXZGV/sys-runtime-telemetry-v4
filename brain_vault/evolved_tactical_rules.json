@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit adding to positions (no scaling into falling or rising knives) unless the foundational trade has crossed a +$10 floating profit threshold and stop-loss is locked at break-even.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require volumetric delta confirmation and a minimum 3-bar consolidation breakout before order placement to filter out news wicks and fakeouts.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stop activation or partial scale-outs the moment a position hits +$15.00 to prevent evaporation of floating profits."
+  "pyramiding_rule": "Prohibit adding to positions unless the initial trade is safely in-the-money by at least 1.5x ATR and volatility contraction is confirmed.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require multi-timeframe order book liquidity imbalance confirmation and zero high-impact macroeconomic news releases within a +/- 15-minute window.",
+  "profit_harvest_threshold": "Instantly initiate trailing stop-locks when floating profit crosses +$10.00 to prevent evaporation down to minor wins."
 }
