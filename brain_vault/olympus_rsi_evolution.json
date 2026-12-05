@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T08:59:56.848288+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Consecutive stop-loss hits during high-volatility XAUUSD momentum extensions (e.g., ticket 1727099386 causing -$7.21) coupled with over-tight early exits on winning trends.",
-        "risk_asymmetry_flaw": "Losses on XAUUSD scaled beyond the target $4-$6 ceiling due to delayed stop-loss clamping during sudden liquidity sweeps, while winners occasionally suffered premature compression.",
-        "market_regime_mismatch": "Executing static stop placements directly inside high-frequency institutional wick zones without accounting for intraday ATR expansion."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of averaging down or adding size into unconfirmed retracement wicks; execute scale-ins only after a confirmed 15-minute structural impulse continuation.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Zero entry authorized within 15 minutes of tier-1 macroeconomic high-impact releases, requiring a validated volume-weighted MACD cross prior to order dispatch.",
-        "profit_harvest_threshold": "Initiate dynamic trailing lock-in once open profit crosses +$10.00, securing minimum $4.00 profit via trailing steps."
-      },
-      "synthesis_directive": "Enforce absolute $5.00 dollar-risk caps on XAUUSD by deploying ATR-adjusted dynamic volatility brackets and banning unconfirmed counter-trend scalps."
-    },
-    {
       "evolution_timestamp": "2026-12-05T09:01:31.703830+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Unchecked volatility expansion on XAUUSD during high-impact structural breaks caused stop-losses to trigger up to -$7.21, violating the strict $4-$6 loss ceiling.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Lock 50% volume at +$10.00 floating gain and activate tight 1.5x ATR trailing sentinel for remaining exposure."
       },
       "synthesis_directive": "Cap absolute aggregate asset exposure to $5.00 max risk per setup by enforcing zero un-hedged concurrent entries on XAUUSD."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T10:26:35.910470+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Uncapped stop-losses during high-volatility XAUUSD momentum extensions reaching up to -$7.21, combined with premature micro-harvesting on BTCUSD (-$0.46).",
+        "risk_asymmetry_flaw": "Losses on XAUUSD tested deeper liquidity pools up to -$7.21 before triggering hard stops, while multiple winners were truncated early, violating the $15-$30 asymmetric return objective.",
+        "market_regime_mismatch": "Entering breakout orders directly into dense liquidity clusters during NY close and high-impact macro wicks without utilizing ATR-scaled volatility buffers."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding to positions within 15 minutes of a prior execution to avoid pyramiding into falling or rising wicks.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require a confirmed multi-timeframe volume profile imbalance and a minimum 14-period ATR divergence before order authorization.",
+        "profit_harvest_threshold": "Initiate aggressive trailing and partial scaling at +$12.00 to protect open equity from evaporating into reversals."
+      },
+      "synthesis_directive": "Enforce a hard dollar stop-loss ceiling of $5.00 across all assets while locking in parabolic gains above $12.00 to guarantee asymmetric risk-reward."
     }
   ]
 }
