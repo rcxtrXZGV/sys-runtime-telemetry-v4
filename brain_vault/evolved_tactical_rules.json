@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of adding to positions (pyramiding) within 15 minutes of a prior entry or inside a known high-volume institutional liquidity node.",
+  "pyramiding_rule": "Strictly forbid scaling or opening concurrent correlated tickets within 30 seconds of an existing position; max 1 active ticket per asset cluster unless floating profit on the primary trade is greater than +$12.00.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require confirmed delta-volume exhaustion and a 5-minute structural price rejection candle before trade execution on XAUUSD and BTCUSD.",
-  "profit_harvest_threshold": "Secure 50% of floating position profit immediately upon reaching +$10.00 to prevent evaporation, letting the remaining size run toward +$25.00."
+  "new_mandatory_entry_filter": "Mandatory 15-second Volume-Weighted Average Price (VWAP) divergence confirmation and zero high-impact macroeconomic calendar event windows within +/- 15 minutes before order dispatch.",
+  "profit_harvest_threshold": "Initiate trailing micro-harvesting once floating profit crosses +$10.00 to lock in gains before mean-reversion wicks evaporate open profits."
 }
