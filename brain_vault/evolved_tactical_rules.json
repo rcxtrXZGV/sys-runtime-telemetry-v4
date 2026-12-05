@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of scaling into positions when open floating drawdown on the parent basket exceeds $2.00 or within 15 minutes of high-impact news windows.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero entry authorization unless Order Book Imbalance exceeds 65% and ATR-normalized volume confirms trend acceleration away from the micro-support/resistance pivot.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in via SENTINEL_PEAK_HARVEST the moment unrealized profit crosses +$10.00 to guarantee asymmetric $15-$30 payouts."
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; multi-ticket entries (e.g., tickets 1727099386 and 1727099389) are forbidden unless the initial position is already at a 1.5R floating profit.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require a validated 1-minute order flow imbalance confirmation and ATR volatility normalization filter before executing any XAUUSD or crypto entry.",
+  "profit_harvest_threshold": "Aggressively trigger trailing stop activation once profit crosses +$8.00 to lock in gains and prevent positive runs from degrading into scratch trades or losses."
 }

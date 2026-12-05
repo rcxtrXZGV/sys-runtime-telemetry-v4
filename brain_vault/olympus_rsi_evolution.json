@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T13:55:28.007302+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Tight stop-losses placed directly inside institutional liquidity sweep zones during high-volatility expansion on XAUUSD, resulting in consecutive stop-outs (-$7.21, -$4.89) followed by immediate market reversal in the intended direction.",
-        "risk_asymmetry_flaw": "Losses on XAUUSD breached the $5.00 limit ($7.21) while winning runs occasionally terminated prematurely or failed to scale properly against maximum potential extension.",
-        "market_regime_mismatch": "Entering breakout orders during high-impact session overlaps without filtering for local order-book imbalances, causing vulnerability to sudden wick hunts."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding positions within 15 minutes of a prior stop-out or during aggressive price acceleration wicks; pyramiding is limited to confirmed structural retests only.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require a confirmed volume delta divergence and 1-minute order-book sweep exhaustion signal before any XAUUSD or BTCUSD market execution is authorized.",
-        "profit_harvest_threshold": "Trigger partial profit-taking dynamically once floating profit reaches +$10.00, trailing the remaining position with a locked-in breakeven plus commission offset."
-      },
-      "synthesis_directive": "Enforce a strict $5.00 max loss ceiling on all instruments and mandate liquidity-sweep exhaustion filters prior to executing any directional entry."
-    },
-    {
       "evolution_timestamp": "2026-12-05T13:57:00.766196+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Tight stop-losses placed directly inside institutional high-frequency liquidity sweeps on XAUUSD, combined with premature profit clipping (-7.21 and -4.89 losses vs smaller win distributions).",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in via SENTINEL_PEAK_HARVEST the moment unrealized profit crosses +$10.00 to guarantee asymmetric $15-$30 payouts."
       },
       "synthesis_directive": "Enforce a hard absolute risk ceiling of $5.00 per trade across all instruments while aggressively scaling out winners at +$10.00 to lock in positive expectancy."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T15:45:23.227784+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Unchecked volatility spikes during late US session gold expansions hitting static stop-losses up to -$7.21, combined with premature micro-harvesting on BTCUSD (-$0.46).",
+        "risk_asymmetry_flaw": "Losses exceeded the strict $4-$6 target cap on ticket 1727099386 (-$7.21) because stop-loss orders failed to honor structural slippage limits during high momentum liquidity sweeps.",
+        "market_regime_mismatch": "Entering XAUUSD breakout continuations without accounting for localized spread widening and momentum exhaustion wicks near psychological round numbers (e.g., 3720.00 and 3765.00)."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding to losing positions; multi-ticket entries (e.g., tickets 1727099386 and 1727099389) are forbidden unless the initial position is already at a 1.5R floating profit.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require a validated 1-minute order flow imbalance confirmation and ATR volatility normalization filter before executing any XAUUSD or crypto entry.",
+        "profit_harvest_threshold": "Aggressively trigger trailing stop activation once profit crosses +$8.00 to lock in gains and prevent positive runs from degrading into scratch trades or losses."
+      },
+      "synthesis_directive": "Enforce a hard absolute ceiling of $5.00 on all individual stop-losses and mandate multi-tier partial profit scaling on all positions exceeding +$10.00."
     }
   ]
 }
