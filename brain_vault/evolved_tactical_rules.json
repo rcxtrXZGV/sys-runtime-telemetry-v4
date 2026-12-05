@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition on sequential order stacking within a 5-minute window; subsequent entries require a minimum 3-ATR pullback and a newly established structural pivot.",
+  "pyramiding_rule": "Strict prohibition of grid layering or adding to losing positions; secondary entries only permitted after primary trade reaches +$10.00 floating profit and locks breakeven.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero-execution window 10 minutes before and after major high-impact news wicks, verified by real-time tick velocity analysis.",
-  "profit_harvest_threshold": "Initiate dynamic trailing stop-lock or partial harvest when unrealized profit reaches +$10.00 to prevent evaporation of floating gains."
+  "new_mandatory_entry_filter": "Zero order execution within a 15-minute window of high-impact macroeconomic data releases combined with mandatory 3-period ATR spread validation.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stop activation once profit crosses +$12.00 to guarantee net retention within the $15-$30+ asymmetric sweet spot."
 }
