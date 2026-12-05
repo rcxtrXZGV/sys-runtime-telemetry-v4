@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against stacking multiple orders within a 1.00 ATR band; mandatory minimum spacing of 3.5 ATR between scaled entries.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero-entry authorization during 15-minute structural liquidity sweeps unless confirmed by an order-flow exhaustion footprint and volume profile delta reversal.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit locks (breakeven + step) the moment floating profit achieves +$10.00 to guarantee asymmetrical $15-$30+ winners."
+  "pyramiding_rule": "Strict prohibition against adding correlated lots within 15 minutes of a prior entry; pyramiding is locked unless the primary position has secured at least +$8.00 in floating profit.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Zero entry authorized unless order-flow imbalance exceeds 1.6x rolling 20-period volume mean and ATR expansion confirms directional breakout.",
+  "profit_harvest_threshold": "Trigger trailing take-profit lock once unrealized gains exceed +$10.00, securing minimum +$4.00 net on all sub-tickets via SENTINEL_PEAK_HARVEST."
 }

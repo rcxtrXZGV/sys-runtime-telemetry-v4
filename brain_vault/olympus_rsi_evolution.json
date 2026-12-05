@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T09:20:27.697491+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Multiple concurrent entries into high-volatility XAUUSD trend extensions without localized stop protection, culminating in clustered stop-loss hits (e.g., tickets 1727099386 and 1727099389) totaling over $9 in absolute losses.",
-        "risk_asymmetry_flaw": "Several individual losses (-$7.21) exceeded the peak baseline risk parameters of the $4-$6 ceiling, and floating profits were permitted to completely reverse due to lagging trailing-stop triggers.",
-        "market_regime_mismatch": "Executing breakout strategies during macro news wicks where liquidity gaps instantly slip past tight structural levels."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against adding position volume within 15 minutes of a prior stop-loss event on the same symbol to prevent cascading drawdowns.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Zero order execution during high-impact ATR expansion candles unless backed by an explicit multi-timeframe structural volume divergence confirmation.",
-        "profit_harvest_threshold": "Instantly lock in 50% of floating open position units the moment unrealized gains cross +$15.00."
-      },
-      "synthesis_directive": "Enforce strict per-trade risk containment under $5.00 and lock down multi-ticket entries to eliminate correlated cluster drawdowns."
-    },
-    {
       "evolution_timestamp": "2026-12-05T09:22:10.543192+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Un-hedged cluster entries on XAUUSD during high-volatility expansion phases leading to compounding stop-loss hits up to -$7.21, coupled with premature profit harvesting on BTCUSD (-$0.46) and XAUUSD smaller scales.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing profit locks (breakeven + step) the moment floating profit achieves +$10.00 to guarantee asymmetrical $15-$30+ winners."
       },
       "synthesis_directive": "Hard-cap individual trade risk at strictly $5.00 while enforcing multi-tier profit trailing once trades cross +$10.00 in floating equity."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T11:05:11.072684+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Multiple concurrent entries near local highs on XAUUSD resulted in compounded stop-loss executions (-$7.21 and -$4.89) due to tight fixed-pip stops placed inside standard volatility noise bands.",
+        "risk_asymmetry_flaw": "Stop-loss placement allowed individual losses to reach $7.21, violating the strict $4-$6 risk cap, while multiple winning positions prematurely exited or absorbed commissions without scaling symmetrically.",
+        "market_regime_mismatch": "High-velocity momentum breakouts in XAUUSD triggered trailing stops and fixed SL thresholds during sudden mean-reversion wicks."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against adding correlated lots within 15 minutes of a prior entry; pyramiding is locked unless the primary position has secured at least +$8.00 in floating profit.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Zero entry authorized unless order-flow imbalance exceeds 1.6x rolling 20-period volume mean and ATR expansion confirms directional breakout.",
+        "profit_harvest_threshold": "Trigger trailing take-profit lock once unrealized gains exceed +$10.00, securing minimum +$4.00 net on all sub-tickets via SENTINEL_PEAK_HARVEST."
+      },
+      "synthesis_directive": "Enforce a rigid $5.00 hard stop-loss ceiling per ticket on XAUUSD and mandate strict temporal spacing between stacked orders to eliminate compounding drawdown."
     }
   ]
 }
