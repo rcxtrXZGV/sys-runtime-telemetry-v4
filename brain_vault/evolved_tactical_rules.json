@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions within 30 minutes of a prior loss or during high-volatility news wicks; pyramiding is limited to confirmed momentum extensions exceeding 2 ATR.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a 5-minute volume confirmation candle close past structural resistance/support combined with zero high-impact macroeconomic event windows in the next 15 minutes.",
-  "profit_harvest_threshold": "Initiate aggressive trailing or partial profit-taking once floating profit reaches +$10.00 to prevent evaporation into negative closures."
+  "pyramiding_rule": "Strict prohibition of grid or simultaneous multi-ticket entry into active macro news wicks; sequential scaling is permitted only after the primary position registers a minimum +$10 floating profit and moves the stop to breakeven.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Zero order execution within 15 minutes before or after Tier-1 high-impact macroeconomic data releases, confirmed by an average true range (ATR) expansion filter.",
+  "profit_harvest_threshold": "Trigger trailing partial harvest when position profit reaches +$12, locking in core gains and leaving runners to hit the $15-$30+ asymmetry target."
 }
