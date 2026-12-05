@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit scale-in entries within 15 minutes of a previous ticket on the same asset unless the initial position has achieved at least 1.5x ATR trailing profit lock.",
+  "pyramiding_rule": "Strict ban on adding secondary positions (pyramiding) unless primary position is secured at Breakeven + 1.5 ATR.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a confirmed volume profile delta divergence and a 5-period EMA slope deceleration before any breakout entry is authorized.",
-  "profit_harvest_threshold": "Aggressively trigger trailing profit harvesting via SENTINEL_PEAK_HARVEST once floating profit reaches +$10.00 to prevent evaporation."
+  "new_mandatory_entry_filter": "Mandatory 15-minute ATR check ensuring dynamic SL distance strictly enforces max drawdown <= $5.00 per 0.01 lot before order authorization.",
+  "profit_harvest_threshold": "Lock 50% volume at +$10.00 float gain and trigger aggressive trailing Sentinel Harvest once floating profit exceeds 2x ATR."
 }
