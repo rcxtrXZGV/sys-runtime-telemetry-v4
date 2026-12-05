@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T11:05:11.072684+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Multiple concurrent entries near local highs on XAUUSD resulted in compounded stop-loss executions (-$7.21 and -$4.89) due to tight fixed-pip stops placed inside standard volatility noise bands.",
-        "risk_asymmetry_flaw": "Stop-loss placement allowed individual losses to reach $7.21, violating the strict $4-$6 risk cap, while multiple winning positions prematurely exited or absorbed commissions without scaling symmetrically.",
-        "market_regime_mismatch": "High-velocity momentum breakouts in XAUUSD triggered trailing stops and fixed SL thresholds during sudden mean-reversion wicks."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against adding correlated lots within 15 minutes of a prior entry; pyramiding is locked unless the primary position has secured at least +$8.00 in floating profit.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Zero entry authorized unless order-flow imbalance exceeds 1.6x rolling 20-period volume mean and ATR expansion confirms directional breakout.",
-        "profit_harvest_threshold": "Trigger trailing take-profit lock once unrealized gains exceed +$10.00, securing minimum +$4.00 net on all sub-tickets via SENTINEL_PEAK_HARVEST."
-      },
-      "synthesis_directive": "Enforce a rigid $5.00 hard stop-loss ceiling per ticket on XAUUSD and mandate strict temporal spacing between stacked orders to eliminate compounding drawdown."
-    },
-    {
       "evolution_timestamp": "2026-12-05T11:06:41.879856+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Tight stop-losses placed directly inside institutional liquidity sweeps on XAUUSD resulted in repeated premature stop-outs followed by immediate trend continuation.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate partial profit harvesting (SENTINEL_PEAK_HARVEST) at +$10.00 floating gain to lock in wins and protect against profit evaporation."
       },
       "synthesis_directive": "Enforce a strict $5.00 hard dollar stop-loss limit per ticket and mandate volume-delta confirmation on all XAUUSD entries to eliminate liquidity sweep stop-outs."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T12:31:25.263895+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Multiple concurrent entries (tickets 1727099386 and 1727099389) during high-volatility XAUUSD surges triggered clustered stop-losses, culminating in a severe -$7.21 drawdown.",
+        "risk_asymmetry_flaw": "Stop-loss thresholds were set too wide relative to immediate micro-reversals (-$7.21 loss vs optimal wins of +$11.83), violating the strict $4-$6 loss ceiling.",
+        "market_regime_mismatch": "Failing to recognize sudden liquidity wicks during high-impact New York session closes led to premature entries into momentum traps without trailing activation."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit entering multiple simultaneous tickets in the same direction within a 120-second window; mandate a minimum 0.5 ATR separation before adding exposure.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Zero order execution allowed within 15 minutes of high-impact macro news releases without an active volume-weighted volatility contraction confirmation.",
+        "profit_harvest_threshold": "Instantly lock in partials at +$8.00 and enforce a trailing breakeven step once floating profits exceed +$5.00 to prevent evaporations."
+      },
+      "synthesis_directive": "Hard-cap absolute loss per trade ticket strictly below $5.00 and block simultaneous multi-ticket pyramiding into high-volatility XAUUSD wicks."
     }
   ]
 }
