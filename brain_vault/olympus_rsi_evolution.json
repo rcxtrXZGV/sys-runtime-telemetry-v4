@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T12:12:07.456963+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Correlated double-position stacking at identical price levels (SL 3720.00) during a high-volatility news/session-open move resulted in compound loss (-$9.31 combined across tickets 1727099386 & 1727099389). Single position SL hit -$7.21 due to wide initial distance.",
-        "risk_asymmetry_flaw": "Uncapped multi-order position compounding increased single-event drawdown beyond the $5 limit, while multiple small winning harvest entries closed prematurely (+$0.44, +$1.92) rather than letting full dynamic dynamic runners hit target.",
-        "market_regime_mismatch": "Entering long/short breakouts directly during peak volatility expansion without volatility-adjusted ATR spacing, leading to stop slippage and instant wicking."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding to open positions unless the existing open position is already risk-free (SL moved to breakeven + commissions); max 1 concurrent order per symbol.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require 15-minute ATR contraction filter and minimum 1.5:1 dynamic R:R clearance before order placement; block entries within 5 minutes of high-impact news wicks.",
-        "profit_harvest_threshold": "Lock 50% partial profits at +1.5 ATR and trailing stop activation at +$8.00 floating gain to guarantee asymmetric reward-to-risk."
-      },
-      "synthesis_directive": "Cap absolute loss per trade block at $5.00 by enforcing single-order concurrency and moving stops to breakeven prior to any pyramid entry."
-    },
-    {
       "evolution_timestamp": "2026-12-05T12:16:37.988703+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Unchecked volatility expansion during high-impact sessions caused stop-loss hunting on XAUUSD, compounding into multi-ticket drawdown hits (-$7.21 and -$4.89) due to simultaneous correlated entries.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate trailing structural lock-in as soon as floating profit crosses +$10.00 to prevent evaporation into negative closures."
       },
       "synthesis_directive": "Enforce strict per-ticket risk containment caps under $5.00, ban simultaneous clustered entries, and mandate immediate trailing profit locks on all expanding XAUUSD momentum surges."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T13:39:31.966389+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Unchecked execution during high-volatility liquidity sweeps on XAUUSD, where consecutive tight stop-losses (-$7.21, -$4.89) were instantly triggered by sudden whipsaw wicks before price reversed into profit territory.",
+        "risk_asymmetry_flaw": "Simultaneous multi-ticket entries (scaling into losing zones) without unified structural stop-losses, allowing correlated micro-losses to compound beyond the $5 limit.",
+        "market_regime_mismatch": "Operating mean-reversion and static grid modules during aggressive London-to-New York macro close directional momentum phases."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of scaling into positions within 15 minutes of a prior stop-loss event on the same symbol; all stacked orders must trail a single synchronized master ATR stop.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Zero order execution allowed during the first 120 seconds of high-impact minute candle closes without a verified order-flow volume imbalance confirmation.",
+        "profit_harvest_threshold": "Trigger trailing micro-locks via SENTINEL_PEAK_HARVEST the exact moment unrealized profit crosses +$10.00 to prevent evaporation."
+      },
+      "synthesis_directive": "Enforce absolute capital preservation by capping individual gold risk strictly at $5.00, banning unhedged pyramiding during high-volatility regime shifts, and locking peak profits automatically."
     }
   ]
 }
