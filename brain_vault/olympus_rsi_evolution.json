@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T12:52:31.911909+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Multiple concurrent entries into high-volatility XAUUSD swing reversals causing compounded stop-loss hits up to -$7.21, exceeding risk parameters.",
-        "risk_asymmetry_flaw": "Simultaneous execution of multiple tickets on the same price level violated capital concentration limits, converting a localized retracement into an outsized loss cluster.",
-        "market_regime_mismatch": "Entering during aggressive US session institutional liquidity sweeps without adaptive trailing filters, causing tight stops to be clipped by micro-wicks before trend resumption."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition on adding correlated sub-tickets within 150 pips of an active position; max 1 scale-in allowed only after primary position hits +$10 floating profit.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Zero order entry permitted during 3-sigma volatility expansion wicks unless confirmed by an institutional volume-weighted delta crossover on the 5M chart.",
-        "profit_harvest_threshold": "Initiate automated trailing profit lock at +$10.00 to prevent unrealized gains from evaporating."
-      },
-      "synthesis_directive": "Enforce strict per-asset dollar risk ceilings and prohibit multi-ticket position stacking on identical price nodes to lock in asymmetric risk-reward profiles."
-    },
-    {
       "evolution_timestamp": "2026-12-05T12:54:04.254496+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Unbounded slippage and aggressive stop-loss execution during high-volatility XAUUSD momentum extensions near multi-dollar inflection points, causing losses up to -$7.21 which breached the target risk boundary.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate trailing profit capture or scale-out execution the moment open profit hits +$12.00 to prevent evaporation."
       },
       "synthesis_directive": "Enforce a strict hard cap of $5.00 maximum risk per trade with zero co-located bracket orders, ensuring asymmetric reward-to-risk ratios of 4:1 minimum on every execution."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T14:15:17.582809+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Unwarranted position stacking during high-volatility XAUUSD momentum extensions, causing simultaneous stop-loss hits across correlated tickets (e.g., tickets 1727099386 and 1727099389).",
+        "risk_asymmetry_flaw": "Stop-loss limits on XAUUSD drifted up to -$7.21, violating the strict $4-$6 target boundary while some successful harvests yielded smaller returns.",
+        "market_regime_mismatch": "Entering breakout orders directly into dense order-book liquidity nodes during active afternoon NY session transitions without waiting for retest confirmations."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of scaling into positions within 15 minutes of a prior fill; any secondary order requires a confirmed structural higher-low/lower-high and positive unrealized buffer on the parent trade.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require a validated multi-timeframe volume-weighted momentum divergence and an average true range (ATR) volatility contraction before opening trades on XAUUSD and BTCUSD.",
+        "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in via SENTINEL_PEAK_HARVEST once unrealized gains exceed +$10.00 to prevent evaporation of floating profits."
+      },
+      "synthesis_directive": "Enforce absolute hard stops capped at $5.00 per trade and ban correlated multi-ticket stacking during high-volatility regime shifts."
     }
   ]
 }
