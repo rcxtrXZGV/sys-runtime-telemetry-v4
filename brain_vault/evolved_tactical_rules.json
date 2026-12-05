@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against opening secondary or tertiary tranches within 5 minutes or 2 dollars of an existing position's entry price to eliminate falling-knife grid compounding.",
+  "pyramiding_rule": "Strictly prohibit scale-in entries within 15 seconds or 2.0 ATR of a previous losing position to prevent compounding directional error.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Volume profile delta and microsecond order-book imbalance must confirm directional momentum before limit/market execution is authorized.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit lockdown via SENTINEL_PEAK_HARVEST once floating profit reaches +$10.00 to prevent evaporation."
+  "new_mandatory_entry_filter": "Require a validated multi-timeframe volume profile imbalance confirmation and an ATR expansion filter before firing market orders.",
+  "profit_harvest_threshold": "Trigger trailing sentinel harvest immediately when floating profit hits +$10.00 to lock in asymmetric risk-reward ratios."
 }
