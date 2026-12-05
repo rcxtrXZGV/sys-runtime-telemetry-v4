@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T14:23:41.754994+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "XAUUSD high-volatility momentum bursts repeatedly breached tight structural stops, exacerbated by multiple entries near local peaks (tickets 1727099386, 1727099389) causing cumulative losses up to -$7.21.",
-        "risk_asymmetry_flaw": "Simultaneous multi-ticket executions created compounded loss clusters during sudden counter-trend retracements, exceeding the strict $4-$6 loss ceiling.",
-        "market_regime_mismatch": "Entering during aggressive structural velocity without volatility-adjusted stop-loss buffers led to premature stop-outs followed by immediate mean reversion."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit consecutive scaling into the exact same price handle; require a minimum 1.5 ATR price displacement and confirmed structural breakout before adding secondary exposure.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Zero entry execution allowed within 15 minutes of high-impact macro news wicks or when order book imbalance ratio drops below 1.62.",
-        "profit_harvest_threshold": "Trigger trailing sentinel activation automatically once floating profit crosses +$10.00 to lock in asymmetric $15-$30+ distributions."
-      },
-      "synthesis_directive": "Enforce strict per-ticket loss caps at $5.00 maximum and require multi-ATR volatility buffers on all XAUUSD structures to eliminate clustered cluster-stop failures."
-    },
-    {
       "evolution_timestamp": "2026-12-05T14:25:29.656558+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Unchecked volatility expansion during macro economic release windows triggered trailing stops on XAUUSD, resulting in clustered stop-outs up to -$7.21 exceeding the preferred loss threshold.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing stop activation or partial scale-outs the moment open profit hits +$10 to prevent evaporation of floating gains."
       },
       "synthesis_directive": "Enforce a hard absolute risk cap of $5.00 per trade on XAUUSD, eliminate clustered entry stacking during momentum expansions, and lock in partial profits instantly at +$10.00."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T17:26:18.755527+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Multi-ticket exposure clustering during US session high-volatility expansion on XAUUSD, causing simultaneous stop-outs (e.g., ticket 1727099386 and 1727099389 both stopping out at 17:01:24 for a combined loss of -$9.31).",
+        "risk_asymmetry_flaw": "Pyramiding into unconfirmed breakouts without locking breakeven on initial legs, allowing aggregate multi-position loss per event to exceed the mandatory $4.00-$6.00 threshold.",
+        "market_regime_mismatch": "Executing static stop-loss placements inside high-volatility momentum expansion regime on Gold (prices spiking between 3720 and 3782), leading to stop-hunting wicks."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Prohibit secondary position entries on XAUUSD unless the primary order floating profit is >= +$10.00 and the primary stop-loss is already locked at BE+0.50.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Mandate 15-minute ATR compression filter (< $4.50 ATR) and block simultaneous orders on the same asset within a 15-minute rolling window.",
+        "profit_harvest_threshold": "Lock 50% profit at +$10.00 float and activate dynamic peak-harvest trailing stop at 35% drawdown from max equity high once profit crosses +$15.00."
+      },
+      "synthesis_directive": "Enforce a hard single-event risk ceiling of $5.00 by eliminating concurrent correlated entries on XAUUSD while aggressively trailing peak profits on momentum expansions."
     }
   ]
 }
