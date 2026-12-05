@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of secondary entry orders within 300 seconds of an existing position; pyramid orders are only authorized once active trade floating profit exceeds +1.5x initial risk.",
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Strict prohibition on sequential order stacking within 60 seconds of initial entry; subsequent lots require a minimum 3.0 ATR price displacement in favorable direction.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require ATR(14) stability check and cap combined asset exposure to maximum 0.01 lot single-ticket execution per symbol.",
-  "profit_harvest_threshold": "Trigger immediate 50% partial harvest at +$10.00 profit and move trailing stop to +$1.50 floating profit."
+  "new_mandatory_entry_filter": "Zero entry execution within +/- 3 minutes of Tier-1 macroeconomic data releases, verified via multi-timeframe volume profile delta.",
+  "profit_harvest_threshold": "Initiate dynamic partial profit scaling (50%) at $12.00 unrealized gain, trailing remaining balance with an unbreakable breakeven + commission lock."
 }
