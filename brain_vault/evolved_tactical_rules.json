@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of scaling into correlated losing positions within a 60-second window; second-layer entries require a minimum +$3.00 floating profit on the primary ticket.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero-entry execution during high-impact structural price velocity wicks; mandate a 15-second mean-reversion confirmation candle before deployment.",
-  "profit_harvest_threshold": "Initiate aggressive trailing structural lock-ins whenever asset gains exceed +$10.00 to prevent evaporation of floating profit."
+  "pyramiding_rule": "Strict ban on adding secondary positions unless the primary trade is securing >= +1.5 ATR profit with trailing stop locked at breakeven + commissions.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Mandate entry authorization only when spread is below 1.2x median and ATR(14) slope is non-climax, blocking entries within 15 minutes of major economic releases.",
+  "profit_harvest_threshold": "Lock 50% volume at +$8.00 floating gain, activate tight dynamic trail at +$12.00, and trigger aggressive Sentinel harvest upon 2-bar reversal."
 }
