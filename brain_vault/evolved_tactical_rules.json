@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions within 30 minutes of a prior stop-out to prevent falling-knife overexposure.",
+  "pyramiding_rule": "Prohibit stacking duplicate tickets within 100 pips of an existing active position; new risk units require a fully realized structural shift or a proven breakeven lock on prior tranches.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require Volume Profile delta confirmation and a minimum 1.5 ATR buffer before firing execution orders.",
-  "profit_harvest_threshold": "Instantly lock trailing profit locks at +$15 and scale out 50% volume at +$10 to eliminate profit evaporation."
+  "new_mandatory_entry_filter": "Require institutional volume-weighted average price (VWAP) confirmation alongside an order-flow imbalance index exceeding 1.75 standard deviations before order execution.",
+  "profit_harvest_threshold": "Initiate aggressive trailing scalps and partial scale-outs the moment a trade reaches +$12.00 unrealized profit to secure the $15-$30 asymmetric win band."
 }
