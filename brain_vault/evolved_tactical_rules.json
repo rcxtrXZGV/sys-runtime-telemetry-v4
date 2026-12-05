@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; multi-ticket scaling is only authorized when existing position is at least +$6.00 in floating profit and trailing stop is secured at breakeven.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Multi-timeframe Order Flow Imbalance confirmation coupled with zero-spread high-impact news blackout window 10 minutes before and after Tier-1 releases.",
-  "profit_harvest_threshold": "Initiate scaling out and trailing stop tightening when floating profit hits +$12.00, allowing runners to expand into the $15-$30+ asymmetric band."
+  "pyramiding_rule": "Strict prohibition against simultaneous multi-ticket execution on the same asset within a 5-minute window; subsequent layers require a minimum structural displacement of 3.0 ATR and a locked-in breakeven stop on preceding tickets.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Mandatory order block confirmation combined with an absolute volume delta threshold greater than 1.5x the 20-period moving average before entry authorization.",
+  "profit_harvest_threshold": "Trigger trailing scalar stops dynamically once floating profit crosses +$8.00 to guarantee asymmetric wins of $15-$30+ while strictly capping max losses at $4.00-$5.00."
 }
