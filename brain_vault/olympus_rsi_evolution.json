@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T09:41:59.051159+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Consecutive stop-loss hits on XAUUSD during high-volatility momentum expansion phases ($7.21 and $4.89 losses), compounded by premature execution errors and tight manual overrides.",
-        "risk_asymmetry_flaw": "Stop-losses were positioned too close to local micro-structure noise, causing premature exits before trend resumption, while multi-ticket clusters increased aggregate drawdown beyond optimal risk parameters.",
-        "market_regime_mismatch": "Aggressive scalping entries deployed directly into volatile breakout wicks without verifying liquidity exhaustion zones, rendering the engine vulnerable to mean-reverting whipsaws."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against adding volume into unconfirmed momentum extensions; secondary scaling is restricted to pullbacks holding above the 50-period EMA with an established minimum floating profit buffer of +$3.00 on the parent trade.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Zero order execution during high-impact macro news windows (+/- 15 minutes) and mandatory multi-timeframe ATR confirmation showing volume divergence before trigger validation.",
-        "profit_harvest_threshold": "Initiate trailing profit locks instantly when positions reach +$10.00, executing a 50% partial close via SENTINEL_PEAK_HARVEST to protect baseline capital against sharp retracements."
-      },
-      "synthesis_directive": "Enforce strict volatility-adjusted stop distances capped strictly at $5.00 maximum risk per ticket while scaling out at high-probability profit inflection points to preserve asymmetric return ratios."
-    },
-    {
       "evolution_timestamp": "2026-12-05T09:43:36.419784+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "XAUUSD high-volatility breakout sessions triggered consecutive tight stop-losses (-$7.21, -$4.89) while premature harvesting capped gains on secondary tranches.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Trigger immediate partial scale-out when floating profits hit +$10.00, locking baseline R while letting remainder ride to $25-$30 targets."
       },
       "synthesis_directive": "Enforce absolute per-asset correlation caps and a hard $5.00 max stop-loss floor on all XAUUSD entries, completely forbidding unhedged multi-ticket clustering."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T11:27:07.487193+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "XAUUSD trades experienced deep slippage and direct stop-loss hits up to -$7.21 due to entering during high-volatility liquidity sweeps without adequate structural buffer.",
+        "risk_asymmetry_flaw": "Multi-ticket executions on XAUUSD (e.g., tickets 1727099386 and 1727099389) compounded losses in a single directional failure while individual wins failed to maximize the +$15-$30 target envelope.",
+        "market_regime_mismatch": "The engine entered breakout continuation structures during late-session momentum exhaustion, triggering whipsaw stops against immediate mean-reversion wicks."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of scaling into positions within 0.15% of an active liquidity node or round-number psychological barrier.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Zero entry authorized unless the 14-period ATR volatility expansion is confirmed and order book imbalance exceeds 65% in the direction of the trade.",
+        "profit_harvest_threshold": "Initiate aggressive trailing or partial close when floating profit reaches +$12.00 to prevent evaporation back to flat or negative."
+      },
+      "synthesis_directive": "Enforce a hard dollar stop-loss ceiling of $5.00 across all assets while locking in partial profits at +$12.00 to guarantee net positive payoff asymmetry."
     }
   ]
 }

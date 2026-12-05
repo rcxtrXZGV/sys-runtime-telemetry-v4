@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit sequential scaling into the same directional asset within a 120-second window unless the initial ticket has achieved a minimum 1.5R trailing lock.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero-order execution permitted during 5-minute ATR expansion spikes exceeding 2.5x the 20-period baseline without institutional order-flow confirmation.",
-  "profit_harvest_threshold": "Trigger immediate partial scale-out when floating profits hit +$10.00, locking baseline R while letting remainder ride to $25-$30 targets."
+  "pyramiding_rule": "Strict prohibition of scaling into positions within 0.15% of an active liquidity node or round-number psychological barrier.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Zero entry authorized unless the 14-period ATR volatility expansion is confirmed and order book imbalance exceeds 65% in the direction of the trade.",
+  "profit_harvest_threshold": "Initiate aggressive trailing or partial close when floating profit reaches +$12.00 to prevent evaporation back to flat or negative."
 }
