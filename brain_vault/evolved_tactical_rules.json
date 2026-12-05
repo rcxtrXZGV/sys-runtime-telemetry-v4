@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Absolute ban on adding positions within 15 minutes of a prior execution; all secondary entries require a minimum +$5.00 unrealized profit cushion on the primary tranche.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a 3-bar structural volume divergence confirmation and zero high-impact Tier-1 macroeconomic news events within a +/- 30-minute window prior to order placement.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stop-tightening once floating profit reaches +$10.00, scaling out 50% of volume immediately to lock in asymmetric risk-reward."
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strictly prohibit adding to positions within 15 minutes of a prior loss ticket; multi-ticket entries must be bounded by a shared, trailing basket stop-loss not exceeding $5.00 total risk.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Zero-latency multi-timeframe volatility band confirmation and absolute rejection of trades when spread exceeds 35% of the average 5-minute true range.",
+  "profit_harvest_threshold": "Trigger partial capital lock-in at +$8.00 and execute full trailing sentinel sweep if momentum velocity drops below 0.35 ATR."
 }
