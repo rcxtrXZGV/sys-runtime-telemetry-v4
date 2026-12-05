@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T08:39:55.498105+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Consecutive stop-loss hits on XAUUSD during high-volatility expansion runs reaching up to -$7.21, coupled with tight premature profit exits (-$0.05) that undercut asymmetric risk-reward ratios.",
-        "risk_asymmetry_flaw": "Failure to hard-cap maximum dollar drawdown per trade at the $5.00 threshold, allowing outlier loss spikes (-$7.21) while winning runs failed to consistently reach the desired +$15.00 to +$30.00 bracket.",
-        "market_regime_mismatch": "Entering breakout positions during active Gold news wicks without accounting for spread widening and immediate mean-reversion pullbacks that trigger tight stop-losses."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against adding volume into a position experiencing adverse price action or immediately following a stop-loss event; scaling in is only permitted when the initial position is safely in profit by at least 1.5R.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Zero new market orders permitted within a 15-minute window before or after Tier-1 high-impact macroeconomic news releases, confirmed by an order-flow imbalance filter greater than 65%.",
-        "profit_harvest_threshold": "Scale out 50% of position volume at +$10.00, trailing the remaining position dynamically via Sentinel Peak Harvest to capture runs extending to +$25.00."
-      },
-      "synthesis_directive": "Enforce a rigid $5.00 maximum stop-loss cap on XAUUSD and mandate strict news-window blackout filters to eliminate outlier drawdown spikes while forcing winners to run past +$15.00."
-    },
-    {
       "evolution_timestamp": "2026-12-05T08:41:29.560378+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Unchecked volatility expansion during high-impact XAUUSD liquidity sweeps, leading to consecutive stop-loss triggers up to -$7.21 while floating profits on premature entries evaporated.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Secure 50% partial profit at +$10 unrealized gain and trail remaining floating profits with Sentinel Peak Harvest."
       },
       "synthesis_directive": "Enforce a strict single-position limit on XAUUSD with dynamic pre-news entry blocks to guarantee cumulative single-event losses never exceed $5.00."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T10:04:01.972918+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Uncontrolled volatility wicks on XAUUSD triggering hard stop-losses up to -$7.21, exceeding optimal risk boundaries, alongside overlapping multi-ticket entries in tight ranges.",
+        "risk_asymmetry_flaw": "Losses on XAUUSD breached the strict $4-$6 threshold due to lagging dynamic stop adjustments during high-velocity breakout candles.",
+        "market_regime_mismatch": "Aggressive trend continuation models entered near local exhaustion peaks without validating order-book liquidity depletion, causing premature stop hunting."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition on adding to positions within 15 minutes of an initial stop-out or during high-impact expansion candles.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require confirmed volume delta and order-book imbalance prior to execution; mandatory ATR-based volatility cap filter active.",
+        "profit_harvest_threshold": "Initiate aggressive trailing stop-lock or partial scale-outs the moment floating profit hits +$10.00 to prevent evaporation."
+      },
+      "synthesis_directive": "Enforce absolute $5.00 maximum stop-loss cap on XAUUSD and execute immediate partial profit harvest once trades reach +$10.00."
     }
   ]
 }
