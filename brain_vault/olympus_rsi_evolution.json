@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T10:10:30.553292+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Unchecked volatility expansion during XAUUSD New York closing hours, resulting in wide stops getting breached (-$7.21, -$4.89) before recovery, and premature breakeven exits on minor retracements.",
-        "risk_asymmetry_flaw": "Simultaneous multiple entries (tickets 1727099386 and 1727099389) compounded localized drawdown against a single directional failure, breaching the hard risk ceiling of $6.00 total exposure per move.",
-        "market_regime_mismatch": "Entering breakout orders directly into high-frequency liquidity sweeps without verifying order-flow depth, allowing algorithmic stop-hunting wicks to clip positions."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.5,
-        "pyramiding_rule": "Strictly forbid multi-tranche scaling into the same price node within a 120-second window; subsequent adds require a verified 150% ATR breakout confirmation and a locked breakeven on the foundational tranche.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Zero order execution allowed within 15 minutes of high-impact macroeconomic data releases, and mandatory volume profile delta confirmation showing institutional accumulation.",
-        "profit_harvest_threshold": "Initiate aggressive trailing profit lockouts via SENTINEL_PEAK_HARVEST once floating profit reaches +$10.00 to prevent evaporation."
-      },
-      "synthesis_directive": "Enforce a hard maximum risk cap of $4.50 per XAUUSD asset cluster and mandate immediate delta-volume verification to eliminate slippage and stop-hunting exposure."
-    },
-    {
       "evolution_timestamp": "2026-12-05T10:12:05.709185+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Uncapped stop-losses during high-volatility XAUUSD momentum extensions reaching up to -$7.21, combined with multiple concurrent entries failing simultaneously in tight consolidation ranges.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing stop and partial profit harvesting once floating profit hits +$12.00 to prevent positive runs from evaporating into flat or negative closes."
       },
       "synthesis_directive": "Enforce absolute hard risk caps of $5.00 per trade on Gold while locking in partial profits at +$12.00 to guarantee net positive expectancy."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T11:56:02.854833+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Unchecked volatility expansion in XAUUSD triggered clustered stop-losses up to -$7.21, violating the strict max risk ceiling, while premature execution on minor wicks caused tiny slippage-driven losses.",
+        "risk_asymmetry_flaw": "Simultaneous multi-ticket executions created compounding directional exposure without dynamic portfolio-level volatility adjustment, allowing individual losses to breach the hard -$5.00 ceiling.",
+        "market_regime_mismatch": "High-velocity momentum breakouts in Gold caused trailing stops to lag behind sharp retracements, transforming floating profits into realized stop-outs."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of scaling into positions within 30 seconds or 5 dollars of prior fills to prevent catastrophic correlated drawdowns during liquidity sweeps.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require a confirmed multi-timeframe volume delta divergence and structural liquidity sweep clearance before firing any XAUUSD or BTCUSD order.",
+        "profit_harvest_threshold": "Initiate aggressive trailing profit locks (Sentinel Peak Harvest) as soon as floating profit exceeds $10.00 to guarantee asymmetric $15-$30+ reward outcomes."
+      },
+      "synthesis_directive": "Enforce absolute hard dollar stop-loss caps at $5.00 per ticket and trigger aggressive profit locks on all moves surpassing $10.00."
     }
   ]
 }
