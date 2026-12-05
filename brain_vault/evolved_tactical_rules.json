@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit opening multiple correlation tickets on the same asset within a 15-minute window; scale-ins require prior position to be at least +$10 in floating profit with break-even stop locked.",
+  "pyramiding_rule": "Strict prohibition on adding secondary volume within 15 pips of a primary entry unless the primary position has actively shifted its stop-loss to a guaranteed risk-free profit zone.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero entry authorized within 10 minutes of high-impact macroeconomic data releases and require multi-timeframe order book imbalance confirmation.",
-  "profit_harvest_threshold": "Trigger trailing volatility stops immediately when position profit hits +$12.00 to prevent degradation of floating gains."
+  "new_mandatory_entry_filter": "Multi-timeframe liquidity sweep confirmation plus zero high-impact macroeconomic event windows active within +/- 15 minutes of execution.",
+  "profit_harvest_threshold": "Scale out 50% of volume at +$10.00 and lock remaining exposure to trailing ATR stops to guarantee the $15-$30+ asymmetry target."
 }
