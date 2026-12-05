@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T12:20:08.148613+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Simultaneous position execution and correlated stop-out during high-volatility wicks (e.g., tickets 1727099386 and 1727099389 closing concurrently at 17:01:24 for combined -$9.31 loss).",
-        "risk_asymmetry_flaw": "Uncapped stop-loss distance on XAUUSD volatility spikes allowed individual deal loss (-$7.21) to exceed the target $4.00-$5.00 limit while premature break-even/sl triggers cut winners short (+$0.44).",
-        "market_regime_mismatch": "Entering breakouts into expansion wicks without volatility regime filtering, resulting in slippage and instant stop sweeps on rapid mean-reversion."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "STRICT_PROHIBITION: No secondary entry allowed on XAUUSD until primary position is risk-free (SL moved to BE+0.5 ATR) with a minimum 15-minute time buffer between entries.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require ATR-normalized spread check and minimum 5-period momentum confirmation before authorizing any market order during high-impact time windows.",
-        "profit_harvest_threshold": "Trigger dynamic trailing sentinel at +$10.00 profit; auto-lock 60% of unrealized gain once floating profit crosses 2x risk parameter."
-      },
-      "synthesis_directive": "Enforce a hard hard-stop limit of $5.00 per trade and ban multi-position stacking on XAUUSD to guarantee positive risk asymmetry across all regimes."
-    },
-    {
       "evolution_timestamp": "2026-12-05T12:21:50.010477+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Uncapped stop-losses on high-velocity XAUUSD momentum breakouts resulted in clustered drawdowns up to -$7.21, exceeding acceptable risk boundaries.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate trailing profit locks at +$10.00 and execute aggressive partial liquidation when momentum velocity decays by 40%."
       },
       "synthesis_directive": "Enforce strict per-trade risk caps of $5.00 maximum on XAUUSD while disabling multi-ticket clustering during high-volatility expansions."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T13:44:16.214837+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Tight stop-losses placed directly inside institutional high-liquidity order blocks on XAUUSD, causing premature stop-outs followed by immediate trend continuation.",
+        "risk_asymmetry_flaw": "Simultaneous multi-ticket executions (e.g., tickets 1727099386 and 1727099389) compounded localized slippage and stop-loss clustering failures, allowing drawdowns to spike to -$7.21 against the $5.00 ceiling.",
+        "market_regime_mismatch": "Executing breakout and continuation models during high-volatility peak hours without dynamic ATR-based buffers, rendering static stops vulnerable to noise wicks."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Absolute prohibition against concurrent scaling into identical price zones; subsequent scale-in orders require a confirmed minimum 1.5 ATR displacement and breakeven protection on the primary tranche.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Zero order execution permitted within 15 minutes of high-impact macro news windows, and strictly require a multi-timeframe volume-weighted momentum confirmation.",
+        "profit_harvest_threshold": "Initiate aggressive trailing stop activation or partial scale-outs (50%) the moment floating profit achieves +$10.00 to prevent erosion back to breakeven or loss."
+      },
+      "synthesis_directive": "Enforce a strict hard cap of $5.00 on all individual stop-losses while mandating staggered tranche deployment to eliminate correlated cluster failures."
     }
   ]
 }
