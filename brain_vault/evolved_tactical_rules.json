@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of scaling into unconfirmed vertical wicks; sequential additions are only permitted after a minimum 15-pip retracement and re-test of structural support/resistance.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero entry authorization during high-impact expansion candles unless volume profile confirms exhaustion and relative strength index (RSI) divergence is active on the M5 timeframe.",
-  "profit_harvest_threshold": "Instant partial profit scaling of 50% volume when open floating profit crosses +$10.00, with remaining position trailing stop locked tightly to break-even."
+  "pyramiding_rule": "Strict prohibition of scaling into positions during high-velocity directional impulses; pyramiding is limited to pullback structures confirmed by volume profile nodes.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Zero order placement within +/- 15 minutes of Tier-1 macroeconomic news events, verified by ATR expansion thresholds exceeding 2.5x the 20-period moving average.",
+  "profit_harvest_threshold": "Initiate trailing stop-lock or partial scale-out when floating profit reaches +$12.00 to guarantee risk-free capture toward the $15-$30+ target zone."
 }
