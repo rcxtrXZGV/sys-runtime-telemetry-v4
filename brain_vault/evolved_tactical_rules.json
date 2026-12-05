@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit stacked multi-ticket entries within a 1.00 price band on XAUUSD; require a minimum 3.00 price displacement and confirmed liquidity sweep before scaling in.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero entry authorized during high-impact structural liquidity windows unless order book imbalance exceeds 70% in the direction of the trade and ATR is expanding.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stop activation at +$4.00 profit per 0.01 lot to lock in asymmetric $15-$30 runs and prevent profit evaporation."
+  "pyramiding_rule": "Strict prohibition of averaging down or adding size into falling/rising momentum candles unless the initial position has locked in positive trailing profit via SENTINEL_PEAK_HARVEST.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Zero order execution during high-impact spread-widening windows; require structural confirmation via multi-timeframe volume delta before entry.",
+  "profit_harvest_threshold": "Aggressively trigger trailing stop-locks as soon as floating profit exceeds $10.00 to guarantee asymmetric win capture between $15 and $30+."
 }
