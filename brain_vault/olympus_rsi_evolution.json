@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T10:12:05.709185+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Uncapped stop-losses during high-volatility XAUUSD momentum extensions reaching up to -$7.21, combined with multiple concurrent entries failing simultaneously in tight consolidation ranges.",
-        "risk_asymmetry_flaw": "Risk exposure exceeded maximum defined bounds due to overlapping position orders (tickets 2147501547 and 2147501548) triggering at identical volatility inflection points.",
-        "market_regime_mismatch": "Trend-following breakout entries were deployed during localized liquidity sweeps, causing premature stop-outs before true directional continuation."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit sequential scaling into the same directional leg within a 120-second window; second-tier entries require a minimum of +$8.00 floating profit on the primary ticket.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Zero entry authorization during top-tier high-impact news windows and strictly require order flow imbalance (delta > 65%) confirmation on the 1-minute chart.",
-        "profit_harvest_threshold": "Initiate automated partial profit-taking scale-outs at +$10.00 and lock remaining exposure to breakeven instantly to protect gains from evaporating."
-      },
-      "synthesis_directive": "Enforce a hard stop-loss ceiling of $5.00 across all XAUUSD assets and mandate delta-confirmed liquidity filters prior to firing any execution order."
-    },
-    {
       "evolution_timestamp": "2026-12-05T10:13:38.539828+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Simultaneous correlated position stacking on XAUUSD around 17:01 UTC resulted in concurrent stop-outs (ticket 1727099386 for -$7.21 and ticket 1727099389 for -$2.10), causing a total single-event drawdown of -$9.31.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing profit locks (Sentinel Peak Harvest) as soon as floating profit exceeds $10.00 to guarantee asymmetric $15-$30+ reward outcomes."
       },
       "synthesis_directive": "Enforce absolute hard dollar stop-loss caps at $5.00 per ticket and trigger aggressive profit locks on all moves surpassing $10.00."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T11:57:39.810839+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Unchecked execution during high-volatility expansion phases on XAUUSD, where stops were placed too close to micro-structural liquidity nodes resulting in multiple consecutive -$4.89 to -$7.21 failures.",
+        "risk_asymmetry_flaw": "Losses breached the strict $4-$6 ceiling due to late trailing stop adjustments and slippage during sudden trend reversals, outweighing the average winning trade profit magnitude.",
+        "market_regime_mismatch": "The engine attempted mean-reversion filters and premature pyramiding into expanding directional momentum wicks, causing floating profits to evaporate and triggering hard stop-losses."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Prohibit all secondary additions or pyramiding into trades unless the primary position has achieved a minimum floating profit of +$10.00 and stop-loss is locked at break-even.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Mandatory order placement block during high-impact news windows (\u00b115 minutes) and strict requirement for multi-timeframe order block confirmation via volume-weighted momentum indicators prior to execution.",
+        "profit_harvest_threshold": "Trigger aggressive partial profit harvesting (50% volume) upon reaching +$10.00 floating gain to eliminate profit evaporation and ensure asymmetry toward the $15-$30 target range."
+      },
+      "synthesis_directive": "Enforce a hard maximum risk ceiling of $5.00 per trade on Gold with mandatory partial harvesting at +$10.00, instantly blocking any execution lacking verified volatility-adjusted momentum filters."
     }
   ]
 }
