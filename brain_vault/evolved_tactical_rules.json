@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of adding new volume into an open position if the current unrealized drawdown on prior tranches exceeds 1.5x ATR, preventing compounding failures on falling/rising knives.",
+  "pyramiding_rule": "Zero pyramiding authorized unless the primary position has achieved +$15.00 floating profit and the trailing stop locks in a risk-free net positive state.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "No order execution authorized unless order flow imbalance matches the 14-period multi-timeframe RSI slope and structural spread is within acceptable institutional thresholds.",
-  "profit_harvest_threshold": "Instantly initiate partial profit-taking and trail stops to break-even the moment floating profit reaches +$10.00 to lock in asymmetric gains."
+  "new_mandatory_entry_filter": "No order execution allowed within 15 minutes of high-impact tier-1 macro data releases; mandatory volume-weighted average price (VWAP) and order-book imbalance confirmation required.",
+  "profit_harvest_threshold": "Trigger immediate partial scale-out when floating profit reaches +$15.00, locking remaining allocation with a strict trailing stop to capture runs up to +$30.00."
 }
