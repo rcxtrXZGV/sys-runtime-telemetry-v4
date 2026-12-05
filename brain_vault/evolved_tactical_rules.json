@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against simultaneous multi-ticket execution on the same asset within a 5-minute window; subsequent layers require a minimum structural displacement of 3.0 ATR and a locked-in breakeven stop on preceding tickets.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandatory order block confirmation combined with an absolute volume delta threshold greater than 1.5x the 20-period moving average before entry authorization.",
-  "profit_harvest_threshold": "Trigger trailing scalar stops dynamically once floating profit crosses +$8.00 to guarantee asymmetric wins of $15-$30+ while strictly capping max losses at $4.00-$5.00."
+  "pyramiding_rule": "Strict prohibition of duplicate scaling into the exact same price handle within a 300-second window; scaling is restricted to confirmed trend-continuation pullbacks only.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Mandatory order-flow imbalance filter and structural liquidity sweep verification before executing any XAUUSD or BTCUSD market order.",
+  "profit_harvest_threshold": "Scale out 50% of volume at +$10.00 profit, trailing the remaining position to lock in a minimum +$3.00 net outcome to prevent evaporation of floating gains."
 }
