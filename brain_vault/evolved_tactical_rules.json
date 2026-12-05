@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Zero pyramiding permitted within 300 seconds of an existing open position on the same asset; scale-ins require a minimum of +$10.00 floating profit locked on the initial tranche and confirmed structural continuation.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strictly prohibit adding secondary positions within 30 seconds or 1.5 ATR of a prior losing entry zone to eliminate falling-knife clustering.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory order block confirmation and zero-spread confirmation on the 1-minute timeframe before entry; absolute prohibition of market orders during high-impact expansion wicks.",
-  "profit_harvest_threshold": "Initiate trailing stop-lock once floating profit hits +$8.00 on XAUUSD, and trigger aggressive 'SENTINEL_PEAK_HARVEST' on any 5-tick momentum deceleration."
+  "new_mandatory_entry_filter": "Require confirmed order-flow momentum divergence and a realized micro-profit lock trigger prior to scaling into secondary lots.",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit lockouts the exact microsecond floating profit hits +$10.00 to guarantee absolute asymmetry."
 }
