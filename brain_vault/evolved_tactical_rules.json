@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions (pyramiding) when floating drawdowns or volatility expansions indicate a falling knife or whipsaw regime.",
+  "pyramiding_rule": "Strict prohibition against adding positions when existing trade drawdown exceeds 1.5R; scale-ins require a locked-in breakeven stop on the parent order.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require multi-timeframe ATR confirmation and a localized liquidity sweep rejection candle before order authorization on XAUUSD and Crypto.",
-  "profit_harvest_threshold": "Aggressively trigger trailing stop-locks and partial scaling as soon as floating profit crosses +$10.00 to prevent erosion back to breakeven or loss."
+  "new_mandatory_entry_filter": "Volume profile delta and order-book imbalance must confirm directional intent; no market entries during the 5 minutes surrounding high-impact macroeconomic news wicks.",
+  "profit_harvest_threshold": "Scale out 50% of position size upon reaching +$15.00 floating profit, shifting remaining stops to lock in a minimum +$2.00 net return."
 }
