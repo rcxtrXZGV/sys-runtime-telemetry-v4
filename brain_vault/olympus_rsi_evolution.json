@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T12:47:38.812040+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Simultaneous position stacking on XAUUSD during intra-hour volatility expansion, leading to a single trade loss of -$7.21 on ticket 1727099386 and a combined cluster loss of -$9.31 at 17:01:24 UTC.",
-        "risk_asymmetry_flaw": "Stop-loss distance on XAUUSD scaled beyond the strict $5 max risk limit (72.1 points move), while profit harvest triggers on secondary positions closed prematurely at lower reward ratios (+0.44 to +2.08).",
-        "market_regime_mismatch": "High-impact US session trend breakout wick caused severe slippage and rapid trailing stop triggering across co-directional gold orders."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly forbid opening concurrent co-directional orders on the same symbol unless existing open positions are secured at risk-free breakeven (+0.5 ATR).",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "ATR expansion collar filter: Reject any entry if 15-minute ATR exceeds 2.5x baseline or if hard stop calculation exceeds $5.00 loss per 0.01 lot.",
-        "profit_harvest_threshold": "Trigger trail-locking sentinel once float reaches +$8.00, securing at least 60% of peak gains."
-      },
-      "synthesis_directive": "Enforce hard $5.00 stop-loss cap per order and absolute prohibition of concurrent unhedged position stacking on XAUUSD."
-    },
-    {
       "evolution_timestamp": "2026-12-05T12:49:20.613690+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Multiple concurrent entries near local highs on XAUUSD resulted in compounded stop-loss hits (-$7.21 and -$4.89), signaling that position sizing and simultaneous scaling into tight volatility pockets lacked structural confirmation.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in via SENTINEL_PEAK_HARVEST once floating profit reaches +$10.00 to prevent evaporation."
       },
       "synthesis_directive": "Enforce strict non-correlated entry spacing on XAUUSD, cap maximum single-trade stop losses at $5.00, and aggressively harvest profits at +$10.00 to preserve positive risk asymmetry."
+    },
+    {
+      "evolution_timestamp": "2026-12-05T14:10:30.772422+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Tight stop-losses placed inside high-volatility micro-ranges on XAUUSD, combined with premature micro-profit closures and unprotected sequential scaling into aggressive pullbacks.",
+        "risk_asymmetry_flaw": "Losses on XAUUSD reached up to -$7.21, violating the strict maximum risk ceiling of $4-$6, while several winning orders were clipped prematurely for negligible amounts before reaching the $15-$30+ target zone.",
+        "market_regime_mismatch": "System attempted to trade counter-trend or late-stage breakout wicks during high-velocity NY session expansions, resulting in instant stop-hunting execution."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against adding positions into a moving drawdown; pyramiding is authorized only when existing open positions have achieved at least +$8.00 in floating profit and confirmed structural continuation.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Mandatory ATR-based volatility envelope check and a 15-minute order book imbalance confirmation before order placement to avoid high-impact liquidity wicks.",
+        "profit_harvest_threshold": "Initiate trailing stops and partial profit sweeps once the position crosses +$12.00, forcing the remaining tranche to run toward the $15.00-$30.00+ objective."
+      },
+      "synthesis_directive": "Enforce a hard absolute risk cap of $5.00 per trade while strictly prohibiting scaling into losing legs and locking in trailing profit triggers only after crossing the +$12.00 threshold."
     }
   ]
 }
