@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding consecutive volume into declining or volatile counter-trend wicks; pyramiding is limited to maximum 2 tranches only after a verified 150% ATR breakout confirmation.",
+  "pyramiding_rule": "Strictly prohibit simultaneous multi-ticket entries at the exact same price node; require a minimum 1.5 ATR spacing and proven continuation before scaling.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandatory volumetric order flow confirmation and zero-spread filter during high-impact news windows before order placement.",
-  "profit_harvest_threshold": "Trigger trailing stops instantly when floating profit hits +$12.00, locking in baseline wins and letting remaining volume run up to +$30.00."
+  "new_mandatory_entry_filter": "Zero entry execution within 5 minutes of high-impact tier-1 news releases and absolute requirement for order-flow imbalance confirmation.",
+  "profit_harvest_threshold": "Trigger trailing sentinel harvest at +$12.00 to lock in alpha gains and prevent floating profits from fully evaporating."
 }
