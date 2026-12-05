@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding authorized unless primary position is floating in profit >= +1.5x ATR with stop-loss moved to breakeven.",
+  "pyramiding_rule": "Strict prohibition of scaling into positions during high ATR expansion phases or within 15 minutes of major economic release wicks.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory 15-minute high-impact macroeconomic event blackout window and ATR-normalized entry volatility filter.",
-  "profit_harvest_threshold": "Secure 50% lot harvest at +$10.00 profit float and lock hard trailing stop at +$3.00."
+  "new_mandatory_entry_filter": "Require dynamic Order Flow Imbalance (OFI) confirmation and Bollinger Band squeeze breakout alignment before authorizing any execution.",
+  "profit_harvest_threshold": "Trail floating profits using a multi-tier ATR envelope (1.5x ATR) to ensure runners achieve the $15-$30 target band before triggering hard exits."
 }
