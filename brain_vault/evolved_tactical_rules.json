@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit simultaneous multi-ticket scaling into the exact same price tier within a 60-second window; single 0.01 lot unit per directional bias only.",
+  "pyramiding_rule": "Strict prohibition against grid or martingale scaling; subsequent orders on the same asset are strictly forbidden unless the initial position has achieved at least 1.5R in floating profit and moved to break-even.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero-order execution permitted during high-impact news wicks; mandatory 15-minute ATR expansion validation and order book delta confirmation required prior to entry.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stop-lock or partial scale-out once floating profit hits +$12.00 to prevent erosion down to micro-cents."
+  "new_mandatory_entry_filter": "Zero entry authorization during the 15 minutes before and after high-impact macro news releases, combined with an authenticated Order Flow Imbalance (OFI) delta greater than 0.65.",
+  "profit_harvest_threshold": "Trigger trailing stop-loss at 1.0R and aggressively harvest 50% of the position at 2.0R to guarantee a net positive outcome while letting the remaining runner target 3.0R+."
 }
