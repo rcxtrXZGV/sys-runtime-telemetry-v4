@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T15:32:02.602294+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Uncontrolled slippage and tight stop-loss placement during high-volatility XAUUSD breakout runs, combined with multi-ticket compounding into adverse price spikes.",
-        "risk_asymmetry_flaw": "Losses on Tickets 1726907993 and 1707099386 breached the $5 ceiling (-$4.89 and -$7.21) while early wins were clipped prematurely, inverting the required $15-$30 asymmetric return profile.",
-        "market_regime_mismatch": "System deployed aggressive entry triggers directly into high-momentum trend exhaustion zones where sudden liquidity wicks swept static stops."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against multiple scaling entries within a 30-pip window unless floating profit on the primary ticket exceeds +$10.00.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Zero order execution during institutional liquidity windows unless the 14-period ATR expansion ratio confirms directional momentum is non-mean-reverting.",
-        "profit_harvest_threshold": "Initiate aggressive trailing stop compression (Sentinel Peak Harvest) as soon as individual ticket profit crosses +$10.00 to guarantee net green outcomes."
-      },
-      "synthesis_directive": "Enforce a hard maximum risk ceiling of $5.00 per individual ticket while mandating trailing peak profit lock-ins to ensure wins expand toward the $15-$30 target band."
-    },
-    {
       "evolution_timestamp": "2026-12-05T15:35:12.628757+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Unchecked accumulation during high-velocity institutional expansion phases on XAUUSD, resulting in consecutive stop-loss triggers up to -$7.21 due to overly rigid initial placement intersecting with high-volatility liquidity sweeps.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing stop-locks as soon as floating profit hits +$10.00 to force execution into the $15-$30 asymmetric win bracket."
       },
       "synthesis_directive": "Enforce a hard stop-loss ceiling of $5.00 across all assets while locking in trailing profit triggers at +$10.00 to eliminate oversized losses and force asymmetric upside."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T08:29:19.256194+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Consecutive clustering of stop-loss hits on XAUUSD around high-volatility liquidity sweeps (e.g., tickets 2147260205 and 2147501547) where stops were placed too tight against localized order blocks, alongside premature noise exits on winning vectors.",
+        "risk_asymmetry_flaw": "Loss magnitude (-$7.21 max loss) exceeded the average winning trade size due to lack of immediate break-even trailing triggers during fast market expansions.",
+        "market_regime_mismatch": "Entering breakout orders during high-impact session overlaps without filtering for aggressive localized spread expansion and institutional stop-hunting wicks."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 4.5,
+        "pyramiding_rule": "Strict prohibition against multiple scaling entries within a 30-point window of previous failed structures; add-on orders require a confirmed 1.5R favorable displacement and moving average cross.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Zero order execution permitted within 15 minutes of high-impact macroeconomic news releases; mandatory volume-weighted order book imbalance check > 65% in favor of the trade direction.",
+        "profit_harvest_threshold": "Initiate aggressive trailing stop activation at +$3.50 floating profit to lock in green outcomes and protect against retracements."
+      },
+      "synthesis_directive": "Enforce strict hard-stop dollar limits of $4.50 on XAUUSD, mandate 1.5R trailing activation instantly on green run expansions, and block all entries during high-volatility liquidity wicks."
     }
   ]
 }
