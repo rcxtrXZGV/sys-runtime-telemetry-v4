@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T08:52:43.426385+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Tight clustering of stop-losses on XAUUSD during high-volatility regime shifts resulted in multiple consecutive hits (-$7.21 and -$4.89), compounded by micro-lot executions near round-number psychological resistance levels.",
-        "risk_asymmetry_flaw": "Losses breached the targeted $4-$6 absolute risk boundary on XAUUSD due to slippage and delayed execution on rapid price wicks, while winning exits were prematurely harvested before reaching the $15-$30 target envelope.",
-        "market_regime_mismatch": "System entered counter-trend positions during aggressive momentum expansion phases, failing to pause execution during pre-news volatility wicks."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Zero pyramiding authorized unless the base position is secured at breakeven + commission, with a strict minimum 200-pip distance between tranches to eliminate falling-knife accumulation.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Strict volatility-band confirmation using ATR(14) expansion filters; absolute prohibition of entries within 15 minutes of tier-1 macroeconomic releases or during structural spread widening.",
-        "profit_harvest_threshold": "Scale out 50% of position size at +$10.00 floating profit, trailing the remaining balance dynamically to force target capture toward the $15-$30 asymmetric return envelope."
-      },
-      "synthesis_directive": "Enforce strict hard-stop limits at or below $5.00 across all assets while locking in partial profits early to ensure mathematical asymmetry favoring $15-$30+ winners."
-    },
-    {
       "evolution_timestamp": "2026-12-06T08:54:20.000132+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Consecutive rapid-fire entries (orders 2147501547 and 2147501548) on XAUUSD resulted in compounded losses totaling -$9.31 during a volatile momentum thrust, while single losses like ticket 1727099386 hit - $7.21 due to stops set outside the optimal volatility envelope.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate trailing profit capture or scale-out when floating profit reaches +$12.00 to prevent green runs from collapsing."
       },
       "synthesis_directive": "Enforce a hard absolute dollar stop-loss cap of $5.00 on all instruments and permanently ban simultaneous multi-ticket pyramiding during high-velocity volatility wicks."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T10:35:51.570281+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Simultaneous multi-ticket execution on XAUUSD during high-volatility session open (17:01:24 UTC), causing correlated stop-out cluster exceeding the $6 max loss threshold on a single candle sweep.",
+        "risk_asymmetry_flaw": "Premature profit harvesting on winning XAUUSD trades ($0.44 to $1.92) while permitting unchecked cumulative drawdowns (-$7.21 + -$2.10) across layered positions during adverse wicks.",
+        "market_regime_mismatch": "Attempting mean-reversion entries in low-tf noise during expansion phase without requiring volatility compression or multi-timeframe structural alignment."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "STRICT_PROHIBITION: Maximum 1 open lot/position per asset class until initial position reaches +1.5R and stop is locked at Breakeven.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "REQUIREMENT: Minimum ATR(14) expansion ratio > 1.2 combined with a mandatory 5-minute candle body closure beyond swing high/low before authorization.",
+        "profit_harvest_threshold": "Lock 50% profit at +$10.00 floating gain; trigger dynamic trailing stop of 1.5x ATR once floating gain reaches +$15.00."
+      },
+      "synthesis_directive": "ENFORCE SINGLE-POSITION RIGID SL AT $5.00 MAXIMUM AND BAN DUAL-ORDER STACKING UNTIL BREAKEVEN IS SECURED."
     }
   ]
 }
