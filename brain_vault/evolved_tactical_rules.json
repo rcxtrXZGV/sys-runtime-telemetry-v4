@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit entering duplicate volume at the exact same timestamp and price level; scale-in additions require a minimum favorable displacement of 1.5 ATR and must inherit the original position's tight trailing stop.",
+  "pyramiding_rule": "Strict prohibition of grid stacking or simultaneous multi-ticket entry within 30 seconds on the same asset; consecutive scaling is authorized only after the initial position has locked in positive break-even plus trailing profit.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory order block and volume-weighted average spread confirmation; entries are blocked if spread exceeds 3x median baseline or within 15 minutes of high-impact macroeconomic news wicks.",
-  "profit_harvest_threshold": "Initiate dynamic partial profit harvesting and activate break-even locks once floating profit reaches +$3.50, allowing the remaining runner to extend unhindered toward the $15-$30 asymmetric targets."
+  "new_mandatory_entry_filter": "Zero entry authorized within 5 minutes of high-impact macroeconomic tier-1 news releases; all orders must pass an ATR volatility compression check and confirm order-book imbalance prior to execution.",
+  "profit_harvest_threshold": "Initiate aggressive partial or full trailing stops the moment floating profits reach +$10.00, ensuring green runs expand toward the $15-$30+ target zone without premature evaporation."
 }

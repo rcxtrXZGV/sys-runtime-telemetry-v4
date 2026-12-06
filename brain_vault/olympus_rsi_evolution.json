@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T09:46:36.497454+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Simultaneous dual-position execution at identical timestamp (17:01:24) during XAUUSD volatility expansion, causing concentrated aggregate loss ($9.31 total across tickets 1727099386 & 1727099389).",
-        "risk_asymmetry_flaw": "Winners prematurely harvested at micro-gains (+$0.44 to +$1.92 on Gold) while single stop-loss drawdowns were allowed to float up to -$7.21, violating the target R:R ratio.",
-        "market_regime_mismatch": "Entering high-beta expansion wicks without volatility-adjusted ATR stops, resulting in slippage and immediate stop-outs on Gold retests."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "STRICT PROHIBITION of concurrent entries; secondary positions authorized only if primary trade is secured at Break-Even (+0.50 ATR).",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Block orders when 1-Min ATR exceeds 1.5x 20-period average or within 3 minutes of high-impact macro news releases.",
-        "profit_harvest_threshold": "Activate dynamic trailing lock once floating unrealized profit reaches +$4.00, trailing by 0.8x ATR to let winners run to $15+."
-      },
-      "synthesis_directive": "Enforce a hard absolute risk ceiling of $5.00 per trade, kill simultaneous multi-order entries on XAUUSD, and trail profits dynamically instead of micro-clipping green trades."
-    },
-    {
       "evolution_timestamp": "2026-12-06T09:48:28.137961+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Uncontrolled slippage and tight stop-loss clustering during high-frequency XAUUSD momentum breakouts, leading to consecutive ticket stops totaling -$7.21 and -$4.89.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate dynamic partial profit harvesting and activate break-even locks once floating profit reaches +$3.50, allowing the remaining runner to extend unhindered toward the $15-$30 asymmetric targets."
       },
       "synthesis_directive": "Enforce strict anti-clustering parameters on entries, cap hard stop-losses rigidly at $5.00 maximum per ticket, and lock in break-even thresholds instantly at +$3.50 to eliminate unhedged compounding drawdowns."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T11:35:00.776758+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Simultaneous correlated execution and stop-loss clustering (Tickets 1727099386 & 1727099389) during high-volatility XAUUSD expansion wicks, compounded by a wide structural stop-loss ($7.21 loss) exceeding maximum risk boundaries.",
+        "risk_asymmetry_flaw": "Maximum individual losses (-$7.21) significantly exceeded typical win increments (++$1.92 to +$6.57), violating the asymmetric return ratio mandate of keeping losses capped at $4-$6 while letting winners stretch to $15-$30+.",
+        "market_regime_mismatch": "Executing fixed-bracket stops directly into dense liquidity zones and news-driven momentum wicks on XAUUSD without dynamic trailing validation or immediate break-even lockdown."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of grid stacking or simultaneous multi-ticket entry within 30 seconds on the same asset; consecutive scaling is authorized only after the initial position has locked in positive break-even plus trailing profit.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Zero entry authorized within 5 minutes of high-impact macroeconomic tier-1 news releases; all orders must pass an ATR volatility compression check and confirm order-book imbalance prior to execution.",
+        "profit_harvest_threshold": "Initiate aggressive partial or full trailing stops the moment floating profits reach +$10.00, ensuring green runs expand toward the $15-$30+ target zone without premature evaporation."
+      },
+      "synthesis_directive": "Enforce a strict hard cap of $5.00 on all individual stop-losses and mandate immediate trailing profit activation when trades reach +$10.00 to guarantee asymmetric risk-reward profiles."
     }
   ]
 }
