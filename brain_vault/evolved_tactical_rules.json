@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of secondary entries within 50 pips/points of an active losing position; no averaging down into momentum wicks.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require confirmation of order flow delta neutrality and rejection wick validation on the 5-minute timeframe prior to trade execution.",
-  "profit_harvest_threshold": "Initiate dynamic trailing stop activation once unrealized profit hits +$10.00 to lock in asymmetric gains targeting $15-$30+."
+  "pyramiding_rule": "Strict prohibition of grid or martingale pyramiding into falling knives; stacking only permitted when primary position shows +$10 unrealized profit and breaks structure.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Zero order entry authorized within 15 minutes of high-impact macro news windows, and requires a volume-weighted MACD histogram confirmation.",
+  "profit_harvest_threshold": "Aggressively trail and harvest 50% of position when floating profit hits +$15.00 to guarantee net positive payoff asymmetry."
 }
