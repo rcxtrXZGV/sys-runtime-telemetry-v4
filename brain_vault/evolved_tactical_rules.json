@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strict prohibition of secondary entries within 30 seconds or 2 points of an initial active stop-loss zone to prevent compounding into falling/rising momentum wicks.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Multi-timeframe order book imbalance validation combined with ATR-normalized volatility band constraints prior to execution.",
-  "profit_harvest_threshold": "Trigger immediate partial profit-taking and trail breakeven at +$8.00 floating gain to ensure asymmetric runner retention toward the $15-$30 target range."
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strictly prohibited to execute multiple orders on the same asset within a 300-second volatility window; zero scaling into active drawdowns.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require a confirmed volume delta and multi-timeframe structural liquidity sweep completion before order dispatch.",
+  "profit_harvest_threshold": "Trigger trailing volatility stops immediately when open profit crosses +$10.00 to force wins toward the $15-$30+ target zone."
 }
