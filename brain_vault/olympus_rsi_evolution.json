@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T12:21:43.084687+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Consecutive stop-loss hits during high-volatility expansion on XAUUSD (reaching -$7.21) combined with parallel scaling into a moving trend without structural confirmation.",
-        "risk_asymmetry_flaw": "Maximum losses (-$7.21) exceeded the average winning ticket profile because trailing stops and dynamic profit locks failed to capture micro-reversals quickly enough.",
-        "market_regime_mismatch": "Entering during aggressive liquidity sweeps and news wicks on Gold, resulting in premature stop-outs followed by immediate price reversion."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.5,
-        "pyramiding_rule": "Strict prohibition of scaling into positions within 15 minutes of a prior stop-out; only pyramid when existing open positions demonstrate at least +$2.50 in floating profit.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Zero order execution allowed during top-tier high-impact news windows (\u00b15 minutes); mandatory ATR-based volatility cap and volume confirmation spike required before entry.",
-        "profit_harvest_threshold": "Initiate automated partial trimming and aggressive breakeven trailing as soon as any position hits +$3.50 to secure green runs before mean-reversion wicks occur."
-      },
-      "synthesis_directive": "Enforce a hard maximum risk cap of $5.00 per trade, mandate instant partial profit harvesting at +$3.50, and lock out consecutive scaling during high-volatility XAUUSD wicks."
-    },
-    {
       "evolution_timestamp": "2026-12-06T12:23:38.811353+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Multiple concurrent entries (tickets 1727099386 and 1727099389) during high-volatility XAUUSD expansion phases triggered simultaneous clustered stop-outs, amplifying single-event drawdown to -$7.21. Furthermore, ticket 1726473618 closed at a near-zero profit due to an excessively restrictive execution limit.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate trailing stops once profit exceeds +$5.00 to force execution into the +$15.00-$30.00 asymmetry channel."
       },
       "synthesis_directive": "Enforce strict volatility-adjusted stop-loss buffers and allow winning runs to compound fully into the $15-$30 window without premature micro-harvesting."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T13:41:29.444649+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Tight structural stop-losses in high-volatility crypto and gold regimes triggering premature exits during normal market micro-pullbacks.",
+        "risk_asymmetry_flaw": "Several BTC and XAU losses reached -$2.20 to -$4.03 while optimal wins were harvested prematurely between +$1.02 and +$3.66, inverting the required $15-$30 target ratio.",
+        "market_regime_mismatch": "Entering positions directly into choppy consolidation ranges where mean-reversion whipsawed tight stop-losses before momentum could materialize."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of adding new volume during retracement wicks; pyramiding is only authorized after an open position achieves a minimum +$6.00 unrealized profit and breaks the local 15-minute fractal high/low.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require a 3-bar directional volatility expansion confirmation and ATR filter breakout before any market order submission.",
+        "profit_harvest_threshold": "Scale out 50% of position volume at +$10.00, trailing the remaining position dynamically via Parabolic SAR to target the +$15.00 to +$30.00 asymmetric objective."
+      },
+      "synthesis_directive": "Enforce strict risk asymmetry by capping individual losses below -$5.00 while dynamically scaling out into winning tails to lock in +$15.00 to +$30.00 returns."
     }
   ]
 }
