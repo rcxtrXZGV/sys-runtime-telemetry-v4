@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of grid or martingale pyramiding into falling knives; stacking only permitted when primary position shows +$10 unrealized profit and breaks structure.",
+  "pyramiding_rule": "Strict prohibition against pyramiding into losing positions or adding size within 30 seconds of an existing stop-out.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero order entry authorized within 15 minutes of high-impact macro news windows, and requires a volume-weighted MACD histogram confirmation.",
-  "profit_harvest_threshold": "Aggressively trail and harvest 50% of position when floating profit hits +$15.00 to guarantee net positive payoff asymmetry."
+  "new_mandatory_entry_filter": "Require a validated ATR-based volatility buffer combined with micro-structure order flow confirmation before order placement to avoid spread and wick traps.",
+  "profit_harvest_threshold": "Implement trailing dynamic profit locks at +$10.00 and +$18.00 to force asymmetric runner behavior targeting up to +$30.00."
 }
