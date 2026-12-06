@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding volume into high-volatility retracement nodes; require a minimum +$5.00 floating profit cushion before scaling up.",
+  "pyramiding_rule": "Zero pyramiding into negative floating positions; absolute ban on adding exposure when price approaches trailing stop zones.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require dynamic ATR volatility expansion confirmation and zero-spread liquidity depth before order execution.",
-  "profit_harvest_threshold": "Scale out 50% of position at +$10.00 and trail remainder via structural parabolic SAR to target $15-$30+ wins."
+  "new_mandatory_entry_filter": "Require confirmed multi-timeframe ATR expansion and order-book imbalance filtration prior to order execution to eliminate low-conviction entry wicks.",
+  "profit_harvest_threshold": "Scale out 50% at +$10.00, trailing the remainder via dynamic volatility bands until structural exhaustion targets of +$15.00 to +$30.00 are secured."
 }
