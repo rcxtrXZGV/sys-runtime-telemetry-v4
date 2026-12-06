@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "STRICT_PROHIBITION: Maximum 1 open lot/position per asset class until initial position reaches +1.5R and stop is locked at Breakeven.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "REQUIREMENT: Minimum ATR(14) expansion ratio > 1.2 combined with a mandatory 5-minute candle body closure beyond swing high/low before authorization.",
-  "profit_harvest_threshold": "Lock 50% profit at +$10.00 floating gain; trigger dynamic trailing stop of 1.5x ATR once floating gain reaches +$15.00."
+  "pyramiding_rule": "Strict prohibition on sequential order stacking within 100 pips/points of an existing losing position; zero scaling into active drawdown.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require a confirmed volume delta divergence and a 1-minute market structure shift (BOS) prior to order execution to eliminate high-impact news wick entries.",
+  "profit_harvest_threshold": "Initiate trailing stop activation or partial scale-out when floating profit crosses +$5.00 to guarantee profit retention and prevent evaporation."
 }
