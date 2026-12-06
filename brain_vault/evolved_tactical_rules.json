@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Absolute ban on adding secondary positions unless existing position is +1.5R in profit with SL locked at breakeven; max 1 active execution per symbol per 15-minute window.",
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Strict prohibition of scaling into existing positions within a 15-point price radius unless the primary position has locked in positive trailing profit exceeding 1.5x risk.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require ATR volatility spread check and minimum 1:2.5 projected Risk-to-Reward ratio; block entry if spread exceeds 15% of standard candle range.",
-  "profit_harvest_threshold": "Activate dynamic trailing stop at +$3.00 unrealized gain; lock 60% floating profit at +$5.00, letting remaining position run to primary target."
+  "new_mandatory_entry_filter": "Zero order execution allowed during periods where Average True Range (ATR 14) expands more than 250% above the 20-period moving average until a structural pullback retest is confirmed.",
+  "profit_harvest_threshold": "Initiate aggressive partial or full profit locking when floating profit crosses +$5.00 to prevent positive runs from evaporating into commissions."
 }
