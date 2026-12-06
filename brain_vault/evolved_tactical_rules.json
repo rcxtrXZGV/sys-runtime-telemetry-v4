@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Pyramiding is prohibited unless the primary position is in floating profit by at least +2.0 ATR and the stop-loss is locked at break-even.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require 15-minute market structure shift confirmation and prohibit SENTINEL_PEAK_HARVEST triggers when position PnL is less than +$3.00.",
-  "profit_harvest_threshold": "Activate peak harvest routines only after position profit crosses +$4.00, trailing by no less than 1.5 ATR to allow runs to $15-$30+."
+  "pyramiding_rule": "Strictly prohibit adding to positions unless the initial trade is in +$3.00 profit and volatility expansion confirms trend continuation.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require Volume Delta confirmation and Order Book Imbalance exceeding 65% prior to execution.",
+  "profit_harvest_threshold": "Scale out 50% at +$10.00 and let remaining runners trail with a 2ATR adaptive stop up to +$30.00."
 }

@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T13:30:30.312480+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Tight stop-losses placed immediately at local micro-pivots in XAUUSD and BTCUSD triggered premature liquidations followed by immediate mean-reversion in our favor, compounded by micro-scalp executions during high-frequency volatility clusters.",
-        "risk_asymmetry_flaw": "The largest individual loss (-$4.03 on BTCUSD) exceeded peak individual wins due to letting a losing trend persist past volatility band thresholds without defensive trailing stops.",
-        "market_regime_mismatch": "Execution during low-liquidity cross-session transitions caused slippage and stop-hunting wicks that invalidated ultra-tight structural stops."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Zero pyramiding into positions showing less than +$3.00 unhedged profit; strictly forbid adding lot sizes during high-velocity directional wicks.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require volumetric delta confirmation and order book imbalance exceeding 65% in favor of the direction prior to market order dispatch.",
-        "profit_harvest_threshold": "Trigger trailing sentinel peak harvest once floating profit reaches +$3.50 to secure immediate wins and eliminate drawdown of open profits."
-      },
-      "synthesis_directive": "Enforce strict volatility-adjusted stop buffers and lock in all wins at +$3.50+ instantly while capping maximum realized loss at exactly $4.00."
-    },
-    {
       "evolution_timestamp": "2026-12-06T13:31:58.726166+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Stops were placed precisely inside local high-frequency liquidity pools, resulting in immediate wick-hunting terminations on XAUUSD and BTCUSD before directional expansion occurred.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Activate peak harvest routines only after position profit crosses +$4.00, trailing by no less than 1.5 ATR to allow runs to $15-$30+."
       },
       "synthesis_directive": "Restrict SENTINEL_PEAK_HARVEST exclusively to profitable positions above +$3.00 PnL and mandate structural stop-losses for all downside protection."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T15:50:50.949242+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Premature exit triggers under SENTINEL_PEAK_HARVEST cutting off runners, combined with tight volatility stops on BTCUSD macro trends.",
+        "risk_asymmetry_flaw": "Losses like -$2.46 and -$2.20 approached peak win sizes due to trailing stop-losses lagging behind rapid impulse reversals.",
+        "market_regime_mismatch": "Executing micro-scalp harvesting during high-volatility expansion phases where wider structural stops were required."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding to positions unless the initial trade is in +$3.00 profit and volatility expansion confirms trend continuation.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require Volume Delta confirmation and Order Book Imbalance exceeding 65% prior to execution.",
+        "profit_harvest_threshold": "Scale out 50% at +$10.00 and let remaining runners trail with a 2ATR adaptive stop up to +$30.00."
+      },
+      "synthesis_directive": "Enforce asymmetric risk control by locking in partials at +$10 while expanding runner distance to achieve the $15-$30 target profile."
     }
   ]
 }
