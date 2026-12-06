@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T12:31:22.774833+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Tight stop-losses placed immediately at round psychological numbers (e.g., 3720.00, 3765.00) subjected positions to institutional stop-hunting wicks during high-volatility liquidity sweeps.",
-        "risk_asymmetry_flaw": "Duplicate simultaneous orders on XAUUSD (tickets 1727099386 & 1727099389) compounded drawdown to -$9.31, violating the strict $4-$6 loss ceiling.",
-        "market_regime_mismatch": "Entering breakout orders during high-frequency news wicks without confirming order book depth caused premature stop-loss executions before directional momentum materialized."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit opening multiple concurrent orders within the exact same 10-second window on the same asset; all scale-ins must require a minimum of 0.15% price displacement and a confirmed structural higher-low or lower-high.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "No order execution is permitted unless the micro-order-book imbalance exceeds 65% in the direction of the trade and spread is within 1.2x of the 20-period median.",
-        "profit_harvest_threshold": "Initiate aggressive trailing stops or partial profit trims when unrealized gains reach +$12.00, ensuring runners can expand to the $15-$30 target without giving back floating capital."
-      },
-      "synthesis_directive": "Enforce a strict hard cap of $5.00 maximum dollar loss per trade with zero concurrent duplicate entries, prioritizing asymmetric risk-reward ratios where wins expand to $15-$30."
-    },
-    {
       "evolution_timestamp": "2026-12-06T12:33:01.578844+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Execution proximity to micro-structural liquidity nodes caused premature stop-out cascades, notably in XAUUSD (-$7.21) where multiple tickets triggered within identical price bands due to tight stop placement.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Aggressively secure 50% partial profit on any position reaching +$10.00 and lock the remainder with a trailing step of $3.00."
       },
       "synthesis_directive": "Enforce absolute $4.00 max hard stops, ban pyramiding into micro-consolidations, and mandate structural volume confirmation on all initial entries."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T13:51:04.477804+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Tight structural stops placed directly inside high-frequency volatility clusters (such as BTCUSD 44.7k-45k range and XAUUSD 3764-3765 level) were hunted by noise wicks before macro continuation occurred.",
+        "risk_asymmetry_flaw": "Several BTCUSD positions closed via SENTINEL_PEAK_HARVEST triggered prematurely on micro-pullbacks (-$0.29 to -$0.98) or sustained larger directional hits (-$4.03), failing to maintain the strict 1:3 risk-to-reward ratio.",
+        "market_regime_mismatch": "Executing rapid successive orders during compressed intra-candle consolidation phases led to whipsaws where floating profits evaporated instantly into negative slippage."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Prohibit adding to positions within 15 basis points of an existing trade entry; require at least a 1x Average True Range confirmed directional expansion before scaling in.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Volume-weighted momentum divergence must confirm break of local market structure prior to order execution, filtering out low-liquidity chop.",
+        "profit_harvest_threshold": "Trigger trailing volatility stops immediately upon reaching +$8.00 floating profit, locking in gains before mean-reversion wicks occur."
+      },
+      "synthesis_directive": "Enforce strict volatility-adjusted stop buffers and aggressive trailing profit locks to ensure absolute loss containment between $4-$6 while letting runners expand to $15-$30+."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit all secondary additions to a position unless the primary position has cleared a +$10.00 floating profit threshold and moved to a breakeven trailing stop.",
+  "pyramiding_rule": "Prohibit adding to positions within 15 basis points of an existing trade entry; require at least a 1x Average True Range confirmed directional expansion before scaling in.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a 3-bar structural volume expansion confirmation and minimum 15-pip distance from localized liquidity pools before authorizing any market entry.",
-  "profit_harvest_threshold": "Aggressively secure 50% partial profit on any position reaching +$10.00 and lock the remainder with a trailing step of $3.00."
+  "new_mandatory_entry_filter": "Volume-weighted momentum divergence must confirm break of local market structure prior to order execution, filtering out low-liquidity chop.",
+  "profit_harvest_threshold": "Trigger trailing volatility stops immediately upon reaching +$8.00 floating profit, locking in gains before mean-reversion wicks occur."
 }
