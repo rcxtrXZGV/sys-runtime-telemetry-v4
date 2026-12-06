@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit adding entries unless primary trade is in profit by at least +1.5 ATR with stop-loss moved to breakeven.",
+  "pyramiding_rule": "Zero pyramiding into negative PnL positions; position scaling permitted only after initial trade reaches +1.5x ATR floating profit with stop moved to break-even.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require 15-minute candle structure confirmation and absolute ban of SENTINEL_PEAK_HARVEST execution when unrealized PnL is negative.",
-  "profit_harvest_threshold": "Harvest 50% volume at +2.0 R-multiple and lock trailing stop only after trade exceeds +3.0 R-multiple."
+  "new_mandatory_entry_filter": "SENTINEL_PEAK_HARVEST must be gated by a mandatory hard check: Floating PnL > +$2.50 before exit triggers are evaluated.",
+  "profit_harvest_threshold": "Secure 40% position at +$5.00 profit, step dynamic trail to +$2.50 lock-in, and allow remaining 60% runner to target +$15.00 to +$30.00 expansion zones."
 }
