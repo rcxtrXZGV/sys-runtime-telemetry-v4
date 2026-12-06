@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding volume or pyramiding into any position with negative floating PnL or unconfirmed breakout momentum.",
+  "pyramiding_rule": "Strict prohibition on adding units to any position undergoing local mean-reversion pullbacks; pyramiding is restricted strictly to confirmed momentum breakouts with an existing floating profit buffer >= $8.00.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Suppress SENTINEL_PEAK_HARVEST execution on negative PnL positions and require minimum 15-min ATR breakout confirmation prior to trade entry.",
-  "profit_harvest_threshold": "Activate dynamic trailing harvest only after floating PnL exceeds +$3.00, ensuring minimum locked-in profit of +$1.50."
+  "new_mandatory_entry_filter": "Require a volume-weighted MACD cross combined with an order book imbalance ratio > 1.4 to filter out low-conviction noise wicks.",
+  "profit_harvest_threshold": "Lock in aggressive trailing stops only after unrealized profit crosses $12.00, allowing asymmetric runs to scale cleanly toward the $15-$30+ target zone."
 }
