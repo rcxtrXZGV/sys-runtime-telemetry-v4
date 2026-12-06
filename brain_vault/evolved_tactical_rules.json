@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "STRICT SINGLE POSITION ONLY: No secondary orders permitted on the same asset until primary trade reaches +1.5R floating profit and SL is secured at Break-Even.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Block all new entries during 17:00 UTC volatility windows and require 15-minute ATR contraction threshold under 3.5 on XAUUSD before order placement.",
-  "profit_harvest_threshold": "Lock 50% profit at +$10.00 gain, shift SL to +$2.50, and allow trailing stop to run until +$20.00 to +$30.00 target or Sentinel exit."
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Strictly ban sub-second concurrent multi-position entries. A secondary order is authorized only if position 1 is in profit by at least +1.5x ATR with SL trailed to break-even.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Block orders when 5-minute ATR exceeds 2.0x 1-hour ATR (news/liquidity wick filter) and verify max SL loss calculation <= $4.50 prior to ticket submission.",
+  "profit_harvest_threshold": "Lock in break-even plus $1.00 at +$4.00 unrealized gain; activate dynamic trailing stop targeting $15.00-$30.00 profit runs."
 }
