@@ -4,22 +4,6 @@
     {
       "evolution_timestamp": "2026-12-06T12:00:00.000000+00:00",
       "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Consecutive scaling into high-volatility XAUUSD momentum nodes triggered overlapping stop-losses (-$7.21 and -$4.89) during sudden liquidity sweeps.",
-        "risk_asymmetry_flaw": "Stop-losses on high-impact XAUUSD pairs expanded beyond the desired $4-$6 ceiling due to static pip-based distances failing during volatility expansion.",
-        "market_regime_mismatch": "Executing micro-grid entries without accounting for order book imbalance during high-frequency news wicks on Gold."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding to positions within 30 seconds or 5 pips of an existing losing ticket to prevent compounding into falling/rising knives.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require Volume Delta confirmation and spread stabilization before order execution across XAUUSD and Crypto.",
-        "profit_harvest_threshold": "Initiate aggressive trailing harvest when unrealized profit reaches +$12 to ensure capture of asymmetric $15-$30+ upside."
-      },
-      "synthesis_directive": "Enforce a hard absolute risk cap of $5.00 per trade with automated volume-weighted entry confirmation to eliminate overlapping stop-out cascades."
-    },
-    {
-      "evolution_timestamp": "2026-12-06T12:00:00.000000+00:00",
-      "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Uncapped multi-tier entries (e.g., tickets 2147501547 and 2147501548) triggered concurrent cluster stop-outs during high-volatility XAUUSD momentum extensions.",
         "risk_asymmetry_flaw": "Stop-losses were positioned inside high-density liquidity pockets without structural volatility buffers, causing losses to scale up to -$7.21 while wins were artificially capped below +$7.00.",
         "market_regime_mismatch": "System attempted counter-trend execution and static grid placement during expansion regimes, leading to immediate stop breaches."
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Scale out 50% at +$10, trail remaining position with an adaptive volatility step to force runs into the +$15 to +$30 zone."
       },
       "synthesis_directive": "Enforce strict volatility-adjusted stop buffers to eliminate micro-stop hunting and lock in trailing mechanics that force winning positions past the $15 threshold."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T13:18:01.727119+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Stop-losses placed too tight to immediate microstructure noise and high-volatility liquidity sweeps, causing premature exits before trend resumption.",
+        "risk_asymmetry_flaw": "Losses on BTCUSD reached -$4.03 due to lagging execution adjustments while average wins remained constrained below $3.70.",
+        "market_regime_mismatch": "Execution during low-liquidity transition intervals caused slippage and stop-hunting wicks that tripped mechanical stop-losses."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding to positions within 0.1% of a localized volatility high or low to prevent falling knife exposure.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require confirmation from both order book imbalance metrics and localized volume profile extremes before order authorization.",
+        "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in once open profit surpasses $4.50 to guarantee target $15-$30 asymmetric return distribution."
+      },
+      "synthesis_directive": "Enforce strict volatility-adjusted stop-loss buffers and aggressive profit locking to maintain risk parity and eliminate sub-optimal micro-wicks."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding into moves showing decelerating momentum; additions are strictly prohibited unless the primary position is trailing-protected in profit by at least 1.5x ATR.",
+  "pyramiding_rule": "Strictly prohibit adding to positions within 0.1% of a localized volatility high or low to prevent falling knife exposure.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory order block confirmation combined with volume delta exhaustion check; no trade execution during the first 15 minutes of major hourly candle opens.",
-  "profit_harvest_threshold": "Scale out 50% at +$10, trail remaining position with an adaptive volatility step to force runs into the +$15 to +$30 zone."
+  "new_mandatory_entry_filter": "Require confirmation from both order book imbalance metrics and localized volume profile extremes before order authorization.",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in once open profit surpasses $4.50 to guarantee target $15-$30 asymmetric return distribution."
 }
