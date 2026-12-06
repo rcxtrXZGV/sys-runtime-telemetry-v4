@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of grid/multi-entry scaling within a 3-pip band of existing positions to prevent simultaneous stop-out cascades.",
+  "pyramiding_rule": "Absolute prohibition against opening correlated duplicate orders within a 30-second window; strictly one tranche per volatility cluster.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory 3-candle momentum confirmation filter plus zero-spread institutional volume confirmation prior to order dispatch.",
-  "profit_harvest_threshold": "Scale out 50% of position size at +$10.00 floating profit and trail remaining balance with a tight 1.5 ATR trailing stop."
+  "new_mandatory_entry_filter": "Zero order execution permitted within 120 seconds of high-impact macro data wicks or when ATR(14) expands > 2.5x the 20-period moving average.",
+  "profit_harvest_threshold": "Initiate trailing stop-loss locking once floating profit exceeds $4.00, forcing targets to run cleanly to the $15.00-$30.00 objective bracket."
 }
