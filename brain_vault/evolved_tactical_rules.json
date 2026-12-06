@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit simultaneous secondary order execution within 5 minutes of an initial losing ticket; enforce strict trend confirmation via structural break before scaling in.",
+  "pyramiding_rule": "Zero pyramiding into negative floating positions; absolute ban on averaging down or opening duplicate tickets within 5 minutes of a prior entry on the same symbol.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require minimum 1.5x ATR distance from immediate micro-support/resistance and block entries during confirmed high-impact economic news windows.",
-  "profit_harvest_threshold": "Trigger trailing scalar lock-in automatically once floating profit crosses +$12.00 to guarantee runner target of +$15.00 to +$30.00+."
+  "new_mandatory_entry_filter": "Volume delta and order book imbalance must confirm momentum direction by at least 1.8x baseline before order placement is authorized.",
+  "profit_harvest_threshold": "Scale out 50% of volume at +$10, trail remaining position aggressively using ATR multiples to capture the full $15-$30 asymmetric payout."
 }

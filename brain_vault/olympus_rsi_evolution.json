@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T11:05:01.239208+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Tight stop-losses placed directly inside institutional liquidity sweeps (XAUUSD hits at 3720.30 and 3764.95) combined with premature micro-scalp executions netting sub-optimal gains (-$7.21 max loss vs +$1.92 minor win).",
-        "risk_asymmetry_flaw": "Losses (-$7.21, -$4.89) frequently breached the desired $4-$6 cap due to aggressive slippage during high-volatility impulses, whereas winning trades lacked sufficient trailing width to reach the target $15-$30+ zone.",
-        "market_regime_mismatch": "Executing breakout entries during high-frequency stop-hunting wicks on XAUUSD and opening dual-ticket clustered orders (tickets 1727099386 & 1727099389) that double down on failing directional momentum."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition on opening multiple tickets within a 30-minute rolling window; no scaling into floating losses or active price wicks.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Zero-order entry authorization unless the 14-period ATR volatility band confirms a clean breakout or mean-reversion bounce outside high-frequency noise bands, verified by volume delta.",
-        "profit_harvest_threshold": "Initiate aggressive partial profit locks and activate trailing stops as soon as floating gains cross +$4.50 to guarantee asymmetry toward the +$15-$30 target range."
-      },
-      "synthesis_directive": "Enforce a rigid $5.00 maximum stop-loss cap per ticket, ban multi-ticket cluster stacking on XAUUSD/BTCUSD, and mandate aggressive profit-locking protocols the instant a trade turns green."
-    },
-    {
       "evolution_timestamp": "2026-12-06T11:06:33.989465+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Consecutive stop-loss hits on XAUUSD around 17:00 UTC due to high volatility liquidity sweeps, compounded by correlated multiple entries (tickets 2147501547 and 2147501548) acting as unauthorized pyramiding into immediate adverse price action.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Trigger trailing scalar lock-in automatically once floating profit crosses +$12.00 to guarantee runner target of +$15.00 to +$30.00+."
       },
       "synthesis_directive": "Strictly cap single-trade risk at $5.00 with zero correlated stacking on XAUUSD, enforcing dynamic ATR-buffered stops to protect downside while letting winning asymmetric distributions run above $15.00."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T12:26:46.579408+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Simultaneous multi-ticket executions during high-volatility liquidity sweeps triggered tight stop-losses prematurely, particularly in XAUUSD near psychological round numbers.",
+        "risk_asymmetry_flaw": "Losses like -$7.21 breached the desired $4-$6 cap due to slippage during macro news wicks, while winning trades closed prematurely between +$1.02 and +$3.71, failing to hit the $15-$30 target band.",
+        "market_regime_mismatch": "Entering during chaotic intraday reversals without accounting for local order book imbalance, leading to immediate whipsaw hits on trailing and rigid stops."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Zero pyramiding into negative floating positions; absolute ban on averaging down or opening duplicate tickets within 5 minutes of a prior entry on the same symbol.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Volume delta and order book imbalance must confirm momentum direction by at least 1.8x baseline before order placement is authorized.",
+        "profit_harvest_threshold": "Scale out 50% of volume at +$10, trail remaining position aggressively using ATR multiples to capture the full $15-$30 asymmetric payout."
+      },
+      "synthesis_directive": "Strictly cap individual losses at $5.00 via precise volatility-adjusted stops and enforce asymmetric profit running to reach the $15-$30 target zone."
     }
   ]
 }
