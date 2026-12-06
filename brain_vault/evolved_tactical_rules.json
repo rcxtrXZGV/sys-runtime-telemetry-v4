@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding into unconfirmed local peaks; scale-ins are strictly prohibited unless momentum confirmation exceeds a 3-sigma volatility expansion threshold.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require an institutional volume-weighted average price (VWAP) cross combined with an order book imbalance ratio of > 1.6 before order execution.",
-  "profit_harvest_threshold": "Initiate dynamic trailing locks at +$10.00 to guarantee risk-free runners reach the $15-$30 target parameter."
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; pyramiding is authorized only after the initial position has achieved a +$10 unrealized gain and trailing stop is at breakeven.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require a 3-period volume-weighted average price (VWAP) confirmation and absolute order book imbalance > 65% prior to execution.",
+  "profit_harvest_threshold": "Disable aggressive micro-harvesting on trades under +$10; force trailing activation only after +$15 is secured to allow runs to target $30+."
 }
