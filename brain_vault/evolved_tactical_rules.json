@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions unless the primary trade has achieved a minimum 1.5R profit and crossed a confirmed volatility band breakout.",
+  "pyramiding_rule": "Strictly prohibit adding to positions within 0.1% of a previous execution node to eliminate falling knife multiplier effects during micro-reversals.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a volume-weighted order flow confirmation and zero high-impact spread expansion anomalies before triggering execution.",
-  "profit_harvest_threshold": "Aggressively secure green runs via trailing ATR steps the moment floating profit reaches +$3.00 to eliminate evaporation."
+  "new_mandatory_entry_filter": "Require a multi-timeframe ATR expansion breakout confirmation combined with order-book imbalance metrics before firing market orders.",
+  "profit_harvest_threshold": "Instantly lock trailing stops to breakeven +0.50 dollars once floating profits cross +2.50 dollars, allowing tail runners to hit +15.00 to +30.00 dollars."
 }
