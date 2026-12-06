@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T10:59:47.991710+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Stacked entries during high-volatility momentum bursts caused cluster stop-outs (tickets 1727099386 & 1727099389), while improper stop placement relative to local market structure resulted in unhedged downside exposure exceeding -$7.00.",
-        "risk_asymmetry_flaw": "Losses exceeded winning trades because multiple tickets were fired into correlated XAUUSD breakouts without strict risk budget caps, allowing adverse price whipsaws to breach static stops before profit triggers could engage.",
-        "market_regime_mismatch": "High-impact news wicks and rapid liquidity shifts during late-session New York hours triggered cascading stop-losses across closely timed multi-order entries."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of secondary entries on the same asset within a 15-minute window; consecutive scaling is banned unless the primary order has achieved at least 1.5R floating profit and moved its stop-loss to breakeven.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Zero-order execution permitted during high-impact news windows (defined as +/- 15 minutes around tier-1 macro data releases) and require an explicit order book imbalance ratio confirmation exceeding 62% in favor of the trade direction.",
-        "profit_harvest_threshold": "Initiate aggressive trailing stops or partial profit harvesting once floating PnL reaches +$3.50 to prevent profitable runs from evaporating into negative territory."
-      },
-      "synthesis_directive": "Enforce a hard maximum risk ceiling of $5.00 per trade, instantly lock breakeven stops upon reaching +$3.50 floating profit, and permanently ban simultaneous multi-ticket scaling into unconfirmed volatility wicks."
-    },
-    {
       "evolution_timestamp": "2026-12-06T11:01:24.915497+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Tight stop-losses placed directly inside volatile XAUUSD liquidity sweep zones, compounded by clustered concurrent order executions hitting stop triggers simultaneously.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing stop-lock or partial harvest once floating profit touches +$12.00 to guarantee asymmetric $15-$30+ outcomes."
       },
       "synthesis_directive": "Enforce a strict hard cap of $5.00 maximum risk per trade, completely ban clustered multi-ticket entries during high volatility, and require aggressive profit trailing once green."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T12:21:43.084687+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Consecutive stop-loss hits during high-volatility expansion on XAUUSD (reaching -$7.21) combined with parallel scaling into a moving trend without structural confirmation.",
+        "risk_asymmetry_flaw": "Maximum losses (-$7.21) exceeded the average winning ticket profile because trailing stops and dynamic profit locks failed to capture micro-reversals quickly enough.",
+        "market_regime_mismatch": "Entering during aggressive liquidity sweeps and news wicks on Gold, resulting in premature stop-outs followed by immediate price reversion."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 4.5,
+        "pyramiding_rule": "Strict prohibition of scaling into positions within 15 minutes of a prior stop-out; only pyramid when existing open positions demonstrate at least +$2.50 in floating profit.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Zero order execution allowed during top-tier high-impact news windows (\u00b15 minutes); mandatory ATR-based volatility cap and volume confirmation spike required before entry.",
+        "profit_harvest_threshold": "Initiate automated partial trimming and aggressive breakeven trailing as soon as any position hits +$3.50 to secure green runs before mean-reversion wicks occur."
+      },
+      "synthesis_directive": "Enforce a hard maximum risk cap of $5.00 per trade, mandate instant partial profit harvesting at +$3.50, and lock out consecutive scaling during high-volatility XAUUSD wicks."
     }
   ]
 }

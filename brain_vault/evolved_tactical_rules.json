@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against opening multiple correlated orders within a 5-minute window; exactly ONE position per asset class per directional bias.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero-execution window during 15-minute high-impact USD macro news releases and mandatory multi-timeframe ATR volatility compression check.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stop-lock or partial harvest once floating profit touches +$12.00 to guarantee asymmetric $15-$30+ outcomes."
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Strict prohibition of scaling into positions within 15 minutes of a prior stop-out; only pyramid when existing open positions demonstrate at least +$2.50 in floating profit.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Zero order execution allowed during top-tier high-impact news windows (\u00b15 minutes); mandatory ATR-based volatility cap and volume confirmation spike required before entry.",
+  "profit_harvest_threshold": "Initiate automated partial trimming and aggressive breakeven trailing as soon as any position hits +$3.50 to secure green runs before mean-reversion wicks occur."
 }
