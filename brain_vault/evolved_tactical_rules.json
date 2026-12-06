@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding allowed into descending or ascending wicks; scale-ins are strictly prohibited unless prior position is at least +2R in open profit.",
+  "pyramiding_rule": "Zero pyramiding into active retracements; scaling is strictly prohibited unless the initial position has achieved a minimum 1.5R floating profit buffer.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require Volume Profile Point of Control (POC) alignment and an Order Book Imbalance ratio > 1.4 before opening any trade.",
-  "profit_harvest_threshold": "Initiate trailing stop-loss locking at +$8.00 floating profit to let winners run to the $15-$30 target zone while protecting against complete profit evaporation."
+  "new_mandatory_entry_filter": "Require a validated 3-period Volume Weighted Average Price (VWAP) cross combined with an institutional spread filter before order execution.",
+  "profit_harvest_threshold": "Trigger trailing volatility stops immediately upon reaching +$8.00 floating profit to lock in asymmetry targeting $15-$30+ runners."
 }
