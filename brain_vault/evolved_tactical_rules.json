@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Absolute prohibition of secondary entries within 0.15% of an existing active position's entry price to eliminate falling-knife clustering.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require Volume Delta confirmation exceeding 1.8x the 20-period moving average alongside an active Order Book Imbalance before order execution.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stop compression to lock in 80% of unrealized gains the microsecond profit surpasses +$12.00."
+  "pyramiding_rule": "Zero pyramiding into moves showing decelerating momentum; additions are strictly prohibited unless the primary position is trailing-protected in profit by at least 1.5x ATR.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Mandatory order block confirmation combined with volume delta exhaustion check; no trade execution during the first 15 minutes of major hourly candle opens.",
+  "profit_harvest_threshold": "Scale out 50% at +$10, trail remaining position with an adaptive volatility step to force runs into the +$15 to +$30 zone."
 }
