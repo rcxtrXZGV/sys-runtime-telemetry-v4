@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T12:49:16.043287+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Tight stop-losses placed inside local noise bands triggered premature exits on micro-wicks, compounded by micro-scalp executions on BTCUSD that clipped commissions and failed to let high-probability momentum expand.",
-        "risk_asymmetry_flaw": "Losses on BTCUSD (such as -4.03) exceeded optimal containment bounds due to trailing slippage in high-volatility liquidity pockets, while winning exits were prematurely harvested under +3.71.",
-        "market_regime_mismatch": "Entering during high-frequency volatility compression zones without verifying multi-timeframe order book depth, leading to frequent stop hunts on XAUUSD and choppy reversals on BTCUSD."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Prohibit consecutive scaling into a position unless the primary trend exhibits a verified 3-bar directional expansion with zero overlapping wicks.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require volumetric delta confirmation combined with an ATR-adjusted buffer before order submission to completely filter out low-liquidity micro-wicks.",
-        "profit_harvest_threshold": "Initiate aggressive trailing profit secures when unrealized gain crosses +$15.00, locking in minimum +$10.00 to force the risk-reward ratio above 3:1."
-      },
-      "synthesis_directive": "Enforce strict risk asymmetry by widening stop buffers to respect asset volatility while hard-capping max losses at $5.00 and forcing winners to run past $15.00."
-    },
-    {
       "evolution_timestamp": "2026-12-06T12:50:52.352513+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Tight structural stop placement on XAUUSD and late volatility expansion entries on BTCUSD leading to immediate adverse wicks before momentum continuation.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Aggressively secure partial profits at +$10.00 and trail the remainder with a volatility-adjusted ATR step to ensure runs reach the $15-$30+ asymmetric target."
       },
       "synthesis_directive": "Enforce strict volume-weighted entry filters and widen structural trailing distances on crypto assets to lock wins in the $15-$30 range while strictly bounding losses under $5."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T14:31:26.439260+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Premature execution of SENTINEL_PEAK_HARVEST during intra-bar pullbacks before position breakeven logic activated, causing floating positions to exit in negative territory.",
+        "risk_asymmetry_flaw": "Individual winning trades ($3.50\u2013$4.50) were capped early by tight take-profits, while maximum single losses ($4.03) were nearly equal in magnitude, capping systemic reward-to-risk ratio.",
+        "market_regime_mismatch": "Sub-range micro-chopping between 44,700 and 45,000 BTCUSD triggered rapid false momentum signals during low-volume consolidation periods."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Zero additional position scaling allowed unless the initial trade achieves at least +1.5R profit and a hard breakeven stop-loss is engaged.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require 5-minute ATR expansion and directional volume delta confirmation above 1.5x average before authorizing trade entry.",
+        "profit_harvest_threshold": "Lock hard breakeven immediately at +$2.00 floating profit; transition SENTINEL_PEAK_HARVEST to trailing mode only when unrealized gain exceeds +$6.00."
+      },
+      "synthesis_directive": "Enforce mandatory breakeven locks at +$2.00 floating profit to permanently eliminate negative SENTINEL_PEAK_HARVEST exits and scale winning runs."
     }
   ]
 }
