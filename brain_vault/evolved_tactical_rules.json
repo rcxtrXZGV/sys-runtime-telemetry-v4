@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly ban adding positions (pyramiding) unless existing position is secured at Break-Even +0.5 ATR profit.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require 15-minute ATR compression and absence of high-impact news wicks within 15 minutes of execution.",
-  "profit_harvest_threshold": "Lock 50% lot size at +1.5x Risk/Reward, trailing remainder via dynamic 1-minute Parabolic SAR."
+  "pyramiding_rule": "Strict ban on opening concurrent positions on the same asset within a 15-minute window; new positions require previous position to be at breakeven + 1.0 ATR in profit.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Reject trade signals if open correlated exposure exists or if 14-period ATR volatility exceeds 2.0x 50-period average prior to entry.",
+  "profit_harvest_threshold": "Lock trailing stop to lock +$3.00 once profit hits +$6.00; aggressively scale out 50% lot size at +$15.00 profit mark."
 }
