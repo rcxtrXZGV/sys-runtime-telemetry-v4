@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T13:35:14.696236+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Tight stop-losses placed immediately inside high-liquidity noise bands, leading to premature stop-hunts on XAUUSD and choppy BTCUSD whipsaws.",
-        "risk_asymmetry_flaw": "Premature profit harvesting on winning positions capped gains at $1.00-$3.66 while letting anomalous stop-outs on BTCUSD run up to -$4.03.",
-        "market_regime_mismatch": "Executing micro-scalping entries during low-volatility consolidation regimes without confirmation of structural expansion, resulting in whipsaw trigger hits."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.5,
-        "pyramiding_rule": "Strictly prohibit adding to losing positions; multi-entry stacking is only permitted when the initial position is in a minimum of +$5.00 floating profit and structural momentum confirms.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require a 3-bar structural volume confirmation and an Order Flow Imbalance (OFI) delta greater than +1.5 standard deviations prior to entry authorization.",
-        "profit_harvest_threshold": "Trigger scale-out or trailing stop activation at +$10.00 to ensure winners run unhindered toward the $15.00-$30.00 target matrix."
-      },
-      "synthesis_directive": "Enforce absolute structural volatility filtering and widen risk buffers to prevent noise-driven stop-outs while forcing winning trades to run past $15."
-    },
-    {
       "evolution_timestamp": "2026-12-06T13:36:51.735059+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Rapid micro-trend exhaustion in BTCUSD triggered premature stop-outs and micro-scalp reversals during high volatility chop.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Disable micro-harvesting; enforce a minimum floating profit lock of +$12.00 before trailing stop engagement is permitted."
       },
       "synthesis_directive": "Enforce strict volatility-filtered entry thresholds and widen profit-lock triggers to ensure all winning runs achieve a minimum $15-$30 return profile without premature micro-harvesting."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T16:06:24.151103+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "SENTINEL_PEAK_HARVEST triggered prematurely while position floating profit was negative during micro-wicks, locking in unnecessary losses.",
+        "risk_asymmetry_flaw": "Multiple small negative closes (-$2.20, -$2.46) eroded profits gained from major trend moves (+8.00, +7.26) due to tight trailing exit triggers in chop.",
+        "market_regime_mismatch": "Executing trend-following break-outs inside a low-timeframe mean-reverting chop regime prior to multi-timeframe volatility expansion."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Pyramiding prohibited unless initial position is buffered by at least +1.5 ATR floating profit and stop-loss moved to breakeven.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require M5/M15 ATR volatility squeeze expansion signal and trend alignment prior to placing breakout orders.",
+        "profit_harvest_threshold": "Sentinel Peak Harvest is restricted to positions with >+$3.50 floating profit; negative floating positions must rely solely on structural hard SL."
+      },
+      "synthesis_directive": "Prohibit SENTINEL_PEAK_HARVEST execution on negative PnL positions and enforce M5 ATR momentum filters to eliminate chop losses."
     }
   ]
 }
