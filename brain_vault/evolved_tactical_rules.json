@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions within 30 seconds or 5 pips of an existing losing ticket to prevent compounding into falling/rising knives.",
+  "pyramiding_rule": "Strictly prohibit adding positions within 150 pips of an existing active stop-loss cluster or during high-impact expansion wicks.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require Volume Delta confirmation and spread stabilization before order execution across XAUUSD and Crypto.",
-  "profit_harvest_threshold": "Initiate aggressive trailing harvest when unrealized profit reaches +$12 to ensure capture of asymmetric $15-$30+ upside."
+  "new_mandatory_entry_filter": "Require dynamic ATR confirmation and zero high-impact news window overlap (plus/minus 15 minutes) before order authorization.",
+  "profit_harvest_threshold": "Initiate aggressive trailing or partial profit scaling once floating profit crosses +$3.50 to secure green runs before mean reversion."
 }
