@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strict prohibition of scaling into existing positions within a 15-point price radius unless the primary position has locked in positive trailing profit exceeding 1.5x risk.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strict prohibition of secondary entry authorization unless primary position is floating in profit by at least +1.5x ATR and secured at Break-Even.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero order execution allowed during periods where Average True Range (ATR 14) expands more than 250% above the 20-period moving average until a structural pullback retest is confirmed.",
-  "profit_harvest_threshold": "Initiate aggressive partial or full profit locking when floating profit crosses +$5.00 to prevent positive runs from evaporating into commissions."
+  "new_mandatory_entry_filter": "Mandatory 60-second cooldown between executions and 15-minute high-impact macroeconomic event lockout filter.",
+  "profit_harvest_threshold": "Lock in 70% of floating profits at +$3.00 gains and activate dynamic trailing stop at +$5.00."
 }
