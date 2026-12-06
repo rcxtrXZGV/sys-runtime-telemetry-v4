@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T12:00:00.000000+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Simultaneous multi-ticket executions (e.g., tickets 1727099386 and 1727099389) during high-volatility XAUUSD momentum shifts resulted in compounding stop-loss hits (-$7.21 and -$2.10) because volatility expansion breached tight mechanical barriers.",
-        "risk_asymmetry_flaw": "The system allowed individual loss spikes up to -$7.21 on XAUUSD and -$4.03 on BTCUSD while average wins hovered between +$0.44 and +$6.57, violating the $4-$6 strict risk ceiling mandate.",
-        "market_regime_mismatch": "Executing trades into rapid liquidity wicks without adapting to local Average True Range (ATR) expansion caused premature stop-outs followed by immediate price reversions."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit opening multiple correlated orders on the same asset within a 15-minute window; maximum one position per symbol until existing trade reaches breakeven.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require a 3-standard-deviation Bollinger Band rejection wick combined with a 14-period RSI divergence confirmation before order submission.",
-        "profit_harvest_threshold": "Initiate trailing stop-locks when floating profit hits +$10.00, forcing execution of partial closes at +$15.00 and letting runners stretch to +$30.00+."
-      },
-      "synthesis_directive": "Enforce a hard absolute risk cap of $5.00 per trade with zero tolerance for concurrent same-symbol stacking during high-volatility expansion."
-    },
-    {
       "evolution_timestamp": "2026-12-06T11:41:21.698609+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Multiple concurrent entries (tickets 1727099386 and 1727099389) during high volatility created overlapping stop-loss clusters, compounding maximum drawdown to -$7.21, while premature zero-profit closures (ticket 1726473618) truncated positive drift.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Trigger aggressive trailing stops or partial profit harvesting once the position reaches $15.00 in unrealized gain, preventing evaporation down to sub-dollar outcomes."
       },
       "synthesis_directive": "Enforce absolute loss containment between $4.00-$6.00 while expanding asymmetric profit runs to $15.00-$30.00 through dynamic trailing and volatility-adjusted stop placements."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T13:00:37.797000+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Stop-losses were positioned tightly inside immediate micro-noise bands, causing premature triggering on standard liquidity sweeps before momentum could materialize.",
+        "risk_asymmetry_flaw": "Floating gains were occasionally cut too early by high-frequency noise filters (SENTINEL_PEAK_HARVEST), capping winners at +$1 to +$3 while max losses extended up to -$4.03.",
+        "market_regime_mismatch": "Entries on BTCUSD and XAUUSD occurred during low-liquidity consolidation windows, making orders vulnerable to aggressive high-impact wick retests."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Prohibit consecutive scaling into a position within a 60-second window unless the initial entry has achieved at least +$6.00 in floating profit and moved the stop-loss to breakeven.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require confirmed order-flow imbalance via volume delta spike and a 14-period ATR expansion threshold before authorizing execution.",
+        "profit_harvest_threshold": "Initiate aggressive trailing profit harvest when gains cross +$12.00, allowing a maximum retracement of 25% from peak equity to let winners run to the $15-$30 target range."
+      },
+      "synthesis_directive": "Strictly enforce asymmetrical risk parameters by widening micro-stops past local noise structures while locking in trailing profit triggers at $15+ wins."
     }
   ]
 }
