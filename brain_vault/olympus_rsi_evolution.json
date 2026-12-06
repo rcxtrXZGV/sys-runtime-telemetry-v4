@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T16:56:46.507476+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Unchecked volatility expansion on XAUUSD causing multiple stop-losses to breach up to -$7.21, alongside overlapping correlated entries compounding downside exposure.",
-        "risk_asymmetry_flaw": "Stop-losses on high-impact XAUUSD trades exceeded the strict $4-$6 target boundary (hitting -$7.21) while certain floating profits were harvested too early or let evaporate.",
-        "market_regime_mismatch": "Entering during aggressive high-velocity momentum wicks without a volatility-adjusted ATR buffer, resulting in premature stop-out execution followed by immediate trend continuation."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of grid or martingale pyramiding into falling/rising momentum wicks; subsequent entries only allowed upon confirmed structural pullbacks exceeding a 15-minute ATR threshold.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Zero-tolerance rule requiring multi-timeframe order book imbalance confirmation and 5-minute MACD histogram divergence alignment before any market order is authorized.",
-        "profit_harvest_threshold": "Initiate trailing stops automatically at +$10.00 and execute aggressive scaling-out when floating profits reach +$15.00 to prevent peak evaporation."
-      },
-      "synthesis_directive": "Enforce an absolute hard cap of $5.00 on all XAUUSD stop-losses while mandating multi-timeframe momentum alignment to eliminate catastrophic slippage and wick stop-outs."
-    },
-    {
       "evolution_timestamp": "2026-12-05T17:02:46.136983+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "XAUUSD high-volatility stop-hunting wicks triggered tight stop-losses while consecutive scaling compounded drawdowns up to -$7.21, exceeding optimal risk bounds.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Scale out 50% of position size at +$10.00 floating profit, trailing the remaining balance dynamically to force target capture toward the $15-$30 asymmetric return envelope."
       },
       "synthesis_directive": "Enforce strict hard-stop limits at or below $5.00 across all assets while locking in partial profits early to ensure mathematical asymmetry favoring $15-$30+ winners."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T08:54:20.000132+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Consecutive rapid-fire entries (orders 2147501547 and 2147501548) on XAUUSD resulted in compounded losses totaling -$9.31 during a volatile momentum thrust, while single losses like ticket 1727099386 hit - $7.21 due to stops set outside the optimal volatility envelope.",
+        "risk_asymmetry_flaw": "Several losses exceeded the strict $4-$6 target ceiling (e.g., -$7.21 on XAUUSD and -$4.03 on BTCUSD), whereas wins frequently truncated early (e.g., +$0.44 and +$1.92), inverting the desired asymmetric payoff matrix.",
+        "market_regime_mismatch": "The trading engine entered mid-expansion wicks without checking for immediate exhaustion zones or localized order-book imbalances, causing triggers right into high-impact volatility spikes."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit sequential or identical-timestamp layering on the same symbol; no scaling into a position unless the initial trade has moved at least 1.5R into profit and break-even stops are locked.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require a validated multi-timeframe liquidity sweep confirmation and zero high-impact volatility expansion wicks in the prior 3 candles before firing any market order.",
+        "profit_harvest_threshold": "Trigger trailing stops or aggressive scale-out mechanisms immediately upon crossing +$15.00 floating profit to protect gains from evaporating."
+      },
+      "synthesis_directive": "Enforce a hard maximum risk ceiling of $5.00 per trade, ban simultaneous scaling without 1.5R profit confirmation, and mandate asymmetric profit harvesting between $15.00 and $30.00."
     }
   ]
 }

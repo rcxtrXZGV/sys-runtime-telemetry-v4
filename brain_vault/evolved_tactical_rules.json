@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding authorized unless the base position is secured at breakeven + commission, with a strict minimum 200-pip distance between tranches to eliminate falling-knife accumulation.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Strict volatility-band confirmation using ATR(14) expansion filters; absolute prohibition of entries within 15 minutes of tier-1 macroeconomic releases or during structural spread widening.",
-  "profit_harvest_threshold": "Scale out 50% of position size at +$10.00 floating profit, trailing the remaining balance dynamically to force target capture toward the $15-$30 asymmetric return envelope."
+  "pyramiding_rule": "Strictly prohibit sequential or identical-timestamp layering on the same symbol; no scaling into a position unless the initial trade has moved at least 1.5R into profit and break-even stops are locked.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require a validated multi-timeframe liquidity sweep confirmation and zero high-impact volatility expansion wicks in the prior 3 candles before firing any market order.",
+  "profit_harvest_threshold": "Trigger trailing stops or aggressive scale-out mechanisms immediately upon crossing +$15.00 floating profit to protect gains from evaporating."
 }
