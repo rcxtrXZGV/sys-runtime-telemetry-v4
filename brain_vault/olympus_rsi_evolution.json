@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T11:23:40.333724+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Multiple concurrent entries (e.g., tickets 1727099386 and 1727099389) compounded localized volatility exposure, while fixed structural stop-losses on high-beta XAUUSD and BTCUSD were repeatedly clipped by high-frequency spread widening and high-impact momentum wicks.",
-        "risk_asymmetry_flaw": "Losses reached up to -$7.21, breaching the ideal $4-$6 risk cap, while multiple winning trades were clipped prematurely for minor gains (+-$0.44 to +$1.92) before fulfilling the asymmetric $15-$30+ target profile.",
-        "market_regime_mismatch": "Executing fixed-distance stop orders during accelerated breakout windows on Gold and Crypto without incorporating ATR-based volatility buffers, causing premature stop-outs followed by immediate mean reversion."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of secondary entries within 30 seconds or 5 ticks of an existing active order in the same direction to prevent micro-pyramiding into localized flash corrections.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Zero order execution permitted during high-impact structural price velocity spikes unless confirmed by a multi-timeframe volume-weighted momentum divergence filter.",
-        "profit_harvest_threshold": "Initiate dynamic trailing stop-locks as soon as a position reaches +$4.00 profit to protect capital and guarantee extension toward the $15-$30+ asymmetry target."
-      },
-      "synthesis_directive": "Enforce a strict maximum loss ceiling of $5.00 per trade with multi-tier profit trapping to ensure asymmetric upside reward execution."
-    },
-    {
       "evolution_timestamp": "2026-12-06T11:25:16.200583+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Execution clustering on XAUUSD around high-volatility institutional liquidity sweeps (16:15 to 18:55 UTC) where stop losses were placed inside normal localized market noise bands ($4.89 to $7.21 losses), compounded by duplicate ticket entries (orders 2147501547 and 2147501548) scaling into adverse momentum.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Trigger trailing micro-locks once floating profit hits +$8.00, forcing full scale-outs at +$15.00 to +$30.00 zones."
       },
       "synthesis_directive": "Enforce strict $4-$6 risk caps while denying entry to any setup lacking ATR structural confirmation, letting asymmetric winners run unimpeded past +$15.00."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T12:44:23.665058+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Tight stop-losses placed inside institutional liquidity hunt zones, coupled with micro-scalping premature exits during high-frequency volatility wicks on BTCUSD and XAUUSD.",
+        "risk_asymmetry_flaw": "Losses like ticket 1728775674 (-$4.03) approached the maximum boundary while peak harvests on winning clusters terminated too early, failing to achieve the required $15-$30+ asymmetry.",
+        "market_regime_mismatch": "Entering range-bound chop without confirming breakout volume expansion, causing the system to get wicked out right before true directional momentum started."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition on adding to losing positions; pyramiding is authorized only when existing position is at +$10 floating profit with trailing stop locked at break-even.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Zero order execution unless Order Book Delta divergence matches the 15-minute ATR breakout envelope with zero high-impact macroeconomic news releases within 15 minutes.",
+        "profit_harvest_threshold": "Scale out 50% of volume at +$10, trail remaining position with an aggressive parabolic SAR to capture $15-$30+ outlier runs."
+      },
+      "synthesis_directive": "Enforce absolute $4-$6 risk parameters while locking asymmetric profit expansion triggers to force winning runs into the $15-$30+ band."
     }
   ]
 }

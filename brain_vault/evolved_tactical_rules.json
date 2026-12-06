@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly prohibit adding to positions within 15 minutes of a prior entry or when immediate floating profit is below +$3.50; eliminate falling-knife averaging.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strict prohibition on adding to losing positions; pyramiding is authorized only when existing position is at +$10 floating profit with trailing stop locked at break-even.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a validated 3-bar structural volume expansion alongside a 14-period ATR breakout confirmation before any market order execution is authorized.",
-  "profit_harvest_threshold": "Trigger trailing micro-locks once floating profit hits +$8.00, forcing full scale-outs at +$15.00 to +$30.00 zones."
+  "new_mandatory_entry_filter": "Zero order execution unless Order Book Delta divergence matches the 15-minute ATR breakout envelope with zero high-impact macroeconomic news releases within 15 minutes.",
+  "profit_harvest_threshold": "Scale out 50% of volume at +$10, trail remaining position with an aggressive parabolic SAR to capture $15-$30+ outlier runs."
 }
