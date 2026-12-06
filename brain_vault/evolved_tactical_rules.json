@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions unless the primary open order has traversed at least 2.5x the current Average True Range into profitable territory.",
+  "pyramiding_rule": "Zero pyramiding into consolidating nodes; add positions only on confirmed structural momentum breakouts with a minimum 2.5x volatility buffer.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require an order-flow imbalance score > 1.5 and a verified breakout of the 15-minute high/low volume node before opening any new derivative order.",
-  "profit_harvest_threshold": "Scale out 50% at +$10.00, trail remaining position with a tight ATR stop, and completely ban micro-harvest closures under -$1.00 net."
+  "new_mandatory_entry_filter": "Require Volume Delta confirmation and Order Book Imbalance > 65% prior to order placement to filter out micro-wicks.",
+  "profit_harvest_threshold": "Lock trailing stop aggressively only after floating profit exceeds +$10.00, letting runners expand cleanly to the +$15.00 to +$30.00 objective."
 }
