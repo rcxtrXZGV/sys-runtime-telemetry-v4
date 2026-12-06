@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T10:07:14.748509+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Consecutive rapid-fire entries (tickets 1727099386 & 1727099389) during high-volatility XAUUSD expansions resulted in clustered stop-loss hits exceeding -$7.21, dwarfing average wins due to premature chasing of momentum wicks.",
-        "risk_asymmetry_flaw": "Loss-to-win ratio inversion caused by wide trailing stops and lack of strict hard-cap dollar loss limits on secondary pyramiding trades, letting drawdowns reach -$7.21 while wins were prematurely harvested between +$0.44 and +$6.57.",
-        "market_regime_mismatch": "Executing breakout entries into thin-liquidity or high-impact news wicks where price immediately reversed by $2-$5, triggering tightly clustered structural stop losses before trend confirmation."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.5,
-        "pyramiding_rule": "Strictly prohibit sequential entries within 15 minutes of a prior loss ticket on the same asset; no adding to losing or volatile breakout positions.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a 3-bar consolidation breakout confirmation with volume/spread expansion matching the directional vector before order authorization.",
-        "profit_harvest_threshold": "Initiate aggressive trailing or tranche-harvesting once floating profit reaches +$12.00 to guarantee asymmetric $15-$30+ runners."
-      },
-      "synthesis_directive": "Enforce a strict maximum loss cap of $5.00 per trade with zero pyramiding into momentum wicks, prioritizing asymmetric $15+ profit runners."
-    },
-    {
       "evolution_timestamp": "2026-12-06T10:08:51.179903+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Consecutive stop-loss hits on XAUUSD around 3720-3765 levels due to aggressive tight stops colliding with high-frequency spread/wick expansion during volatile session crossovers.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing structural stop-locking once floating profit crosses +$3.50 to guarantee net positive yield."
       },
       "synthesis_directive": "Enforce strict single-ticket max dollar limits ($4.50 ceiling) and eliminate correlated simultaneous stacking on XAUUSD to completely lock in risk asymmetry."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T12:00:00.000000+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Stacked consecutive stop-outs on XAUUSD during high-volatility expansion wicks (Tickets 1727099386/1727099389), resulting in magnified capital leakage exceeding individual win sizes.",
+        "risk_asymmetry_flaw": "Losses like -$7.21 and -$4.89 severely breached the $4.00 ceiling, while standard wins hovered between +$0.44 and +$6.57, failing the asymmetric return constraint ($15-$30+).",
+        "market_regime_mismatch": "Entering positions during localized mean-reversion impulses without acknowledging heavy-tailed breakout velocity, causing structural stop-loss hunting."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 4.5,
+        "pyramiding_rule": "Strict prohibition of secondary entries within 30 seconds or 2 points of an initial active stop-loss zone to prevent compounding into falling/rising momentum wicks.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Multi-timeframe order book imbalance validation combined with ATR-normalized volatility band constraints prior to execution.",
+        "profit_harvest_threshold": "Trigger immediate partial profit-taking and trail breakeven at +$8.00 floating gain to ensure asymmetric runner retention toward the $15-$30 target range."
+      },
+      "synthesis_directive": "Enforce a hard maximum risk ceiling of $5.00 on all instruments while locking in trailing stops instantly once floating profits exceed $8.00."
     }
   ]
 }
