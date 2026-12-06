@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly prohibit scale-in entries within 10 seconds or 2.0 ATR of an existing open position in the same direction to prevent clustered liquidations.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero-tolerance rule requiring order book imbalance ratio > 1.6 and volatility percentile < 85th before dispatching market execution.",
-  "profit_harvest_threshold": "Trigger trailing micro-lock mechanism at +$3.00 floating profit to guarantee asymmetric win-to-loss ratios of 3:1."
+  "pyramiding_rule": "Strict prohibition of adding positions within 15 basis points of prior stop-loss clusters or during localized volatility expansion phases.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require a confirmed volume-weighted average price (VWAP) cross and a 3-bar consolidation confirmation before order execution on XAUUSD and BTCUSD.",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit-locks when floating profit hits +$4.50 to prevent truncation of green runs."
 }
