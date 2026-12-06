@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strict prohibition of scaling into consecutive orders within 5 minutes or 1.0 ATR of a prior losing execution.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero order execution allowed without an independent volume-weighted volatility confirmation and an explicit order-flow imbalance score above 65%.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stops or partial profit locks the exact microsecond floating profit crosses +$12.00 to guarantee asymmetric retention."
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; zero pyramiding until the primary order has achieved at least +$10.00 floating profit and moved stop-loss to breakeven.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Mandatory 5-period Exponential Moving Average alignment combined with volume profile delta confirmation before order execution.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stop activation once profit reaches +$12.00 to guarantee a final capture window of $15.00-$30.00+."
 }
