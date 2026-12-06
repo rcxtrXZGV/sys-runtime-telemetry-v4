@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Absolute ban on concurrent multi-ticket scaling within a 1.0-pip price band; subsequent scaling entries require minimum 15-pip structural displacement and verified liquidity rejection.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandatory Delta Volume Imbalance confirmation combined with zero high-impact macro news releases scheduled within a 15-minute execution window.",
-  "profit_harvest_threshold": "Initiate trailing structural stops once floating profit hits +$12.00, executing full partial harvest at +$18.00 to force asymmetric risk-reward profile."
+  "pyramiding_rule": "Strictly prohibit sequential entries within 300 seconds on the same asset; subsequent scale-ins require a minimum favorable excursion of +$10 in the existing position.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Zero order execution allowed during 1-minute Average True Range (ATR) expansions exceeding 3x the 20-period moving average.",
+  "profit_harvest_threshold": "Initiate trailing stop protection at +$8.00 floating profit and enforce immediate profit locking if momentum drops by 50% from peak excursion."
 }
