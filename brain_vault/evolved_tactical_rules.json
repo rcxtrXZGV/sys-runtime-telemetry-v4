@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of scaling into existing positions when floating drawdown exceeds -$2.00; pyramiding is restricted strictly to momentum-confirmed profitable states.",
+  "pyramiding_rule": "Strictly prohibit entering duplicate tickets within a 1-minute window on the same asset; mandate a minimum 15-pip price displacement before scaling into existing trends.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero entry authorized within 15 minutes of Tier-1 macro news releases; volume confirmation via order flow imbalance delta > 65% is required.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stop activation once unrealized gains hit +$4.00 to guarantee a minimum +$2.00 lock-in."
+  "new_mandatory_entry_filter": "Volume delta and order-book imbalance must align with the breakout direction; block all entries if spread exceeds 3x the baseline median.",
+  "profit_harvest_threshold": "Initiate trailing profit locks dynamically once unrealized PnL crosses +$8.00, ensuring maximum capture up to +$30.00 while guaranteeing zero retracement to negative status."
 }
