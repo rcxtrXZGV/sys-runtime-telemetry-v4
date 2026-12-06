@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T12:13:39.045250+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Consecutive stop-loss triggers on XAUUSD during high-volatility liquidity sweeps (e.g., tickets 2147260205 and 2147501547) coupled with correlated multi-ticket stacking into falling momentum.",
-        "risk_asymmetry_flaw": "Maximum losses reached -$7.21 while optimal profit captures capped around +$6.57, failing the asymmetric $4-$6 loss versus $15-$30+ win distribution.",
-        "market_regime_mismatch": "Entering breakout orders during high-impact New York session Gold windows without factoring in aggressive wick rejections and spread widening."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of scaling into losing positions within a 120-second execution window; scale-ins permitted only after initial position achieves +$10.00 unrealized profit and breaks even.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Zero order placement within 15 minutes of high-impact macroeconomic news releases and require an order-flow imbalance confirmation via Level 2 tick delta.",
-        "profit_harvest_threshold": "Initiate aggressive trailing stop-lock or partial harvest when unrealized profit hits +$15.00 to guarantee asymmetric win capture."
-      },
-      "synthesis_directive": "Enforce a hard stop-loss ceiling of $5.00 across all assets, ban correlated multi-ticket entries in identical second windows, and lock in profits before evaporation."
-    },
-    {
       "evolution_timestamp": "2026-12-06T12:15:20.745167+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Consecutive stop-loss hits during high-volatility XAUUSD trend extensions, compounded by duplicate order stacking near critical liquidity zones.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Trigger immediate trailing lock-in when floating profit hits +$12.00 to eliminate evaporation and secure a $15-$30 asymmetric trajectory."
       },
       "synthesis_directive": "Enforce strict outer-bound volatility padding for stop-losses and lock in trailing green at +$12.00 to guarantee asymmetric $15-$30 payouts while strictly capping downside at $4-$5."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T13:33:40.321211+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Tight stop-losses placed directly inside market noise bands on XAUUSD and choppy BTCUSD intraday micro-reversals, causing premature stop-outs followed by immediate trend resumption.",
+        "risk_asymmetry_flaw": "Premature manual or automated harvesting on BTCUSD ('SENTINEL_PEAK_HARVEST') cut winning runs short at +$0.29 to +$1.94, while macro volatility allowed unhedged or wide stops to bleed out up to -$4.03.",
+        "market_regime_mismatch": "Entering during low-liquidity/high-whip consolidation zones without waiting for directional structural breakout confirmation."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Prohibit averaging down into a falling knife; scale-ins strictly permitted only in the direction of the primary trend after a +$10 unrealized buffer is secured on the core position.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require a confirmed 3-period volume delta expansion and structural break of the 15-minute Bollinger Band midline before authorizing order execution.",
+        "profit_harvest_threshold": "Lock in trailing stop-loss to breakeven +$2.00 once open profit hits +$8.00, and let runners extend toward the +$15 to +$30 tier using ATR trailing multipliers."
+      },
+      "synthesis_directive": "Never cut winners prematurely below +$15.00 via arbitrary micro-harvests, and widen stop-loss boundaries outside immediate liquidity wicks to maintain the mandatory $5-$6 risk cap without sacrificing trend duration."
     }
   ]
 }
