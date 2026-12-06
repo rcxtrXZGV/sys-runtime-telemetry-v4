@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of secondary position entries on the same symbol unless the initial trade is locked at breakeven plus 1.5 ATR profit.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require 15-minute post-news ATR stabilization and maximum spread threshold validation before authorizing XAUUSD or BTCUSD orders.",
-  "profit_harvest_threshold": "Activate dynamic trailing stop at +$3.00 unrealized profit to secure at least 60% of peak gains before profit evaporation."
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; multi-order entries on the same timestamp are banned unless momentum confirms a 2x ATR expansion.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require a 3-bar volume confirmation and a Bollinger Band width expansion filter before executing any XAUUSD or BTCUSD order.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stop activation once floating profit reaches +$12.00 to protect gains from evaporating."
 }
