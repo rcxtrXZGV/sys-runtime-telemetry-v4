@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T11:28:28.116773+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Uncalibrated stop-loss placements during high-volatility XAUUSD surges resulted in clustered stop-outs up to -$7.21, while premature profit-taking on minor noise clipped winning potential.",
-        "risk_asymmetry_flaw": "Losses reached -$7.21 while the majority of winning trades were harvested at sub-$2 levels, inverting the required $15-$30 target asymmetric payoff ratio.",
-        "market_regime_mismatch": "Entering during aggressive XAUUSD momentum breakouts without filtering for local order-book liquidity nodes, causing positions to trigger wide sweeps right at structural stop boundaries."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.5,
-        "pyramiding_rule": "Strict prohibition on averaging down or adding size within 60 seconds of a prior stop-loss or during volatile candle wicks; scale-ins only permitted after 1R confirmation in profit.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require multi-timeframe structural volume-weighted divergence confirmation and an absolute exclusion of execution during top-tier high-impact news windows.",
-        "profit_harvest_threshold": "Initiate aggressive trailing stop activation once profit crosses +$4.00 to force execution into the $15-$30 reward band."
-      },
-      "synthesis_directive": "Enforce a hard maximum risk ceiling of $5.00 per trade while strictly locking in trailing profit triggers to force every winning position toward the $15-$30 payout window."
-    },
-    {
       "evolution_timestamp": "2026-12-06T11:30:05.275354+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Execution clustering and chasing high-volatility wicks in XAUUSD caused multiple concurrent stop-losses (-$7.21, -$4.89) to trigger simultaneously during localized liquidity sweeps.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing stop activation as soon as floating profit hits +$6.00 to safeguard profits from evaporating."
       },
       "synthesis_directive": "Enforce strict volatility-adjusted widening of initial stop-losses combined with aggressive scaling-out once $15-$30 profit targets become attainable."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T12:49:16.043287+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Tight stop-losses placed inside local noise bands triggered premature exits on micro-wicks, compounded by micro-scalp executions on BTCUSD that clipped commissions and failed to let high-probability momentum expand.",
+        "risk_asymmetry_flaw": "Losses on BTCUSD (such as -4.03) exceeded optimal containment bounds due to trailing slippage in high-volatility liquidity pockets, while winning exits were prematurely harvested under +3.71.",
+        "market_regime_mismatch": "Entering during high-frequency volatility compression zones without verifying multi-timeframe order book depth, leading to frequent stop hunts on XAUUSD and choppy reversals on BTCUSD."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Prohibit consecutive scaling into a position unless the primary trend exhibits a verified 3-bar directional expansion with zero overlapping wicks.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require volumetric delta confirmation combined with an ATR-adjusted buffer before order submission to completely filter out low-liquidity micro-wicks.",
+        "profit_harvest_threshold": "Initiate aggressive trailing profit secures when unrealized gain crosses +$15.00, locking in minimum +$10.00 to force the risk-reward ratio above 3:1."
+      },
+      "synthesis_directive": "Enforce strict risk asymmetry by widening stop buffers to respect asset volatility while hard-capping max losses at $5.00 and forcing winners to run past $15.00."
     }
   ]
 }

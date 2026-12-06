@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition on adding to positions within 0.1% of an existing active stop-loss level to eliminate falling-knife clustering.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Volume delta must exceed 2.5x the 20-period moving average with a confirmed structural break of the prior 5-minute candle extreme.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stop activation as soon as floating profit hits +$6.00 to safeguard profits from evaporating."
+  "pyramiding_rule": "Prohibit consecutive scaling into a position unless the primary trend exhibits a verified 3-bar directional expansion with zero overlapping wicks.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require volumetric delta confirmation combined with an ATR-adjusted buffer before order submission to completely filter out low-liquidity micro-wicks.",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit secures when unrealized gain crosses +$15.00, locking in minimum +$10.00 to force the risk-reward ratio above 3:1."
 }
