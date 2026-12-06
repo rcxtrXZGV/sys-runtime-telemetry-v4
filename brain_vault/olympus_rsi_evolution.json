@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T11:31:49.192165+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Stacked consecutive entries (tickets 1727099386 and 1727099389) entering into volatile high-frequency momentum wicks without volatility-adjusted spacing, causing multiple simultaneous stop-outs that bypassed risk ceilings.",
-        "risk_asymmetry_flaw": "Maximum losses reached -$7.21 while optimal profit captures were clipped prematurely between +$0.44 and +$6.57, failing to achieve the desired $15-$30 asymmetric return profile.",
-        "market_regime_mismatch": "Fixed-pip stop losses on XAUUSD and BTCUSD triggered during tight mean-reversion pullbacks that preceded continuation moves, misinterpreting normal micro-volatility expansion as trend failure."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against adding correlated lots within 15 minutes of a prior entry or within 2x ATR of an active stop-loss level to eliminate cascading drawdown blocks.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require dynamic ATR expansion confirmation (> 1.5x 20-period baseline) and zero high-impact calendar events within a +/- 30-minute window prior to execution.",
-        "profit_harvest_threshold": "Initiate trailing profit locks at +$10.00 floating gain to guarantee systematic scaling toward the $15-$30 target envelope."
-      },
-      "synthesis_directive": "Enforce strict anti-stacking correlation controls and a hard $5.00 maximum stop-loss ceiling while deploying aggressive trailing triggers to secure $15-$30 asymmetric wins."
-    },
-    {
       "evolution_timestamp": "2026-12-06T11:33:28.633267+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Multiple tickets (e.g., tickets 1727099386 and 1727099389) opened concurrently at identical price levels experienced compounding stop-loss cascades, inflating single-event drawdowns beyond the $6 ceiling.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Trigger aggressive partial profit scaling (50% close) the instant unrealized profit hits +$4.00, converting the remaining position to a risk-free trailing state."
       },
       "synthesis_directive": "Enforce strict volatility-adjusted stop placement with mandatory partial profit scaling at +$4.00 to guarantee asymmetric risk-reward dominance across all asset classes."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T12:52:39.305346+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Stops placed too tightly relative to local micro-volatility, causing premature hunting of positions, paired with rapid scalping exits that curtailed positive drift.",
+        "risk_asymmetry_flaw": "BTCUSD losses scaled up to -$4.03 while wins hovered near +$1.00 to +$3.71, demonstrating an inverted risk-reward ratio during high-frequency churning.",
+        "market_regime_mismatch": "Executing micro-scalping entries during localized mean-reversion wicks without waiting for structural liquidity sweeps."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of adding to positions within 15 minutes of a prior stopped order; absolute cap of 1 scale-in layer permitted only after +$15.00 unrealized profit is locked via trailing stop.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require minimum 3-ATR impulse break of structural range plus a validated order-flow imbalance score > 0.85 before opening any order.",
+        "profit_harvest_threshold": "Initiate aggressive trailing harvest at +$12.00 unrealized profit, scaling out 50% of volume every +$5.00 advance thereafter to force runners to the +$30.00 target."
+      },
+      "synthesis_directive": "Enforce strict volatility-adjusted widening of structural stops up to the $5.00 limit while locking in multi-tier profit targets at +$15.00+ to achieve clean positive risk asymmetry."
     }
   ]
 }
