@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding positions unless existing trades are secured at minimum +1.5R breakeven.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require 15-minute ATR contraction confirmation and momentum alignment (RSI > 55 for long, < 45 for short) before authorizing new orders.",
-  "profit_harvest_threshold": "Lock +50% position profit at +$4.00 gain; activate dynamic trailing harvest only once floating profit exceeds +$6.00."
+  "pyramiding_rule": "Strict prohibition against adding to positions within 100 ticks of a prior entry to avoid compounding into falling/rising micro-wicks.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require a confirmed 3-candle momentum continuation and an ATR threshold expansion > 1.5x before authorizing any market order.",
+  "profit_harvest_threshold": "Disable micro-harvesting; enforce a minimum floating profit lock of +$12.00 before trailing stop engagement is permitted."
 }
