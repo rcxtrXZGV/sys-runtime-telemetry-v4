@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly ban sub-second concurrent multi-position entries. A secondary order is authorized only if position 1 is in profit by at least +1.5x ATR with SL trailed to break-even.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Block orders when 5-minute ATR exceeds 2.0x 1-hour ATR (news/liquidity wick filter) and verify max SL loss calculation <= $4.50 prior to ticket submission.",
-  "profit_harvest_threshold": "Lock in break-even plus $1.00 at +$4.00 unrealized gain; activate dynamic trailing stop targeting $15.00-$30.00 profit runs."
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Absolute prohibition against concurrent scaling into identical price nodes within a 60-second execution window; require a confirmed 1.5 ATR displacement before secondary tranche deployment.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Zero entry authorization during the 15-minute windows prior to and following tier-1 macroeconomic data releases, combined with a mandatory Order Flow Imbalance (OFI) filter > 0.65.",
+  "profit_harvest_threshold": "Lock in 50% of position volume at +$5.00 unrealized profit and trail the remainder with a dynamic parabolic SAR ratchet."
 }

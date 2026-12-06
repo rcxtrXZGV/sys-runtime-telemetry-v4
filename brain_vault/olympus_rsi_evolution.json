@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T08:12:42.449058+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Multiple concurrent entries (e.g., ticket 1727099386 & 1727099389) during high-volatility XAUUSD momentum extensions caused compounded stop-loss breaches up to -$7.21, exceeding the max risk tolerance threshold.",
-        "risk_asymmetry_flaw": "Stop-losses were positioned too loosely during high-impact expansion candles, allowing drawdowns to reach -$7.21 while wins were prematurely capped or truncated at smaller dollar amounts.",
-        "market_regime_mismatch": "Entering breakout orders directly into fast-moving liquidity voids without verifying exhaustion filters, leading to immediate whip-saw hits on tight trailing stops."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit entering multiple correlated positions within a 60-second window; second-layer entries are banned unless the primary trade has achieved at least +$10.00 floating profit and moved its stop-loss to breakeven.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Zero order execution allowed during 15-minute high-impact ATR expansion candles; require a confirmed pullback to a localized micro-support/resistance before firing.",
-        "profit_harvest_threshold": "Aggressively scale out or lock profits via trailing stops once the position reaches +$12.00 to prevent floating gains from eroding into negative outcomes."
-      },
-      "synthesis_directive": "Enforce strict risk caps of $4.00-$5.00 per trade with absolute prohibition on simultaneous multi-lot scaling into unconfirmed momentum."
-    },
-    {
       "evolution_timestamp": "2026-12-06T08:14:25.187960+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Consecutive stop-loss hits on XAUUSD around high-volatility liquidity sweeps (-$7.21, -$4.89) and premature micro-scalp TP closures that failed to cover fixed commission drag.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Lock in break-even plus $1.00 at +$4.00 unrealized gain; activate dynamic trailing stop targeting $15.00-$30.00 profit runs."
       },
       "synthesis_directive": "Enforce hard $4.50 stop-loss cap per position, ban simultaneous order stacking, and mandate a minimum 1:3 risk-to-reward ratio before opening any XAUUSD or Crypto trade."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T09:36:18.362755+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Stacked consecutive market orders (tickets 2147501547 and 2147501548) entered during volatile XAUUSD momentum extensions, breaching volatility stop bands and causing compounding losses up to -$7.21, violating structural risk limits.",
+        "risk_asymmetry_flaw": "Maximum losses reached -$7.21 while optimal profit captures occasionally stalled below $2.00 due to premature tight stops and lack of multi-stage trailing asymmetry.",
+        "market_regime_mismatch": "High-frequency breakout chasing during mid-session high-impact macro wicks on Gold (XAUUSD) caused immediate whipsaws against static stop-loss boundaries."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Absolute prohibition against concurrent scaling into identical price nodes within a 60-second execution window; require a confirmed 1.5 ATR displacement before secondary tranche deployment.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Zero entry authorization during the 15-minute windows prior to and following tier-1 macroeconomic data releases, combined with a mandatory Order Flow Imbalance (OFI) filter > 0.65.",
+        "profit_harvest_threshold": "Lock in 50% of position volume at +$5.00 unrealized profit and trail the remainder with a dynamic parabolic SAR ratchet."
+      },
+      "synthesis_directive": "Enforce hard risk caps with zero concurrent scaling on identical price levels and strict macro-window blackout filters to ensure max loss per ticket never breaches $5.00."
     }
   ]
 }
