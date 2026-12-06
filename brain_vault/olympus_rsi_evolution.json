@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T16:05:14.915422+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Consecutive stop-loss hits on XAUUSD during high-volatility expansion wicks (tickets 1726907993 and 1727099386) combined with premature floating profit closures on crypto/minor runs.",
-        "risk_asymmetry_flaw": "Stop-losses on XAUUSD stretched up to -$7.21 while winning runs were periodically clipped prematurely by static TP triggers before scaling to optimal +$15-$30 asymmetric thresholds.",
-        "market_regime_mismatch": "Entering breakout orders directly into liquidity sweeps during peak NY session momentum shifts without checking localized order-book depth."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding to positions within 15 minutes of a prior stop-loss event on the same symbol; no pyramiding into accelerating counter-trend moves.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require a validated ATR expansion confirmation and an order-flow imbalance score above 65% prior to order execution.",
-        "profit_harvest_threshold": "Initiate trailing profit locks at +$10.00 and execute full partial harvesting at +$15.00 to prevent unrealized gains from evaporating."
-      },
-      "synthesis_directive": "Hard-cap individual stop-losses at $5.00 across all assets and enforce aggressive trailing profit locking at +$10.00 to guarantee risk asymmetry."
-    },
-    {
       "evolution_timestamp": "2026-12-05T16:06:49.037122+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Execution clustering during high-volatility XAUUSD momentum extensions caused multiple stop-losses to trigger sequentially near absolute price extremes (-$7.21 and -$4.89), compounded by premature micro-harvesting on BTCUSD (-$0.46) that cut asymmetric upside short.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing stop-lock or partial scale-out once floating profit reaches +$12.00 to guarantee net positive payoff asymmetry."
       },
       "synthesis_directive": "Enforce strict position-level isolation by banning multi-ticket stacking in identical directional vectors within narrow price bands, capping maximum single-trade risk strictly below $5.00."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T08:41:15.399715+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Unchecked volatility spikes on XAUUSD during high-impact session overlaps breached tight stop-losses, compounded by multi-ticket clustering (tickets 2147501547 and 2147501548) entering simultaneously on falling momentum.",
+        "risk_asymmetry_flaw": "Max loss events reached -$7.21, violating the strict risk envelope, whereas average winning trades prematurely truncated around +$0.50 to +$1.92 due to weak trailing parameters.",
+        "market_regime_mismatch": "System attempted mean reversion and counter-trend scalps during expanding directional momentum breakouts on Gold, resulting in repeated stop-out cascades."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 4.5,
+        "pyramiding_rule": "Strictly prohibit adding positions within 30 seconds or 5 points of an existing trade ticket to eliminate correlated cluster losses.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Multi-timeframe ATR expansion check combined with order-book depth imbalance; entries are blocked if spread exceeds 35% of the average 10-period spread.",
+        "profit_harvest_threshold": "Initiate automated trailing stops at +$4.00 profit to lock in asymmetry targeting $15-$30+ runners."
+      },
+      "synthesis_directive": "Enforce a hard maximum dollar loss cap of $5.00 per trade across all instruments while requiring immediate trailing profit locking once trades exceed +$4.00."
     }
   ]
 }
