@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against opening identical multi-ticket positions on the same asset within a 180-second window to eliminate compounding tail-risk during sudden volatility wicks.",
+  "pyramiding_rule": "Strictly forbid multi-ticket scaling into the same directional leg within a 120-second window; second-tier entries require an independent volatility contraction pattern.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require institutional volume confirmation via 5-period VWAP deviation and absolute zero high-impact news candle overlap before firing any market order.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stop activation as soon as floating profit hits +$10.00 to prevent gains from evaporating, targeting an asymmetric payoff profile of +$15.00 to +$30.00."
+  "new_mandatory_entry_filter": "Mandatory order-flow imbalance filter and structural sweep confirmation on the 15-minute timeframe before any market order is dispatched.",
+  "profit_harvest_threshold": "Implement an aggressive trailing ATR mechanism to lock in baseline gains while allowing runners to scale past $15.00."
 }
