@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit sequential or identical-timestamp layering on the same symbol; no scaling into a position unless the initial trade has moved at least 1.5R into profit and break-even stops are locked.",
+  "pyramiding_rule": "ZERO pyramiding allowed into active drawdowns or untested liquidity wicks; scaling is strictly prohibited unless the initial position has achieved +$10 in floating profit and the stop-loss is locked at breakeven.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a validated multi-timeframe liquidity sweep confirmation and zero high-impact volatility expansion wicks in the prior 3 candles before firing any market order.",
-  "profit_harvest_threshold": "Trigger trailing stops or aggressive scale-out mechanisms immediately upon crossing +$15.00 floating profit to protect gains from evaporating."
+  "new_mandatory_entry_filter": "No order is authorized without a validated order-book imbalance filter and a 3-bar volatility contraction confirmation to prevent entering during high-impact news wicks.",
+  "profit_harvest_threshold": "Aggressively trigger trailing profit lock-in when trades reach +$10, securing partials and scaling out automatically to guarantee asymmetric $15-$30 target runs without giving back floating gains."
 }
