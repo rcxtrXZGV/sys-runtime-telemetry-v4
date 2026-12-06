@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding into negative PnL positions; position scaling permitted only after initial trade reaches +1.5x ATR floating profit with stop moved to break-even.",
+  "pyramiding_rule": "Prohibit adding to positions in floating drawdown; permit pyramiding only after position floating profit exceeds +1.5x ATR and stop-loss is locked at break-even or better.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "SENTINEL_PEAK_HARVEST must be gated by a mandatory hard check: Floating PnL > +$2.50 before exit triggers are evaluated.",
-  "profit_harvest_threshold": "Secure 40% position at +$5.00 profit, step dynamic trail to +$2.50 lock-in, and allow remaining 60% runner to target +$15.00 to +$30.00 expansion zones."
+  "new_mandatory_entry_filter": "SENTINEL_PEAK_HARVEST must be strictly gated: authorized to fire ONLY when floating profit is greater than or equal to +$3.50, disabling sentinel exits during negative float.",
+  "profit_harvest_threshold": "Lock 50% profit at +$5.00 unrealized gain, enable dynamic trailing stop at +$7.50, and let remaining run to +$15.00-$30.00 structural targets."
 }
