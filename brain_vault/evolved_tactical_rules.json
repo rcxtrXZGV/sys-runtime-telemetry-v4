@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of pyramiding into positions showing rapid velocity counter-trend or expanding spreads; only scale in after a verified 15-pip pullback and structural confirmation.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandatory volumetric delta and order book imbalance check; no entry allowed within 15 minutes of high-impact macroeconomic news wicks.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit harvest as soon as unrealized PnL hits +$10.00 to lock in wins toward the $15-$30 target band."
+  "pyramiding_rule": "Zero pyramiding into active momentum counters or clustered price zones; second entries are strictly prohibited until the initial position achieves a 1.5R floating profit and moves its stop to breakeven.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Mandatory order-flow imbalance confirmation and ATR volatility filter check; skip execution if spread exceeds 30% of average 5-minute range.",
+  "profit_harvest_threshold": "Aggressively scale out or lock trailing stops once floating profit hits +$4.00 to prevent asymmetric givebacks."
 }
