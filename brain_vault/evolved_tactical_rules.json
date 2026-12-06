@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of adding to positions within 0.15% of an active basket's average entry price during high ATR expansions.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require minimum 3-tick volume imbalance confirmation and zero-crossing of the fast EMA derivative before market order execution.",
-  "profit_harvest_threshold": "Halt early sentinel harvesting on crypto legs until unrealized profit crosses +$6.00 unless momentum divergence is confirmed on the 1-minute RSI."
+  "pyramiding_rule": "Pyramiding is prohibited unless the primary position is in floating profit by at least +2.0 ATR and the stop-loss is locked at break-even.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require 15-minute market structure shift confirmation and prohibit SENTINEL_PEAK_HARVEST triggers when position PnL is less than +$3.00.",
+  "profit_harvest_threshold": "Activate peak harvest routines only after position profit crosses +$4.00, trailing by no less than 1.5 ATR to allow runs to $15-$30+."
 }

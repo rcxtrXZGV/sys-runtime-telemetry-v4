@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-06T15:46:10.037857+00:00",
+  "timestamp": "2026-12-06T15:49:25.988242+00:00",
   "verdict": "WAIT",
   "symbol": "BTCUSD",
-  "confidence_score": 60,
+  "confidence_score": 45,
   "trade_style": "INTRADAY",
   "lot_size": 0.01,
-  "sl_price": 46250.0,
-  "tp_price": 47240.0,
+  "sl_price": 45950.0,
+  "tp_price": 47150.0,
   "trailing_activation_profit": 5.0,
-  "reversal_sentinel_assessment": "Active BTCUSD positions show mixed performance (one in profit +1.21, one in drawdown -1.31). The latest 15m candles exhibit consolidation near 46,688 with declining volatility and zero volume on the final bars. Momentum is neutral-to-choppy, but no immediate top wick rejection or severe exhaustion flash signal is present yet. Allowing positions to run within current brackets.",
-  "trade_thesis": "Market is in an immediate post-spike consolidation phase across both Gold and Bitcoin following recent liquidity sweeps. No high-asymmetric breakout trigger is active at this exact second. Desks recommend holding off on new entries and maintaining vigilance via the Reversal Sentinel."
+  "reversal_sentinel_assessment": "Both open BTCUSD positions are currently in drawdown (-$0.36 and -$2.88). Price action is consolidating around $46,534 following a rejection near intraday highs of $47,250. However, structure has not broken major support levels (SLs at 45950 and 46250). Holding positions without triggering CLOSE_PROFIT as momentum has not confirmed a deep reversal yet.",
+  "trade_thesis": "Market is exhibiting choppy consolidation across primary assets following recent volatility sweeps. XAUUSD retreated sharply from 3821.8 down to 3783.3, and BTCUSD is range-bound. No clean high-asymmetric breakout is present at this exact moment. Remaining patient and letting active positions work within their defined risk boundaries."
 }
