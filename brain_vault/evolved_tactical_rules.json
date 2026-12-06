@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly forbid opening concurrent positions on the same asset within a 15-minute window; scaling in is permitted only when existing positions are at breakeven or better.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require 15-minute ATR volatility compression and 1-minute order flow confirmation prior to authorizing any XAUUSD or BTCUSD order.",
-  "profit_harvest_threshold": "Lock in 50% floating gain at +$3.00 profit and shift stop-loss to entry + 0.5 ATR once trade reaches +$5.00 gain."
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; multi-order entries on the same asset must be separated by a minimum ATR threshold of 1.5x with positive equity confirmation on prior legs.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Multi-timeframe Order Book Imbalance and Volume Profile POC alignment required; no entries within 15 minutes before or after tier-1 high-impact macroeconomic data releases.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stops or partial scaling once unrealized profit hits $15.00, ensuring maximum targets extend cleanly to $30.00+."
 }
