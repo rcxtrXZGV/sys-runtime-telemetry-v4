@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-06T15:57:30.517935+00:00",
+  "timestamp": "2026-12-06T15:59:10.623535+00:00",
   "verdict": "WAIT",
   "symbol": "BTCUSD",
-  "confidence_score": 45,
+  "confidence_score": 82,
   "trade_style": "INTRADAY",
   "lot_size": 0.01,
-  "sl_price": 45950.0,
-  "tp_price": 47150.0,
+  "sl_price": 0.0,
+  "tp_price": 0.0,
   "trailing_activation_profit": 5.0,
-  "reversal_sentinel_assessment": "Active BTCUSD positions are currently in minor drawdown (-$0.30 and -$2.83). Price action shows consolidation around 46,496 with no immediate parabolic exhaustion or top wick rejection warranting a premature close. Holding positions to let them approach targets.",
-  "trade_thesis": "The quantitative desks observe mixed momentum across assets. Gold experienced a sharp rejection wick at 3821.8 down to 3783.3, signaling extreme intraday volatility and a false breakout trap. Bitcoin is currently consolidating after previous successful harvests. Without a clean, high-probability continuation setup or a required risk-mitigation close on open trades, the optimal sovereign posture is to WAIT."
+  "reversal_sentinel_assessment": "Active BTCUSD longs (tickets 2150048671 and 2150055150) are currently floating at -$1.44 and -$3.97 during an intraday pullback to 46337 after testing 46929. Because positions are currently negative, CLOSE_PROFIT harvest is inactive. Hard stops at 46250 and 45950 protect downside risk while higher-timeframe support around 46000 remains structurally intact.",
+  "trade_thesis": "Capital preservation is paramount. Gold and FX desks display zero-volume liquidity flatlines indicative of weekend market closure, ruling out clean new execution on XAUUSD. Meanwhile, BTCUSD is digesting a rapid drop from 46733 to 46309, testing local support. Adding exposure now would violate fund risk parameters given current active positions and negative floating equity. Standing aside to let existing stops manage risk."
 }
