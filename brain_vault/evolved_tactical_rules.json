@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition on stacking concurrent orders within a 5-pip range; subsequent entries require a verified structural pullback and positive floating profit confirmation.",
+  "pyramiding_rule": "Strictly prohibit simultaneous or correlated multi-ticket scaling in high-volatility windows; subsequent entries require a minimum 3.0 ATR price separation and positive trade migration to breakeven.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero execution permitted within 15 minutes of major high-impact news windows; required order-flow delta alignment on lower timeframes.",
-  "profit_harvest_threshold": "Initiate trailing stops once unrealized gains exceed +$10.00 and execute aggressive partial harvesting at +$15.00."
+  "new_mandatory_entry_filter": "Zero order execution during high-impact structural expansion wicks unless confirmed by an explicit order book imbalance and an institutional volume delta profile greater than 2.5 sigma.",
+  "profit_harvest_threshold": "Deploy dynamic trailing stops on winning runs reaching +$10 to guarantee lock-in, forcing exits before floating profits evaporate."
 }
