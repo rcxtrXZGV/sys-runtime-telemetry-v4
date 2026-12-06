@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit stacked duplicate entries within a 3-pip window; mandatory minimum spacing of 10 pips and positive unrealized profit confirmation on existing tranches before scaling in.",
+  "pyramiding_rule": "Prohibit simultaneous secondary order execution within 5 minutes of an initial losing ticket; enforce strict trend confirmation via structural break before scaling in.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require Volume Delta confirmation and a 5-second structural price pause against the prevailing micro-trend before committing order execution.",
-  "profit_harvest_threshold": "Trigger partial profit sweeps dynamically when floating profit reaches +$3.50 to lock in gains before volatility reversion, letting remaining runners scale toward the +$15.00-$30.00 objective."
+  "new_mandatory_entry_filter": "Require minimum 1.5x ATR distance from immediate micro-support/resistance and block entries during confirmed high-impact economic news windows.",
+  "profit_harvest_threshold": "Trigger trailing scalar lock-in automatically once floating profit crosses +$12.00 to guarantee runner target of +$15.00 to +$30.00+."
 }

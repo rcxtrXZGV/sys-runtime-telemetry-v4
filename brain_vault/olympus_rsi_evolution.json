@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T11:03:24.575311+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Multiple concurrent entries (e.g., tickets 1727099386 and 1727099389) during high-volatility XAUUSD momentum surges resulted in clustered stop-loss hits, compounding directional drawdown up to -$7.21.",
-        "risk_asymmetry_flaw": "Stop-losses were positioned too wide relative to immediate micro-structure volatility spikes (reaching -$7.21 on gold), while successful trades were clipped prematurely via micro-tp triggers or trailing stops before realizing the desired $15-$30+ asymmetric potential.",
-        "market_regime_mismatch": "Executing fixed-distance stop orders during accelerated order-book sweeps in XAUUSD caused slippage and premature structural invalidation during high-impact session transitions."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Zero pyramiding into active retracements; subsequent scale-in orders are strictly forbidden unless the initial position has achieved a minimum +$10.00 floating profit and moved to break-even.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Mandatory order-book imbalance check and 3-period ATR volatility envelope filter; no trade execution within 15 minutes of high-impact macroeconomic tier-1 prints.",
-        "profit_harvest_threshold": "Scale out 50% of volume at +$10.00, trail remaining position aggressively with a 1 ATR dynamic step to capture $15-$30+ structural extensions."
-      },
-      "synthesis_directive": "Enforce absolute $5.00 maximum stop-loss boundaries per trade and scale out at +$10.00 to force a permanent skew toward $15-$30 asymmetric winners."
-    },
-    {
       "evolution_timestamp": "2026-12-06T11:05:01.239208+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Tight stop-losses placed directly inside institutional liquidity sweeps (XAUUSD hits at 3720.30 and 3764.95) combined with premature micro-scalp executions netting sub-optimal gains (-$7.21 max loss vs +$1.92 minor win).",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Trigger partial profit sweeps dynamically when floating profit reaches +$3.50 to lock in gains before volatility reversion, letting remaining runners scale toward the +$15.00-$30.00 objective."
       },
       "synthesis_directive": "Enforce strict spatial anti-clustering on entries and hard-cap maximum individual stop-losses at exactly $5.00 while scaling out winners early to preserve statistical expectancy."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T12:30:00.000000+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Execution too close to macro volatility bands on XAUUSD, resulting in tight stop-loss sweeps (-$7.21 max loss) during consolidation liquidity grabs.",
+        "risk_asymmetry_flaw": "Simultaneous multi-ticket entries in XAUUSD caused correlated stacking of losses, breaching the desired $4-$6 loss containment ceiling on ticket 1727099386.",
+        "market_regime_mismatch": "Failing to adjust stop-loss buffers dynamically for expanding ATR during high-frequency XAUUSD price swings, leading to premature stop-out before directional continuation."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Prohibit simultaneous secondary order execution within 5 minutes of an initial losing ticket; enforce strict trend confirmation via structural break before scaling in.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require minimum 1.5x ATR distance from immediate micro-support/resistance and block entries during confirmed high-impact economic news windows.",
+        "profit_harvest_threshold": "Trigger trailing scalar lock-in automatically once floating profit crosses +$12.00 to guarantee runner target of +$15.00 to +$30.00+."
+      },
+      "synthesis_directive": "Strictly cap single-trade risk at $5.00 with zero correlated stacking on XAUUSD, enforcing dynamic ATR-buffered stops to protect downside while letting winning asymmetric distributions run above $15.00."
     }
   ]
 }
