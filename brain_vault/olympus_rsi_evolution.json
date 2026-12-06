@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T08:26:02.999917+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Unchecked accumulation of multi-ticket cluster orders near institutional liquidity pools (e.g., tickets 1727099386 and 1727099389) triggered simultaneous stop-outs, amplifying single-event drawdown beyond acceptable risk limits.",
-        "risk_asymmetry_flaw": "Losses such as -$7.21 breached the desired $4-$6 target boundary due to erratic slippage during high-velocity price discovery phases, whereas winners were prematurely clipped under $7.00.",
-        "market_regime_mismatch": "Executing parallel trend-continuation entries during volatile XAUUSD breakout runs without factoring in instantaneous mean-reversion wicks and spread widening."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit entering duplicate tickets within a 1-minute window on the same asset; mandate a minimum 15-pip price displacement before scaling into existing trends.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Volume delta and order-book imbalance must align with the breakout direction; block all entries if spread exceeds 3x the baseline median.",
-        "profit_harvest_threshold": "Initiate trailing profit locks dynamically once unrealized PnL crosses +$8.00, ensuring maximum capture up to +$30.00 while guaranteeing zero retracement to negative status."
-      },
-      "synthesis_directive": "Enforce strict single-ticket execution limits per zone and hardcap maximum allowable dollar loss per trade at exactly $5.00 across all instruments."
-    },
-    {
       "evolution_timestamp": "2026-12-06T08:27:36.230447+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Uncapped stop-losses reaching up to -$7.21 on XAUUSD combined with duplicate concurrent entries (tickets 1727099386 & 1727099389) during high-volatility liquidity sweeps.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing stop-lock or partial harvest when unrealized profit reaches +$12.00 to guarantee asymmetric $15-$30+ win distribution."
       },
       "synthesis_directive": "Enforce a rigid $5.00 maximum stop-loss ceiling per ticket while expanding asymmetric profit targets to secure $15-$30+ runs through dynamic trailing locks."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T09:49:59.341847+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Uncontrolled position stacking at identical timestamps (17:01:24) combined with overly wide stop-loss placement on ticket 1727099386 (-$7.21), resulting in aggregate single-move drawdown exceeding risk limits.",
+        "risk_asymmetry_flaw": "Premature exit on winners (harvesting minor gains like +$0.44 and +$1.92) while allowing single trade losses (-$7.21) and correlated position clusters to breach the $5.00 max risk threshold.",
+        "market_regime_mismatch": "Executing breakout entries into high-volatility liquidity wicks around key round numbers (3720.00, 3724.00) without ATR volatility expansion filters."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Absolute ban on adding secondary positions unless existing position is +1.5R in profit with SL locked at breakeven; max 1 active execution per symbol per 15-minute window.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require ATR volatility spread check and minimum 1:2.5 projected Risk-to-Reward ratio; block entry if spread exceeds 15% of standard candle range.",
+        "profit_harvest_threshold": "Activate dynamic trailing stop at +$3.00 unrealized gain; lock 60% floating profit at +$5.00, letting remaining position run to primary target."
+      },
+      "synthesis_directive": "Enforce a hard absolute per-trade drawdown cap of $5.00, eliminate concurrent same-second position stacking, and scale dynamic trailing stops to preserve positive expected value."
     }
   ]
 }

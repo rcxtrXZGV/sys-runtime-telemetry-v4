@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of grid/basket scaling into active volatility wicks; mandatory minimum 0.15% price separation and confirmed order-flow imbalance before any secondary layer addition.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero-order execution permitted during 1-minute ATR spikes exceeding 2.5x standard deviation; require multi-timeframe structural volume confirmation prior to market entry.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stop-lock or partial harvest when unrealized profit reaches +$12.00 to guarantee asymmetric $15-$30+ win distribution."
+  "pyramiding_rule": "Absolute ban on adding secondary positions unless existing position is +1.5R in profit with SL locked at breakeven; max 1 active execution per symbol per 15-minute window.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require ATR volatility spread check and minimum 1:2.5 projected Risk-to-Reward ratio; block entry if spread exceeds 15% of standard candle range.",
+  "profit_harvest_threshold": "Activate dynamic trailing stop at +$3.00 unrealized gain; lock 60% floating profit at +$5.00, letting remaining position run to primary target."
 }
