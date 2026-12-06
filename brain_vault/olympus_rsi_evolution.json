@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T11:25:16.200583+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Execution clustering on XAUUSD around high-volatility institutional liquidity sweeps (16:15 to 18:55 UTC) where stop losses were placed inside normal localized market noise bands ($4.89 to $7.21 losses), compounded by duplicate ticket entries (orders 2147501547 and 2147501548) scaling into adverse momentum.",
-        "risk_asymmetry_flaw": "Max losses (-$7.21) exceeded typical winning gains due to lagging trailing stop activation and premature manual or tight stop-out placement before structural expansions could materialize.",
-        "market_regime_mismatch": "Trend-continuation entries during late-session XAUUSD chop zones, resulting in whipsaws that triggered tight structural stop-losses prior to directional continuation."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.5,
-        "pyramiding_rule": "Strict prohibition against scaling into losing positions within a 15-minute window; secondary orders authorized only after the initial position has achieved a +$5.00 floating profit and breakeven stop-loss lock.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Zero order execution during high-impact volume spikes unless confirmed by a multi-timeframe order book imbalance and an ATR expansion filter exceeding 1.5x the 20-period moving average.",
-        "profit_harvest_threshold": "Initiate aggressive trailing stop contraction (lock-in mode) the moment any position achieves +$10.00 profit to guarantee asymmetric $15-$30+ runners."
-      },
-      "synthesis_directive": "Enforce strict hard stop caps at $4.50 on Gold and mandate a minimum +$5.00 floating profit prerequisite before allowing any position pyramiding."
-    },
-    {
       "evolution_timestamp": "2026-12-06T11:26:52.062438+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Consecutive scaling (tickets 1727099386 & 1727099389) into high-volatility XAUUSD wicks caused simultaneous stops totaling over $9.31, while floating profits in winning cycles were prematurely closed or choked by wide structural stop gaps ($7.21 max loss vs $6.57 max win).",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Scale out 50% of volume at +$10, trail remaining position with an aggressive parabolic SAR to capture $15-$30+ outlier runs."
       },
       "synthesis_directive": "Enforce absolute $4-$6 risk parameters while locking asymmetric profit expansion triggers to force winning runs into the $15-$30+ band."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T12:46:00.269218+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Tight stop-losses placed immediately around market noise boundaries in XAUUSD and BTCUSD triggered premature exits before directional continuation, coupled with micro-scalping minor losses on fragmented rapid tickets.",
+        "risk_asymmetry_flaw": "Losses like BTCUSD -$4.03 exceeded optimal profit harvest tickets (+1.02 to +3.71), inverting the desired asymmetric risk-reward profile of $4-$6 max loss to $15-$30+ wins.",
+        "market_regime_mismatch": "Entering high-volatility liquidity sweeps without confirming macro order-flow imbalance, causing entries right into wick spikes that immediately clipped structural stop-losses."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding to losing positions (no averaging down); pyramiding is authorized only on profitable positions exhibiting >2x ATR momentum confirmation and positive order-flow delta.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Mandatory multi-timeframe volume-weighted momentum filter and absolute spread/volatility ceiling check to block entries during high-impact news wicks.",
+        "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in via Sentinel Peak Harvest once unrealized gains exceed +$6.00 to guarantee progression toward $15-$30+ win targets."
+      },
+      "synthesis_directive": "Enforce strict volatility-adjusted widening of structural stop-losses within a strict $4-$6 risk envelope while locking in runaway profits aggressively past +$6.00 to force asymmetric $15-$30+ payouts."
     }
   ]
 }
