@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T12:26:46.579408+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Simultaneous multi-ticket executions during high-volatility liquidity sweeps triggered tight stop-losses prematurely, particularly in XAUUSD near psychological round numbers.",
-        "risk_asymmetry_flaw": "Losses like -$7.21 breached the desired $4-$6 cap due to slippage during macro news wicks, while winning trades closed prematurely between +$1.02 and +$3.71, failing to hit the $15-$30 target band.",
-        "market_regime_mismatch": "Entering during chaotic intraday reversals without accounting for local order book imbalance, leading to immediate whipsaw hits on trailing and rigid stops."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Zero pyramiding into negative floating positions; absolute ban on averaging down or opening duplicate tickets within 5 minutes of a prior entry on the same symbol.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Volume delta and order book imbalance must confirm momentum direction by at least 1.8x baseline before order placement is authorized.",
-        "profit_harvest_threshold": "Scale out 50% of volume at +$10, trail remaining position aggressively using ATR multiples to capture the full $15-$30 asymmetric payout."
-      },
-      "synthesis_directive": "Strictly cap individual losses at $5.00 via precise volatility-adjusted stops and enforce asymmetric profit running to reach the $15-$30 target zone."
-    },
-    {
       "evolution_timestamp": "2026-12-06T12:28:14.092491+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Multiple tickets placed clustered around round-number price thresholds (e.g., XAUUSD at 3720, 3765) during high volatility expansions, causing simultaneous stop-loss hits and inflated single-event drawdowns.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Disable micro-harvest triggers under +$5.00; allow runners to compound systematically targeting the +$15.00 to +$30.00 asymmetric payout window."
       },
       "synthesis_directive": "Enforce strict risk boundaries by capping all single-trade losses between $4-$6 while mandating that winning positions run unhindered to the $15-$30 target zone."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T13:46:19.065464+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Stop-loss placement sat too close to institutional liquidity clusters, causing premature whipsaw exits on BTCUSD and XAUUSD.",
+        "risk_asymmetry_flaw": "The largest loss (-$4.03) exceeded multiple individual peak-harvest profits because trailing activation limits failed to lock down minor gains fast enough.",
+        "market_regime_mismatch": "High-frequency volatility wicks triggered 'SENTINEL_PEAK_HARVEST' exits prematurely while entering mid-retracement waves without sufficient confirmation."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Prohibit scaling into losing positions; only add layers when existing units show a minimum unrealized profit of +$2.00.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require a volume-weighted delta confirmation combined with a 3-bar structural break before opening any trade.",
+        "profit_harvest_threshold": "Instantly initiate trailing lock when floating profit hits +$3.00 to guarantee net positive closures."
+      },
+      "synthesis_directive": "Enforce strict asymmetric risk boundaries by capping all downside exposure at $5.00 while dynamically trailing profits to secure $15-$30 targets."
     }
   ]
 }
