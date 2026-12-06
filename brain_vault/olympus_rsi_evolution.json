@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T06:14:01.234726+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Consecutive stop-loss hits on XAUUSD near major round-number liquidity zones ($3720 and $3765) due to tight structural noise, compounded by a $7.21 outlier loss exceeding the target risk threshold.",
-        "risk_asymmetry_flaw": "The largest losses (-$7.21 and -$4.89) violated the strict maximum risk envelope of $4-$6, while winning trades capped out too early relative to potential runners.",
-        "market_regime_mismatch": "High-frequency volatility wicks during New York session closes triggered premature stop-outs on gold before trend continuation could manifest."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Zero pyramiding into falling knives; secondary entries are strictly prohibited unless the initial position has achieved at least 1.5R in unrealized profit and moved to break-even.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a localized order-block sweep and volume delta confirmation on the 5-minute timeframe before executing any XAUUSD or BTCUSD order.",
-        "profit_harvest_threshold": "Scale out 50% of position size at +$10.00 and trail the remaining portion using an ATR-based dynamic parabolic stop to capture $15-$30+ runs."
-      },
-      "synthesis_directive": "Enforce a hard absolute risk cap of $5.00 per trade and mandate a 5-minute volume delta confirmation filter prior to all order executions."
-    },
-    {
       "evolution_timestamp": "2026-12-06T08:00:28.355122+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Unchecked volatility expansion during aggressive XAUUSD trend extensions triggered clustering stop-losses, compounded by rapid multi-ticket entries near local extremes.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Dynamic trailing stop activation at +$4.00 profit to protect gains, locking in runners to achieve the $15-$30+ upside asymmetry."
       },
       "synthesis_directive": "Enforce absolute capital preservation by capping maximum risk per trade at $5.00, prohibiting clustered execution levels, and trailing aggressive profits to scale winners past $15.00."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T09:19:30.465429+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Consecutive stop-loss hits on XAUUSD during high-volatility mean-reversion sessions (tickets 2147260205 and 2147501547) coupled with dual-entry clustering, resulting in an aggregate loss exceeding the single-ticket hard cap.",
+        "risk_asymmetry_flaw": "Losses on XAUUSD reached -$7.21 while the winning trades failed to reach the optimal $15-$30 asymmetric expansion target, clipping gains prematurely or failing to scale out of runner positions.",
+        "market_regime_mismatch": "System entered breakouts during high-impact news wicks without incorporating real-time order book liquidity exhaustion metrics, getting caught on the wrong side of sharp liquidity sweeps."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Absolute prohibition against stacking multiple orders within the same 5-minute price band; pyramiding is restricted strictly to profitable positions exhibiting a minimum +$8.00 floating cushion.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Zero order execution within +/- 7 minutes of high-impact macroeconomic tier-1 releases, combined with a mandatory 3-period volume profile confirmation filter.",
+        "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in once open trade equity crosses +$10.00, ensuring runners expand toward the $15-$30 asymmetric target."
+      },
+      "synthesis_directive": "Enforce a strict hard cap of $5.00 max risk per trade with zero order clustering, and mandate aggressive trailing profit locks on all green runs exceeding $10.00."
     }
   ]
 }
