@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; multi-order entries on the same timestamp are banned unless momentum confirms a 2x ATR expansion.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a 3-bar volume confirmation and a Bollinger Band width expansion filter before executing any XAUUSD or BTCUSD order.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stop activation once floating profit reaches +$12.00 to protect gains from evaporating."
+  "pyramiding_rule": "Zero pyramiding into losing positions; scale-ins are strictly prohibited unless the initial tranche has achieved a minimum 1.5R profit and moved the stop-loss to breakeven.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require an ATR-based volume confirmation spike and a 3-bar structural rejection wick before authorizing any breakout order.",
+  "profit_harvest_threshold": "Initiate trailing profit capture or scale out 50% of the position upon reaching +$8.00 floating profit to prevent profit evaporation."
 }
