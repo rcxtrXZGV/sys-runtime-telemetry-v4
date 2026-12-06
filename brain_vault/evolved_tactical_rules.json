@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit rapid-fire multi-entry accumulation within a 5-minute window; subsequent layers require a minimum 3 ATR displacement and documented profit cushion on the preceding tranche.",
+  "pyramiding_rule": "Strictly prohibit adding volume into high-volatility retracement nodes; require a minimum +$5.00 floating profit cushion before scaling up.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory order block or liquidity sweep confirmation combined with a 3-period EMA slope alignment before market execution is authorized.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stop-lock or partial scale-out once floating profit hits +$12.00 to guarantee net retention toward the $15-$30+ target zone."
+  "new_mandatory_entry_filter": "Require dynamic ATR volatility expansion confirmation and zero-spread liquidity depth before order execution.",
+  "profit_harvest_threshold": "Scale out 50% of position at +$10.00 and trail remainder via structural parabolic SAR to target $15-$30+ wins."
 }
