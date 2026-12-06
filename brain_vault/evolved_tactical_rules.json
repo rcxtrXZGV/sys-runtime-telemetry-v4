@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit opening multiple concurrent orders within the exact same 10-second window on the same asset; all scale-ins must require a minimum of 0.15% price displacement and a confirmed structural higher-low or lower-high.",
+  "pyramiding_rule": "Strictly prohibit sequential entries within 50 pips or 5 dollars of an existing floating loss position; no scaling into falling knives.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "No order execution is permitted unless the micro-order-book imbalance exceeds 65% in the direction of the trade and spread is within 1.2x of the 20-period median.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stops or partial profit trims when unrealized gains reach +$12.00, ensuring runners can expand to the $15-$30 target without giving back floating capital."
+  "new_mandatory_entry_filter": "Require an institutional volume-weighted order block touch combined with a zero-lag MACD crossover confirmation prior to order dispatch.",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit locks at +$10.00 with partial scaling to ensure ultimate runners reach the +$15 to +$30 objective."
 }
