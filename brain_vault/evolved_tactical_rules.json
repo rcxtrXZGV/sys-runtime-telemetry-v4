@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict ban on adding secondary positions unless the primary trade is securing >= +1.5 ATR profit with trailing stop locked at breakeven + commissions.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandate entry authorization only when spread is below 1.2x median and ATR(14) slope is non-climax, blocking entries within 15 minutes of major economic releases.",
-  "profit_harvest_threshold": "Lock 50% volume at +$8.00 floating gain, activate tight dynamic trail at +$12.00, and trigger aggressive Sentinel harvest upon 2-bar reversal."
+  "pyramiding_rule": "Strict prohibition on stacking identical direction orders within a 30-pip window; mandatory minimum price displacement of 1.5x ATR before adding to a winning position.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Zero order placement within a +/- 15-minute window of high-impact tier-1 news events, combined with an active Order Book imbalance filter confirming institutional volume absorption.",
+  "profit_harvest_threshold": "Scale out 50% of volume at +$10.00 floating profit and trail remaining position with an institutional breakeven stop plus ATR buffer to force asymmetry targeting $15-$30+."
 }

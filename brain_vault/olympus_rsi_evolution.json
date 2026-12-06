@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T14:33:25.080862+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Consecutive stop-loss hits on XAUUSD near high-volatility liquidity clusters (e.g., tickets 1726907993 and 1727099386) combined with multiple simultaneous entries triggering stacked losses exceeding -$7.00.",
-        "risk_asymmetry_flaw": "Simultaneous multi-ticket executions without strict aggregate loss caps per market structure node resulted in drawdown clusters bypassing individual $4-$6 limits.",
-        "market_regime_mismatch": "Executing breakout entries into aggressive London/New York session overlap mean-reversion wicks, causing immediate stop hunts on tight tolerances."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Zero pyramiding into negative floating positions; maximum 1 sub-lot add allowed only when primary position is in +$10.00 profit and trailing stop is locked at break-even.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "No order execution within 15 minutes of Tier-1 macroeconomic news releases, and requirement of a confirmed 5-minute ATR breakout envelope closure before entry.",
-        "profit_harvest_threshold": "Initiate aggressive trailing harvest via Sentinel Peak protocol once floating profit reaches +$12.00 to prevent erosion into commissions and negative closes."
-      },
-      "synthesis_directive": "Enforce a strict maximum cumulative risk ceiling of $5.00 per trade cluster and mandate a 15-minute news blackout window prior to all XAUUSD and BTCUSD executions."
-    },
-    {
       "evolution_timestamp": "2026-12-05T14:35:01.871346+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Consecutive stop-loss hits on XAUUSD near high-volatility breakout nodes ($7.21 and $4.89 losses) caused by tight structural stops placed directly inside high-frequency liquidity sweeps.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Lock 50% volume at +$8.00 floating gain, activate tight dynamic trail at +$12.00, and trigger aggressive Sentinel harvest upon 2-bar reversal."
       },
       "synthesis_directive": "Enforce a strict hard cap of $5.00 max risk per trade and eliminate unhedged position stacking on XAUUSD to guarantee positive asymmetric expectancy."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T01:00:39.794615+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "XAUUSD fixed-pip and narrow structural stops got hunted during high-volatility liquidity sweeps around the $3720-$3765 range, compounded by premature execution into noisy news wicks.",
+        "risk_asymmetry_flaw": "The largest individual loss (-$7.21) exceeded the targeted risk band of $4-$6 due to unhedged multiple entry execution (ticket 1727099386/1727099389 stacking on a single collapsing pivot).",
+        "market_regime_mismatch": "Attempting mean-reversion and rigid breakout tracking during aggressive momentum expansion intervals in Gold without volatility-adjusted ATR buffers."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition on stacking identical direction orders within a 30-pip window; mandatory minimum price displacement of 1.5x ATR before adding to a winning position.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Zero order placement within a +/- 15-minute window of high-impact tier-1 news events, combined with an active Order Book imbalance filter confirming institutional volume absorption.",
+        "profit_harvest_threshold": "Scale out 50% of volume at +$10.00 floating profit and trail remaining position with an institutional breakeven stop plus ATR buffer to force asymmetry targeting $15-$30+."
+      },
+      "synthesis_directive": "Enforce hard $5.00 maximum dollar-risk per trade across all instruments with zero concurrent stacking in high-volatility Gold zones."
     }
   ]
 }
