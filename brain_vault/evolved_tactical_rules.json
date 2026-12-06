@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit position scaling unless existing open position exhibits at least +1.5R unrealized profit with stop-loss trailing at breakeven + spread.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandate M15 ATR expansion (>1.2x 20-period baseline) and cumulative volume delta alignment before authorizing market orders.",
-  "profit_harvest_threshold": "Lock breakeven at +$2.50 gain; initiate aggressive 50% partial harvest at +$6.00 and dynamic trailing stop at +$10.00."
+  "pyramiding_rule": "Strict prohibition of adding position volume within 30 seconds of a prior fill or during sub-minute volatility spikes exceeding 2 ATR.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require a 3-bar structural confirmation close beyond local micro-range boundaries alongside volume delta expansion prior to order execution.",
+  "profit_harvest_threshold": "Instantly lock trailing stops to break-even + spread once floating profit hits +$3.50, and execute partial harvesting only at or above +$6.00."
 }
