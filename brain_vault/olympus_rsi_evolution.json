@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T13:24:30.387871+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Tight structural stop-losses on XAUUSD and BTCUSD were repeatedly hunted by high-frequency liquidity sweeps prior to directional continuation.",
-        "risk_asymmetry_flaw": "Losses in BTCUSD scaled up to -$4.03 while early wins were clipped at +$1.02 to +$3.66, failing the $15-$30 asymmetric return objective.",
-        "market_regime_mismatch": "Entering during localized consolidation wicks without multi-timeframe order book imbalance confirmation."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding volume into high-volatility retracement nodes; require a minimum +$5.00 floating profit cushion before scaling up.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require dynamic ATR volatility expansion confirmation and zero-spread liquidity depth before order execution.",
-        "profit_harvest_threshold": "Scale out 50% of position at +$10.00 and trail remainder via structural parabolic SAR to target $15-$30+ wins."
-      },
-      "synthesis_directive": "Enforce wide asymmetric profit targets ($15-$30+) while strictly bounding max risk to $5.00 via volatility-adjusted stop placements."
-    },
-    {
       "evolution_timestamp": "2026-12-06T13:25:55.865734+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Tight structural stop-losses clipped by high-frequency spread widening and high-volatility wicks during session transitions, combined with premature micro-harvesting on BTCUSD.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Lock 50% volume at +$4.00 profit mark and engage parabolic trailing stop of 1.5x ATR once floating profit exceeds +$7.50."
       },
       "synthesis_directive": "Disable SENTINEL_PEAK_HARVEST in sub-1.0 ATR range chop to prevent sub-dollar noise cut-outs and allow trades to reach target asymmetry."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T15:39:21.637454+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Premature peak harvesting and tight stop-loss triggering during high-volatility micro-pullbacks on BTCUSD.",
+        "risk_asymmetry_flaw": "Several SENTINEL_PEAK_HARVEST closures clipped trades prematurely into minor dips instead of letting high-conviction trends expand to the $15-$30 target zone.",
+        "market_regime_mismatch": "Executing continuous entries during fast directional expansion phases without filtering for localized consolidation wicks, causing unnecessary stop outs."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding to positions within 0.1% of a local structural high or low to avoid catching falling knives or topping tails.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require a 3-bar confirmation close beyond the local volatility band before opening any new directional execution.",
+        "profit_harvest_threshold": "Disable aggressive peak harvesting on trades under $10.00; allow trailing stops to manage open profit until a minimum $15.00 asymmetric target is secured."
+      },
+      "synthesis_directive": "Enforce a hard minimum profit lock of $15.00 on winning runs and restrict premature peak harvesting to protect the asymmetry ratio."
     }
   ]
 }
