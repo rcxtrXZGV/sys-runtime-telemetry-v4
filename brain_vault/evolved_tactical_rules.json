@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit all secondary additions if the initial position has not achieved a minimum +$5.00 floating cushion and broken past structural 15-minute resistance.",
+  "pyramiding_rule": "Strictly prohibit adding to positions unless the initial trade has moved at least +$10 in floating profit and volatility contraction is confirmed.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require order-flow imbalance confirmation (bid/ask delta > 65%) and a 5-period ATR volatility expansion filter before authorizing execution.",
-  "profit_harvest_threshold": "Instantly initiate trailing lock-in via Sentinel Peak Harvest once position profit reaches +$12.00 to prevent evaporation of floating gains."
+  "new_mandatory_entry_filter": "Require a minimum order book imbalance ratio of 2.5:1 and structural confirmation via volume delta before executing any order.",
+  "profit_harvest_threshold": "Secure 50% of open positions when unrealized profit hits +$15.00, trailing the remainder to capture runs up to +$30.00."
 }
