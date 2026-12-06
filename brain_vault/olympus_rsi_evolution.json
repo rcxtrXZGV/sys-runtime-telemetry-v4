@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T11:26:52.062438+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Consecutive scaling (tickets 1727099386 & 1727099389) into high-volatility XAUUSD wicks caused simultaneous stops totaling over $9.31, while floating profits in winning cycles were prematurely closed or choked by wide structural stop gaps ($7.21 max loss vs $6.57 max win).",
-        "risk_asymmetry_flaw": "Loss-to-win distribution ratio inverted; maximum loss of -$7.21 exceeded maximum profitable target captures due to improper trailing stop activation and absence of hard dollar loss containment.",
-        "market_regime_mismatch": "Execution during aggressive London-to-New York macro cross-flows without session-specific ATR-normalized volatility filters, causing standard order blocks to trigger high-impact breakout stop-hunts."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of scaling into correlated positions within a 120-second timeframe; multi-ticket entries on XAUUSD are limited to a single active tranche until unrealized profit crosses +$3.00.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Zero entry authorized during 15-minute high-impact liquidity sweeps unless volume delta confirms institutional absorption and spread is below 35% of prevailing ATR.",
-        "profit_harvest_threshold": "Initiate aggressive trailing stop at 50% max excursion once floating profit crosses +$4.00 to lock gains before retracement wicks."
-      },
-      "synthesis_directive": "Enforce a hard absolute loss cap of $5.00 per instrument trade, ban simultaneous correlated pyramiding, and mandate instant partial profit harvesting when positions turn green by +$4.00."
-    },
-    {
       "evolution_timestamp": "2026-12-06T11:28:28.116773+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Uncalibrated stop-loss placements during high-volatility XAUUSD surges resulted in clustered stop-outs up to -$7.21, while premature profit-taking on minor noise clipped winning potential.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in via Sentinel Peak Harvest once unrealized gains exceed +$6.00 to guarantee progression toward $15-$30+ win targets."
       },
       "synthesis_directive": "Enforce strict volatility-adjusted widening of structural stop-losses within a strict $4-$6 risk envelope while locking in runaway profits aggressively past +$6.00 to force asymmetric $15-$30+ payouts."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T12:47:39.091266+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Tight stop-losses placed immediately below high-frequency liquidity pools on XAUUSD and BTCUSD triggered rapid hunt-and-reverse sweeps before macro direction manifested.",
+        "risk_asymmetry_flaw": "Premature exits on winning micro-scalps capped upside ($1.02-$3.71) while letting aberrant momentum slips breach full risk bounds (-$4.03 on BTCUSD).",
+        "market_regime_mismatch": "Executing micro-grid entries during mean-reverting chop zones without verifying structural breakout volatility."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition on adding to positions within 0.1% of an existing active stop-loss level to eliminate falling-knife clustering.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Volume delta must exceed 2.5x the 20-period moving average with a confirmed structural break of the prior 5-minute candle extreme.",
+        "profit_harvest_threshold": "Initiate aggressive trailing stop activation as soon as floating profit hits +$6.00 to safeguard profits from evaporating."
+      },
+      "synthesis_directive": "Enforce strict volatility-adjusted widening of initial stop-losses combined with aggressive scaling-out once $15-$30 profit targets become attainable."
     }
   ]
 }
