@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strict prohibition of scaling into positions within 15 minutes of a previous stop-loss hit on the same asset; multi-ticket scaling must be bounded by a portfolio total risk cap of $5.00 per direction.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strict prohibition on sequential order stacking within 30 seconds of an initial entry; any subsequent addition requires a confirmed structural breakout and minimum +$5.00 floating profit on the parent trade.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero order placement permitted during 15-minute windows surrounding tier-1 macroeconomic data releases, requiring confirmed volume-weighted spread contraction before entry execution.",
-  "profit_harvest_threshold": "Trigger trailing sentinel harvests automatically once unrealized profit exceeds +$3.50 on 0.01 lots to lock in compounding wins and prevent evaporation."
+  "new_mandatory_entry_filter": "Mandatory ATR volatility contraction filter combined with Order Book Imbalance check; block entries if spread expands > 30% above the 20-period moving average.",
+  "profit_harvest_threshold": "Trigger trailing volatility stops (Sentinel Peak Harvest) as soon as asset profit touches +$4.00 to lock in gains and prevent unrealized profits from evaporating."
 }

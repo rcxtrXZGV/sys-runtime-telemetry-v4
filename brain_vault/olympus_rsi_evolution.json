@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T10:37:38.503342+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Tight stop-losses placed inside high-noise volatility bands on XAUUSD caused premature structural exits (-$7.21, -$4.89), combined with simultaneous correlated order stacking during aggressive intraday trend reversals.",
-        "risk_asymmetry_flaw": "Loss magnitude clusters ($7.21 max loss) exceeded the modal win magnitude ($0.44 to $6.57), inverting the desired $15-$30+ reward to $4-$6 risk profile.",
-        "market_regime_mismatch": "Entering high-velocity breakout candles on Gold and Bitcoin without filtering for localized liquidity sweeps and order book imbalances led to instantaneous wick-out stop hits."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition on sequential order stacking within 100 pips/points of an existing losing position; zero scaling into active drawdown.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a confirmed volume delta divergence and a 1-minute market structure shift (BOS) prior to order execution to eliminate high-impact news wick entries.",
-        "profit_harvest_threshold": "Initiate trailing stop activation or partial scale-out when floating profit crosses +$5.00 to guarantee profit retention and prevent evaporation."
-      },
-      "synthesis_directive": "Enforce a rigid $5.00 maximum stop-loss ceiling per asset while strictly gating all entries behind micro-structure volume confirmation to eliminate noise-driven stop hunting."
-    },
-    {
       "evolution_timestamp": "2026-12-06T10:39:11.353433+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Unchecked volatility expansion on XAUUSD and BTCUSD triggered clusters of hard stop-losses up to -$7.21, exceeding acceptable risk boundaries.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Trigger trailing sentinel harvests automatically once unrealized profit exceeds +$3.50 on 0.01 lots to lock in compounding wins and prevent evaporation."
       },
       "synthesis_directive": "Enforce a hard structural ceiling of $4.50 loss per trade across all assets while locking in parabolic gains via aggressive trailing sentinel triggers."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T12:05:31.490207+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Consecutive stop-loss triggers in XAUUSD ($7.21 loss on order 2147501547) due to tight stop-loss placement during high-volatility liquidity sweeps and multi-ticket pyramiding into local macro wicks.",
+        "risk_asymmetry_flaw": "Losses exceeded desired thresholds on individual high-volatility bursts because simultaneous multi-ticket entries amplified drawdown before risk controllers could dynamically step in.",
+        "market_regime_mismatch": "System engaged in reactive short-term counter-trend scalping during heavy London/New York session overlap news wicks, causing premature stop-outs followed by immediate trend continuation."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition on sequential order stacking within 30 seconds of an initial entry; any subsequent addition requires a confirmed structural breakout and minimum +$5.00 floating profit on the parent trade.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Mandatory ATR volatility contraction filter combined with Order Book Imbalance check; block entries if spread expands > 30% above the 20-period moving average.",
+        "profit_harvest_threshold": "Trigger trailing volatility stops (Sentinel Peak Harvest) as soon as asset profit touches +$4.00 to lock in gains and prevent unrealized profits from evaporating."
+      },
+      "synthesis_directive": "Enforce a hard absolute dollar cap of $5.00 on all individual stop-losses across XAUUSD and BTCUSD while activating aggressive trailing profit harvesting at +$4.00."
     }
   ]
 }
