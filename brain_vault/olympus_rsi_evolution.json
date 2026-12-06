@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T15:35:12.628757+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Unchecked accumulation during high-velocity institutional expansion phases on XAUUSD, resulting in consecutive stop-loss triggers up to -$7.21 due to overly rigid initial placement intersecting with high-volatility liquidity sweeps.",
-        "risk_asymmetry_flaw": "Loss magnitude in multi-ticket clusters (-$7.21 and -$4.89) exceeded the optimal downside cap of -$4.00-$6.00, while secondary concurrent entries multiplied exposure without adaptive trailing protection.",
-        "market_regime_mismatch": "Static stop-losses deployed during rapid XAUUSD intraday breakout sessions failed to dynamically trail behind localized structural micro-pivots, converting open profits into forced stop-outs."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition on sequential order stacking within 60 seconds unless the primary position has already locked in a trailing profit equal to or greater than 1.5x the maximum risk unit.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Mandatory structural rejection of entries occurring within 15 minutes of tier-1 macroeconomic data releases, combined with a confirmed volume-weighted average price (VWAP) cross filter.",
-        "profit_harvest_threshold": "Initiate dynamic partial profit harvesting and engage aggressive break-even trailing stops the moment any position achieves +$10.00 floating gain."
-      },
-      "synthesis_directive": "Enforce a strict individual trade hard stop-loss ceiling of $5.00 across all assets while locking in progressive trailing exits at +$10.00 to guarantee asymmetric win-to-loss distribution."
-    },
-    {
       "evolution_timestamp": "2026-12-05T15:37:57.797729+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Unchecked volatility expansion during macro economic release windows leading to cluster stop-outs on XAUUSD, where multiple positions were triggered and hit fixed structural stops up to -$7.21.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing stop activation at +$3.50 floating profit to lock in green outcomes and protect against retracements."
       },
       "synthesis_directive": "Enforce strict hard-stop dollar limits of $4.50 on XAUUSD, mandate 1.5R trailing activation instantly on green run expansions, and block all entries during high-volatility liquidity wicks."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T08:31:35.470027+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Simultaneous multi-ticket exposure at 17:01:24 UTC on XAUUSD resulting in combined stop-outs (-$9.31 total across tickets 1727099386 and 1727099389) due to correlated pyramiding into high-volatility price wicks.",
+        "risk_asymmetry_flaw": "Micro-take-profits (+ $0.44, + $1.92) were harvested prematurely while single-trade stop losses were allowed to stretch to -$7.21, violating the strict $4-$6 loss boundary.",
+        "market_regime_mismatch": "Executing breakout/trend entries during high-ATR session transition wicks (17:00 UTC) without dynamic volatility-adjusted stop parameters."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of secondary position entries on the same symbol unless the initial trade is locked at breakeven plus 1.5 ATR profit.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require 15-minute post-news ATR stabilization and maximum spread threshold validation before authorizing XAUUSD or BTCUSD orders.",
+        "profit_harvest_threshold": "Activate dynamic trailing stop at +$3.00 unrealized profit to secure at least 60% of peak gains before profit evaporation."
+      },
+      "synthesis_directive": "Cap maximum single-trade risk to $5.00, block unhedged duplicate entries, and dynamically trail profits at +$3.00 to guarantee positive risk-reward asymmetry."
     }
   ]
 }
