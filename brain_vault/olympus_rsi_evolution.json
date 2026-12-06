@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T10:34:21.270766+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Multiple concurrent entries (tickets 1727099386 and 1727099389) triggered simultaneous wider stops on XAUUSD, compounding drawdown to -$7.21, violating hard risk boundaries.",
-        "risk_asymmetry_flaw": "Losses like -$7.21 and -$4.89 on single standard lots exceeded standard profit capture metrics, failing to maintain the mandatory $4-$6 loss cap.",
-        "market_regime_mismatch": "Entering during high-volatility XAUUSD momentum pushes without localized volatility adjustment caused immediate stop-loss sweeps on tight or incorrectly buffered thresholds."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit sequential or identical-timestamp scaling into the same direction within a 10-point price window to eliminate correlated blowouts.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require a 3-bar consolidation filter and zero high-impact liquidity sweeps on the 1-minute order book before executing any market entry.",
-        "profit_harvest_threshold": "Initiate trailing profit capture or scale-out when floating profit reaches +$12.00 to prevent green runs from collapsing."
-      },
-      "synthesis_directive": "Enforce a hard absolute dollar stop-loss cap of $5.00 on all instruments and permanently ban simultaneous multi-ticket pyramiding during high-velocity volatility wicks."
-    },
-    {
       "evolution_timestamp": "2026-12-06T10:35:51.570281+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Simultaneous multi-ticket execution on XAUUSD during high-volatility session open (17:01:24 UTC), causing correlated stop-out cluster exceeding the $6 max loss threshold on a single candle sweep.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Instantly initiate dynamic trailing profit-lock or partial scale-out when floating profit reaches +$12.00 to guarantee asymmetric win-to-loss ratios."
       },
       "synthesis_directive": "Enforce a hard $5.00 ceiling on all stop-losses, ban multi-order pyramiding on identical ticks, and execute immediate profit locking at +$12.00 to preserve capital asymmetry."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T12:02:22.931072+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Consecutive stop-loss triggers clustered around high-volatility XAUUSD price zones ($3720.30 - $3765.00), exacerbated by micro-lot scaling into momentum wicks.",
+        "risk_asymmetry_flaw": "Several losses (-$7.21, -$4.89) exceeded standard winning payouts because trailing mechanisms failed to lock in floating profits before high-impact reversal candles.",
+        "market_regime_mismatch": "Entering breakout orders during high-impact liquidity sweeps where tight stops were hunted before the primary trend manifested."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of adding positions (no scaling) within 15 minutes of a prior stop-loss event on the same symbol.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require a 3-bar structural rejection wick and volume delta confirmation prior to initiating order placement on XAUUSD and BTCUSD.",
+        "profit_harvest_threshold": "Trigger trailing volatility stops immediately upon reaching +$4.00 floating profit to enforce positive asymmetry."
+      },
+      "synthesis_directive": "Enforce a strict hard cap of $5.00 on all individual stop-losses and mandate immediate volatility trailing locks once floating profits hit +$4.00."
     }
   ]
 }
