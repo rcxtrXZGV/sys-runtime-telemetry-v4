@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding permitted within a 300-second window of a prior trade fill on the same asset symbol to prevent cumulative cluster blowouts.",
+  "pyramiding_rule": "Strictly prohibit opening correlated multi-ticket positions within a 1-minute window on the same asset to eliminate duplicate drawdown spikes.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require multi-timeframe order book imbalance confirmation and ATR volatility expansion check prior to order execution.",
-  "profit_harvest_threshold": "Initiate automated scaling and trailing stop protection once floating profits cross +$12.00 to ensure run extension toward the $15-$30 target."
+  "new_mandatory_entry_filter": "Require a minimum 14-period ATR volatility confirmation filter and a 3-pip clearance from major round-number psychological barriers before signal authorization.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stops or partial profit locks the exact millisecond floating profits cross +$4.00 to prevent evaporation."
 }
