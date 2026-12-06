@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions or pyramiding within a 15-pip window of an existing open order to eliminate clustered stop-outs.",
+  "pyramiding_rule": "Strictly prohibit adding to losing positions or executing multiple simultaneous orders within a 5-pip window on the same symbol.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a confirmed 3-bar structural pullback and a sub-threshold ATR volatility check prior to order execution on all XAUUSD and BTCUSD assets.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit locks at +$10.00 floating profit to guarantee asymmetric $15-$30 win captures."
+  "new_mandatory_entry_filter": "Require a 3-bar consolidation breakout confirmation with an ATR-based volatility filter before order dispatch.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stops once floating profit reaches +$12.00 to lock in wins toward the $15-$30 target band."
 }
