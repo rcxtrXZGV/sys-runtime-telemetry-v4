@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit entering duplicate tickets within a 1-minute window on the same asset; mandate a minimum 15-pip price displacement before scaling into existing trends.",
+  "pyramiding_rule": "Strictly prohibit multi-ticket entry duplication within the exact same price window; all secondary scaling entries require a minimum 3.0 ATR displacement and prior trade moving to breakeven.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Volume delta and order-book imbalance must align with the breakout direction; block all entries if spread exceeds 3x the baseline median.",
-  "profit_harvest_threshold": "Initiate trailing profit locks dynamically once unrealized PnL crosses +$8.00, ensuring maximum capture up to +$30.00 while guaranteeing zero retracement to negative status."
+  "new_mandatory_entry_filter": "Zero order execution allowed within 15 minutes of high-impact macroeconomic news wicks, requiring a confirmed volume-weighted spread contraction before entry.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stop-locks as soon as floating profit hits +$10.00 to force execution into the $15-$30 asymmetric win bracket."
 }

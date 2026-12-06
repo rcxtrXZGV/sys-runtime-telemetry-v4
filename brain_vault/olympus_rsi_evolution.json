@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T15:27:57.083042+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Concurrent dual-position execution (tickets 1727099386 & 1727099389) during peak volatility at 17:01 UTC led to uncoordinated stop-outs, causing an unchecked $7.21 drawdown on XAUUSD that exceeded maximum loss limits.",
-        "risk_asymmetry_flaw": "Stop-loss rules permitted single trade losses of -$7.21 to outsize standard winning trailing closes, while small winning positions were scaled out prematurely at +$0.44 to +$2.08.",
-        "market_regime_mismatch": "System entered trend-following positions directly into high-impact London/New York overlap session wicks without spread/ATR volatility expansion filtering."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Absolute ban on adding secondary positions unless trade 1 is secured at minimum +1.5 ATR floating profit with stop-loss locked at break-even or better.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require 15-minute ATR stability check and block entries 5 minutes before and after high-impact macroeconomic candle opens.",
-        "profit_harvest_threshold": "Lock dynamic trailing stop at +$5.00 profit mark and execute peak scale-out harvest upon 1-minute momentum deceleration."
-      },
-      "synthesis_directive": "Hard-cap all Gold per-trade risk at $5.00 max loss, prohibit unhedged multi-position stacking, and mandate break-even stops before scaling up."
-    },
-    {
       "evolution_timestamp": "2026-12-05T15:32:02.602294+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Uncontrolled slippage and tight stop-loss placement during high-volatility XAUUSD breakout runs, combined with multi-ticket compounding into adverse price spikes.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate trailing profit locks dynamically once unrealized PnL crosses +$8.00, ensuring maximum capture up to +$30.00 while guaranteeing zero retracement to negative status."
       },
       "synthesis_directive": "Enforce strict single-ticket execution limits per zone and hardcap maximum allowable dollar loss per trade at exactly $5.00 across all instruments."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T08:27:36.230447+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Uncapped stop-losses reaching up to -$7.21 on XAUUSD combined with duplicate concurrent entries (tickets 1727099386 & 1727099389) during high-volatility liquidity sweeps.",
+        "risk_asymmetry_flaw": "Losses breached the maximum $4-$6 threshold (peaking at -$7.21) while winning trades failed to reach the required $15-$30 asymmetric return profile, capping wins at +$6.57.",
+        "market_regime_mismatch": "Entering breakout orders directly into institutional stop-hunts during peak XAUUSD session overlaps, causing immediate stop-loss execution followed by structural reversals."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit multi-ticket entry duplication within the exact same price window; all secondary scaling entries require a minimum 3.0 ATR displacement and prior trade moving to breakeven.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Zero order execution allowed within 15 minutes of high-impact macroeconomic news wicks, requiring a confirmed volume-weighted spread contraction before entry.",
+        "profit_harvest_threshold": "Initiate aggressive trailing stop-locks as soon as floating profit hits +$10.00 to force execution into the $15-$30 asymmetric win bracket."
+      },
+      "synthesis_directive": "Enforce a hard stop-loss ceiling of $5.00 across all assets while locking in trailing profit triggers at +$10.00 to eliminate oversized losses and force asymmetric upside."
     }
   ]
 }
