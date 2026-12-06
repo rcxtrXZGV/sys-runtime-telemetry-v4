@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit simultaneous multi-ticket entry scaling on the same directional trigger within a 60-second window; enforce minimum 1.5 ATR spacing between consecutive scaled positions.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandate a 3-bar volume profile absorption confirmation and zero-spread-spike condition prior to order execution on XAUUSD and BTCUSD.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stop activation or partial scale-out once unrealized profit hits +$10.00 to prevent positive runs from degrading into scratch trades or losses."
+  "pyramiding_rule": "Strict ban on multi-position layering within a 15-minute window; floating position must be at least +1.5x ATR in profit before adding volume.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require 5-minute candle body closure outside ATR band and minimum 1:2.5 RR ratio to hard SL prior to order execution.",
+  "profit_harvest_threshold": "Lock 50% profit at +$10.00 float, trailing remainder via 1.0x ATR dynamic stop; never take full manual exit under +$4.00 unless structural reversal triggers."
 }
