@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions unless the initial trade is in +$3.00 profit and volatility expansion confirms trend continuation.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require Volume Delta confirmation and Order Book Imbalance exceeding 65% prior to execution.",
-  "profit_harvest_threshold": "Scale out 50% at +$10.00 and let remaining runners trail with a 2ATR adaptive stop up to +$30.00."
+  "pyramiding_rule": "Strictly prohibit adding positions unless existing trades are secured at minimum +1.5R breakeven.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require 15-minute ATR contraction confirmation and momentum alignment (RSI > 55 for long, < 45 for short) before authorizing new orders.",
+  "profit_harvest_threshold": "Lock +50% position profit at +$4.00 gain; activate dynamic trailing harvest only once floating profit exceeds +$6.00."
 }
