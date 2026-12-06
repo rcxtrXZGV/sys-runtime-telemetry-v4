@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T11:15:38.519283+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Multiple tickets executed within tight temporal windows (e.g., tickets 1727099386 and 1727099389) indicating accidental pyramiding into high-volatility Wicks without volatility-adjusted spacing.",
-        "risk_asymmetry_flaw": "Several losses exceeded the $4-$6 safety bound (-$7.21 on XAUUSD, -$4.89 on XAUUSD), while wins frequently truncated prematurely below $10.",
-        "market_regime_mismatch": "Entering breakout orders during high institutional liquidity sweeps without checking for structural exhaustion, causing instant stop-loss hits."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit sequential entries within 300 seconds on the same asset; subsequent scale-ins require a minimum favorable excursion of +$10 in the existing position.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Zero order execution allowed during 1-minute Average True Range (ATR) expansions exceeding 3x the 20-period moving average.",
-        "profit_harvest_threshold": "Initiate trailing stop protection at +$8.00 floating profit and enforce immediate profit locking if momentum drops by 50% from peak excursion."
-      },
-      "synthesis_directive": "Enforce a hard maximum risk ceiling of $5.00 per trade and ban simultaneous multi-ticket entry bursts to preserve asymmetric risk-reward geometry."
-    },
-    {
       "evolution_timestamp": "2026-12-06T11:17:33.473283+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Uncontrolled volatility wicks hitting over-leveraged fixed stops on XAUUSD, alongside destructive grid-style multiple entries (tickets 1727099386 & 1727099389) compounding downside exposure into local support breaks.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing profit sweeps once position PnL hits +$12.00 to prevent evaporation down to micro-gains."
       },
       "synthesis_directive": "Enforce strict volatility-adjusted distance parameters on all stops and secure partial harvests automatically at +$15.00."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T12:36:08.594029+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Tight stop-losses placed immediately around psychological round numbers (e.g., XAUUSD at 3720.00 and 3765.00, BTCUSD at 43180.00 and 44800.00) induced premature stop-hunting wicks, while fragmented multi-ticket exits on crypto chopped away potential asymmetric upside.",
+        "risk_asymmetry_flaw": "Losses like BTCUSD ticket 1728775674 (-$4.03) approached the absolute risk threshold due to micro-volatility expansion, whereas winning trades harvested out too early (+1.02 to +3.71), violating the $15-$30 target ratio.",
+        "market_regime_mismatch": "Executing trades during localized consolidation nodes without filtering out low-liquidity micro-wicks caused repetitive stop-outs just prior to trend continuation."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding to losing positions; pyramiding is authorized only after the initial position has achieved a minimum +$8.00 floating profit and verified momentum acceleration.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require a minimum 1.5x ATR distance from key round numbers and confirmation via multi-timeframe volume delta before any order routing.",
+        "profit_harvest_threshold": "Scale out 50% at +$10.00, trail remainder dynamically to force winners into the $15-$30+ asymmetry window."
+      },
+      "synthesis_directive": "Enforce strict spatial buffers away from round numbers for stops and mandate trailing scaling to capture $15-$30+ asymmetric wins."
     }
   ]
 }
