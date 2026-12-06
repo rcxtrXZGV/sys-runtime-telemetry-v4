@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T11:41:21.698609+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Multiple concurrent entries (tickets 1727099386 and 1727099389) during high volatility created overlapping stop-loss clusters, compounding maximum drawdown to -$7.21, while premature zero-profit closures (ticket 1726473618) truncated positive drift.",
-        "risk_asymmetry_flaw": "Losses reached up to -$7.21 while the majority of wins were clustered around +$0.44 to +$1.92, completely inverting the target asymmetric reward-to-risk ratio of $15-$30 wins vs $4-$6 max losses.",
-        "market_regime_mismatch": "Executing breakout entries on XAUUSD and BTCUSD without filtering for localized liquidity sweeps resulted in instant stop-hunting activations during mid-session volatility wicks."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.5,
-        "pyramiding_rule": "Strictly prohibit sequential trade stacking in the same direction within a 120-second window to prevent multi-ticket liquidation clusters.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require institutional order book imbalance confirmation (>65% delta) and absolute distance from the 20-period VWAP before order placement.",
-        "profit_harvest_threshold": "Initiate aggressive trailing stops once floating profit hits +$5.00, locking in a minimum +$2.00 floor to eliminate evaporation of unrealized gains."
-      },
-      "synthesis_directive": "Enforce strict single-ticket execution caps with a hard stop-loss ceiling of $4.50 and automated trailing lock-ins at +$5.00 to guarantee asymmetric return profiles."
-    },
-    {
       "evolution_timestamp": "2026-12-06T11:43:05.175842+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Simultaneous multi-ticket executions during high-volatility XAUUSD momentum shifts triggered cascading stop-outs (-$7.21 and -$4.89), while early breakeven trims cut winning potential short.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing profit harvest when gains cross +$12.00, allowing a maximum retracement of 25% from peak equity to let winners run to the $15-$30 target range."
       },
       "synthesis_directive": "Strictly enforce asymmetrical risk parameters by widening micro-stops past local noise structures while locking in trailing profit triggers at $15+ wins."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T13:02:11.372154+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Tight stop-losses placed immediately inside institutional liquidity pools on XAUUSD and BTCUSD triggered premature stop-outs during normal market noise and high-frequency wicks.",
+        "risk_asymmetry_flaw": "Floating gains in BTCUSD ('SENTINEL_PEAK_HARVEST') were closed out too early for fractions of a dollar, while losses reached up to -$4.03, inverting the required $15-$30 win to $4-$6 loss asymmetry.",
+        "market_regime_mismatch": "Entering high-volatility crypto weekend chop without confirming multi-timeframe order block directionality, resulting in whipsaw entries and immediate stop-loss hits."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against adding positions within 0.2% of a prior losing stop-level; scale-in only permitted after structural break of a 15-minute high/low.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Zero order execution allowed unless the 1-minute order flow imbalance exceeds 3:1 and ATR(14) is below its 50-period moving average.",
+        "profit_harvest_threshold": "Initiate trailing stop locking at +$4.00 profit, forcing half the position to run to the +$15.00 to +$30.00 mathematical target window."
+      },
+      "synthesis_directive": "Enforce strict risk asymmetry by widening intraday stops outside immediate noise wicks while locking trailing profit triggers to secure multi-dollar runners."
     }
   ]
 }
