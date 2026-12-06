@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T10:40:45.909304+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Multiple concurrent scalping orders (e.g., ticket 1727099386 & 1727099389) entering adjacent price levels during high-volatility XAUUSD extensions, resulting in compounded slippage and clustered stop-loss hits.",
-        "risk_asymmetry_flaw": "Losses reaching -$7.21 while successful wins are capped under +$6.57 due to premature profit-taking and wide initial stop allocations relative to volatility spikes.",
-        "market_regime_mismatch": "Executing trend-continuation entries during high-impact session transitions where macro wicks invalidate tight liquidity-seeking stops."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.5,
-        "pyramiding_rule": "Strictly prohibit scale-in entries within 10 seconds or 2.0 ATR of an existing open position in the same direction to prevent clustered liquidations.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Zero-tolerance rule requiring order book imbalance ratio > 1.6 and volatility percentile < 85th before dispatching market execution.",
-        "profit_harvest_threshold": "Trigger trailing micro-lock mechanism at +$3.00 floating profit to guarantee asymmetric win-to-loss ratios of 3:1."
-      },
-      "synthesis_directive": "Enforce a strict hard cap of $4.50 on individual trade losses across XAUUSD and BTCUSD while mandating trailing stops to protect wins above $3.00."
-    },
-    {
       "evolution_timestamp": "2026-12-06T10:42:31.663917+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Consecutive stop-loss triggers in XAUUSD near major round psychological pivot levels (3720.00 and 3765.00) combined with tight bracket placements catching high-frequency wicks.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate trailing stop protection as soon as open profit hits +$4.00 to prevent evaporation of floating gains."
       },
       "synthesis_directive": "Enforce a strict $5.00 ceiling on all stop-losses across XAUUSD and BTCUSD while requiring a 65% order book delta confirmation prior to execution."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T12:08:45.629977+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Consecutive stop-out clusters on XAUUSD during high-volatility expansion phases where multiple micro-lots (orders 2147501547 and 2147501548) were triggered simultaneously, compounding drawdown beyond the $6 threshold.",
+        "risk_asymmetry_flaw": "Stop-losses on gold were placed too close to high-frequency noise bands ($7.21 loss on ticket 1727099386) while some winners closed prematurely before reaching the optimal $15-$30 target profile.",
+        "market_regime_mismatch": "Entering trend continuations during liquidity sweeps on XAUUSD without filtering out minor session chop, leading to premature stop-loss harvesting."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against opening simultaneous secondary orders in the same direction within a 60-second window; scaling in is restricted to profitable positions showing at least +$4.00 floating gain.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Zero order execution permitted within 10 minutes of high-impact macro news windows, requiring confirmed order-book imbalance and volatility contraction.",
+        "profit_harvest_threshold": "Initiate aggressive trailing stops or partial harvest protocols once floating profit exceeds +$10.00 to guarantee net-positive asymmetric payouts."
+      },
+      "synthesis_directive": "Enforce a strict $5.00 maximum stop-loss cap per trade, eliminate simultaneous multi-ticket entry stacking, and require proven volatility contraction filters before execution."
     }
   ]
 }
