@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition on adding positions within 60 seconds of a prior entry or inside a 0.1% price compression band to prevent falling-knife scaling.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandate an institutional volume delta confirmation exceeding 1.5x the 20-period moving average before executing any breakout trade.",
-  "profit_harvest_threshold": "Aggressively secure green runs at +$12.00 using trailing micro-steps to prevent floating profits from evaporating into minor losses."
+  "pyramiding_rule": "Prohibit rapid-fire multi-entry accumulation within a 5-minute window; subsequent layers require a minimum 3 ATR displacement and documented profit cushion on the preceding tranche.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Mandatory order block or liquidity sweep confirmation combined with a 3-period EMA slope alignment before market execution is authorized.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stop-lock or partial scale-out once floating profit hits +$12.00 to guarantee net retention toward the $15-$30+ target zone."
 }
