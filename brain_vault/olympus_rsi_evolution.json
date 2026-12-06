@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T15:01:53.821922+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Consecutive stop-loss hits during high-volatility XAUUSD momentum extensions combined with premature micro-scalp closures on BTCUSD and secondary XAU positions.",
-        "risk_asymmetry_flaw": "Several XAUUSD trades breached the optimal -$4 to -$6 risk parameter (e.g., ticket 1727099386 lost -$7.21), while winning runs were clipped early, violating the $15-$30 asymmetric return objective.",
-        "market_regime_mismatch": "Entering breakout orders directly into dense liquidity clusters without filtering out institutional stop-hunts and high-impact volatility wicks."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against adding consecutive volume into declining or volatile counter-trend wicks; pyramiding is limited to maximum 2 tranches only after a verified 150% ATR breakout confirmation.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Mandatory volumetric order flow confirmation and zero-spread filter during high-impact news windows before order placement.",
-        "profit_harvest_threshold": "Trigger trailing stops instantly when floating profit hits +$12.00, locking in baseline wins and letting remaining volume run up to +$30.00."
-      },
-      "synthesis_directive": "Enforce a strict hard cap of $5.00 on all individual stop-losses while enforcing dynamic trailing profit locking at +$12.00 to guarantee asymmetric risk-reward."
-    },
-    {
       "evolution_timestamp": "2026-12-05T15:09:16.482611+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Consecutive stop-loss triggers on XAUUSD near high-volatility sessions due to static stop-loss placement directly behind micro-liquidity pools.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate trailing stop protection at +$3.00 and execute tranche profit-taking at +$10.00 to prevent unrealized gains from evaporating."
       },
       "synthesis_directive": "Enforce strict $4-$4.50 hard stop limits per trade, block correlated multi-entry clustering on XAUUSD, and lock profit harvesting at micro-targets to guarantee asymmetry."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T08:12:42.449058+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Multiple concurrent entries (e.g., ticket 1727099386 & 1727099389) during high-volatility XAUUSD momentum extensions caused compounded stop-loss breaches up to -$7.21, exceeding the max risk tolerance threshold.",
+        "risk_asymmetry_flaw": "Stop-losses were positioned too loosely during high-impact expansion candles, allowing drawdowns to reach -$7.21 while wins were prematurely capped or truncated at smaller dollar amounts.",
+        "market_regime_mismatch": "Entering breakout orders directly into fast-moving liquidity voids without verifying exhaustion filters, leading to immediate whip-saw hits on tight trailing stops."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit entering multiple correlated positions within a 60-second window; second-layer entries are banned unless the primary trade has achieved at least +$10.00 floating profit and moved its stop-loss to breakeven.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Zero order execution allowed during 15-minute high-impact ATR expansion candles; require a confirmed pullback to a localized micro-support/resistance before firing.",
+        "profit_harvest_threshold": "Aggressively scale out or lock profits via trailing stops once the position reaches +$12.00 to prevent floating gains from eroding into negative outcomes."
+      },
+      "synthesis_directive": "Enforce strict risk caps of $4.00-$5.00 per trade with absolute prohibition on simultaneous multi-lot scaling into unconfirmed momentum."
     }
   ]
 }
