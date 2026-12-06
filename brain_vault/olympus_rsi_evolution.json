@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T15:18:47.113547+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Tight stop-losses placed directly inside institutional high-frequency liquidity sweeps on XAUUSD, combined with multi-ticket concurrent entries clustering around the same price level.",
-        "risk_asymmetry_flaw": "Simultaneous stop-outs on multiple correlated XAUUSD tickets (e.g., tickets 1726907993 and 1727099386/89) compounded drawdown to -$7.21, failing the strict $4-$6 loss ceiling.",
-        "market_regime_mismatch": "Entering trend-continuation models during high-volatility mean-reversion wicks, causing premature stop-hunting before the primary vector resumed."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition on sequential multi-ticket layering within a 1.0 ATR window; subsequent adds require a confirmed 15-minute structural break and a minimum +$10 unrealized cushion on the primary node.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Zero entry execution within 15 minutes of high-impact macro news windows, and mandate a Volume Profile Point of Control (POC) alignment filter before dispatching orders.",
-        "profit_harvest_threshold": "Trigger trailing volatility stops via SENTINEL_PEAK_HARVEST the exact moment floating profit reaches +$12.00 to lock in asymmetric $15-$30 payouts."
-      },
-      "synthesis_directive": "Enforce strict single-ticket execution caps per volatility pocket with a hard $5.00 stop-loss ceiling and automated trailing profit locks at +$12.00."
-    },
-    {
       "evolution_timestamp": "2026-12-05T15:20:21.240727+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Unchecked compounding into adverse XAUUSD volatility spikes, resulting in cluster stop-outs up to -$7.21 while smaller wins were capped.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing or partial profit locking as soon as floating PnL crosses +$10 to prevent evaporation back to flat or negative."
       },
       "synthesis_directive": "Enforce absolute dollar-risk caps at $5.00 per trade while strictly banning correlated duplicate ticket stacking to maintain pristine risk asymmetry."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T08:22:41.594728+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Multiple concurrent entries near round-number psychological resistance levels (e.g., XAUUSD around 3720 and 3765) without structural volatility buffers, causing correlated multi-ticket stop-loss sweeps.",
+        "risk_asymmetry_flaw": "Losses such as ticket 1727099386 (-$7.21) exceeded the desired $4-$6 risk threshold due to slippage and tightly clustered dual-order deployments failing simultaneously.",
+        "market_regime_mismatch": "High-frequency mean-reversion entries executed directly into aggressive momentum breakout wicks during high liquidity sessions."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of secondary entries within 50 pips or 5 dollars of an active loss ticket; maximum 1 open position per symbol unless existing trade is at least +$10 in profit and breakeven stop-loss is locked.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Zero order execution allowed within 0.15% of key psychological round numbers without a confirmed 5-minute ATR volatility contraction breakout candle.",
+        "profit_harvest_threshold": "Initiate trailing stop-loss locking once floating profit hits +$12.00, with mandatory partial profit-taking at +$15.00 to let the remainder run to +$30.00+."
+      },
+      "synthesis_directive": "Enforce absolute per-trade dollar caps of $5.00 on XAUUSD and $4.00 on BTCUSD while strictly forbidding correlated multi-ticket stacking into unconfirmed breakout zones."
     }
   ]
 }
