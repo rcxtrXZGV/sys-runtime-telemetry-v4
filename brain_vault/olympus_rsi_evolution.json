@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T11:49:20.122122+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Stacked rapid-fire entries (tickets 1727099386 & 1727099389) during high-volatility XAUUSD momentum shifts resulted in localized cluster stop-outs totaling over $9.31.",
-        "risk_asymmetry_flaw": "Losses reached up to -$7.21 while optimal wins were capped prematurely, violating the $4-$6 loss / $15-$30 win structural ratio due to static, non-adaptive trailing triggers.",
-        "market_regime_mismatch": "System attempted to trade counter-trend breakouts during high-velocity price discovery phases without accounting for liquidity sweep wicks on XAUUSD and BTCUSD."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Zero pyramiding permitted within a 300-second window of a prior trade fill on the same asset symbol to prevent cumulative cluster blowouts.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require multi-timeframe order book imbalance confirmation and ATR volatility expansion check prior to order execution.",
-        "profit_harvest_threshold": "Initiate automated scaling and trailing stop protection once floating profits cross +$12.00 to ensure run extension toward the $15-$30 target."
-      },
-      "synthesis_directive": "Enforce strict spatial-temporal spacing between entries, cap maximum gold stop-loss at $5.00, and lock in aggressive profit trailing once trades achieve +$12.00 floating gain."
-    },
-    {
       "evolution_timestamp": "2026-12-06T11:51:00.473551+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Execution clustering around high-volatility psychological resistance on XAUUSD, coupled with overlapping duplicate orders hitting identical stop-loss levels (-$7.21 and -$2.10 simultaneously).",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate dynamic trailing stop-loss activation at +$10.00 profit to ensure capture of asymmetric $15-$30 targets while locking in risk-free floors."
       },
       "synthesis_directive": "Enforce strict out-of-band liquidity buffer zones for all stop-losses and lock in trailing mechanics to scale wins to the $15-$30 asymmetric bracket."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T13:10:04.829456+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Tight stop-losses placed inside normal noise bands on XAUUSD and choppy BTCUSD micro-reversals, causing premature stop-outs followed by immediate continuation, coupled with minor negative slippage on failed peak harvests.",
+        "risk_asymmetry_flaw": "Losses on BTCUSD (e.g., ticket 1728775674 at -$4.03) scaled slightly above the strict risk cap threshold due to volatility expansion, while winning exits harvested prematurely before hitting the optimal $15-$30 target envelope.",
+        "market_regime_mismatch": "Executing micro-scalp entries during low-liquidity transition minutes where spread widening and high-frequency wicks trigger arbitrary SL thresholds."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Zero pyramiding into unconfirmed micro-wicks; consecutive adds are banned unless the primary trend exhibits continuous momentum exceeding 2 standard deviations on the 5-minute ATR.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require a volume-weighted average price (VWAP) confirmation and an absolute multi-timeframe ATR buffer beyond the local micro-swing high/low prior to order submission.",
+        "profit_harvest_threshold": "Scale out 50% at +$10, trail remaining position with an adaptive volatility trailing stop to capture the full $15-$30+ asymmetry window."
+      },
+      "synthesis_directive": "Enforce strict volatility buffers on stop-losses to eliminate noise-hunting stops while locking in asymmetric trailing targets for all macro runs."
     }
   ]
 }
