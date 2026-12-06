@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition on adding units to any position undergoing local mean-reversion pullbacks; pyramiding is restricted strictly to confirmed momentum breakouts with an existing floating profit buffer >= $8.00.",
+  "pyramiding_rule": "Strictly prohibit position scaling unless existing open position exhibits at least +1.5R unrealized profit with stop-loss trailing at breakeven + spread.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a volume-weighted MACD cross combined with an order book imbalance ratio > 1.4 to filter out low-conviction noise wicks.",
-  "profit_harvest_threshold": "Lock in aggressive trailing stops only after unrealized profit crosses $12.00, allowing asymmetric runs to scale cleanly toward the $15-$30+ target zone."
+  "new_mandatory_entry_filter": "Mandate M15 ATR expansion (>1.2x 20-period baseline) and cumulative volume delta alignment before authorizing market orders.",
+  "profit_harvest_threshold": "Lock breakeven at +$2.50 gain; initiate aggressive 50% partial harvest at +$6.00 and dynamic trailing stop at +$10.00."
 }
