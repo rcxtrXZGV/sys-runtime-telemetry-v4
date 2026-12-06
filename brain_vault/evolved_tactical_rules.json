@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit sequential trade stacking within the same 60-second window or price tranche on XAUUSD; require a confirmed 15-pip retracement before scaling in.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Multi-timeframe Order Book Imbalance (OBI) must exceed 65% in the direction of the trade with zero high-impact macroeconomic news releases scheduled within 15 minutes.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stops or partial profit-taking once open profit reaches +$12.00 to protect gains from evaporation."
+  "pyramiding_rule": "Strict prohibition against simultaneous multi-ticket scaling into the exact same price neighborhood within a 120-second execution window.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Multi-timeframe liquidity sweep confirmation plus a 3-bar structural rejection wick before authorizing any volume deployment.",
+  "profit_harvest_threshold": "Initiate aggressive trailing or partial profit locking as soon as floating PnL crosses +$10 to prevent evaporation back to flat or negative."
 }
