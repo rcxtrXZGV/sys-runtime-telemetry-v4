@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T13:22:59.020201+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Tight stop-losses placed immediately around noise bands on XAUUSD and structural volatility sweeps on BTCUSD caused premature tick-outs before directional continuation.",
-        "risk_asymmetry_flaw": "Several small consecutive entries (e.g., BTCUSD rapid-fire orders on Dec 6) accumulated localized micro-losses (-$4.03, -$0.98, -$0.29) that eroded prior wins because execution lacked volume/volatility-adjusted sizing.",
-        "market_regime_mismatch": "Entering during localized mean-reversion impulses without confirming higher-timeframe momentum, causing sentiment whipsaws to hit tight structural stops."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Prohibit rapid-fire multi-entry accumulation within a 5-minute window; subsequent layers require a minimum 3 ATR displacement and documented profit cushion on the preceding tranche.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Mandatory order block or liquidity sweep confirmation combined with a 3-period EMA slope alignment before market execution is authorized.",
-        "profit_harvest_threshold": "Initiate aggressive trailing stop-lock or partial scale-out once floating profit hits +$12.00 to guarantee net retention toward the $15-$30+ target zone."
-      },
-      "synthesis_directive": "Enforce strict volatility-buffered stop placement between $4.00-$6.00 and lock in partial profits aggressively at +$12.00 to eliminate premature drawdown while letting runners target +$30."
-    },
-    {
       "evolution_timestamp": "2026-12-06T13:24:30.387871+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Tight structural stop-losses on XAUUSD and BTCUSD were repeatedly hunted by high-frequency liquidity sweeps prior to directional continuation.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Scale out 50% of the position upon reaching +$6.00 profit, trailing the remainder with a 1x ATR dynamic stop."
       },
       "synthesis_directive": "Enforce strict volatility-adjusted entry filters and never allow winning trades to revert to a loss by utilizing aggressive tiered profit harvesting."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T15:35:08.885014+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Premature execution of SENTINEL_PEAK_HARVEST during intra-bar volatility wicks in micro-range consolidation (44,700-44,900), triggering negative realized exits prior to expansion.",
+        "risk_asymmetry_flaw": "Sentinel harvest logic over-reacted to short-term pullbacks, cutting trades at -$2.20 to -$2.46 losses rather than permitting dynamic ATR-based SL buffer to absorb market noise.",
+        "market_regime_mismatch": "Applying aggressive peak harvest routines in low-ATR consolidation regimes instead of preserving positions for high-volatility momentum expansion to 46,000+."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of position stacking until existing trade floating profit is >= +2.0 ATR and stop-loss is locked at break-even + 1 ATR.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Mandate 15m trend confirmation (20 EMA > 50 EMA slope) and ATR volatility expansion check before initiating dynamic trailing or peak harvest triggers.",
+        "profit_harvest_threshold": "Lock 50% volume at +$4.00 profit mark and engage parabolic trailing stop of 1.5x ATR once floating profit exceeds +$7.50."
+      },
+      "synthesis_directive": "Disable SENTINEL_PEAK_HARVEST in sub-1.0 ATR range chop to prevent sub-dollar noise cut-outs and allow trades to reach target asymmetry."
     }
   ]
 }
