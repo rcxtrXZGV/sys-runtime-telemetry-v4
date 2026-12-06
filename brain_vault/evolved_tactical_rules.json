@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; zero pyramiding until the primary order has achieved at least +$10.00 floating profit and moved stop-loss to breakeven.",
+  "pyramiding_rule": "Strictly prohibit sequential trade stacking within the same 60-second window or price tranche on XAUUSD; require a confirmed 15-pip retracement before scaling in.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory 5-period Exponential Moving Average alignment combined with volume profile delta confirmation before order execution.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stop activation once profit reaches +$12.00 to guarantee a final capture window of $15.00-$30.00+."
+  "new_mandatory_entry_filter": "Multi-timeframe Order Book Imbalance (OBI) must exceed 65% in the direction of the trade with zero high-impact macroeconomic news releases scheduled within 15 minutes.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stops or partial profit-taking once open profit reaches +$12.00 to protect gains from evaporation."
 }

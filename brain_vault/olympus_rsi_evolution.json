@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T15:15:23.134726+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Clustered multi-position pyramiding prior to trend confirmation, leading to simultaneous stop outs during sudden volatility spikes (e.g., dual XAUUSD stops hit concurrently at 17:01:24 totaling -$9.31).",
-        "risk_asymmetry_flaw": "Individual trade stops on secondary positions exceeded the target maximum drawdown due to wider price distance ($7.21 loss on ticket 1727099386) and uncoordinated cumulative account exposure.",
-        "market_regime_mismatch": "Entering range-expansion breakout trades during session-transition volatility wicks without ATR filtering, causing rapid whipsaws through static stop levels."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of adding secondary positions unless existing position floating profit is > 1.5x ATR and stop loss is adjusted to at least breakeven.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "ATR volatility contraction check combined with order-book liquidity imbalance filter; block entries 5 minutes before and after high-impact news.",
-        "profit_harvest_threshold": "Lock dynamic trailing stop at +$3.00 once floating profit hits +$6.00, and execute 50% peak harvest at +$12.00."
-      },
-      "synthesis_directive": "Cap absolute aggregate basket risk at $5.00 per symbol and lock open wins to breakeven before any secondary entry execution."
-    },
-    {
       "evolution_timestamp": "2026-12-05T15:17:08.294613+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Uncapped stop-loss placements and high-frequency cluster entries (tickets 1726907993 and 1727099386) during volatile XAUUSD momentum expansions resulted in drawdowns exceeding the $4-$6 threshold.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing stop activation once profit reaches +$12.00 to guarantee a final capture window of $15.00-$30.00+."
       },
       "synthesis_directive": "Enforce a strict maximum loss ceiling of $5.00 per trade via dynamic volatility stops while strictly locking out counter-trend scaling."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T08:19:14.349648+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Execution of tightly clustered multiple entries during high-volatility XAUUSD momentum extensions, causing simultaneous stop-loss triggers that breached maximum risk thresholds (e.g., ticket 1727099386/1727099389 stacking for a cumulative -$9.31 loss).",
+        "risk_asymmetry_flaw": "Losses like -$7.21 and -$4.89 exceeded optimal wins due to rigid stop placement directly inside market noise bands without dynamic volatility adjustment.",
+        "market_regime_mismatch": "Entering breakout orders during erratic expansion wicks where the true structural pivot was outside the tight SL bracket, and premature TP/breakeven exits cutting short winning runs."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit sequential trade stacking within the same 60-second window or price tranche on XAUUSD; require a confirmed 15-pip retracement before scaling in.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Multi-timeframe Order Book Imbalance (OBI) must exceed 65% in the direction of the trade with zero high-impact macroeconomic news releases scheduled within 15 minutes.",
+        "profit_harvest_threshold": "Initiate aggressive trailing stops or partial profit-taking once open profit reaches +$12.00 to protect gains from evaporation."
+      },
+      "synthesis_directive": "Enforce a hard maximum loss cap of $5.00 per trade across all instruments, ban simultaneous order stacking on identical asset impulses, and lock in asymmetric winners past $15.00."
     }
   ]
 }
