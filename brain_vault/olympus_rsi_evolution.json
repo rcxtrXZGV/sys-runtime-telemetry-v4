@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T09:25:40.893902+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Tight structural clustering of stop-losses in high-volatility XAUUSD regimes leading to multiple consecutive slippage hits and negative fee drag (-$7.21 and -$4.89).",
-        "risk_asymmetry_flaw": "Losses (-$7.21) exceeded optimal wins due to premature trailing stop activation and lack of absolute volatility-buffered room, coupled with overlapping duplicate entries (tickets 1727099386 & 1727099389).",
-        "market_regime_mismatch": "Executing micro-scalps during turbulent news wicks on Gold without widening the dynamic volatility channel, causing stops to be hunted before the asymmetric expansion could materialize."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.5,
-        "pyramiding_rule": "Strict prohibition of scaling into positions within 30 seconds of an existing ticket on the same asset; no adding to losing legs or falling knives.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Zero-Order Correlation & ATR Expansion Filter: Entry is blocked unless the 5-minute ATR exceeds the 20-period median and the order direction aligns with the dominant institutional flow.",
-        "profit_harvest_threshold": "Scale out 50% of position at +$10.00 profit and lock remaining half with a trailing stop to capture +$25.00 to +$30.00 asymmetrical runs."
-      },
-      "synthesis_directive": "Enforce strict anti-clustering parameters, cap absolute maximum gold stop-loss risk at $4.50, and mandate an ATR expansion confirmation filter on every incoming signal."
-    },
-    {
       "evolution_timestamp": "2026-12-06T09:27:19.730178+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Unchecked accumulation of multi-ticket entries (orders 2147501547 and 2147501548) during high-volatility expansions, compounded by fixed tight stop-losses getting clipped by standard market noise and spread widening.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate trailing stop protection at +$8.00 floating profit and enforce immediate profit locking if momentum drops by 50% from peak excursion."
       },
       "synthesis_directive": "Enforce a hard maximum risk ceiling of $5.00 per trade and ban simultaneous multi-ticket entry bursts to preserve asymmetric risk-reward geometry."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T11:17:33.473283+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Uncontrolled volatility wicks hitting over-leveraged fixed stops on XAUUSD, alongside destructive grid-style multiple entries (tickets 1727099386 & 1727099389) compounding downside exposure into local support breaks.",
+        "risk_asymmetry_flaw": "Losses reached up to -$7.21, significantly breaching the target $4-$6 maximum risk band, while multiple small profit exits failed to reach the $15-$30 asymmetric win objective.",
+        "market_regime_mismatch": "Entering breakout orders during high-impact session transitions where institutional liquidity sweeps triggered premature stop-losses before trend continuation."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Zero pyramiding allowed within 0.5 ATR of known liquidity nodes; multiple concurrent orders on the same asset within a 1-minute window are strictly prohibited.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Mandatory order-flow imbalance filter and structural sweep confirmation; no entry allowed if ATR exceeds the 20-period moving average by >2.5x unless utilizing a wide volatility-adjusted structural stop.",
+        "profit_harvest_threshold": "Scale out 50% of position at +$10.00 floating profit and trail remaining half with a tight 3-pip structural stop to capture $15-$30+ asymmetric runs."
+      },
+      "synthesis_directive": "Enforce strict hard-capped $5.00 stop-losses on all instruments and eliminate correlated multi-ticket stacking during high-volatility regime shifts."
     }
   ]
 }
