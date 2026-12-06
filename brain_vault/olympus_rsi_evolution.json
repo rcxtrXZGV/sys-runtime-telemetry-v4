@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T09:27:19.730178+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Unchecked accumulation of multi-ticket entries (orders 2147501547 and 2147501548) during high-volatility expansions, compounded by fixed tight stop-losses getting clipped by standard market noise and spread widening.",
-        "risk_asymmetry_flaw": "Losses reached up to -$7.21 due to correlated multi-ticket scaling during unfavorable counter-trend micro-pullbacks, whereas winning runs were truncated prematurely by rigid take-profits and small structural thresholds.",
-        "market_regime_mismatch": "Executing blind breakout scaling on XAUUSD during institutional liquidity sweeps, resulting in immediate stop-loss cascading across closely clustered order tickets."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit simultaneous multi-ticket entry scaling on the same directional trigger within a 60-second window; enforce minimum 1.5 ATR spacing between consecutive scaled positions.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Mandate a 3-bar volume profile absorption confirmation and zero-spread-spike condition prior to order execution on XAUUSD and BTCUSD.",
-        "profit_harvest_threshold": "Initiate aggressive trailing stop activation or partial scale-out once unrealized profit hits +$10.00 to prevent positive runs from degrading into scratch trades or losses."
-      },
-      "synthesis_directive": "Enforce strict anti-clustering parameters and an absolute $5.00 maximum risk ceiling per ticket, completely banning rapid multi-order pyramiding during high-volatility wicks."
-    },
-    {
       "evolution_timestamp": "2026-12-06T09:29:00.199926+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Concurrent dual-position execution (ticket 1727099386 & 1727099389) at identical timestamps during news-driven volatility spikes, causing correlated stop-outs exceeding total drawdown limits.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Scale out 50% of position at +$10.00 floating profit and trail remaining half with a tight 3-pip structural stop to capture $15-$30+ asymmetric runs."
       },
       "synthesis_directive": "Enforce strict hard-capped $5.00 stop-losses on all instruments and eliminate correlated multi-ticket stacking during high-volatility regime shifts."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T11:19:04.561851+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Simultaneous entry clustering (tickets 2147501547 and 2147501548) on XAUUSD led to doubled downside exposure during a high-volatility liquidity sweep, breaching the hard loss threshold at -$7.21.",
+        "risk_asymmetry_flaw": "Stop-losses on XAUUSD were placed without strict structural volatility capping, allowing individual drawdowns to reach -$7.21 while winning positions were clipped early around +$0.44 to +$1.92, inverting the desired $4-$6 loss / $15-$30+ win asymmetry.",
+        "market_regime_mismatch": "Executing breakout entries during high-frequency reversal wicks around 17:01 UTC in XAUUSD caused immediate stop-loss hunting before trend continuation could manifest."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit entering duplicate or multi-ticket positions on the same asset within a 15-minute rolling window; no scaling into falling knives or high-impact wicks.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require order-flow imbalance confirmation and a 3-bar ATR volatility normalization check before any market execution is authorized.",
+        "profit_harvest_threshold": "Trigger trailing stop lock-ins or scale-out execution automatically when floating profits reach +$4.50 to protect gains from evaporating."
+      },
+      "synthesis_directive": "Enforce strict risk-asymmetry caps where max losses cannot exceed $5.00 and winning runs must be dynamically protected to scale toward $15.00+."
     }
   ]
 }

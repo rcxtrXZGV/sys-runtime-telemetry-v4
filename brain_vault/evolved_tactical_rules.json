@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding allowed within 0.5 ATR of known liquidity nodes; multiple concurrent orders on the same asset within a 1-minute window are strictly prohibited.",
+  "pyramiding_rule": "Strictly prohibit entering duplicate or multi-ticket positions on the same asset within a 15-minute rolling window; no scaling into falling knives or high-impact wicks.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory order-flow imbalance filter and structural sweep confirmation; no entry allowed if ATR exceeds the 20-period moving average by >2.5x unless utilizing a wide volatility-adjusted structural stop.",
-  "profit_harvest_threshold": "Scale out 50% of position at +$10.00 floating profit and trail remaining half with a tight 3-pip structural stop to capture $15-$30+ asymmetric runs."
+  "new_mandatory_entry_filter": "Require order-flow imbalance confirmation and a 3-bar ATR volatility normalization check before any market execution is authorized.",
+  "profit_harvest_threshold": "Trigger trailing stop lock-ins or scale-out execution automatically when floating profits reach +$4.50 to protect gains from evaporating."
 }
