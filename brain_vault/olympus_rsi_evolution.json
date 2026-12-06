@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T11:14:03.172340+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Execution clustering around high-volatility XAUUSD swing points with overlapping ticket entries (e.g., tickets 1727099386 & 1727099389) causing compounding localized stop-outs.",
-        "risk_asymmetry_flaw": "Stop-losses on high-velocity momentum extensions failed to honor the $4-$6 ceiling (reaching up to -$7.21 on ticket 1727099386), while early micro-profit exits cut winning potential short.",
-        "market_regime_mismatch": "Entering into unconfirmed liquidity sweeps during peak NY crossover hours without validating micro-order-flow absorption."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Absolute ban on concurrent multi-ticket scaling within a 1.0-pip price band; subsequent scaling entries require minimum 15-pip structural displacement and verified liquidity rejection.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Mandatory Delta Volume Imbalance confirmation combined with zero high-impact macro news releases scheduled within a 15-minute execution window.",
-        "profit_harvest_threshold": "Initiate trailing structural stops once floating profit hits +$12.00, executing full partial harvest at +$18.00 to force asymmetric risk-reward profile."
-      },
-      "synthesis_directive": "Enforce strict single-ticket execution per liquidity node with a hard $5.00 dollar-loss ceiling and trailing profit lock-ins starting at $12.00."
-    },
-    {
       "evolution_timestamp": "2026-12-06T11:15:38.519283+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Multiple tickets executed within tight temporal windows (e.g., tickets 1727099386 and 1727099389) indicating accidental pyramiding into high-volatility Wicks without volatility-adjusted spacing.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing profit locks at +$10.00 with partial scaling to ensure ultimate runners reach the +$15 to +$30 objective."
       },
       "synthesis_directive": "Enforce a hard maximum risk boundary of $5.00 per trade while widening profit capture mechanics to ensure asymmetric expansion toward the $15-$30 target profile."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T12:34:31.404306+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Tight structural stop placement on XAUUSD and erratic high-volatility liquidity wicks on BTCUSD caused premature stop-outs and micro-scalp churn.",
+        "risk_asymmetry_flaw": "Stop-losses on BTCUSD (-$4.03) exceeded average winning harvest profiles due to chasing breakouts near rounded psychological peaks.",
+        "market_regime_mismatch": "Executing mean-reversion filters and peak harvests directly into aggressive expansion wicks without verifying order-book depth."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Zero pyramiding into falling knives; sequential orders only authorized after a confirmed 15-minute structural impulse hold.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Mandatory ATR-based volatility buffer check; block all entries when rolling spread-to-ATR ratio exceeds 0.15.",
+        "profit_harvest_threshold": "Initiate aggressive trailing profit sweeps once position PnL hits +$12.00 to prevent evaporation down to micro-gains."
+      },
+      "synthesis_directive": "Enforce strict volatility-adjusted distance parameters on all stops and secure partial harvests automatically at +$15.00."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit sequential entries within 50 pips or 5 dollars of an existing floating loss position; no scaling into falling knives.",
+  "pyramiding_rule": "Zero pyramiding into falling knives; sequential orders only authorized after a confirmed 15-minute structural impulse hold.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require an institutional volume-weighted order block touch combined with a zero-lag MACD crossover confirmation prior to order dispatch.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit locks at +$10.00 with partial scaling to ensure ultimate runners reach the +$15 to +$30 objective."
+  "new_mandatory_entry_filter": "Mandatory ATR-based volatility buffer check; block all entries when rolling spread-to-ATR ratio exceeds 0.15.",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit sweeps once position PnL hits +$12.00 to prevent evaporation down to micro-gains."
 }
