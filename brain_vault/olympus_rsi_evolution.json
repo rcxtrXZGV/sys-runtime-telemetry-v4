@@ -4,22 +4,6 @@
     {
       "evolution_timestamp": "2026-12-06T12:00:00.000000+00:00",
       "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "High-impact session volatility spikes triggered immediate stop-outs on XAUUSD, while correlated multi-ticket entries (tickets 1727099386 & 1727099389) doubled exposure and amplified total drawdown to -$9.31 in a single cluster.",
-        "risk_asymmetry_flaw": "Unconstrained stop-losses on high-velocity gold moves reached -$7.21, completely violating the $4-$6 loss containment ceiling while average winners hovered around +$2 to +$6.",
-        "market_regime_mismatch": "Entering breakout orders during high-frequency liquidity sweeps without checking micro-structural order book imbalance caused premature stop-loss hunting."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit simultaneous multi-ticket scaling into the exact same price tier within a 60-second window; single 0.01 lot unit per directional bias only.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Zero-order execution permitted during high-impact news wicks; mandatory 15-minute ATR expansion validation and order book delta confirmation required prior to entry.",
-        "profit_harvest_threshold": "Initiate aggressive trailing stop-lock or partial scale-out once floating profit hits +$12.00 to prevent erosion down to micro-cents."
-      },
-      "synthesis_directive": "Enforce a strict $5.00 maximum stop-loss cap and ban simultaneous multi-ticket entries on identical price levels to guarantee loss containment within the $4-$6 target band."
-    },
-    {
-      "evolution_timestamp": "2026-12-06T12:00:00.000000+00:00",
-      "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Unchecked accumulation of positions (tickets 1727099386 & 1727099389) during high-volatility liquidity sweeps on XAUUSD, causing concurrent stop-loss hits that breached the max risk threshold (-$7.21).",
         "risk_asymmetry_flaw": "Stop-losses were positioned too wide relative to immediate micro-structure reversals on Gold, allowing minor retracements to turn into outsized losses (-$4.89 to -$7.21) while winning trades were cut too early (+$0.44 to +$1.92).",
         "market_regime_mismatch": "Executing breakout entries during high-frequency mean-reversion wicks in the late-session XAUUSD and BTCUSD blocks without verifying institutional order flow imbalances."
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Trigger trailing partial harvest at +$3.50 to lock baseline edge and eliminate evaporative giveback."
       },
       "synthesis_directive": "Enforce strict risk bounds by widening ATR-based noise buffers, locking profits earlier via dynamic trailing clips, and halting consecutive entries in choppy regimes."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T12:41:07.778676+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Tight stop-losses placed immediately below high-frequency noise bands in XAUUSD and BTCUSD triggered premature liquidations before momentum manifestation.",
+        "risk_asymmetry_flaw": "BTCUSD high-volatility spikes caused maximum drawdown blocks (-$4.03) while profit harvest triggers closed winning positions too early (+1.02 to +3.71), violating the $15-$30 asymmetric return objective.",
+        "market_regime_mismatch": "Executing micro-scalps during mid-day consolidation wicks without accounting for local order book liquidity vacuums."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against adding positions within 0.15% of a prior failed entry zone; require explicit structural confirmation via multi-timeframe order flow before scaling.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require dynamic ATR expansion filter (>1.2x 20-period average) combined with micro-structure volume confirmation before order placement.",
+        "profit_harvest_threshold": "Scale out 50% at +$10, trail remaining position with adaptive volatility stops to target the $15-$30+ asymmetry band."
+      },
+      "synthesis_directive": "Enforce strict volatility-adjusted stop-distances and multi-tier profit scaling to keep losses bounded under $5 while allowing runners to pierce the $15+$ target threshold."
     }
   ]
 }
