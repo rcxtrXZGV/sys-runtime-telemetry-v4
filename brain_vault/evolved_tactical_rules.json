@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding volume to existing positions unless initial leg is in floating profit of at least 1.5x ATR and structure forms a confirmed higher low / lower high.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require minimum 15-minute ADX > 22 and multi-timeframe EMA alignment before triggering trend-following entries to prevent chop-harvest losses.",
-  "profit_harvest_threshold": "Lock 50% position at +1.5R ($6.00+) and activate dynamic trailing sentinel only after price moves past +2.5R ($10.00+)."
+  "pyramiding_rule": "Strictly prohibit adding to positions within 0.5 ATR of a micro-consolidation high; require a confirmed 15-minute structural close above resistance before scaling in.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require minimum 2.5x volume delta surge and order book imbalance confirmation prior to executing any breakout or reversal order.",
+  "profit_harvest_threshold": "Instantly secure 50% of floating capital when position hits +$10.00 and trail remaining half with a 5-tick structural stop."
 }
