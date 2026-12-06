@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of duplicate ticket stacking on the exact same symbol within a 15-minute window; scaling into positions requires a minimum 0.5 ATR favorable price migration and prior stop-loss locking to breakeven.",
+  "pyramiding_rule": "Prohibit multi-ticket stacking within a 60-second window on the same asset; subsequent scale-ins require a validated 15-pip structural pullback and active break-even protection on the primary tranche.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero-tolerance macro volatility gate: block all entries when 1-minute ATR expands >2.5x above the 20-period moving average unless confirmed by a volume-weighted order block rejection.",
-  "profit_harvest_threshold": "Initiate trailing stop protection immediately when floating profit reaches +$3.00 on 0.01 lot sizes, locking in gains before retracements test structural liquidity."
+  "new_mandatory_entry_filter": "Require Order Book Delta and volume-weighted spread compression confirmation prior to execution to filter out fakeout momentum wicks.",
+  "profit_harvest_threshold": "Trigger partial profit capture at +$3.00 and initiate immediate trailing stop compression to lock in asymmetric gains exceeding +$15.00."
 }
