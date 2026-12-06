@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T08:47:50.117124+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Consecutive stop-loss hits on XAUUSD during high-volatility expansion phases where multiple correlated tickets (e.g., tickets 1727099386 and 1727099389) entered within the exact same second, resulting in compounded drawdowns exceeding $7.21, alongside a tight take-profit error (ticket 1726473618) that captured a meager $0.05 before commissions.",
-        "risk_asymmetry_flaw": "Losses reached up to -$7.21 while the average win hovered around +$4.71, violating the strict requirement to maintain loss caps of $4-$6 while letting winners run to $15-$30+.",
-        "market_regime_mismatch": "System attempted counter-trend entries and redundant breakout scalps during erratic micro-structure wicks in XAUUSD around 17:01 UTC, failing to filter out high-impact noise zones."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against opening identical multi-ticket positions on the same asset within a 180-second window to eliminate compounding tail-risk during sudden volatility wicks.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require institutional volume confirmation via 5-period VWAP deviation and absolute zero high-impact news candle overlap before firing any market order.",
-        "profit_harvest_threshold": "Initiate aggressive trailing stop activation as soon as floating profit hits +$10.00 to prevent gains from evaporating, targeting an asymmetric payoff profile of +$15.00 to +$30.00."
-      },
-      "synthesis_directive": "Enforce a hard stop-loss ceiling of $5.00 on all instruments, ban simultaneous multi-ticket entries within 180 seconds, and mandate asymmetric profit scaling to achieve $15-$30+ winners."
-    },
-    {
       "evolution_timestamp": "2026-12-06T08:49:33.173350+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Uncontrolled slippage and compounding multi-ticket execution on XAUUSD near psychological resistance zones resulted in outsized stops up to -$7.21, breaching the ideal -$5.00 limit.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing stop contraction at +$6.00 to lock in baseline gains, allowing runner lots to scale unhindered toward the $15-$30+ objective."
       },
       "synthesis_directive": "Enforce a hard maximum risk ceiling of $5.00 per trade with zero duplicate stack entries, while dynamically trailing profitable positions to capture asymmetric $15-$30+ returns."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T10:28:58.310578+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Consecutive stop-loss hits on XAUUSD around major volatility wicks (tickets 2147260205, 2147501547) coupled with duplicate order clustering during micro-trend exhaustion.",
+        "risk_asymmetry_flaw": "Several losses exceeded $4-$7 while early wins were prematurely truncated or micro-sized (+0.44 to +1.92), inverting the asymmetric payout target.",
+        "market_regime_mismatch": "Entering high-impact Gold momentum surges without volatility-adjusted structural stops, leading to premature triggering by liquidity hunts."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit simultaneous duplicate orders within 1-minute windows on the same asset to eliminate correlated clustering and cascade stops.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require structural multi-timeframe liquidity sweep confirmation and an ATR volatility envelope filter before firing any order on XAUUSD and BTCUSD.",
+        "profit_harvest_threshold": "Scale out 50% of position size upon hitting +$5.00 floating profit and trail remaining half with a tight 5-pip lock."
+      },
+      "synthesis_directive": "Enforce a hard maximum stop-loss ceiling of $5.00 per trade, eliminate correlated duplicate entries, and mandate dynamic scaling to let winners expand past $15.00."
     }
   ]
 }

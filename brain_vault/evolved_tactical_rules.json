@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit consecutive entries on the exact same price handle within a 5-minute window; scaling into positions requires a minimum 1.5 ATR displacement in favor of the trade.",
+  "pyramiding_rule": "Strictly prohibit simultaneous duplicate orders within 1-minute windows on the same asset to eliminate correlated clustering and cascade stops.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero execution authorization during micro-structure liquidity voids; require validated order-book imbalance confirmation and Bollinger Band expansion breaks.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stop contraction at +$6.00 to lock in baseline gains, allowing runner lots to scale unhindered toward the $15-$30+ objective."
+  "new_mandatory_entry_filter": "Require structural multi-timeframe liquidity sweep confirmation and an ATR volatility envelope filter before firing any order on XAUUSD and BTCUSD.",
+  "profit_harvest_threshold": "Scale out 50% of position size upon hitting +$5.00 floating profit and trail remaining half with a tight 5-pip lock."
 }
