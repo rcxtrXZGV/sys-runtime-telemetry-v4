@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding into falling knives; secondary entries are strictly prohibited unless the initial position has achieved at least 1.5R in unrealized profit and moved to break-even.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a localized order-block sweep and volume delta confirmation on the 5-minute timeframe before executing any XAUUSD or BTCUSD order.",
-  "profit_harvest_threshold": "Scale out 50% of position size at +$10.00 and trail the remaining portion using an ATR-based dynamic parabolic stop to capture $15-$30+ runs."
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Strict prohibition against opening secondary positions within 15 seconds or 2.0 points of an existing trade; scale-ins require a minimum 3R favorable progression of the initial entry.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Zero entry authorization during the 5-minute window surrounding high-impact macro data releases and require a confirmed order-flow imbalance filter.",
+  "profit_harvest_threshold": "Trigger trailing stops or partial profit scaling immediately upon reaching +$6.00 floating gain to guarantee win expansion toward the +$15-$30 target profile."
 }
