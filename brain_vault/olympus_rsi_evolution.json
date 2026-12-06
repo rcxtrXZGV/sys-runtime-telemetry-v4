@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T13:08:35.413949+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Stops placed directly on psychological round numbers or institutional liquidity clusters (e.g., XAUUSD at 3720.00 and 3765.00, BTCUSD at 43180.00 and 44800.00) triggered immediate algorithmic sweeps before trend continuation.",
-        "risk_asymmetry_flaw": "Losses like BTCUSD -$4.03 exceeded optimal risk caps due to high-volatility noise wicks punching through static stop-losses, while rapid premature exits on micro-reversals (SENTINEL_PEAK_HARVEST) truncated potential $15-$30 runs.",
-        "market_regime_mismatch": "Executing micro-scalps during choppy transitional volatility regimes without confirming multi-timeframe directional momentum, resulting in whipsaws and trapped inventory."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 4.5,
-        "pyramiding_rule": "Strict prohibition against adding to positions within 0.15% of an active high-impact liquidity pool or moving average inflection zone.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a minimum 3-standard-deviation volume expansion candle combined with a 5-period EMA slope alignment before order execution.",
-        "profit_harvest_threshold": "Initiate dynamic trailing stop-loss activation at +$10.00 profit to ensure capture of asymmetric $15-$30 targets while locking in risk-free floors."
-      },
-      "synthesis_directive": "Enforce strict out-of-band liquidity buffer zones for all stop-losses and lock in trailing mechanics to scale wins to the $15-$30 asymmetric bracket."
-    },
-    {
       "evolution_timestamp": "2026-12-06T13:10:04.829456+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Tight stop-losses placed inside normal noise bands on XAUUSD and choppy BTCUSD micro-reversals, causing premature stop-outs followed by immediate continuation, coupled with minor negative slippage on failed peak harvests.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Disable micro-harvest triggers below +$10.00; allow runners to achieve target symmetric distribution of $15.00 to $30.00+."
       },
       "synthesis_directive": "Enforce strict minimum profit lock-ins at +$10.00 while capping absolute dollar loss risk at strictly $4.00 to $5.00 per ticket."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T15:04:15.174633+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Tight stop-losses placed inside local noise bands on BTCUSD triggered premature exits during normal high-frequency market retracements, combined with premature SENTINEL_PEAK_HARVEST closures that cut profitable runs short (-$4.03 single max loss vs +$8.00 max win).",
+        "risk_asymmetry_flaw": "The profit-to-loss ratio degraded because volatility spikes triggered the automated peak harvesting too early before multi-dollar expansion legs could fully mature.",
+        "market_regime_mismatch": "Entering high-velocity breakout continuations without widening structural stops to account for crypto intraday liquidity sweeps."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Zero pyramiding into micro-pullbacks; all secondary entries require a confirmed 15-minute structural breakout candle close.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Mandatory order block validation combined with 1-minute ATR volatility expansion check prior to execution.",
+        "profit_harvest_threshold": "Scale out 50% at +$10.00 and trail remaining position with a dynamic ATR step-stop to capture +$25.00+ expansion runs."
+      },
+      "synthesis_directive": "Enforce strict asymmetry by locking stop-losses strictly beneath structural swing lows while widening the trailing profit harvest horizon to capture target asymmetric payouts."
     }
   ]
 }

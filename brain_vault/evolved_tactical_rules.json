@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition against adding to losing or flat positions; scale-in permitted only after the initial position has cleared +$8.00 in floating profit.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a 3-bar order-flow volume confirmation and volatility expansion index filter prior to market entry to avoid choppy consolidation wicks.",
-  "profit_harvest_threshold": "Disable micro-harvest triggers below +$10.00; allow runners to achieve target symmetric distribution of $15.00 to $30.00+."
+  "pyramiding_rule": "Zero pyramiding into micro-pullbacks; all secondary entries require a confirmed 15-minute structural breakout candle close.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Mandatory order block validation combined with 1-minute ATR volatility expansion check prior to execution.",
+  "profit_harvest_threshold": "Scale out 50% at +$10.00 and trail remaining position with a dynamic ATR step-stop to capture +$25.00+ expansion runs."
 }
