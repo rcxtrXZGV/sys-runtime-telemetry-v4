@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly forbid multi-ticket scaling into the same directional leg within a 120-second window; second-tier entries require an independent volatility contraction pattern.",
+  "pyramiding_rule": "Prohibit all secondary scaling or duplicate entries within 50 pips of an existing active order to prevent localized capital concentration during sudden counter-trend retracements.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandatory order-flow imbalance filter and structural sweep confirmation on the 15-minute timeframe before any market order is dispatched.",
-  "profit_harvest_threshold": "Implement an aggressive trailing ATR mechanism to lock in baseline gains while allowing runners to scale past $15.00."
+  "new_mandatory_entry_filter": "Require a validated 3-bar structural volume confirmation and an absolute exclusion window 15 minutes before and after Tier-1 macroeconomic data releases.",
+  "profit_harvest_threshold": "Initiate trailing stop protection at +$4.00 unrealized gain, locking in fractional profits dynamically to eliminate evaporated float."
 }
