@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T13:10:04.829456+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Tight stop-losses placed inside normal noise bands on XAUUSD and choppy BTCUSD micro-reversals, causing premature stop-outs followed by immediate continuation, coupled with minor negative slippage on failed peak harvests.",
-        "risk_asymmetry_flaw": "Losses on BTCUSD (e.g., ticket 1728775674 at -$4.03) scaled slightly above the strict risk cap threshold due to volatility expansion, while winning exits harvested prematurely before hitting the optimal $15-$30 target envelope.",
-        "market_regime_mismatch": "Executing micro-scalp entries during low-liquidity transition minutes where spread widening and high-frequency wicks trigger arbitrary SL thresholds."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Zero pyramiding into unconfirmed micro-wicks; consecutive adds are banned unless the primary trend exhibits continuous momentum exceeding 2 standard deviations on the 5-minute ATR.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require a volume-weighted average price (VWAP) confirmation and an absolute multi-timeframe ATR buffer beyond the local micro-swing high/low prior to order submission.",
-        "profit_harvest_threshold": "Scale out 50% at +$10, trail remaining position with an adaptive volatility trailing stop to capture the full $15-$30+ asymmetry window."
-      },
-      "synthesis_directive": "Enforce strict volatility buffers on stop-losses to eliminate noise-hunting stops while locking in asymmetric trailing targets for all macro runs."
-    },
-    {
       "evolution_timestamp": "2026-12-06T13:11:42.482340+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Tight stop-losses placed inside structural noise bands on XAUUSD and BTCUSD resulted in premature exits followed by immediate reversals in favor of original directional bias.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Scale out 50% at +$10.00 and trail remaining position with a dynamic ATR step-stop to capture +$25.00+ expansion runs."
       },
       "synthesis_directive": "Enforce strict asymmetry by locking stop-losses strictly beneath structural swing lows while widening the trailing profit harvest horizon to capture target asymmetric payouts."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T15:05:39.760629+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Premature exit triggers ('SENTINEL_PEAK_HARVEST') clipping floating gains coupled with wide volatility wicks hitting structural stop-losses on BTCUSD.",
+        "risk_asymmetry_flaw": "The largest loss (-$4.03) exceeded the minimum acceptable risk envelope due to a tight volatility-adjusted stop interacting with local noise.",
+        "market_regime_mismatch": "High-frequency mean-reversion triggers incorrectly firing during strong directional breakout expansions, resulting in clipped profits and small friction-loss accumulation."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of scaling into positions during micro-pullbacks until momentum confirmation exceeds 2.5 standard deviations.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require an Order Flow Imbalance (OFI) ratio > 1.6 combined with an annualized volatility filter before order authorization.",
+        "profit_harvest_threshold": "Lock in trailing profit steps strictly at +$12.00 and +$22.00 to prevent premature evaporation while letting asymmetric runs reach +$30+."
+      },
+      "synthesis_directive": "Enforce strict asymmetry by widening profit target horizons to $15-$30+ while strictly capping all downside risk per trade between $4 and $6 using adaptive volatility filters."
     }
   ]
 }
