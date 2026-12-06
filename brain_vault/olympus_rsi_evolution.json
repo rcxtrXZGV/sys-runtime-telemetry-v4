@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T13:36:51.735059+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Rapid micro-trend exhaustion in BTCUSD triggered premature stop-outs and micro-scalp reversals during high volatility chop.",
-        "risk_asymmetry_flaw": "Losses like ticket 1728775674 (-$4.03) approached risk ceilings due to lagging stop-loss trailing parameters failing to lock in floating profits.",
-        "market_regime_mismatch": "Entering trending continuation algorithms during range-bound mean-reversion structural breaks."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding to positions unless the primary trade has achieved a minimum 1.5R profit and crossed a confirmed volatility band breakout.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require a volume-weighted order flow confirmation and zero high-impact spread expansion anomalies before triggering execution.",
-        "profit_harvest_threshold": "Aggressively secure green runs via trailing ATR steps the moment floating profit reaches +$3.00 to eliminate evaporation."
-      },
-      "synthesis_directive": "Enforce strict asymmetry caps where no trade risk exceeds $5.00 while profit trailing triggers activate instantly past +$3.00."
-    },
-    {
       "evolution_timestamp": "2026-12-06T13:38:27.597794+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Tight stop-losses placed inside aggressive microstructure noise bands, especially during high-volatility regimes on BTCUSD, causing premature stop-outs and micro-scalp churn.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Sentinel Peak Harvest is restricted to positions with >+$3.50 floating profit; negative floating positions must rely solely on structural hard SL."
       },
       "synthesis_directive": "Prohibit SENTINEL_PEAK_HARVEST execution on negative PnL positions and enforce M5 ATR momentum filters to eliminate chop losses."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T16:08:11.452478+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Premature exit triggers via SENTINEL_PEAK_HARVEST firing during healthy micro-pullbacks, coupled with tight stop-losses caught in high-frequency volatility wicks.",
+        "risk_asymmetry_flaw": "The peak harvest mechanism terminated positive runs prematurely before reaching the $15-$30 target envelope, while letting minor slippage accumulate multiple small negative closes.",
+        "market_regime_mismatch": "High-velocity momentum breakouts in BTCUSD induced erratic retrace wicks that triggered trailing protective stops and false reversal flags."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against adding position volume during high-volatility expansion wicks; pyramiding is limited to confirmed retest bases only.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Volume-weighted momentum confirmation and a minimum 14-period ATR buffer must be verified before order routing.",
+        "profit_harvest_threshold": "Deactivate premature peak harvest on runs under $15 unless momentum oscillators drop below the 15-minute moving average threshold."
+      },
+      "synthesis_directive": "Enforce strict asymmetry by widening profit target horizons to $15-$30 while capping maximum risk drawdowns strictly below $5."
     }
   ]
 }
