@@ -4,22 +4,6 @@
     {
       "evolution_timestamp": "2026-12-06T12:00:00.000000+00:00",
       "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Multiple concurrent executions (tickets 2147501547 and 2147501548) entered simultaneously during high-volatility expansion phases in XAUUSD, resulting in compounded stop-loss breaches totaling over -$9.31.",
-        "risk_asymmetry_flaw": "Stop-losses on gold scaled up to -$7.21, violating the strict $4-$6 risk containment ceiling while profit harvests on winning runs closed prematurely for micro-gains (+0.44 to +1.92).",
-        "market_regime_mismatch": "System entered counter-trend or late-stage momentum sweeps without confirming macro order-flow alignment, getting caught in sharp liquidity wicks."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibited to execute multiple orders on the same asset within a 300-second volatility window; zero scaling into active drawdowns.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require a confirmed volume delta and multi-timeframe structural liquidity sweep completion before order dispatch.",
-        "profit_harvest_threshold": "Trigger trailing volatility stops immediately when open profit crosses +$10.00 to force wins toward the $15-$30+ target zone."
-      },
-      "synthesis_directive": "Enforce absolute $5.00 maximum risk per trade across all instruments while locking in trailing profit triggers to let winning distributions expand unhindered."
-    },
-    {
-      "evolution_timestamp": "2026-12-06T12:00:00.000000+00:00",
-      "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Simultaneous multi-ticket executions clustered at identical timestamps (e.g., tickets 1727099386 and 1727099389) caused overlapping stop-loss triggers that amplified cumulative drawdowns beyond the $6 hard ceiling.",
         "risk_asymmetry_flaw": "Losses reached up to -$7.21 while wins were heavily truncated below +$6.57, inverting the required $15-$30 asymmetric return profile due to static or delayed exit triggers.",
         "market_regime_mismatch": "High-velocity high-impact news wicks during XAUUSD New York close transitions breached tight tactical stops while zero-volatility zero-commission filters on BTCUSD allowed larger swings to hit adverse stops (-$4.03)."
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Instantly secure partial profit blocks when floating gain hits +$3.50 to prevent evaporation into negative closures."
       },
       "synthesis_directive": "Enforce a strict maximum loss ceiling of $5.00 across all assets while locking in profit triggers at +$3.50 to maintain an asymmetric $1 to $4 risk-reward profile."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T13:06:54.147949+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Tight structural stops on XAUUSD and choppy micro-reversals on BTCUSD triggered premature liquidation via high-frequency wick sweeps.",
+        "risk_asymmetry_flaw": "Losses like BTCUSD ticket 1728775674 (-$4.03) approached the max loss threshold due to holding failing positions too long without volatility-adjusted trailing.",
+        "market_regime_mismatch": "Entering high-beta assets during localized range compression led to immediate stop-loss hunting before trend expansion."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding to positions within 0.1% of an existing local high or low to avoid falling-knife catch execution.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require a minimum 3-period ATR expansion breakout confirmation and zero high-impact liquidity sweeps in the preceding 15 minutes before authorization.",
+        "profit_harvest_threshold": "Instantly lock in 50% of floating profits when gain surpasses +$10, and trail remaining lots via dynamic micro-ATR bands."
+      },
+      "synthesis_directive": "Enforce strict ATR-volatility spacing on stops and execute aggressive partial profit harvesting on all spikes exceeding +$10 to maintain absolute risk asymmetry."
     }
   ]
 }
