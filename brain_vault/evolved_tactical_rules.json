@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit identical-timestamp multi-ticket stacking; require a minimum 120-second dispersion and 0.15% price separation before any secondary position addition.",
+  "pyramiding_rule": "Zero pyramiding permitted within a 300-second window of a prior trade fill on the same asset symbol to prevent cumulative cluster blowouts.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero-order execution permitted within 3 minutes of Tier-1 macroeconomic news wicks or when order book imbalance ratio drops below 1.4:1.",
-  "profit_harvest_threshold": "Trigger trailing micro-harvest locks once floating profits exceed +$5.00 to guarantee risk-free management toward the +$15-$30 objective."
+  "new_mandatory_entry_filter": "Require multi-timeframe order book imbalance confirmation and ATR volatility expansion check prior to order execution.",
+  "profit_harvest_threshold": "Initiate automated scaling and trailing stop protection once floating profits cross +$12.00 to ensure run extension toward the $15-$30 target."
 }
