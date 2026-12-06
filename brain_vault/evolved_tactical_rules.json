@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly prohibit entering duplicate or stacked orders in the same asset direction within a 15-minute window; subsequent entries require at least 50% realization of prior open profit.",
+  "pyramiding_rule": "Zero pyramiding into active momentum wicks; subsequent entries on the same asset are strictly banned unless the primary position has achieved a minimum 1.5R floating profit and moved its stop to breakeven.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Mandatory multi-timeframe ATR volatility check: reject entries if current 5-minute candle range exceeds 2.5x the 20-period average true range.",
-  "profit_harvest_threshold": "Initiate trailing stop activation at +$3.00 floating profit, locking in minimum +$1.50 to guarantee asymmetry toward the $15-$30+ win target."
+  "new_mandatory_entry_filter": "Mandatory Order Book Imbalance & Spread Velocity Check: Reject all entries if order book delta deviates by more than 35% from the 20-period moving average or if spread widens past 2.5x normal baseline during high-impact news windows.",
+  "profit_harvest_threshold": "Trigger aggressive partial profit-taking (50% volume scale-out) upon reaching +$6.00 floating profit, shifting remaining size to a trailing stop locked at +$2.00."
 }
