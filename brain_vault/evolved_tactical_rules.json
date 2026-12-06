@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strict ban on same-second duplicate entries; secondary positions authorized only if primary trade holds +1.5 ATR floating profit.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strictly prohibit multi-ticket entry batching within a 300-second window on the same symbol to eliminate correlation stacking and compounding drawdowns.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require 5-minute volatility compression confirmation (ATR < 1.2x baseline) and mandate 15-minute block around news wicks.",
-  "profit_harvest_threshold": "Secure 50% partial profit at +1.5 R-multiple ($7.50) and auto-trail stop to breakeven + commission."
+  "new_mandatory_entry_filter": "Require a validated ATR-adjusted momentum confirmation and order-book imbalance filter prior to market execution to prevent trapping in liquidity wicks.",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit locks at +$10.00 floating gain to ensure winners expand into the $15-$30+ target zone while protecting principal."
 }
