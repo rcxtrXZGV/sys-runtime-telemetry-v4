@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of co-timestamp multi-order entries; minimum 15-pip structural retest required before any position addition.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "ATR-based volatility expansion check requiring spread-to-ATR ratio < 0.15 prior to order trigger.",
-  "profit_harvest_threshold": "Lock 50% floating gain at +$5.00 and activate dynamic trailing stop to ride macro moves toward $15-$30 target range."
+  "pyramiding_rule": "Strictly forbid secondary position stacking unless the primary trade is in profit by at least 1.5x ATR with stop loss moved to breakeven.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require 15-minute ATR compression and zero high-impact calendar wicks within 15 minutes of trade trigger.",
+  "profit_harvest_threshold": "Activate dynamic trailing lock once floating profit reaches $5.00 to preserve at least 65% of peak gains."
 }
