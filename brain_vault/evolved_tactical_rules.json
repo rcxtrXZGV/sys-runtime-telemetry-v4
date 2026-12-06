@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strict prohibition on opening secondary positions on the same asset within a 15-minute window or within 50 ticks of an active losing stop.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a validated ATR volatility filter and 3-bar structural volume confirmation before order execution on XAUUSD and BTCUSD.",
-  "profit_harvest_threshold": "Secure 50% of floating profit dynamically via trailing stops once a position reaches +$6.00 to prevent evaporation."
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Absolute prohibition against stacking multiple simultaneous orders within 5 pips of an existing position; require a minimum 0.5 ATR separation for any scaling-in.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Mandate an Order Flow Imbalance (OFI) filter combined with a 5-period volume delta confirmation before order placement to avoid trading into liquidity voids.",
+  "profit_harvest_threshold": "Initiate trailing stop protection at +$4.00 profit and execute scale-out tranches at +$15.00 and +$30.00 to capture extended macro runs."
 }
