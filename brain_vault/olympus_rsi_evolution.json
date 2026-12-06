@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T12:23:38.811353+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Multiple concurrent entries (tickets 1727099386 and 1727099389) during high-volatility XAUUSD expansion phases triggered simultaneous clustered stop-outs, amplifying single-event drawdown to -$7.21. Furthermore, ticket 1726473618 closed at a near-zero profit due to an excessively restrictive execution limit.",
-        "risk_asymmetry_flaw": "Stop-losses on XAUUSD (e.g., -$7.21, -$4.89) and BTCUSD (-$4.03) occasionally breached the optimal $4.00 ceiling because trailing stops lagged behind rapid counter-trend spikes.",
-        "market_regime_mismatch": "Entries executed directly into aggressive micro-structural liquidity wicks without confirming a localized order-flow exhaustion signal, allowing market noise to pierce structural stops."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit stacked duplicate entries within a 3-pip window; mandatory minimum spacing of 10 pips and positive unrealized profit confirmation on existing tranches before scaling in.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Require Volume Delta confirmation and a 5-second structural price pause against the prevailing micro-trend before committing order execution.",
-        "profit_harvest_threshold": "Trigger partial profit sweeps dynamically when floating profit reaches +$3.50 to lock in gains before volatility reversion, letting remaining runners scale toward the +$15.00-$30.00 objective."
-      },
-      "synthesis_directive": "Enforce strict spatial anti-clustering on entries and hard-cap maximum individual stop-losses at exactly $5.00 while scaling out winners early to preserve statistical expectancy."
-    },
-    {
       "evolution_timestamp": "2026-12-06T12:30:00.000000+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Execution too close to macro volatility bands on XAUUSD, resulting in tight stop-loss sweeps (-$7.21 max loss) during consolidation liquidity grabs.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Scale out 50% of position volume at +$10.00, trailing the remaining position dynamically via Parabolic SAR to target the +$15.00 to +$30.00 asymmetric objective."
       },
       "synthesis_directive": "Enforce strict risk asymmetry by capping individual losses below -$5.00 while dynamically scaling out into winning tails to lock in +$15.00 to +$30.00 returns."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T13:43:04.623970+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Tight stop-losses placed directly inside high-frequency market noise wicks, combined with premature execution during micro-pullbacks on BTCUSD and XAUUSD.",
+        "risk_asymmetry_flaw": "Several losing tickets (e.g., BTCUSD loss at -$4.03) approached or exceeded the lower boundary of winning gains due to lagging exit triggers on volatile sweeps.",
+        "market_regime_mismatch": "Executing breakout entries into low-liquidity liquidity pools where high-frequency mean-reversion algorithms hunt tight stops."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against adding to positions within 0.15% of a prior stop zone; scale-in allowed only after a confirmed 1.5R favorable displacement.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require a volume-weighted order flow confirmation delta and a 3-bar structural break before authorization, banning all unconfirmed limit entries.",
+        "profit_harvest_threshold": "Initiate trailing profit capture on the first 50% of position size once $12.00 in floating gain is achieved, letting the remainder run to $30+."
+      },
+      "synthesis_directive": "Enforce strict volatility-adjusted stop buffers and aggressive partial profit harvesting at $12+ to eliminate sub-optimal drawdown drag."
     }
   ]
 }
