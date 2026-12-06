@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T12:52:39.305346+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Stops placed too tightly relative to local micro-volatility, causing premature hunting of positions, paired with rapid scalping exits that curtailed positive drift.",
-        "risk_asymmetry_flaw": "BTCUSD losses scaled up to -$4.03 while wins hovered near +$1.00 to +$3.71, demonstrating an inverted risk-reward ratio during high-frequency churning.",
-        "market_regime_mismatch": "Executing micro-scalping entries during localized mean-reversion wicks without waiting for structural liquidity sweeps."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of adding to positions within 15 minutes of a prior stopped order; absolute cap of 1 scale-in layer permitted only after +$15.00 unrealized profit is locked via trailing stop.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require minimum 3-ATR impulse break of structural range plus a validated order-flow imbalance score > 0.85 before opening any order.",
-        "profit_harvest_threshold": "Initiate aggressive trailing harvest at +$12.00 unrealized profit, scaling out 50% of volume every +$5.00 advance thereafter to force runners to the +$30.00 target."
-      },
-      "synthesis_directive": "Enforce strict volatility-adjusted widening of structural stops up to the $5.00 limit while locking in multi-tier profit targets at +$15.00+ to achieve clean positive risk asymmetry."
-    },
-    {
       "evolution_timestamp": "2026-12-06T12:54:30.750063+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Stops placed too close to high-frequency institutional liquidity pools, causing premature stop-outs followed by immediate trend continuation on XAUUSD and BTCUSD.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Lock in partials only after a minimum +$8.00 expansion, letting runner fractions target $15-$30+ asymmetric payouts."
       },
       "synthesis_directive": "Enforce strict volatility-adjusted stop-distances and widen profit harvest thresholds to prevent truncation of asymmetric macro trends."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T14:39:55.052116+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Premature exit trailing via SENTINEL_PEAK_HARVEST cutting off runners while letting fixed stop-losses take larger full allocations.",
+        "risk_asymmetry_flaw": "Losses like -$4.03 and -$2.46 exceeded the median optimal profit capture, failing the 3:1 reward-to-risk ratio mandate.",
+        "market_regime_mismatch": "High-frequency micro-volatility wicks on BTCUSD triggered stop-losses on tight thresholds before trend continuation could manifest."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of consecutive scaling into high-velocity counter-trend momentum wicks; scale only on confirmed structural breakouts.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Volume-weighted order flow confirmation coupled with zero high-impact news window traversal.",
+        "profit_harvest_threshold": "Scale out 50% of position at +$10.00 and trail the remainder with a dynamic ATR-based chandelier stop targeting +$25.00."
+      },
+      "synthesis_directive": "Enforce strict asymmetry by widening winning run caps to $15-$30+ while hard-capping max drawdowns at $4-$5 via dynamic volatility filters."
     }
   ]
 }
