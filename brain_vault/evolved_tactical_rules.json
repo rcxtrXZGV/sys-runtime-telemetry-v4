@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit averaging down into a falling knife; scale-ins strictly permitted only in the direction of the primary trend after a +$10 unrealized buffer is secured on the core position.",
+  "gold_max_allowed_sl_dollars": 4.5,
+  "pyramiding_rule": "Strictly prohibit adding to losing positions; multi-entry stacking is only permitted when the initial position is in a minimum of +$5.00 floating profit and structural momentum confirms.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a confirmed 3-period volume delta expansion and structural break of the 15-minute Bollinger Band midline before authorizing order execution.",
-  "profit_harvest_threshold": "Lock in trailing stop-loss to breakeven +$2.00 once open profit hits +$8.00, and let runners extend toward the +$15 to +$30 tier using ATR trailing multipliers."
+  "new_mandatory_entry_filter": "Require a 3-bar structural volume confirmation and an Order Flow Imbalance (OFI) delta greater than +1.5 standard deviations prior to entry authorization.",
+  "profit_harvest_threshold": "Trigger scale-out or trailing stop activation at +$10.00 to ensure winners run unhindered toward the $15.00-$30.00 target matrix."
 }
