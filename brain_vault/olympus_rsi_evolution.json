@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T12:28:14.092491+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Multiple tickets placed clustered around round-number price thresholds (e.g., XAUUSD at 3720, 3765) during high volatility expansions, causing simultaneous stop-loss hits and inflated single-event drawdowns.",
-        "risk_asymmetry_flaw": "Losses reached up to -$7.21 due to lag in execution or entering too close to tight institutional liquidity sweeps, failing to respect the strict $4-$6 ceiling.",
-        "market_regime_mismatch": "Entering during macro session changeovers (16:00-19:00 UTC) where high-impact wicks hunt algorithmic liquidity clusters directly above and below round handles."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of scaling into falling knives or consecutive orders within a 50-pip band of an existing active position; enforce minimum 120-second dispersal between entries.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Mandatory Order Book Imbalance check + ATR expansion filter; skip any entry if spread exceeds 3x median or price is within 1.5 points of an unmitigated round psychological integer.",
-        "profit_harvest_threshold": "Aggressive trailing activation at +$8.00 floating profit, locking in minimum +$3.00 to ensure asymmetric $15-$30+ reward capture."
-      },
-      "synthesis_directive": "Enforce strict spatial-temporal dispersion on entries to eliminate clustered stop-outs, and hard-cap maximum individual risk at $5.00 while expanding profit targets via dynamic trailing stops."
-    },
-    {
       "evolution_timestamp": "2026-12-06T12:29:51.500824+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Execution of duplicate ticket entries (e.g., tickets 1727099386 and 1727099389) during high-volatility liquidity sweeps led to amplified aggregate drawdown per directional bias.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Instantly initiate trailing lock when floating profit hits +$3.00 to guarantee net positive closures."
       },
       "synthesis_directive": "Enforce strict asymmetric risk boundaries by capping all downside exposure at $5.00 while dynamically trailing profits to secure $15-$30 targets."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T13:47:54.358804+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Premature execution during localized high-volatility mean-reversions and micro-trend exhaustion without liquidity sweeps confirmation.",
+        "risk_asymmetry_flaw": "Stop-losses on BTCUSD (-$4.03) and XAUUSD (-$2.35) exceeded the optimal risk ceiling relative to immediate micro-harvest gains, and rapid consecutive entries triggered multiple overlapping losses during range compression.",
+        "market_regime_mismatch": "Entering breakout positions directly into high-frequency algorithmic liquidity pockets, causing immediate mechanical stop hunts before directional expansion."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of scaling into unconfirmed momentum vectors; require a minimum +$8.00 floating cushion on the primary tranche before any secondary order is initialized.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require Volume Delta confirmation and Order Book imbalance > 65% alongside structural sweep before execution authorization.",
+        "profit_harvest_threshold": "Initiate automated partial profit trailing stops immediately upon hitting +$12.00 to lock in gains and eliminate evaporation risk."
+      },
+      "synthesis_directive": "Enforce strict volatility-adjusted stop-loss caps at $5.00 maximum and mandate multi-tier volume confirmation filters before unlocking secondary pyramiding triggers."
     }
   ]
 }
