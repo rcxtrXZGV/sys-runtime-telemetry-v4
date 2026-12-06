@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T12:00:00.000000+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Simultaneous multi-ticket executions clustered at identical timestamps (e.g., tickets 1727099386 and 1727099389) caused overlapping stop-loss triggers that amplified cumulative drawdowns beyond the $6 hard ceiling.",
-        "risk_asymmetry_flaw": "Losses reached up to -$7.21 while wins were heavily truncated below +$6.57, inverting the required $15-$30 asymmetric return profile due to static or delayed exit triggers.",
-        "market_regime_mismatch": "High-velocity high-impact news wicks during XAUUSD New York close transitions breached tight tactical stops while zero-volatility zero-commission filters on BTCUSD allowed larger swings to hit adverse stops (-$4.03)."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit identical-timestamp multi-ticket stacking; require a minimum 120-second dispersion and 0.15% price separation before any secondary position addition.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Zero-order execution permitted within 3 minutes of Tier-1 macroeconomic news wicks or when order book imbalance ratio drops below 1.4:1.",
-        "profit_harvest_threshold": "Trigger trailing micro-harvest locks once floating profits exceed +$5.00 to guarantee risk-free management toward the +$15-$30 objective."
-      },
-      "synthesis_directive": "Enforce a rigid $5.00 maximum stop-loss ceiling per ticket, eliminate multi-ticket simultaneous stacking, and mandate asymmetric trailing profit harvesting on all open symbols."
-    },
-    {
       "evolution_timestamp": "2026-12-06T11:49:20.122122+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Stacked rapid-fire entries (tickets 1727099386 & 1727099389) during high-volatility XAUUSD momentum shifts resulted in localized cluster stop-outs totaling over $9.31.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Instantly lock in 50% of floating profits when gain surpasses +$10, and trail remaining lots via dynamic micro-ATR bands."
       },
       "synthesis_directive": "Enforce strict ATR-volatility spacing on stops and execute aggressive partial profit harvesting on all spikes exceeding +$10 to maintain absolute risk asymmetry."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T13:08:35.413949+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Stops placed directly on psychological round numbers or institutional liquidity clusters (e.g., XAUUSD at 3720.00 and 3765.00, BTCUSD at 43180.00 and 44800.00) triggered immediate algorithmic sweeps before trend continuation.",
+        "risk_asymmetry_flaw": "Losses like BTCUSD -$4.03 exceeded optimal risk caps due to high-volatility noise wicks punching through static stop-losses, while rapid premature exits on micro-reversals (SENTINEL_PEAK_HARVEST) truncated potential $15-$30 runs.",
+        "market_regime_mismatch": "Executing micro-scalps during choppy transitional volatility regimes without confirming multi-timeframe directional momentum, resulting in whipsaws and trapped inventory."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 4.5,
+        "pyramiding_rule": "Strict prohibition against adding to positions within 0.15% of an active high-impact liquidity pool or moving average inflection zone.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require a minimum 3-standard-deviation volume expansion candle combined with a 5-period EMA slope alignment before order execution.",
+        "profit_harvest_threshold": "Initiate dynamic trailing stop-loss activation at +$10.00 profit to ensure capture of asymmetric $15-$30 targets while locking in risk-free floors."
+      },
+      "synthesis_directive": "Enforce strict out-of-band liquidity buffer zones for all stop-losses and lock in trailing mechanics to scale wins to the $15-$30 asymmetric bracket."
     }
   ]
 }
