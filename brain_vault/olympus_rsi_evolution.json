@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T09:17:54.831642+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Multiple tickets hitting identical stop-loss levels in rapid succession during high volatility (e.g., XAUUSD around 3720.00 and 3765.00), combined with premature profit clipping on winning runs.",
-        "risk_asymmetry_flaw": "Losses reached up to -$7.21 while wins were heavily truncated below +$6.57, inverting the required $15-$30+ asymmetry target due to tight take-profits and delayed execution.",
-        "market_regime_mismatch": "Entering high-impact liquidity sweeps without recognizing micro-structural exhaustion wicks, resulting in immediate stop-loss triggers on clustered orders."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of opening multiple orders at identical structural price tiers within a 5-minute window; scaling into positions requires minimum 15-pip structural displacement confirmation.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Zero entry authorization during the first 120 seconds of high-impact macro data releases and require confirmed order flow imbalance via Volume Delta before execution.",
-        "profit_harvest_threshold": "Dynamic trailing stop activation at +$4.00 profit to protect gains, locking in runners to achieve the $15-$30+ upside asymmetry."
-      },
-      "synthesis_directive": "Enforce absolute capital preservation by capping maximum risk per trade at $5.00, prohibiting clustered execution levels, and trailing aggressive profits to scale winners past $15.00."
-    },
-    {
       "evolution_timestamp": "2026-12-06T09:19:30.465429+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Consecutive stop-loss hits on XAUUSD during high-volatility mean-reversion sessions (tickets 2147260205 and 2147501547) coupled with dual-entry clustering, resulting in an aggregate loss exceeding the single-ticket hard cap.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate trailing stops once floating profit hits +$8.00 and execute full scale-out harvest when profit reaches +$15.00+."
       },
       "synthesis_directive": "Enforce strict $5.00 max risk per trade, completely eliminate correlated duplicate entries, and lock in asymmetric profits starting at +$15.00."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T11:08:08.766647+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Consecutive rapid entries during high volatility in XAUUSD caused multiple concurrent stop-losses (-$7.21, -$4.89), while a micro-execution glitch triggered a premature zero-gain close (-$0.05).",
+        "risk_asymmetry_flaw": "Several losses exceeded the targeted $4-$6 ceiling (e.g., -$7.21 on ticket 1727099386), failing to enforce a hard maximum dollar drawdown per trade ticket.",
+        "market_regime_mismatch": "Entering positions during rapid XAUUSD breakout wicks without verifying structural liquidity boundaries, leading to immediate stop-out and floating profit evaporation."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition against pyramiding or placing multiple concurrent orders within a 5-minute window on the same asset to avoid correlated stop-out cascades.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require a 1-minute order-flow imbalance confirmation and minimum distance threshold from institutional session opens before authorizing execution.",
+        "profit_harvest_threshold": "Initiate aggressive trailing stops or partial profit-taking as soon as a trade reaches +$4.00 to prevent green runs from collapsing into losses."
+      },
+      "synthesis_directive": "Enforce a strict $5.00 maximum dollar stop-loss ceiling per ticket, ban simultaneous multi-entry pyramiding on XAUUSD, and lock in profits aggressively at +$4.00."
     }
   ]
 }

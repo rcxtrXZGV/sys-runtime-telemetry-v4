@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit sequential entries within 5 minutes on the same asset. Zero averaging down or adding to positions experiencing negative unrealized pnl.",
+  "pyramiding_rule": "Strict prohibition against pyramiding or placing multiple concurrent orders within a 5-minute window on the same asset to avoid correlated stop-out cascades.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory multi-timeframe structural liquidity sweep confirmation and an ATR volatility contraction filter before order placement.",
-  "profit_harvest_threshold": "Initiate trailing stops once floating profit hits +$8.00 and execute full scale-out harvest when profit reaches +$15.00+."
+  "new_mandatory_entry_filter": "Require a 1-minute order-flow imbalance confirmation and minimum distance threshold from institutional session opens before authorizing execution.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stops or partial profit-taking as soon as a trade reaches +$4.00 to prevent green runs from collapsing into losses."
 }
