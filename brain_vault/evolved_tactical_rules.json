@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions within 0.1% of previous cluster execution prices to avoid falling-knife accumulation.",
+  "pyramiding_rule": "Strict prohibition against adding to positions during high-velocity momentum expansions; pyramid only on confirmed localized pullbacks with volume divergence.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require minimum 3-period volume delta confirmation alongside structural breakout before order placement.",
-  "profit_harvest_threshold": "Disable trailing harvest until unrealized PnL clears +$6.00 to allow target runs to reach $15.00-$30.00."
+  "new_mandatory_entry_filter": "Mandatory multi-timeframe structural alignment check using Order Book Imbalance and ATR expansion ratio > 1.5 before execution.",
+  "profit_harvest_threshold": "Disable micro-harvesting; permit profit locks only after reaching a minimum $15 unrealized gain via dynamic trailing ATR steps."
 }
