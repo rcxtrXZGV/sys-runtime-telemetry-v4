@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-05T15:10:43.989772+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Concurrent execution of dual-position clusters hitting stop-losses simultaneously at 17:01:24, generating a combined single-event loss of $9.31 due to lack of intra-second co-dependence controls.",
-        "risk_asymmetry_flaw": "Stop-loss distances expanded un-hedged up to -$7.21 on ticket 1727099386, breaching the mandatory hard cap of $5.00 while early harvest rules prematurely locked micro-wins under $1.00.",
-        "market_regime_mismatch": "Holding static tight stops during news-driven ATR expansion wicks across the NY session crossover without dynamic volatility-adjusted trailing buffer."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Prohibit adding secondary units unless initial order achieves >+15 pips in floating equity with stop-loss moved to breakeven.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Block simultaneous multi-ticket executions on the same symbol within a 120-second rolling window and require ATR volatility spread filtering.",
-        "profit_harvest_threshold": "Secure 50% volume at +15 pips ($1.50/0.01 lot) and initiate Sentinel Peak Trailing at 70% of peak unrealized profit."
-      },
-      "synthesis_directive": "Enforce a hard non-negotiable $5.00 maximum drawdown limit per trade order and eliminate concurrent correlated position stacking on XAUUSD."
-    },
-    {
       "evolution_timestamp": "2026-12-05T15:12:52.853546+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Unchecked cluster stops on XAUUSD during high-volatility liquidity sweeps around the 3720-3765 price level, exacerbated by tight breakout chasing.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing profit locks via Sentinel Peak harvesting once unrealized gains exceed $12.00 to prevent drift back to breakeven."
       },
       "synthesis_directive": "Enforce a hard maximum risk ceiling of $5.00 per trade with a mandatory 3:1 reward-to-risk asymmetry floor, permanently barring trades with inadequate profit headroom."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T08:15:57.267683+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Multiple concurrent entries near identical inflection points leading to clustered stop-loss hits (-$7.21 and -$2.10 on XAUUSD) combined with structural over-leveraging into high-volatility mean-reversion wicks.",
+        "risk_asymmetry_flaw": "Several losses exceeded the $4-$6 target bracket (reaching up to -$7.21), while multiple wins were severely truncated below +$2.00 due to premature micro-scalp exits.",
+        "market_regime_mismatch": "Executing breakout/continuation entries during low-liquidity or high-noise macro windows, causing immediate stop hunts on XAUUSD and BTCUSD."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 4.5,
+        "pyramiding_rule": "Strict prohibition of scaling into consecutive orders within 5 minutes or 1.0 ATR of a prior losing execution.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Zero order execution allowed without an independent volume-weighted volatility confirmation and an explicit order-flow imbalance score above 65%.",
+        "profit_harvest_threshold": "Initiate aggressive trailing stops or partial profit locks the exact microsecond floating profit crosses +$12.00 to guarantee asymmetric retention."
+      },
+      "synthesis_directive": "Enforce a strict hard cap of $5.00 maximum risk per trade with zero pyramiding within 1.0 ATR and mandatory structural profit locking at +$12.00."
     }
   ]
 }
