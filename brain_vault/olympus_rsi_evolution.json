@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T09:37:48.430202+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Correlated multi-position exposure during high-volatility news wicks resulting in simultaneous stop-outs (e.g., tickets 1727099386 & 1727099389 hit at 17:01:24), combined with wide fixed stops on XAUUSD that allowed individual losses to reach $7.21.",
-        "risk_asymmetry_flaw": "Average losing trade ($3.24, max $7.21) outperformed average winning trade harvest ($3.52, min $0.44), breaking R:R expectation because winning positions were harvested prematurely while losing positions hit maximum stop boundaries.",
-        "market_regime_mismatch": "Attempting trend-following/breakout entries during hyper-volatile macro expansion windows without ATR-adjusted volatility buffers and dynamic multi-position execution throttles."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of adding secondary lot entries (pyramiding) unless the primary position is floating in profit by at least +1.5x ATR and stop-loss is moved to break-even.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Block all new entries if macroeconomic high-impact events are within 15 minutes or if ATR 14-period standard deviation exceeds 2.5x mean baseline.",
-        "profit_harvest_threshold": "Lock in 50% partial profits at +$6.00 unrealized gain and initiate a trailing step-stop of 1.0x ATR for remaining lot volume."
-      },
-      "synthesis_directive": "Enforce a hard hard-stop limit of $5.00 max risk per trade while prohibiting simultaneous multi-ticket entries on the same instrument unless protected at break-even."
-    },
-    {
       "evolution_timestamp": "2026-12-06T09:39:30.332815+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Simultaneous multi-position entry into high-volatility expansion wicks (evidenced by dual XAUUSD stops hit at 17:01:24 totaling -$9.31) combined with wide static stop-losses exceeding the $5 ceiling.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing stop contraction (lock-in mode) the moment any position achieves +$10.00 profit to guarantee asymmetric $15-$30+ runners."
       },
       "synthesis_directive": "Enforce strict hard stop caps at $4.50 on Gold and mandate a minimum +$5.00 floating profit prerequisite before allowing any position pyramiding."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T11:26:52.062438+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Consecutive scaling (tickets 1727099386 & 1727099389) into high-volatility XAUUSD wicks caused simultaneous stops totaling over $9.31, while floating profits in winning cycles were prematurely closed or choked by wide structural stop gaps ($7.21 max loss vs $6.57 max win).",
+        "risk_asymmetry_flaw": "Loss-to-win distribution ratio inverted; maximum loss of -$7.21 exceeded maximum profitable target captures due to improper trailing stop activation and absence of hard dollar loss containment.",
+        "market_regime_mismatch": "Execution during aggressive London-to-New York macro cross-flows without session-specific ATR-normalized volatility filters, causing standard order blocks to trigger high-impact breakout stop-hunts."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of scaling into correlated positions within a 120-second timeframe; multi-ticket entries on XAUUSD are limited to a single active tranche until unrealized profit crosses +$3.00.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Zero entry authorized during 15-minute high-impact liquidity sweeps unless volume delta confirms institutional absorption and spread is below 35% of prevailing ATR.",
+        "profit_harvest_threshold": "Initiate aggressive trailing stop at 50% max excursion once floating profit crosses +$4.00 to lock gains before retracement wicks."
+      },
+      "synthesis_directive": "Enforce a hard absolute loss cap of $5.00 per instrument trade, ban simultaneous correlated pyramiding, and mandate instant partial profit harvesting when positions turn green by +$4.00."
     }
   ]
 }
