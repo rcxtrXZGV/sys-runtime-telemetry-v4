@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T11:06:33.989465+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Consecutive stop-loss hits on XAUUSD around 17:00 UTC due to high volatility liquidity sweeps, compounded by correlated multiple entries (tickets 2147501547 and 2147501548) acting as unauthorized pyramiding into immediate adverse price action.",
-        "risk_asymmetry_flaw": "Maximum losses reached -$7.21 while top wins only generated +$6.57, inverting the required $4-$6 loss to $15-$30+ win asymmetry profile.",
-        "market_regime_mismatch": "Executing trades during late-session European close / US open overlap liquidity vacuums where high-impact wicks breach static technical stops."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit sequential entries within 5 minutes on the same asset. Zero averaging down or adding to positions experiencing negative unrealized pnl.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Mandatory multi-timeframe structural liquidity sweep confirmation and an ATR volatility contraction filter before order placement.",
-        "profit_harvest_threshold": "Initiate trailing stops once floating profit hits +$8.00 and execute full scale-out harvest when profit reaches +$15.00+."
-      },
-      "synthesis_directive": "Enforce strict $5.00 max risk per trade, completely eliminate correlated duplicate entries, and lock in asymmetric profits starting at +$15.00."
-    },
-    {
       "evolution_timestamp": "2026-12-06T11:08:08.766647+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Consecutive rapid entries during high volatility in XAUUSD caused multiple concurrent stop-losses (-$7.21, -$4.89), while a micro-execution glitch triggered a premature zero-gain close (-$0.05).",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Scale out 50% of volume at +$10, trail remaining position aggressively using ATR multiples to capture the full $15-$30 asymmetric payout."
       },
       "synthesis_directive": "Strictly cap individual losses at $5.00 via precise volatility-adjusted stops and enforce asymmetric profit running to reach the $15-$30 target zone."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T12:28:14.092491+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Multiple tickets placed clustered around round-number price thresholds (e.g., XAUUSD at 3720, 3765) during high volatility expansions, causing simultaneous stop-loss hits and inflated single-event drawdowns.",
+        "risk_asymmetry_flaw": "Losses reached up to -$7.21 due to lag in execution or entering too close to tight institutional liquidity sweeps, failing to respect the strict $4-$6 ceiling.",
+        "market_regime_mismatch": "Entering during macro session changeovers (16:00-19:00 UTC) where high-impact wicks hunt algorithmic liquidity clusters directly above and below round handles."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of scaling into falling knives or consecutive orders within a 50-pip band of an existing active position; enforce minimum 120-second dispersal between entries.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Mandatory Order Book Imbalance check + ATR expansion filter; skip any entry if spread exceeds 3x median or price is within 1.5 points of an unmitigated round psychological integer.",
+        "profit_harvest_threshold": "Aggressive trailing activation at +$8.00 floating profit, locking in minimum +$3.00 to ensure asymmetric $15-$30+ reward capture."
+      },
+      "synthesis_directive": "Enforce strict spatial-temporal dispersion on entries to eliminate clustered stop-outs, and hard-cap maximum individual risk at $5.00 while expanding profit targets via dynamic trailing stops."
     }
   ]
 }
