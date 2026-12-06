@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T12:00:00.000000+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Unchecked accumulation of positions (tickets 1727099386 & 1727099389) during high-volatility liquidity sweeps on XAUUSD, causing concurrent stop-loss hits that breached the max risk threshold (-$7.21).",
-        "risk_asymmetry_flaw": "Stop-losses were positioned too wide relative to immediate micro-structure reversals on Gold, allowing minor retracements to turn into outsized losses (-$4.89 to -$7.21) while winning trades were cut too early (+$0.44 to +$1.92).",
-        "market_regime_mismatch": "Executing breakout entries during high-frequency mean-reversion wicks in the late-session XAUUSD and BTCUSD blocks without verifying institutional order flow imbalances."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition against grid or martingale scaling; subsequent orders on the same asset are strictly forbidden unless the initial position has achieved at least 1.5R in floating profit and moved to break-even.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Zero entry authorization during the 15 minutes before and after high-impact macro news releases, combined with an authenticated Order Flow Imbalance (OFI) delta greater than 0.65.",
-        "profit_harvest_threshold": "Trigger trailing stop-loss at 1.0R and aggressively harvest 50% of the position at 2.0R to guarantee a net positive outcome while letting the remaining runner target 3.0R+."
-      },
-      "synthesis_directive": "Enforce a hard absolute risk ceiling of $5.00 per trade across all asset classes, mandate strict non-correlated entry spacing, and lock in partial profits instantly when floating green reaches 1.5R."
-    },
-    {
       "evolution_timestamp": "2026-12-06T11:23:40.333724+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Multiple concurrent entries (e.g., tickets 1727099386 and 1727099389) compounded localized volatility exposure, while fixed structural stop-losses on high-beta XAUUSD and BTCUSD were repeatedly clipped by high-frequency spread widening and high-impact momentum wicks.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Scale out 50% at +$10, trail remaining position with adaptive volatility stops to target the $15-$30+ asymmetry band."
       },
       "synthesis_directive": "Enforce strict volatility-adjusted stop-distances and multi-tier profit scaling to keep losses bounded under $5 while allowing runners to pierce the $15+$ target threshold."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T12:42:46.172264+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Tight stop-losses placed immediately around market noise boundaries on XAUUSD and early-entry false breakout triggers on BTCUSD caused premature stop-outs and micro-scalp churn.",
+        "risk_asymmetry_flaw": "Losses like BTCUSD ticket 1728775674 (-$4.03) approached the maximum risk threshold while several wins were clipped prematurely under $2.00, inverting the 3:1 reward-to-risk asymmetry.",
+        "market_regime_mismatch": "System entered into choppy, mean-reverting liquidity pockets during the Saturday UTC session crossover, mistaking high-frequency wicks for directional momentum."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 4.5,
+        "pyramiding_rule": "Strictly prohibit adding to positions within 15 minutes of a prior entry or when immediate floating profit is below +$3.50; eliminate falling-knife averaging.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require a validated 3-bar structural volume expansion alongside a 14-period ATR breakout confirmation before any market order execution is authorized.",
+        "profit_harvest_threshold": "Trigger trailing micro-locks once floating profit hits +$8.00, forcing full scale-outs at +$15.00 to +$30.00 zones."
+      },
+      "synthesis_directive": "Enforce strict $4-$6 risk caps while denying entry to any setup lacking ATR structural confirmation, letting asymmetric winners run unimpeded past +$15.00."
     }
   ]
 }
