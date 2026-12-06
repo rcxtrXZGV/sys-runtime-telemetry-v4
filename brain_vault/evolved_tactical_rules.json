@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strict prohibition of scaling into positions within 15 minutes of a prior stop-out; only pyramid when existing open positions demonstrate at least +$2.50 in floating profit.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strictly prohibit stacked duplicate entries within a 3-pip window; mandatory minimum spacing of 10 pips and positive unrealized profit confirmation on existing tranches before scaling in.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Zero order execution allowed during top-tier high-impact news windows (\u00b15 minutes); mandatory ATR-based volatility cap and volume confirmation spike required before entry.",
-  "profit_harvest_threshold": "Initiate automated partial trimming and aggressive breakeven trailing as soon as any position hits +$3.50 to secure green runs before mean-reversion wicks occur."
+  "new_mandatory_entry_filter": "Require Volume Delta confirmation and a 5-second structural price pause against the prevailing micro-trend before committing order execution.",
+  "profit_harvest_threshold": "Trigger partial profit sweeps dynamically when floating profit reaches +$3.50 to lock in gains before volatility reversion, letting remaining runners scale toward the +$15.00-$30.00 objective."
 }

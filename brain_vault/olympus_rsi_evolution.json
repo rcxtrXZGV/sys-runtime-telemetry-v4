@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T11:01:24.915497+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Tight stop-losses placed directly inside volatile XAUUSD liquidity sweep zones, compounded by clustered concurrent order executions hitting stop triggers simultaneously.",
-        "risk_asymmetry_flaw": "Losses reached up to -$7.21 while wins were prematurely clipped under $6.00 due to inadequate trailing mechanisms and premature profit harvesting.",
-        "market_regime_mismatch": "High-impact session opens and mid-session expansion wicks breached tight structural stops, resulting in unnecessary friction and commission drag."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of scaling into positions during high-volatility expansion wicks; mandatory minimum 0.15% price separation and positive open-trade equity before any add-on entry.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "No order execution authorized unless order book imbalance exceeds 65% and ATR expansion ratio remains below 1.8x the 20-period baseline.",
-        "profit_harvest_threshold": "Initiate aggressive trailing stop activation at +$4.50 floating profit to lock in asymmetry targeting $15-$30+ runners."
-      },
-      "synthesis_directive": "Enforce a hard absolute risk ceiling of $5.00 per trade while strictly locking in green runners to maintain a minimum 3:1 reward-to-risk asymmetry."
-    },
-    {
       "evolution_timestamp": "2026-12-06T11:03:24.575311+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Multiple concurrent entries (e.g., tickets 1727099386 and 1727099389) during high-volatility XAUUSD momentum surges resulted in clustered stop-loss hits, compounding directional drawdown up to -$7.21.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate automated partial trimming and aggressive breakeven trailing as soon as any position hits +$3.50 to secure green runs before mean-reversion wicks occur."
       },
       "synthesis_directive": "Enforce a hard maximum risk cap of $5.00 per trade, mandate instant partial profit harvesting at +$3.50, and lock out consecutive scaling during high-volatility XAUUSD wicks."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T12:23:38.811353+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Multiple concurrent entries (tickets 1727099386 and 1727099389) during high-volatility XAUUSD expansion phases triggered simultaneous clustered stop-outs, amplifying single-event drawdown to -$7.21. Furthermore, ticket 1726473618 closed at a near-zero profit due to an excessively restrictive execution limit.",
+        "risk_asymmetry_flaw": "Stop-losses on XAUUSD (e.g., -$7.21, -$4.89) and BTCUSD (-$4.03) occasionally breached the optimal $4.00 ceiling because trailing stops lagged behind rapid counter-trend spikes.",
+        "market_regime_mismatch": "Entries executed directly into aggressive micro-structural liquidity wicks without confirming a localized order-flow exhaustion signal, allowing market noise to pierce structural stops."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit stacked duplicate entries within a 3-pip window; mandatory minimum spacing of 10 pips and positive unrealized profit confirmation on existing tranches before scaling in.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require Volume Delta confirmation and a 5-second structural price pause against the prevailing micro-trend before committing order execution.",
+        "profit_harvest_threshold": "Trigger partial profit sweeps dynamically when floating profit reaches +$3.50 to lock in gains before volatility reversion, letting remaining runners scale toward the +$15.00-$30.00 objective."
+      },
+      "synthesis_directive": "Enforce strict spatial anti-clustering on entries and hard-cap maximum individual stop-losses at exactly $5.00 while scaling out winners early to preserve statistical expectancy."
     }
   ]
 }
