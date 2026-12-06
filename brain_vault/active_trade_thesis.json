@@ -1,0 +1,13 @@
+{
+  "timestamp": "2026-12-06T12:31:28.269530+00:00",
+  "verdict": "CLOSE_PROFIT",
+  "symbol": "BTCUSD",
+  "confidence_score": 92,
+  "trade_style": "INTRADAY",
+  "lot_size": 0.01,
+  "sl_price": 45150.0,
+  "tp_price": 46200.0,
+  "trailing_activation_profit": 5.0,
+  "reversal_sentinel_assessment": "BTCUSD open position (ticket 2149890524) is currently in modest profit ($1.92), but recent 15m candle matrix indicates extreme top-wick resistance near the intraday high of 46165.39 with fading volume. Given recent closed trade patterns showing consistent successful peak harvesting, immediate closure locks in gains before a liquidity sweep or correction.",
+  "trade_thesis": "Harvesting active position profit immediately to compound capital and neutralize downside reversal exposure."
+}
