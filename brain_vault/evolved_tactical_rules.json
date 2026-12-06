@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit sequential ticket stacking within a 5-minute rolling window on the same asset; all scale-ins must require a verified 1.5R profit on the foundational tranche.",
+  "pyramiding_rule": "Strictly prohibit opening multiple correlated orders on the same asset within a 15-minute window; maximum one position per symbol until existing trade reaches breakeven.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Zero entry authorization during top-tier high-impact macro news wicks; require volume confirmation via multi-timeframe ATR expansion before deployment.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit locks as soon as open trade profit hits +$12.00 to guarantee asymmetric $15-$30 payouts while protecting principal."
+  "new_mandatory_entry_filter": "Require a 3-standard-deviation Bollinger Band rejection wick combined with a 14-period RSI divergence confirmation before order submission.",
+  "profit_harvest_threshold": "Initiate trailing stop-locks when floating profit hits +$10.00, forcing execution of partial closes at +$15.00 and letting runners stretch to +$30.00+."
 }
