@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit scaling into losing positions; subsequent entries require at least +$2.50 in floating profit on the primary tranche and confirmed momentum expansion via order-book imbalance.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a minimum 3-period volume delta confirmation alongside an ATR-adjusted breakout boundary filter before order execution.",
-  "profit_harvest_threshold": "Scale out 50% of position size upon reaching +$10.00 profit, trailing remaining stops to breakeven + spread to ensure asymmetric run to +$15.00\u2013$30.00 targets."
+  "pyramiding_rule": "Strict prohibition on adding to positions unless the initial entry has achieved a minimum +$8.00 floating profit and structural moving average alignment is confirmed.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require a 3-bar volume confirmation and a 5-tick momentum persistence filter above or below the micro-VWAP before any order execution is authorized.",
+  "profit_harvest_threshold": "Aggressively secure partial profits at +$10.00 and trail the remainder with a volatility-adjusted ATR step to ensure runs reach the $15-$30+ asymmetric target."
 }
