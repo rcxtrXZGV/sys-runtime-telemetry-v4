@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strict prohibition against firing multiple sub-orders within a 300-second window on the same asset; mandate a minimum 1.5 ATR spacing between tiered scale-ins.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Multi-timeframe Order Flow Imbalance confirmation and volume-weighted average price (VWAP) cross validation prior to structural breakout entry execution.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stop activation or scale-out partial profit collection once position profit crosses the +$3.50 mark to prevent evaporation."
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strict prohibition against opening identical multi-ticket positions on the same asset within a 180-second window to eliminate compounding tail-risk during sudden volatility wicks.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Require institutional volume confirmation via 5-period VWAP deviation and absolute zero high-impact news candle overlap before firing any market order.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stop activation as soon as floating profit hits +$10.00 to prevent gains from evaporating, targeting an asymmetric payoff profile of +$15.00 to +$30.00."
 }
