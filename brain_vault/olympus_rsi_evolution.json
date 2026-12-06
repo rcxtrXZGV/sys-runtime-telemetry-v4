@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T08:06:37.892417+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Unchecked volatility expansion on XAUUSD near structural liquidity zones caused hard stop-loss hits up to -$7.21, exceeding acceptable risk boundaries.",
-        "risk_asymmetry_flaw": "Simultaneous multiple order entries (e.g., tickets 1727099386 and 1727099389) effectively doubled exposure during high-noise market sweeps, violating loss containment rules.",
-        "market_regime_mismatch": "Executing fixed-pip or tight structural stops during high-impact news wicks and liquidity hunts on gold and crypto resulted in premature exits before trend continuation."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Zero pyramiding into active momentum counters or clustered price zones; second entries are strictly prohibited until the initial position achieves a 1.5R floating profit and moves its stop to breakeven.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Mandatory order-flow imbalance confirmation and ATR volatility filter check; skip execution if spread exceeds 30% of average 5-minute range.",
-        "profit_harvest_threshold": "Aggressively scale out or lock trailing stops once floating profit hits +$4.00 to prevent asymmetric givebacks."
-      },
-      "synthesis_directive": "Enforce a strict hard cap of $5.00 maximum risk per trade with zero simultaneous correlated ticket clustering, and mandate a +$4.00 trailing profit harvest trigger across all instruments."
-    },
-    {
       "evolution_timestamp": "2026-12-06T08:08:13.662790+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Simultaneous multi-ticket entries (tickets 1727099386 & 1727099389) during high-volatility expansion phases resulted in clustered stop-loss hits, while fractional scalps closed for pennies before allowing asymmetric expansion.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Scale out 50% of position at +$10.00 profit and lock remaining half with a trailing stop to capture +$25.00 to +$30.00 asymmetrical runs."
       },
       "synthesis_directive": "Enforce strict anti-clustering parameters, cap absolute maximum gold stop-loss risk at $4.50, and mandate an ATR expansion confirmation filter on every incoming signal."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T09:27:19.730178+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Unchecked accumulation of multi-ticket entries (orders 2147501547 and 2147501548) during high-volatility expansions, compounded by fixed tight stop-losses getting clipped by standard market noise and spread widening.",
+        "risk_asymmetry_flaw": "Losses reached up to -$7.21 due to correlated multi-ticket scaling during unfavorable counter-trend micro-pullbacks, whereas winning runs were truncated prematurely by rigid take-profits and small structural thresholds.",
+        "market_regime_mismatch": "Executing blind breakout scaling on XAUUSD during institutional liquidity sweeps, resulting in immediate stop-loss cascading across closely clustered order tickets."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit simultaneous multi-ticket entry scaling on the same directional trigger within a 60-second window; enforce minimum 1.5 ATR spacing between consecutive scaled positions.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Mandate a 3-bar volume profile absorption confirmation and zero-spread-spike condition prior to order execution on XAUUSD and BTCUSD.",
+        "profit_harvest_threshold": "Initiate aggressive trailing stop activation or partial scale-out once unrealized profit hits +$10.00 to prevent positive runs from degrading into scratch trades or losses."
+      },
+      "synthesis_directive": "Enforce strict anti-clustering parameters and an absolute $5.00 maximum risk ceiling per ticket, completely banning rapid multi-order pyramiding during high-volatility wicks."
     }
   ]
 }
