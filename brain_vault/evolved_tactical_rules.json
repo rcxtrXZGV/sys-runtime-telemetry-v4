@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to losing positions; pyramiding is authorized only after the initial position has achieved a +$10 unrealized gain and trailing stop is at breakeven.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a 3-period volume-weighted average price (VWAP) confirmation and absolute order book imbalance > 65% prior to execution.",
-  "profit_harvest_threshold": "Disable aggressive micro-harvesting on trades under +$10; force trailing activation only after +$15 is secured to allow runs to target $30+."
+  "pyramiding_rule": "Prohibit scaling into losing positions; subsequent entries require at least +$2.50 in floating profit on the primary tranche and confirmed momentum expansion via order-book imbalance.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Require a minimum 3-period volume delta confirmation alongside an ATR-adjusted breakout boundary filter before order execution.",
+  "profit_harvest_threshold": "Scale out 50% of position size upon reaching +$10.00 profit, trailing remaining stops to breakeven + spread to ensure asymmetric run to +$15.00\u2013$30.00 targets."
 }

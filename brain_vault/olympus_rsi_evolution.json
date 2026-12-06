@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T12:46:00.269218+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Tight stop-losses placed immediately around market noise boundaries in XAUUSD and BTCUSD triggered premature exits before directional continuation, coupled with micro-scalping minor losses on fragmented rapid tickets.",
-        "risk_asymmetry_flaw": "Losses like BTCUSD -$4.03 exceeded optimal profit harvest tickets (+1.02 to +3.71), inverting the desired asymmetric risk-reward profile of $4-$6 max loss to $15-$30+ wins.",
-        "market_regime_mismatch": "Entering high-volatility liquidity sweeps without confirming macro order-flow imbalance, causing entries right into wick spikes that immediately clipped structural stop-losses."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding to losing positions (no averaging down); pyramiding is authorized only on profitable positions exhibiting >2x ATR momentum confirmation and positive order-flow delta.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Mandatory multi-timeframe volume-weighted momentum filter and absolute spread/volatility ceiling check to block entries during high-impact news wicks.",
-        "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in via Sentinel Peak Harvest once unrealized gains exceed +$6.00 to guarantee progression toward $15-$30+ win targets."
-      },
-      "synthesis_directive": "Enforce strict volatility-adjusted widening of structural stop-losses within a strict $4-$6 risk envelope while locking in runaway profits aggressively past +$6.00 to force asymmetric $15-$30+ payouts."
-    },
-    {
       "evolution_timestamp": "2026-12-06T12:47:39.091266+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Tight stop-losses placed immediately below high-frequency liquidity pools on XAUUSD and BTCUSD triggered rapid hunt-and-reverse sweeps before macro direction manifested.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Disable aggressive micro-harvesting on trades under +$10; force trailing activation only after +$15 is secured to allow runs to target $30+."
       },
       "synthesis_directive": "Enforce strict minimum profit run-ups of +$15 before initiating dynamic harvest loops, and eliminate all sub-dollar premature exits."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T14:30:00.000000+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Multiple rapid-fire 'SENTINEL_PEAK_HARVEST' exits triggered during intraday volatility wicks, causing micro-losses and premature capital abrasion when trend continuation failed to materialize immediately.",
+        "risk_asymmetry_flaw": "Stop-loss placement on early morning trades (-$4.03) exceeded the realized gains of average wins, failing to strictly clamp risk-to-reward parameters.",
+        "market_regime_mismatch": "High-frequency choppy oscillation around key BTCUSD psychological levels induced premature breakout entries and whipsaws into tight defensive stops."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Prohibit scaling into losing positions; subsequent entries require at least +$2.50 in floating profit on the primary tranche and confirmed momentum expansion via order-book imbalance.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require a minimum 3-period volume delta confirmation alongside an ATR-adjusted breakout boundary filter before order execution.",
+        "profit_harvest_threshold": "Scale out 50% of position size upon reaching +$10.00 profit, trailing remaining stops to breakeven + spread to ensure asymmetric run to +$15.00\u2013$30.00 targets."
+      },
+      "synthesis_directive": "Enforce absolute capital preservation by capping maximum risk per trade strictly between $4-$6 while letting winning runs expand unhindered past $15.00 via dynamic trailing mechanics."
     }
   ]
 }
