@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibit adding to positions unless the initial trade has moved at least +$10 in floating profit and volatility contraction is confirmed.",
+  "pyramiding_rule": "Strictly prohibit adding to positions within 15 basis points of local extremes to avoid falling knife accumulation.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a minimum order book imbalance ratio of 2.5:1 and structural confirmation via volume delta before executing any order.",
-  "profit_harvest_threshold": "Secure 50% of open positions when unrealized profit hits +$15.00, trailing the remainder to capture runs up to +$30.00."
+  "new_mandatory_entry_filter": "Require mandatory order-book imbalance confirmation and a 5-pip buffer beyond local fractal high/low before opening positions.",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit lock-in when unrealized gains cross +$10.00 to guarantee terminal runner objectives of +$15.00 to +$30.00."
 }
