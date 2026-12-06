@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly prohibit adding positions within 0.1% of a prior high-impact rejection wick or during consolidating choppy ranges.",
+  "pyramiding_rule": "Zero pyramiding into negative floating positions; only scale in when initial position is at least +1.5R in profit.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a minimum 3-period volume delta confirmation alongside an ATR-based breakout filter prior to order dispatch.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit-locking once floating gains cross +$8.00 to prevent evaporation back to negative yields."
+  "new_mandatory_entry_filter": "Require minimum 3-tick directional order flow imbalance and alignment with 15-period EMA before execution.",
+  "profit_harvest_threshold": "Initiate aggressive trailing stop activation once profit reaches +$3.50 to guarantee retention of asymmetric gains."
 }
