@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit all secondary additions to positions unless the primary trade has achieved a minimum realized profit of +$6.00 and price has cleared the 1.5 ATR boundary.",
+  "pyramiding_rule": "Strict prohibition of adding positions during high-volatility micro-scalp clusters; all scale-ins must wait for confirmed multi-timeframe structural breakout continuation.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a 3-period volume delta confirmation combined with an Order Flow Imbalance ratio > 1.65 before ticket authorization.",
-  "profit_harvest_threshold": "Instantly initiate trailing lock-steps once floating profit crosses +$4.00 to prevent evaporation down to negative territory."
+  "new_mandatory_entry_filter": "Volume delta and order-book imbalance must align > 65% in favor of the breakout direction before order placement, filtering out noise wicks.",
+  "profit_harvest_threshold": "Disable aggressive sentinel peak harvesting below +$6.00 to allow trades to mature toward the $15-$30 target envelope unless a confirmed structural momentum divergence occurs."
 }
