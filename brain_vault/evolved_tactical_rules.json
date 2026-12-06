@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit adding to positions within 0.1% of recent local highs/lows; strictly enforce momentum confirmation via order flow imbalance before scaling.",
+  "pyramiding_rule": "Strictly prohibit adding to positions unless the primary open order has traversed at least 2.5x the current Average True Range into profitable territory.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require minimum 3-sigma volume spike and RSI divergence alignment across two consecutive timeframes before authorizing any execution.",
-  "profit_harvest_threshold": "Initiate aggressive trailing stop activation once profit crosses +$3.50 to lock in wins before mean-reversion spikes occur."
+  "new_mandatory_entry_filter": "Require an order-flow imbalance score > 1.5 and a verified breakout of the 15-minute high/low volume node before opening any new derivative order.",
+  "profit_harvest_threshold": "Scale out 50% at +$10.00, trail remaining position with a tight ATR stop, and completely ban micro-harvest closures under -$1.00 net."
 }
