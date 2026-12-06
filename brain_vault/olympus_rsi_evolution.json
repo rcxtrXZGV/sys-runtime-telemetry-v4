@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T11:33:28.633267+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Multiple tickets (e.g., tickets 1727099386 and 1727099389) opened concurrently at identical price levels experienced compounding stop-loss cascades, inflating single-event drawdowns beyond the $6 ceiling.",
-        "risk_asymmetry_flaw": "Several losses exceeded -$4.00 to -$7.21 due to entering late into high-velocity trend exhaustion wicks without sufficient dynamic trailing protection, while winning deals were clipped prematurely before maximizing the $15-$30 asymmetric return targets.",
-        "market_regime_mismatch": "High-impact session transitions in XAUUSD triggered whipsaw stop hunts right at psychological round numbers before continuing in the original direction, while BTCUSD entries failed to filter local mean-reversion pullbacks."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit entering duplicate volume at the exact same timestamp and price level; scale-in additions require a minimum favorable displacement of 1.5 ATR and must inherit the original position's tight trailing stop.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Mandatory order block and volume-weighted average spread confirmation; entries are blocked if spread exceeds 3x median baseline or within 15 minutes of high-impact macroeconomic news wicks.",
-        "profit_harvest_threshold": "Initiate dynamic partial profit harvesting and activate break-even locks once floating profit reaches +$3.50, allowing the remaining runner to extend unhindered toward the $15-$30 asymmetric targets."
-      },
-      "synthesis_directive": "Enforce strict anti-clustering parameters on entries, cap hard stop-losses rigidly at $5.00 maximum per ticket, and lock in break-even thresholds instantly at +$3.50 to eliminate unhedged compounding drawdowns."
-    },
-    {
       "evolution_timestamp": "2026-12-06T11:35:00.776758+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Simultaneous correlated execution and stop-loss clustering (Tickets 1727099386 & 1727099389) during high-volatility XAUUSD expansion wicks, compounded by a wide structural stop-loss ($7.21 loss) exceeding maximum risk boundaries.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing harvest at +$12.00 unrealized profit, scaling out 50% of volume every +$5.00 advance thereafter to force runners to the +$30.00 target."
       },
       "synthesis_directive": "Enforce strict volatility-adjusted widening of structural stops up to the $5.00 limit while locking in multi-tier profit targets at +$15.00+ to achieve clean positive risk asymmetry."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T12:54:30.750063+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Stops placed too close to high-frequency institutional liquidity pools, causing premature stop-outs followed by immediate trend continuation on XAUUSD and BTCUSD.",
+        "risk_asymmetry_flaw": "Losses like BTCUSD -$4.03 exceeded standard small-harvest wins due to lagging volatility adjustments during sudden expansion wicks.",
+        "market_regime_mismatch": "Executing mean-reversion entries during micro-breakout expansion phases, resulting in rapid stop-loss breaches before momentum could exhaust."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Prohibit all secondary additions if the initial position has not achieved a minimum +$5.00 floating cushion and broken past structural 15-minute resistance.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require order-flow imbalance confirmation (bid/ask delta > 65%) and a 5-period ATR volatility expansion filter before authorizing execution.",
+        "profit_harvest_threshold": "Instantly initiate trailing lock-in via Sentinel Peak Harvest once position profit reaches +$12.00 to prevent evaporation of floating gains."
+      },
+      "synthesis_directive": "Enforce strict volatility-adjusted stop placements between $4.00 and $6.00 while aggressively trailing profits at +$12.00 to guarantee asymmetric risk-reward ratios."
     }
   ]
 }
