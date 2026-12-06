@@ -1,7 +1,7 @@
 {
-  "gold_max_allowed_sl_dollars": 4.5,
-  "pyramiding_rule": "Strictly prohibit entering correlated multiple positions on the same symbol within a 120-second rolling window; maximum 1 active position per asset class unless un-correlated.",
+  "gold_max_allowed_sl_dollars": 5.0,
+  "pyramiding_rule": "Strictly prohibit sequential ticket stacking within a 5-minute rolling window on the same asset; all scale-ins must require a verified 1.5R profit on the foundational tranche.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require a 14-period ATR volatility normalization filter and zero high-impact calendar events within +/- 15 minutes before executing any market entry.",
-  "profit_harvest_threshold": "Initiate automatic trailing profit lock-in when floating profit hits +$10.00 to guarantee asymmetric $15-$30 target runs."
+  "new_mandatory_entry_filter": "Zero entry authorization during top-tier high-impact macro news wicks; require volume confirmation via multi-timeframe ATR expansion before deployment.",
+  "profit_harvest_threshold": "Initiate aggressive trailing profit locks as soon as open trade profit hits +$12.00 to guarantee asymmetric $15-$30 payouts while protecting principal."
 }
