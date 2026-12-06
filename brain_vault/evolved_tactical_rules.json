@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly forbid secondary position stacking unless the primary trade is in profit by at least 1.5x ATR with stop loss moved to breakeven.",
+  "pyramiding_rule": "Zero pyramiding into falling knives; secondary entries are strictly prohibited unless the initial position has achieved at least 1.5R in unrealized profit and moved to break-even.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require 15-minute ATR compression and zero high-impact calendar wicks within 15 minutes of trade trigger.",
-  "profit_harvest_threshold": "Activate dynamic trailing lock once floating profit reaches $5.00 to preserve at least 65% of peak gains."
+  "new_mandatory_entry_filter": "Require a localized order-block sweep and volume delta confirmation on the 5-minute timeframe before executing any XAUUSD or BTCUSD order.",
+  "profit_harvest_threshold": "Scale out 50% of position size at +$10.00 and trail the remaining portion using an ATR-based dynamic parabolic stop to capture $15-$30+ runs."
 }
