@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strictly prohibited to execute multiple orders on the same asset within a 300-second volatility window; zero scaling into active drawdowns.",
-  "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require a confirmed volume delta and multi-timeframe structural liquidity sweep completion before order dispatch.",
-  "profit_harvest_threshold": "Trigger trailing volatility stops immediately when open profit crosses +$10.00 to force wins toward the $15-$30+ target zone."
+  "pyramiding_rule": "Strictly prohibit identical-timestamp multi-ticket stacking; require a minimum 120-second dispersion and 0.15% price separation before any secondary position addition.",
+  "reversal_sentinel_sensitivity": "AGGRESSIVE",
+  "new_mandatory_entry_filter": "Zero-order execution permitted within 3 minutes of Tier-1 macroeconomic news wicks or when order book imbalance ratio drops below 1.4:1.",
+  "profit_harvest_threshold": "Trigger trailing micro-harvest locks once floating profits exceed +$5.00 to guarantee risk-free management toward the +$15-$30 objective."
 }

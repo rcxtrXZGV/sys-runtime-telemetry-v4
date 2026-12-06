@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T10:15:24.535318+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Simultaneous multi-ticket executions (e.g., tickets 1727099386 and 1727099389) compounding volatility exposure into tight breakout stops during high-velocity Gold momentum spikes.",
-        "risk_asymmetry_flaw": "The largest single loss reached -$7.21, breaching the targeted $4-$6 ceiling due to wide slippage on stop-loss executions during wide spreads in XAUUSD.",
-        "market_regime_mismatch": "Entering mean-reversion or breakout positions without validating order book depth, causing premature stop-outs during localized liquidity sweeps."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strict prohibition of duplicate ticket stacking on the same timestamp; subsequent entries require a minimum 30-pip price displacement and prior position moved to break-even.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Mandatory structural volume delta and order-book imbalance check before execution; block entries within 15 minutes of high-impact news wicks.",
-        "profit_harvest_threshold": "Initiate aggressive trailing stops and partial scale-outs once floating profit exceeds $12.00 to prevent profit evaporation."
-      },
-      "synthesis_directive": "Enforce strict single-ticket execution limits per asset node with a hard-capped $5.00 dollar loss ceiling and mandatory volume-delta confirmation."
-    },
-    {
       "evolution_timestamp": "2026-12-06T10:19:13.104583+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Unchecked slippage and structural cluster stops hitting concurrently on XAUUSD (-$7.21 loss) alongside multi-entry pyramiding into high-volatility reversal wicks.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Trigger trailing volatility stops immediately when open profit crosses +$10.00 to force wins toward the $15-$30+ target zone."
       },
       "synthesis_directive": "Enforce absolute $5.00 maximum risk per trade across all instruments while locking in trailing profit triggers to let winning distributions expand unhindered."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T12:00:00.000000+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Simultaneous multi-ticket executions clustered at identical timestamps (e.g., tickets 1727099386 and 1727099389) caused overlapping stop-loss triggers that amplified cumulative drawdowns beyond the $6 hard ceiling.",
+        "risk_asymmetry_flaw": "Losses reached up to -$7.21 while wins were heavily truncated below +$6.57, inverting the required $15-$30 asymmetric return profile due to static or delayed exit triggers.",
+        "market_regime_mismatch": "High-velocity high-impact news wicks during XAUUSD New York close transitions breached tight tactical stops while zero-volatility zero-commission filters on BTCUSD allowed larger swings to hit adverse stops (-$4.03)."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit identical-timestamp multi-ticket stacking; require a minimum 120-second dispersion and 0.15% price separation before any secondary position addition.",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Zero-order execution permitted within 3 minutes of Tier-1 macroeconomic news wicks or when order book imbalance ratio drops below 1.4:1.",
+        "profit_harvest_threshold": "Trigger trailing micro-harvest locks once floating profits exceed +$5.00 to guarantee risk-free management toward the +$15-$30 objective."
+      },
+      "synthesis_directive": "Enforce a rigid $5.00 maximum stop-loss ceiling per ticket, eliminate multi-ticket simultaneous stacking, and mandate asymmetric trailing profit harvesting on all open symbols."
     }
   ]
 }
