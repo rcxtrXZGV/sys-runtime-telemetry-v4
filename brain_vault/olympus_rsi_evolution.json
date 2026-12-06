@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T08:49:33.173350+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Uncontrolled slippage and compounding multi-ticket execution on XAUUSD near psychological resistance zones resulted in outsized stops up to -$7.21, breaching the ideal -$5.00 limit.",
-        "risk_asymmetry_flaw": "Simultaneous scaling into failing momentum breakouts created correlated drawdowns (tickets 1727099386 and 1727099389) while profit harvests on winning trades were clipped prematurely before reaching the $15-$30 asymmetric targets.",
-        "market_regime_mismatch": "Aggressive high-frequency mean-reversion entries initiated during high-volatility macro news wicks where liquidity gaps bypassed intended stop-loss brackets."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly forbid multi-ticket scaling into the same directional leg within a 120-second window; second-tier entries require an independent volatility contraction pattern.",
-        "reversal_sentinel_sensitivity": "HIGH",
-        "new_mandatory_entry_filter": "Mandatory order-flow imbalance filter and structural sweep confirmation on the 15-minute timeframe before any market order is dispatched.",
-        "profit_harvest_threshold": "Implement an aggressive trailing ATR mechanism to lock in baseline gains while allowing runners to scale past $15.00."
-      },
-      "synthesis_directive": "Enforce a strict hard cap of $5.00 maximum risk per trade on XAUUSD and Crypto, prohibiting correlated multi-entry accumulation during high-volatility wicks."
-    },
-    {
       "evolution_timestamp": "2026-12-06T08:51:01.160444+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Tight stop-losses placed directly inside institutional high-frequency liquidity pools, causing premature stop-outs followed by immediate trend continuation.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Scale out 50% of position size upon hitting +$5.00 floating profit and trail remaining half with a tight 5-pip lock."
       },
       "synthesis_directive": "Enforce a hard maximum stop-loss ceiling of $5.00 per trade, eliminate correlated duplicate entries, and mandate dynamic scaling to let winners expand past $15.00."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T10:32:36.318596+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Consecutive stop-loss triggers in tight clustering on XAUUSD (-$7.21 and -$4.89) due to placing stops directly inside high-volatility liquidity sweep zones during news wicks.",
+        "risk_asymmetry_flaw": "Losses reaching up to -$7.21 while standard wins cluster around +$0.44 to +$1.92, violating the required $4-$6 loss cap vs $15-$30+ reward ratio.",
+        "market_regime_mismatch": "Executing entries during chaotic order-book imbalances without filtering out high-impact macroeconomic candle expansions, leading to immediate whipsaw hits on structural stops."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strict prohibition of consecutive multi-ticket entries in the exact same direction within a 5-minute window to eliminate clustered losses (preventing duplicate triggers like tickets 2147501547 and 2147501548).",
+        "reversal_sentinel_sensitivity": "AGGRESSIVE",
+        "new_mandatory_entry_filter": "Require a 14-period ATR volatility normalization check combined with a volume-weighted average price (VWAP) cross validation before firing any 0.01 lot order.",
+        "profit_harvest_threshold": "Initiate aggressive trailing stop-lock or partial scale-out once floating profit exceeds +$4.00 to safeguard against evaporation."
+      },
+      "synthesis_directive": "Enforce a hard maximum risk ceiling of $5.00 per trade across all instruments while requiring volumetric confirmation to eradicate clustered stop-loss wicks."
     }
   ]
 }
