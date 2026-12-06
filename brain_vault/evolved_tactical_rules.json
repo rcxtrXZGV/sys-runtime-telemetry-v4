@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict prohibition of secondary entry authorization unless primary position is floating in profit by at least +1.5x ATR and secured at Break-Even.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Mandatory 60-second cooldown between executions and 15-minute high-impact macroeconomic event lockout filter.",
-  "profit_harvest_threshold": "Lock in 70% of floating profits at +$3.00 gains and activate dynamic trailing stop at +$5.00."
+  "pyramiding_rule": "Absolute prohibition of secondary scaling or grid averaging within 15 minutes of a prior stopped order; zero falling knife additions.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Mandatory structural rejection of order placement if Average True Range (ATR) exceeds 2.5x the 20-period baseline or during high-impact red-folder news windows.",
+  "profit_harvest_threshold": "Trigger aggressive trailing lock-in at +$15.00 floating profit to guarantee asymmetric payout profiles."
 }
