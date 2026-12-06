@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T11:54:11.074170+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Multiple concurrent entries (tickets 1727099386 and 1727099389) during XAUUSD volatility expansion resulted in cascading stop-loss hits totaling over $9.31.",
-        "risk_asymmetry_flaw": "Max losses reaching -$7.21 violated the strict $4-$6 loss containment ceiling due to delayed hard stop enforcement and correlated grid layering.",
-        "market_regime_mismatch": "Entering breakout configurations directly into high-frequency liquidity sweeps without waiting for 1-minute structural confirmation wicks."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit adding to losing positions or executing multiple simultaneous orders within a 5-pip window on the same symbol.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Require a 3-bar consolidation breakout confirmation with an ATR-based volatility filter before order dispatch.",
-        "profit_harvest_threshold": "Initiate aggressive trailing stops once floating profit reaches +$12.00 to lock in wins toward the $15-$30 target band."
-      },
-      "synthesis_directive": "Enforce strict single-order execution per structural node with an unyielding hard dollar loss cap of $5.00 across all asset classes."
-    },
-    {
       "evolution_timestamp": "2026-12-06T11:55:57.428193+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Consecutive stop-loss hits on XAUUSD during high-volatility sessions (tickets 1726907993 and 1727099386) due to tight stops positioned directly inside noise wicks, combined with correlated scaling into falling momentum.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Secure 60% of floating profits immediately upon crossing +$12.00 to prevent evaporation during retracement wicks."
       },
       "synthesis_directive": "Enforce strict ATR-adjusted stop-loss buffers and immediate partial profit harvesting to constrain maximum losses within the $4-$6 target bracket."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T13:14:58.443681+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Stop-losses were positioned directly within localized high-frequency liquidity pools, causing premature hunting and termination of trades before directional convergence.",
+        "risk_asymmetry_flaw": "Losses on Bitcoin reached -$4.03 due to lagging trailing-stop reactions during volatility contractions, while profit caps truncated winners at +$3.66.",
+        "market_regime_mismatch": "Executing micro-scalps during low-volume institutional rollover windows on BTCUSD resulted in whipsaw slippage and erratic peak-harvest false triggers."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Absolute prohibition of secondary entries within 0.15% of an existing active position's entry price to eliminate falling-knife clustering.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require Volume Delta confirmation exceeding 1.8x the 20-period moving average alongside an active Order Book Imbalance before order execution.",
+        "profit_harvest_threshold": "Initiate aggressive trailing stop compression to lock in 80% of unrealized gains the microsecond profit surpasses +$12.00."
+      },
+      "synthesis_directive": "Enforce strict asset-class volatility boundaries, clamp maximum risk exposure per trade firmly between $4.00 and $6.00, and ensure all asymmetric win targets expand to $15.00+."
     }
   ]
 }
