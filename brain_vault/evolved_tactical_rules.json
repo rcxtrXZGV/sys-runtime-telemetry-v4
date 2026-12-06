@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Prohibit consecutive scaling into a position unless the primary trend exhibits a verified 3-bar directional expansion with zero overlapping wicks.",
+  "pyramiding_rule": "Strictly prohibit adding to positions within 0.15% of a prior high-impact swing level; require a validated volume expansion confirmation candle.",
   "reversal_sentinel_sensitivity": "HIGH",
-  "new_mandatory_entry_filter": "Require volumetric delta confirmation combined with an ATR-adjusted buffer before order submission to completely filter out low-liquidity micro-wicks.",
-  "profit_harvest_threshold": "Initiate aggressive trailing profit secures when unrealized gain crosses +$15.00, locking in minimum +$10.00 to force the risk-reward ratio above 3:1."
+  "new_mandatory_entry_filter": "Require order-book imbalance confirmation and a minimum 1.5 ATR breakout candle body close past key micro-support/resistance before market entry authorization.",
+  "profit_harvest_threshold": "Trigger aggressive partial profit scaling (50% close) the instant unrealized profit hits +$4.00, converting the remaining position to a risk-free trailing state."
 }

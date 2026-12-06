@@ -2,22 +2,6 @@
   "total_cycles": 50,
   "cycles": [
     {
-      "evolution_timestamp": "2026-12-06T11:30:05.275354+00:00",
-      "agent_1_forensic_audit": {
-        "primary_failure_mechanism": "Execution clustering and chasing high-volatility wicks in XAUUSD caused multiple concurrent stop-losses (-$7.21, -$4.89) to trigger simultaneously during localized liquidity sweeps.",
-        "risk_asymmetry_flaw": "Simultaneous scaling into correlated XAUUSD orders (orders 2147501547 and 2147501548) effectively doubled risk exposure on a single directional failure.",
-        "market_regime_mismatch": "Static stop placements failed to account for widened intraday ATR spreads during high-impact US session overlaps, resulting in premature stop-outs followed by immediate mean-reversion in our favor."
-      },
-      "agent_2_evolved_tactical_rules": {
-        "gold_max_allowed_sl_dollars": 5.0,
-        "pyramiding_rule": "Strictly prohibit entering correlated multi-ticket positions within the same 5-minute liquidity window; zero scaling into existing drawdown.",
-        "reversal_sentinel_sensitivity": "AGGRESSIVE",
-        "new_mandatory_entry_filter": "Enforce mandatory Order Flow Imbalance (OFI) confirmation and zero high-impact macroeconomic news releases within a +/- 15-minute window prior to execution.",
-        "profit_harvest_threshold": "Initiate trailing profit locks at +$3.00 with aggressive scaling to guarantee asymmetric $15-$30+ targets without giving back floating gains."
-      },
-      "synthesis_directive": "Enforce strict anti-correlation spacing on entries and hard-cap maximum drawdown per asset class at $5.00 while escalating profitable runs toward the $15-$30 target band."
-    },
-    {
       "evolution_timestamp": "2026-12-06T11:31:49.192165+00:00",
       "agent_1_forensic_audit": {
         "primary_failure_mechanism": "Stacked consecutive entries (tickets 1727099386 and 1727099389) entering into volatile high-frequency momentum wicks without volatility-adjusted spacing, causing multiple simultaneous stop-outs that bypassed risk ceilings.",
@@ -800,6 +784,22 @@
         "profit_harvest_threshold": "Initiate aggressive trailing profit secures when unrealized gain crosses +$15.00, locking in minimum +$10.00 to force the risk-reward ratio above 3:1."
       },
       "synthesis_directive": "Enforce strict risk asymmetry by widening stop buffers to respect asset volatility while hard-capping max losses at $5.00 and forcing winners to run past $15.00."
+    },
+    {
+      "evolution_timestamp": "2026-12-06T12:50:52.352513+00:00",
+      "agent_1_forensic_audit": {
+        "primary_failure_mechanism": "Tight structural stop placement on XAUUSD and late volatility expansion entries on BTCUSD leading to immediate adverse wicks before momentum continuation.",
+        "risk_asymmetry_flaw": "Losses like BTCUSD ticket 1728775674 (-$4.03) approached maximum structural tolerance because trailing profit locks lagged behind rapid localized retracements.",
+        "market_regime_mismatch": "Executing breakout entries during low-liquidity micro-consolidation ranges where false breakout wicks trigger premature stop-loss executions."
+      },
+      "agent_2_evolved_tactical_rules": {
+        "gold_max_allowed_sl_dollars": 5.0,
+        "pyramiding_rule": "Strictly prohibit adding to positions within 0.15% of a prior high-impact swing level; require a validated volume expansion confirmation candle.",
+        "reversal_sentinel_sensitivity": "HIGH",
+        "new_mandatory_entry_filter": "Require order-book imbalance confirmation and a minimum 1.5 ATR breakout candle body close past key micro-support/resistance before market entry authorization.",
+        "profit_harvest_threshold": "Trigger aggressive partial profit scaling (50% close) the instant unrealized profit hits +$4.00, converting the remaining position to a risk-free trailing state."
+      },
+      "synthesis_directive": "Enforce strict volatility-adjusted stop placement with mandatory partial profit scaling at +$4.00 to guarantee asymmetric risk-reward dominance across all asset classes."
     }
   ]
 }
