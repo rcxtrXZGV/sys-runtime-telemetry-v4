@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Zero pyramiding into consolidating nodes; add positions only on confirmed structural momentum breakouts with a minimum 2.5x volatility buffer.",
+  "pyramiding_rule": "Prohibit all secondary additions to positions unless the primary trade has achieved a minimum realized profit of +$6.00 and price has cleared the 1.5 ATR boundary.",
   "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require Volume Delta confirmation and Order Book Imbalance > 65% prior to order placement to filter out micro-wicks.",
-  "profit_harvest_threshold": "Lock trailing stop aggressively only after floating profit exceeds +$10.00, letting runners expand cleanly to the +$15.00 to +$30.00 objective."
+  "new_mandatory_entry_filter": "Require a 3-period volume delta confirmation combined with an Order Flow Imbalance ratio > 1.65 before ticket authorization.",
+  "profit_harvest_threshold": "Instantly initiate trailing lock-steps once floating profit crosses +$4.00 to prevent evaporation down to negative territory."
 }
