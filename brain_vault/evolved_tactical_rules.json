@@ -1,7 +1,7 @@
 {
   "gold_max_allowed_sl_dollars": 5.0,
-  "pyramiding_rule": "Strict ban on multi-position layering within a 15-minute window; floating position must be at least +1.5x ATR in profit before adding volume.",
-  "reversal_sentinel_sensitivity": "AGGRESSIVE",
-  "new_mandatory_entry_filter": "Require 5-minute candle body closure outside ATR band and minimum 1:2.5 RR ratio to hard SL prior to order execution.",
-  "profit_harvest_threshold": "Lock 50% profit at +$10.00 float, trailing remainder via 1.0x ATR dynamic stop; never take full manual exit under +$4.00 unless structural reversal triggers."
+  "pyramiding_rule": "STRICT SINGLE POSITION ONLY: No secondary orders permitted on the same asset until primary trade reaches +1.5R floating profit and SL is secured at Break-Even.",
+  "reversal_sentinel_sensitivity": "HIGH",
+  "new_mandatory_entry_filter": "Block all new entries during 17:00 UTC volatility windows and require 15-minute ATR contraction threshold under 3.5 on XAUUSD before order placement.",
+  "profit_harvest_threshold": "Lock 50% profit at +$10.00 gain, shift SL to +$2.50, and allow trailing stop to run until +$20.00 to +$30.00 target or Sentinel exit."
 }
